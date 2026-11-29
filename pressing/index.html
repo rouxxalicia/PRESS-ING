@@ -640,6 +640,129 @@ body.fs-lock { overflow: hidden; }
 .dbf .apps .app span { color: var(--muted); }
 .dbf-hide .dbf-body { filter: blur(7px); user-select: none; cursor: pointer; }
 .dbf-hide .dbf-body.open { filter: none; }
+/* Fiches de philo v2 : style appli + verre */
+.cg-app { position: relative; isolation: isolate; }
+.cg-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(60% 50% at 12% 18%, rgba(140,136,130,.16), transparent 70%), radial-gradient(50% 45% at 88% 62%, rgba(150,146,140,.14), transparent 70%), radial-gradient(40% 40% at 45% 95%, rgba(107,20,36,.05), transparent 70%), linear-gradient(180deg, #fff, #f7f6f4); }
+:root[data-theme="dark"] .cg-bg { background: radial-gradient(60% 50% at 12% 18%, rgba(255,255,255,.05), transparent 70%), linear-gradient(180deg, #0c0c0b, #121211); }
+.cg-wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px 60px; }
+.cg-kick { margin: 26px 0 8px; color: var(--accent); }
+.cg-title { margin: 0; font-size: clamp(34px, 6.2vw, 64px); font-weight: 700; line-height: 1.02; letter-spacing: -0.03em; text-wrap: balance; max-width: 18ch; }
+.cg-intro { margin: 18px 0 0; max-width: 68ch; font-size: 17px; line-height: 1.65; color: var(--fg); opacity: .85; }
+.cg-app strong, .cg-app .cg-u { font-weight: 650; background: linear-gradient(transparent 58%, var(--hl) 58%); border-radius: 2px; }
+.cg-app .dbf-tools { margin-top: 20px; }
+.cg-glass { position: relative; border-radius: 26px; background: linear-gradient(160deg, rgba(255,255,255,.72), rgba(255,255,255,.38) 55%, rgba(255,255,255,.55)); -webkit-backdrop-filter: blur(24px) saturate(170%); backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,.85); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.95), 0 24px 50px -30px rgba(20,20,18,.35), 0 6px 16px -10px rgba(20,20,18,.14); }
+:root[data-theme="dark"] .cg-glass { background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.03)); border-color: rgba(255,255,255,.12); box-shadow: none; }
+.cg-h2 { margin: 0 0 12px; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; }
+.cg-voc { margin-top: 40px; }
+.cg-voc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.cg-vc { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 20px; }
+.cg-vc .t { font-weight: 700; font-size: 15px; }
+.cg-vc .d { font-size: 14px; line-height: 1.45; color: var(--muted); }
+.cg-vc .d strong { background: none; color: var(--fg); }
+.cg-deb { margin-top: 46px; }
+.cg-deb > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.cg-deb > summary::-webkit-details-marker { display: none; }
+.cg-sum { display: flex; flex-direction: column; gap: 2px; }
+.cg-who { font-size: clamp(24px, 3.4vw, 30px); font-weight: 700; color: #ec5c07; letter-spacing: -0.02em; }
+.cg-rep { font-size: 16px; color: var(--muted); }
+.cg-rep strong { background: none; color: inherit; }
+.cg-chev { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--soft); position: relative; transition: transform .25s; }
+.cg-chev::before { content: ""; position: absolute; left: 50%; top: 45%; width: 9px; height: 9px; border-right: 2px solid var(--fg); border-bottom: 2px solid var(--fg); transform: translate(-50%, -50%) rotate(45deg); }
+.cg-deb[open] .cg-chev { transform: rotate(180deg); }
+.cg-dq { margin: 18px 0 0; font-size: clamp(20px, 2.6vw, 26px); font-weight: 650; letter-spacing: -0.02em; }
+.cg-rail { display: flex; align-items: flex-start; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 16px 4px 26px; margin: 0 -4px; scrollbar-width: none; }
+.cg-rail::-webkit-scrollbar { display: none; }
+.cg-card3 { flex: 0 0 calc(50% - 9px); scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px; padding: 22px 24px 24px; }
+.cg-pill { align-self: flex-start; padding: 4px 12px; border-radius: 999px; background: rgba(17,17,16,.07); font-size: 10.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.cg-pill.lim { background: var(--accent); color: #fff; }
+.cg-t3 { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; letter-spacing: -0.015em; }
+.cg-card3 .dbf-body { display: flex; flex-direction: column; gap: 10px; transition: filter .2s; }
+.cg-a + .cg-a { padding-top: 12px; border-top: 1px solid rgba(17,17,16,.08); }
+.cg-src { margin: 0 0 4px; font-size: 14px; }
+.cg-src .nom { font-weight: 700; color: #ec5c07; }
+.cg-src .ref, .cg-src .ref .w { color: var(--muted); }
+.cg-src .ref .w { font-style: italic; }
+.cg-these { margin: 0 0 6px; font-size: 16px; font-weight: 650; line-height: 1.45; }
+.cg-these strong { background: none; }
+.cg-p { margin: 0 0 8px; font-size: 15px; line-height: 1.65; }
+.cg-bulb { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-left: 4px; vertical-align: -7px; padding: 0; border-radius: 50%; border: 1px solid transparent; background: transparent; color: var(--muted); cursor: pointer; transition: color .15s, border-color .15s, background .15s; }
+.cg-bulb:hover, .cg-bulb[aria-expanded="true"] { color: var(--fg); border-color: var(--line); background: rgba(255,255,255,.6); }
+.cg-bub { display: block; position: relative; margin: 6px 0 12px; padding: 12px 15px; border-radius: 16px; background: #fff; color: #111; border: 1px solid var(--line); font-size: 14.5px; font-weight: 500; line-height: 1.5; box-shadow: 0 16px 34px -20px rgba(20,20,18,.35); }
+.cg-bub[hidden] { display: none; }
+.cg-bub::before { content: ""; position: absolute; top: -7px; left: 24px; width: 12px; height: 12px; background: #fff; border-left: 1px solid var(--line); border-top: 1px solid var(--line); transform: rotate(45deg); }
+.cg-bub .label { display: block; margin-bottom: 3px; color: var(--muted); }
+.cg-bub strong { background: none; }
+.cg-suj { margin-top: 56px; }
+.cg-suj .art-h { margin-bottom: 8px; }
+.cg-use { display: block; margin-top: 6px; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: var(--muted); letter-spacing: 0; }
+.cg-use strong { background: none; color: var(--fg); }
+.cg-q2 { margin: 2px 0; padding: 2px 0 2px 14px; border-left: 2px solid var(--accent); font-size: 15px; font-style: italic; line-height: 1.55; }
+.cg-q2 cite { display: block; margin-top: 4px; font-size: 12.5px; font-style: normal; color: var(--muted); }
+.cg-ex2 { margin: 0; padding: 11px 14px; border-radius: 14px; background: #e3f1db; color: #1a1a1a; font-size: 14.5px; line-height: 1.55; }
+:root[data-theme="dark"] .cg-ex2 { background: rgba(126,186,108,.2); color: var(--fg); }
+.cg-hint { margin: -10px 0 0; }
+.cg-app .notes-box, .cg-app .mes-notes { margin-top: 40px; }
+@media (max-width: 760px) { .cg-card3 { flex-basis: 88%; padding: 18px 18px 20px; } .cg-wrap { padding: 0 16px 50px; } }
+/* Fiches de philo (Culture G.) : mise en page des articles */
+.cg-art .dbf-tools { margin-top: 18px; }
+.cg-art .art-prose strong { color: inherit; }
+.cg-q { margin: 46px 0 6px; padding: 26px 28px; border-radius: 22px; background: var(--fg); color: var(--bg); }
+.cg-q .label { color: var(--bg); opacity: .6; }
+.cg-q p { margin: 8px 0 0; font-size: clamp(24px, 4vw, 34px); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+.cg-hd { display: flex; align-items: center; gap: 12px; margin: 54px 0 12px; scroll-margin-top: 90px; }
+.cg-art .art-sec:first-child .cg-hd { margin-top: 0; }
+.cg-hd .label { color: var(--muted); }
+.cg-tag { display: inline-flex; align-items: center; height: 30px; padding: 0 14px; border-radius: 999px; background: var(--fg); color: var(--bg); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.cg-tag.lim { background: var(--accent); color: #fff; }
+.rail-toc .cg-toc { display: flex; align-items: flex-start; gap: 12px; }
+.rail-toc .cg-toc .cg-dot { flex: none; width: 8px; min-width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--fg); opacity: .8; }
+.rail-toc .cg-toc.lim .cg-dot { background: var(--accent); opacity: 1; }
+.cg-h { margin: -2px 0 18px; font-size: clamp(21px, 3.2vw, 26px); font-weight: 650; line-height: 1.25; letter-spacing: -0.015em; text-wrap: balance; }
+.cg-sec .dbf-body { display: flex; flex-direction: column; gap: 14px; transition: filter .2s; }
+.cg-defs { margin-bottom: 2px; }
+.cg-nom { margin: 0 0 6px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.cg-nom .nom { font-size: 20px; font-weight: 650; color: #c24a00; letter-spacing: -0.01em; }
+.cg-nom .cg-src { font-size: 14px; color: var(--muted); }
+.cg-nom .cg-src .w { font-style: italic; color: var(--muted); }
+.cg-these { margin: 2px 0 8px; font-size: 17.5px; font-weight: 650; line-height: 1.45; letter-spacing: -0.005em; }
+.cg-aut .art-prose p { margin: 0; }
+.cg-aut .art-prose p + p { margin-top: 10px; }
+.cg-cit { margin: 4px 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--accent); }
+.cg-cit blockquote { margin: 0; font-size: clamp(17px, 2.4vw, 19px); font-style: italic; line-height: 1.55; }
+.cg-cit figcaption { margin-top: 8px; }
+.cg-ex { margin: 0; padding: 14px 18px; border-radius: 16px; background: #e3f1db; color: #1a1a1a; font-size: 15.5px; line-height: 1.6; }
+.cg-ex .label { display: block; margin-bottom: 4px; color: #38761d; font-weight: 600; }
+:root[data-theme="dark"] .cg-ex { background: rgba(126, 186, 108, .2); color: var(--fg); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cg-ex { background: rgba(126, 186, 108, .2); color: var(--fg); } }
+.cg-art .cg-clair { margin-top: 6px; padding: 24px 28px; }
+.cg-art .cg-clair::before { font-size: 56px; }
+.cg-art .cg-clair p { font-size: clamp(19px, 2.1vw, 23px); }
+.cg-sec.lim .cg-clair { background: transparent; border: 1.5px solid var(--accent); }
+.cg-sec.lim .cg-these strong, .cg-sec.lim .cg-these .cg-u { color: var(--accent); }
+.cg-u { text-decoration: underline; text-underline-offset: 3px; }
+/* cartes d'arguments qu'on fait glisser */
+.cg-rail { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 4px 2px 14px; margin: 18px -2px 0; scroll-margin-top: 90px; scrollbar-width: thin; }
+.cg-rail:focus { outline: none; }
+.cg-card2 { flex: 0 0 min(88%, 640px); scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px; padding: 24px 24px 26px; border: 1px solid var(--line); border-radius: 26px; background: var(--bg); }
+.cg-card2.lim { border: 1.5px solid var(--accent); }
+.cg-card2 .cg-tag { align-self: flex-start; }
+.cg-card2 .cg-h { margin: 0 0 4px; font-size: clamp(20px, 2.6vw, 24px); }
+.cg-card2 .dbf-body { display: flex; flex-direction: column; gap: 14px; transition: filter .2s; }
+.cg-defs2 { padding: 12px 16px; border-radius: 16px; background: var(--soft); }
+.cg-defs2 p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
+.cg-defs2 p + p { margin-top: 6px; }
+.cg-defs2 b { color: var(--fg); margin-right: 4px; }
+.cg-card2 .cg-aut { border: 0; padding: 0; background: none; border-radius: 0; }
+.cg-card2 .cg-aut + .cg-aut { padding-top: 14px; border-top: 1px solid var(--line); }
+.cg-clair2 { padding: 16px 18px; border-radius: 18px; background: var(--fg); color: var(--bg); }
+.cg-clair2 .label { color: var(--bg); opacity: .6; }
+.cg-clair2 p { margin: 6px 0 0; font-size: 18px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+.cg-card2.lim .cg-clair2 { background: var(--accent); color: #fff; }
+.cg-card2.lim .cg-clair2 .label { color: #fff; }
+.cg-swipe { margin: 4px 0 0; }
+@media (max-width: 599px) { .cg-card2 { padding: 18px 18px 20px; border-radius: 22px; } .cg-clair2 p { font-size: 16.5px; } }
+.cg-card > .idee { font-size: 17px; line-height: 1.6; max-width: none; padding: 14px 18px; border-radius: 16px; background: var(--soft); }
+@media (max-width: 599px) { .cg-q { padding: 20px; border-radius: 18px; } .cg-these { font-size: 16.5px; } }
 /* Sections plus lisibles */
 article.card { counter-reset: sec; }
 article.card > .sec { counter-increment: sec; margin-top: 18px; padding-top: 26px; border-top: 1px solid var(--fg); gap: 14px; }
@@ -2049,6 +2172,47 @@ a.rail-box:hover .t { color: var(--accent); }
   // Culture générale
   const pad2 = n => String(n).padStart(2, "0");
   function cgTabs(cur) { return '<nav class="subtabs label" aria-label="Culture générale"><a href="#cg"' + (cur === "cg" ? ' aria-current="page"' : '') + '>Mon cours</a><a href="#cg-peaknews"' + (cur === "cg-peaknews" ? ' aria-current="page"' : '') + '>PeakNews</a></nav>'; }
+  // fiche de thème en philo : style appli, cartes de verre qu'on fait glisser, un bloc dépliable par auteur
+  const BULB = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>';
+  function cgArticle(cg, e, base, isPeak, back, rs) {
+    const F = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, '<u class="cg-u">$1</u>');
+    const debs = e.dossier.blocs.filter(b => b.type === "debat");
+    const defs = []; debs.forEach(b => b.sp.forEach(sp => (sp.def || []).forEach(d => { if (!defs.some(x => x.m === d.m)) defs.push(d); })));
+    let bulbN = 0;
+    const bulb = txt => { bulbN++; return '<span class="cg-bub" id="cg-b' + bulbN + '" hidden><span class="label">En clair</span>' + F(txt) + '</span>'; };
+    const bulbBtn = () => '<button type="button" class="cg-bulb cg-tip" aria-expanded="false" aria-controls="cg-b' + bulbN + '" aria-label="En clair">' + BULB + '</button>';
+    const arg = (ps, clair) => { const cards = []; ps.forEach(p => { if (/^\[a:/.test(p)) cards.push([p]); else if (cards.length) cards[cards.length - 1].push(p); else cards.push([p]); });
+      let first = true;
+      return cards.map(c => { const [hd, these, ...expl] = c[0].split("\n"); const m = hd.match(/^\[a:([^\]]+)\],?\s*(.*)$/); const plus = c.slice(1);
+        if (!m) return c.map(x => '<p class="cg-p">' + F(x) + '</p>').join("");
+        const b1 = first && clair ? bulb(clair) : ""; first = false;
+        return '<div class="cg-a"><p class="cg-src"><span class="nom">' + esc(m[1]) + '</span>' + (m[2] ? ' <span class="ref">' + F(m[2]) + '</span>' : '') + '</p>' +
+          (these ? (b1 ? '<p class="cg-these">' + F(these) + bulbBtn() + '</p>' + b1 : '<p class="cg-these">' + F(these) + '</p>') : '') + expl.concat(plus).map(x => '<p class="cg-p">' + F(x) + '</p>').join("") + '</div>'; }).join(""); };
+    let h = '<div class="cg-app dbf" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base, cg.theme);
+    h += '<p class="label cg-kick">Culture G.' + (e.code ? ' · ' + esc(e.code) : '') + ' · ' + esc(e.nom) + '</p><h1 class="cg-title">' + esc(e.question || e.nom) + '</h1>';
+    h += '<p class="cg-intro">' + fmt(e.dossier.chapo) + '</p>';
+    h += '<div class="dbf-tools"><button type="button" class="cm-btn" id="dbf-hide" aria-pressed="false">Mode révision</button><span class="muted">Tout est flouté sauf les titres : récite, puis touche pour vérifier.</span></div>';
+    if (defs.length) h += '<section class="cg-voc"><h2 class="cg-h2">Vocabulaire</h2><div class="cg-voc-grid">' + defs.map(d => '<div class="cg-glass cg-vc"><span class="t">' + esc(d.m) + '</span><span class="d">' + F(d.d) + '</span></div>').join("") + '</div></section>';
+    debs.forEach(b => {
+      const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
+      h += '<details class="cg-deb" open><summary><span class="cg-sum"><span class="cg-who">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || b.ti || "") + '</span></span><span class="cg-chev" aria-hidden="true"></span></summary>';
+      if (b.ti) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
+      h += '<div class="cg-rail" aria-label="Arguments : fais glisser">' + b.sp.map(sp => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
+        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : '') + '">' + (lim ? 'Limite' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
+          arg(sp.p, sp.clair) +
+          (sp.cit ? '<blockquote class="cg-q2">' + F(sp.cit.t) + '<cite>' + esc(sp.cit.src) + '</cite></blockquote>' : '') +
+          (sp.ex || []).map(x => '<p class="cg-ex2">' + F(x) + '</p>').join("") + '</div></article>'; }).join("") + '</div>';
+      h += '<p class="cg-hint label muted">Fais glisser →</p></details>';
+    });
+    const suj = e.dossier.sujets || [];
+    if (suj.length) h += '<section class="cg-suj"><h2 class="art-h"><span class="label">Sujets possibles</span></h2><ol class="art-suj">' + suj.map((x, i) => '<li><b>' + pad2(i + 1) + '</b><span>' + esc(x.s) + (x.u ? '<span class="cg-use">' + F(x.u) + '</span>' : '') + '</span></li>').join("") + '</ol></section>';
+    h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom) + '</div></div>';
+    app.innerHTML = h; window.scrollTo(0, 0);
+    const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
+    hb.addEventListener("click", () => { const on = card.classList.toggle("dbf-hide"); hb.setAttribute("aria-pressed", on); card.querySelectorAll(".dbf-body.open").forEach(x => x.classList.remove("open")); });
+    card.querySelectorAll(".dbf-body").forEach(el => { el.tabIndex = 0; el.addEventListener("click", ev => { if (ev.target.closest(".cg-tip") && !card.classList.contains("dbf-hide")) return; if (card.classList.contains("dbf-hide")) el.classList.toggle("open"); }); });
+    card.querySelectorAll(".cg-tip").forEach(bt => { const tg = ev => { ev.stopPropagation(); if (card.classList.contains("dbf-hide")) return; const bub = document.getElementById(bt.getAttribute("aria-controls")); const on = bub.hidden; bub.hidden = !on; bt.setAttribute("aria-expanded", on); }; bt.addEventListener("click", tg); bt.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); tg(ev); } }); });
+  }
   async function viewCG(parts, src) {
     const isPeak = src === "peaknews";
     const base = isPeak ? "cg-peaknews" : "cg";
@@ -2149,13 +2313,21 @@ a.rail-box:hover .t { color: var(--accent); }
       const e = cg.enjeux.find(x => x.id === parts[1]);
       if (!e) { location.hash = base + "/enjeux"; return; }
       const rs = cg.refs.filter(x => (x.enjeux || []).includes(e.id) && x.rub !== "dissertations");
+      if (e.dossier && e.dossier.blocs.some(b => b.type === "debat") && e.dossier.blocs.every(b => b.type !== "debat" || b.sp.some(sp => sp.clair || sp.def))) { cgArticle(cg, e, base, isPeak, back, rs); return; }
       let h = '<div class="narrow">' + (e.code ? back("#" + base, cg.theme) : back("#" + base + "/enjeux", "Les enjeux")) + '<article class="card"><span class="label muted">' + (e.code ? 'Thème' : isPeak ? 'Enjeu' : 'Dossier') + '</span><h1>' + esc(e.nom) + '</h1>' + (e.question ? '<p class="idee">' + esc(e.question) + '</p>' : '');
       const estDeb = e.dossier && e.dossier.blocs.some(b => b.type === "debat");
-      if (estDeb) h = h.replace('<article class="card">', '<article class="card dbf" id="dbf">');
-      const cgF = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+      if (estDeb) h = h.replace('<article class="card">', '<article class="card dbf cg-dbf" id="dbf">');
+      const cgF = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, '<u class="cg-u">$1</u>');
       const cgPara = p => { const [hd, ...rest] = p.split("\n"); return '<div class="dbf-arg">' + (rest.length ? '<p class="dbf-who">' + cgF(hd) + '</p><p>' + cgF(rest.join(" ")) + '</p>' : '<p>' + cgF(hd) + '</p>') + '</div>'; };
+      const cgDefs = l => (l || []).length ? '<div class="cg-def"><span class="cg-lab">' + (l.length > 1 ? 'Définitions' : 'Définition') + '</span>' + l.map(d => '<p><b>' + esc(d.m) + '</b> = ' + cgF(d.d) + '</p>').join("") + '</div>' : '';
+      const cgArg = p => { const [hd, ...rest] = p.split("\n"); const [these, ...expl] = rest; return '<div class="dbf-arg cg-arg">' + (rest.length ? '<p class="dbf-who">' + cgF(hd) + '</p>' + (these ? '<p class="cg-these">' + cgF(these) + '</p>' : '') + expl.map(x => '<p>' + cgF(x) + '</p>').join("") : '<p>' + cgF(hd) + '</p>') + '</div>'; };
       const debBloc = b => '<section class="sec"><h2 class="label">' + esc(b.titre) + '</h2>' + (b.ti ? '<p class="dbf-ti">' + cgF(b.ti) + '</p>' : '') +
-        b.sp.map(sp => '<div class="dbf-sp">' + (sp.t ? '<h3>' + esc(sp.t) + '</h3>' : '') + '<div class="dbf-body">' + sp.p.map(cgPara).join("") + (sp.ex || []).map(x => '<p class="dbf-ex">' + cgF(x) + '</p>').join("") + '</div></div>').join("") + '</section>';
+        b.sp.map(sp => { const lim = sp.sens === "limite" || /^limite/i.test(sp.t || ""); const titre = (sp.t || "").replace(/^(oui|non|limite)\s*·\s*/i, "");
+          return '<div class="dbf-sp' + (lim ? ' cg-lim' : '') + '">' + (sp.t ? '<h3><span class="cg-badge' + (lim ? ' contre' : '') + '">' + (lim ? 'Limite' : (sp.sens === "non" ? 'Non' : 'Oui')) + '</span>' + cgF(titre) + '</h3>' : '') +
+            '<div class="dbf-body">' + cgDefs(sp.def) + sp.p.map(cgArg).join("") +
+            (sp.cit ? '<blockquote class="cg-cit"><p>' + cgF(sp.cit.t) + '</p><cite>' + cgF(sp.cit.src) + '</cite></blockquote>' : '') +
+            (sp.ex || []).map(x => '<p class="dbf-ex">' + cgF(x) + '</p>').join("") +
+            (sp.clair ? '<div class="cg-clair"><span class="cg-lab">En clair</span><p>' + cgF(sp.clair) + '</p></div>' : '') + '</div></div>'; }).join("") + '</section>';
       if (e.dossier) h += '<p class="idee">' + fmt(e.dossier.chapo) + '</p>' + (estDeb ? '<div class="dbf-tools"><button type="button" class="cm-btn" id="dbf-hide" aria-pressed="false">Mode révision</button><span class="muted">Tout est flouté sauf les titres : récite, puis touche pour vérifier.</span></div>' : '') + e.dossier.blocs.map(b => b.type === "debat" ? debBloc(b) : bloc(b)).join("");
       if (rs.length || !estDeb) h += '<section class="sec"><h2 class="label">Références</h2><div>' + rs.map((x, i) => '<a class="cg-ref" href="#' + base + '/f/' + x.id + '"><span class="n">' + pad2(i + 1) + '</span><span><span class="t">' + esc(x.titre) + '</span><span class="s">' + esc(rubNom(x.rub)) + (x.sous ? ' · ' + esc(x.sous) : '') + '</span></span><span class="label etat' + (cg.fiches && cg.fiches[x.id] ? ' ok">Fiche →' : ' muted">À venir') + '</span></a>').join("") + '</div></section>';
       h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom);
@@ -2169,7 +2341,7 @@ a.rail-box:hover .t { color: var(--accent); }
       const r = cg.refs.find(x => x.id === parts[1]);
       if (!r) { app.innerHTML = '<div class="empty narrow"><p>Référence introuvable.</p><a class="btn label" href="#' + base + '">Retour</a></div>'; return; }
       const f = (cg.fiches || {})[r.id];
-      let h = '<div class="narrow">' + back("#" + base + "/" + r.rub, rubNom(r.rub)) + '<article class="card">';
+      let h = '<div class="narrow">' + back("#" + base + "/" + r.rub, rubNom(r.rub)) + '<article class="card cg-card">';
       if (r.image && /^https:\/\//.test(r.image.url)) h += '<figure class="oeuvre"><img src="' + esc(r.image.url) + '" alt="' + esc(r.titre) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()"><figcaption class="credit"><a href="' + esc(r.image.source) + '" target="_blank" rel="noopener">' + esc(r.image.credit) + '</a></figcaption></figure>';
       h += '<span class="label muted">' + esc(rubNom(r.rub)) + '</span><h1>' + esc(r.titre) + '</h1>';
       if (r.voir) h += '<a class="label more" href="' + esc(r.voir) + '" target="_blank" rel="noopener" style="align-self:flex-start">Voir l\'œuvre ↗</a>';
@@ -2488,6 +2660,11 @@ a.rail-box:hover .t { color: var(--accent); }
   function hsh(t) { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
   function pageKey() { return decodeURIComponent(location.hash.slice(1)).replace(/\?.*$/, "") || "accueil"; }
   function trashBtn(attr) { return '<button type="button" class="trash" ' + attr + ' aria-label="Supprimer">' + TRASH + '</button>'; }
+  // fiches de philo : pastille Oui / Limite devant chaque sous-partie, ** transformés en gras
+  // fiches de philo : les ** restés dans un texte modifié deviennent du gras
+  function cgPolish() {
+    app.querySelectorAll(".cg-dbf .dbf-sp > h3").forEach(h3 => { if (/\*\*/.test(h3.innerHTML)) h3.innerHTML = h3.innerHTML.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); });
+  }
   function decorate(h) {
     const pk = pageKey();
     // sections des fiches
@@ -2596,7 +2773,7 @@ a.rail-box:hover .t { color: var(--accent); }
       else { state.fromCarte = null; state.view = "accueil"; setNav(); await viewAccueil(); }
       const tg = document.getElementById("edit-toggle"); if (tg) { const cg = h === "cg" || h.startsWith("cg/") || h === "cg-peaknews" || h.startsWith("cg-peaknews/"); tg.hidden = !cg; if (!cg && document.body.classList.contains("edit-on")) { document.body.classList.remove("edit-on"); tg.textContent = "Modifier"; tg.classList.remove("on"); } }
       if (state.view !== "fiche") state.refBack = null;
-      if (!/^\d{4}-\d{2}-\d{2}-/.test(h)) decorate(h);
+      if (!/^\d{4}-\d{2}-\d{2}-/.test(h)) { decorate(h); cgPolish(); }
       sideCur(); sideFavs();
     } catch (e) {
       app.innerHTML = '<div class="empty narrow"><p>Impossible de charger cette page.</p><p class="muted">Les données de l\'édition ne répondent pas. Recharge la page dans un instant.</p></div>';
