@@ -297,6 +297,73 @@ button.lien:hover .lien-nom, button.lien:hover .lien-arr { color: var(--accent);
 .btn:hover { background: var(--invert-bg); color: var(--invert-fg); }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(130px + env(safe-area-inset-bottom, 0px)); background: var(--invert-bg); color: var(--invert-fg); padding: 11px 18px; z-index: 40; }
 
+/* Référentiel ESH : recherche + bulles en verre */
+.rx-page { max-width: 1120px; margin: 0 auto; overflow-x: clip; overflow-y: visible; padding-top: 1px; }
+.rx-head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 16px; padding: 18px 0 14px; }
+.rx-head h1 { margin: 6px 0 0; font-stretch: 75%; font-weight: 700; text-transform: uppercase; font-size: clamp(38px, 8vw, 72px); line-height: .92; letter-spacing: -.005em; }
+.rx-stats { display: flex; gap: 22px; text-align: right; }
+.rx-stats b { display: block; font-stretch: 75%; font-size: 30px; font-weight: 700; line-height: 1; }
+.rx-hero { position: relative; isolation: isolate; margin: 22px 0 6px; padding: 30px 0 8px; text-align: center; }
+.rx-hero h2 { margin: 0 0 16px; font-size: clamp(22px, 4vw, 30px); font-weight: 500; letter-spacing: -.01em; }
+.rx-search { display: flex; align-items: center; gap: 12px; height: 60px; max-width: 720px; margin: 0 auto; padding: 0 22px; border-radius: 99px; background: linear-gradient(155deg, rgba(255,255,255,.55), rgba(232,229,225,.28) 50%, rgba(255,255,255,.3)); border: 1px solid rgba(255,255,255,.8); box-shadow: inset 1px 1px 0 rgba(255,255,255,.9), 0 0 0 1px rgba(120,115,108,.09), 0 14px 34px -22px rgba(20,20,18,.3); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.rx-search input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 17px; color: var(--fg); outline: none; }
+.rx-search svg { width: 19px; height: 19px; stroke: var(--fg); fill: none; stroke-width: 1.7; opacity: .6; flex: none; }
+.rx-ex { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
+.rx-ex button { color: var(--muted); font-size: 13.5px; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); }
+.rx-ex button:hover { color: var(--fg); border-color: var(--fg); }
+.rx-blobs { position: absolute; inset: -40px -40px; z-index: -1; pointer-events: none; background: radial-gradient(30% 55% at 25% 55%, rgba(140,135,128,.22), transparent), radial-gradient(30% 55% at 75% 45%, rgba(160,153,145,.2), transparent), radial-gradient(24% 45% at 50% 60%, rgba(185,178,170,.16), transparent); }
+.rx-wrap { position: relative; isolation: isolate; }
+.rx-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+@media (min-width: 700px) { .rx-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 22px; } }
+@media (min-width: 1000px) { .rx-grid.rx-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rx-gl { position: relative; display: flex; flex-direction: column; gap: 6px; text-align: left; border-radius: 26px; padding: 18px; color: var(--fg); background: linear-gradient(155deg, rgba(255,255,255,.42), rgba(232,229,225,.22) 50%, rgba(255,255,255,.2)); border: 1px solid rgba(255,255,255,.75); box-shadow: inset 1px 1px 0 rgba(255,255,255,.9), inset -1px -1px 0 rgba(255,255,255,.25), 0 0 0 1px rgba(120,115,108,.07), 0 10px 28px -20px rgba(20,20,18,.22); transition: transform .6s cubic-bezier(.3,1.7,.45,1), background .3s; -webkit-tap-highlight-color: transparent; }
+.rx-gl:hover { transform: translateY(-7px) scale(1.025); background: linear-gradient(155deg, rgba(255,255,255,.52), rgba(232,229,225,.26) 50%, rgba(255,255,255,.26)); }
+.rx-th { aspect-ratio: 5 / 4; justify-content: space-between; }
+.rx-th .c { opacity: .6; }
+.rx-th .nm { display: block; font-stretch: 75%; font-weight: 700; text-transform: uppercase; font-size: clamp(22px, 3.4vw, 30px); line-height: .98; color: var(--accent); text-wrap: balance; }
+.rx-th .eg { display: block; margin-top: 8px; font-size: 13px; color: var(--muted); line-height: 1.4; }
+.rx-fi { aspect-ratio: 1 / 1; }
+.rx-fi .yr { font-stretch: 75%; font-weight: 700; font-size: 20px; line-height: 1; opacity: .45; }
+.rx-fi .nm { margin-top: auto; font-size: 16.5px; font-weight: 550; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+.rx-fi .au { font-size: 13px; color: var(--accent); }
+.rx-ttl { display: flex; justify-content: space-between; align-items: baseline; margin: 40px 0 16px; }
+.rx-ttl h2 { margin: 0; font-size: 22px; font-weight: 500; letter-spacing: -.01em; }
+.rx-thead { margin: 22px 0; }
+.rx-thead h1 { margin: 6px 0 0; font-stretch: 75%; font-weight: 700; text-transform: uppercase; font-size: clamp(34px, 7vw, 60px); line-height: .95; color: var(--accent); }
+.rx-thead p { margin: 8px 0 0; color: var(--muted); }
+.rx-minis { display: flex; flex-wrap: wrap; gap: 10px; }
+.rx-mini { display: inline-flex; align-items: baseline; gap: 8px; padding: 11px 18px; border-radius: 99px; font-size: 15px; font-weight: 500; }
+.rx-mini i { font-style: normal; font-size: 12px; color: var(--muted); }
+.rx-mini:hover { transform: translateY(-3px) scale(1.03); }
+.rx-mont { display: grid; gap: 14px; }
+@media (min-width: 700px) { .rx-mont { grid-template-columns: 1fr 1fr; } }
+.rx-mo { gap: 8px; padding: 18px 20px; }
+.rx-mo .nm { font-size: 16.5px; font-weight: 550; }
+.rx-mo .au { font-size: 13px; color: var(--accent); }
+.rx-mo .sn { font-size: 14px; line-height: 1.5; color: var(--muted); }
+.rx-mo .sn b { color: var(--fg); font-weight: 600; }
+.rx-page mark { background: none; color: var(--accent); font-weight: 700; }
+.rx-empty { padding: 30px 0; color: var(--muted); text-align: center; }
+.rx-scrim { position: fixed; inset: 0; z-index: 60; background: rgba(10,10,9,.35); opacity: 0; pointer-events: none; transition: opacity .3s; }
+.rx-sheet { position: fixed; z-index: 61; background: var(--bg); color: var(--fg); display: flex; flex-direction: column; gap: 14px; padding: 26px 26px 30px; overflow: auto; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+@media (min-width: 761px) { .rx-sheet { top: 12px; right: 12px; bottom: 12px; width: min(440px, 92vw); border-radius: 28px; transform: translateX(calc(100% + 24px)); } }
+@media (max-width: 760px) { .rx-sheet { left: 0; right: 0; bottom: 0; max-height: 82vh; border-radius: 28px 28px 0 0; padding-bottom: calc(30px + env(safe-area-inset-bottom, 0px)); transform: translateY(105%); } }
+body.rx-open .rx-scrim { opacity: 1; pointer-events: auto; }
+body.rx-open .rx-sheet { transform: none; }
+.rx-sheet .x { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 99px; background: var(--soft); }
+.rx-sheet h2 { margin: 0; font-size: 26px; line-height: 1.1; font-weight: 650; padding-right: 40px; }
+.rx-sheet .ac2 { font-size: 17px; line-height: 1.45; margin: 0; }
+.rx-sheet .box { background: var(--soft); border-radius: 18px; padding: 16px 18px; }
+.rx-sheet .box .label { color: var(--accent); font-weight: 600; display: block; margin-bottom: 6px; }
+.rx-sheet .box p { margin: 0; font-size: 14.5px; }
+.rx-sheet .box p + p { margin-top: 8px; }
+.rx-go { margin-top: auto; display: flex; justify-content: center; align-items: center; min-height: 50px; border-radius: 99px; background: var(--invert-bg); color: var(--invert-fg); }
+@media (max-width: 560px) { .rx-head { grid-template-columns: 1fr; } .rx-stats { text-align: left; } .rx-th { aspect-ratio: 4 / 5; padding: 14px; } .rx-th .nm { font-size: 17px; } .rx-th .eg { display: none; } .rx-fi { padding: 14px; border-radius: 22px; } .rx-fi .nm { font-size: 15px; } .rx-hero { margin-top: 12px; } }
+:root[data-theme="dark"] .rx-gl, :root[data-theme="dark"] .rx-search { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 10px 30px -18px rgba(0,0,0,.8); }
+:root[data-theme="dark"] .rx-blobs { background: radial-gradient(30% 55% at 30% 50%, rgba(255,255,255,.07), transparent), radial-gradient(30% 55% at 70% 50%, rgba(255,255,255,.05), transparent); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rx-gl, :root:not([data-theme="light"]) .rx-search { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 10px 30px -18px rgba(0,0,0,.8); } :root:not([data-theme="light"]) .rx-blobs { background: radial-gradient(30% 55% at 30% 50%, rgba(255,255,255,.07), transparent), radial-gradient(30% 55% at 70% 50%, rgba(255,255,255,.05), transparent); } }
+@media (prefers-reduced-motion: reduce) { .rx-gl, .rx-sheet { transition: none; } }
+
 /* Référentiel : carrousel de cartes en verre */
 .hub { position: relative; min-height: calc(100svh - 140px); display: flex; flex-direction: column; justify-content: center; gap: 26px; padding-block: 36px 28px; overflow: hidden; margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
 .hub-bg { position: absolute; inset: 0; pointer-events: none; }
@@ -1745,14 +1812,89 @@ a.rail-box:hover .t { color: var(--accent); }
     if (!fs.length) return '<div class="empty"><p>Rien pour « ' + esc(q) + ' ».</p><p class="muted">Essaie un nom d\'auteur ou un mot plus court.</p></div>';
     return ref.categories.map(cat => { const l = fs.filter(f => f.categorie === cat.id); return l.length ? '<section><div class="cat-head"><h2 class="label" style="margin:0">' + esc(cat.nom) + '</h2><span class="label muted">' + l.length + '</span></div>' + l.map(f => '<button type="button" class="list-row" data-fiche="' + f.id + '"><span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span class="t">' + esc(f.nom) + '</span><span class="muted" style="font-size:13.5px">' + esc(f.auteur) + ', ' + esc(f.annee) + '</span></span><span class="label muted">→</span></button>').join("") + '</section>' : ""; }).join("");
   }
-  async function viewReferentiel() {
+  async function viewReferentiel(parts) {
     const ref = await referentiel();
-    app.innerHTML = '<div class="narrow"><a class="back label" href="#referentiel">← Référentiel</a><div class="page-head"><span class="label muted">Auteurs, théories, notions</span><h1>Référentiel ESH</h1><p class="muted" style="margin:4px 0 0">Ce qu\'on attend de toi, et surtout ce que chaque théorie permet de montrer.</p></div>' + eshTabs("fiches") + '<div style="height:18px"></div>' +
-      '<label class="label muted" for="ref-search">Chercher un auteur, une notion</label><input id="ref-search" class="search" type="search" placeholder="Ricardo, dette, aléa moral…" autocomplete="off">' +
-      '<div id="ref-results">' + refResults(ref, "") + '</div>' + (EDIT() && Object.keys(caches).some(k => k.startsWith("esh:")) ? '<p class="label muted" style="margin-top:28px">Des fiches sont supprimées · <button type="button" class="more" data-retablir="esh">Tout rétablir</button></p>' : '') + '</div>';
+    const fs = ref.fiches.filter(f => !caches["esh:" + f.id]);
+    const RX = refX(ref, fs);
+    if (parts && parts[0] === "t") {
+      const c = ref.categories.find(x => x.id === parts[1]);
+      if (c) return rxListe(c.nom, c.desc, fs.filter(f => f.categorie === c.id), "Grand thème");
+    }
+    if (parts && parts[0] === "a" && RX.aut[parts[1]]) return rxListe(parts[1], "", RX.aut[parts[1]], "Auteur");
+    app.innerHTML = '<div class="rx-page"><a class="back label" href="#referentiel">← Référentiel</a>' +
+      '<header class="rx-head"><div><span class="label muted">Auteurs · théories · ce que ça montre</span><h1>Référentiel<br>ESH</h1></div><div class="rx-stats"><div><b>' + fs.length + '</b><span class="label muted">fiches</span></div><div><b>' + Object.keys(RX.aut).length + '</b><span class="label muted">auteurs</span></div></div></header>' +
+      eshTabs("fiches") +
+      '<section class="rx-hero"><div class="rx-blobs" aria-hidden="true"></div><h2>Qu\'est-ce que tu cherches ?</h2>' +
+      '<label class="rx-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ref-search" type="search" placeholder="Une théorie, un auteur, ou ce que tu veux montrer…" autocomplete="off" aria-label="Chercher une théorie, un auteur ou ce que tu veux montrer" value="' + esc(state.refQ || "") + '"></label>' +
+      '<div class="rx-ex"><button type="button" data-rx-ex="Le libre-échange profite à tous">« Le libre-échange profite à tous »</button><button type="button" data-rx-ex="Keynes">Keynes</button><button type="button" data-rx-ex="La dette publique n\'est pas un problème">« La dette n\'est pas un problème »</button><button type="button" data-rx-ex="aléa moral">Aléa moral</button></div></section>' +
+      '<div id="ref-results"></div>' +
+      (EDIT() && Object.keys(caches).some(k => k.startsWith("esh:")) ? '<p class="label muted" style="margin-top:28px">Des fiches sont supprimées · <button type="button" class="more" data-retablir="esh">Tout rétablir</button></p>' : '') + '</div>';
     const input = document.getElementById("ref-search");
-    input.addEventListener("input", () => { document.getElementById("ref-results").innerHTML = refResults(ref, input.value.trim().toLowerCase()); });
+    const draw = () => { document.getElementById("ref-results").innerHTML = rxResultats(ref, fs, RX, state.refQ || ""); };
+    input.addEventListener("input", () => { state.refQ = input.value; draw(); });
+    draw();
   }
+  const rxShort = n => String(n).split(" et ")[0].replace(/,.*/, "");
+  const rxSort = l => l.slice().sort((a, b) => refNorm(a.nom).localeCompare(refNorm(b.nom)));
+  const RX_STOP = new Set("de du des la le les et en au aux par pour sur dans un une que qui est sont ce ces se sa son ses il elle on ne pas plus a l d qu montrer montre je veux peut faut tout tous".split(" "));
+  const rxStem = w => w.length > 4 ? w.replace(/(ement|ations|ation|iques|ique|eurs|eur|ites|ite|es|e|s|x)$/, "") : w;
+  const rxToks = s => refNorm(s).split(/\s+/).filter(w => w.length > 1 && !RX_STOP.has(w)).map(rxStem);
+  const rxPlain = s => String(s || "").replace(/\*\*?|\[(?:a|d|w|n):|\{e:|[\]}]/g, "");
+  function refX(ref, fs) {
+    const aut = {};
+    fs.forEach(f => String(f.auteur || "").split(/\s*(?:,| et )\s*/).map(x => x.trim()).filter(Boolean).forEach(a => (aut[a] = aut[a] || []).push(f)));
+    const mont = {};
+    fs.forEach(f => { const b = (f.blocs || []).find(b => b.type === "texte" && /montrer/i.test(b.titre)); mont[f.id] = b ? b.paras : []; });
+    return { aut: aut, mont: mont };
+  }
+  function rxHl(s, q) { const r = esc(s); if (!q) return r; const i = refNorm(r).indexOf(q); return i < 0 || refNorm(r).length !== r.length ? r : r.slice(0, i) + "<mark>" + r.slice(i, i + q.length) + "</mark>" + r.slice(i + q.length); }
+  const rxFi = f => '<button type="button" class="rx-gl rx-fi" data-rx="' + esc(f.id) + '"><span class="yr">' + esc(f.annee) + '</span><span class="nm">' + esc(f.nom) + '</span><span class="au">' + esc(f.auteur) + '</span></button>';
+  const rxVerre = (x, cls) => '<div class="rx-wrap"><div class="rx-blobs" aria-hidden="true"></div><div class="' + cls + '">' + x + '</div></div>';
+  function rxResultats(ref, fs, RX, raw) {
+    raw = raw.trim(); const q = refNorm(raw);
+    if (!q) return '<div class="rx-ttl"><h2>Par grand thème</h2></div>' + rxVerre(ref.categories.map(c => { const g = fs.filter(f => f.categorie === c.id); return g.length ? '<a class="rx-gl rx-th" href="#referentiel/esh/t/' + esc(c.id) + '"><span class="label c">' + g.length + ' fiches</span><span><span class="nm">' + esc(rxShort(c.nom)) + '</span><span class="eg">' + esc(rxSort(g).slice(0, 3).map(f => f.nom).join(" · ")) + '…</span></span></a>' : ""; }).join(""), "rx-grid");
+    const T = rxToks(raw);
+    const byName = rxSort(fs.filter(f => refNorm(f.nom).includes(q)));
+    const auts = Object.keys(RX.aut).filter(a => refNorm(a).includes(q)).sort((a, b) => refNorm(a).localeCompare(refNorm(b)));
+    const deja = new Set(byName.map(f => f.id)); auts.forEach(a => RX.aut[a].forEach(f => deja.add(f.id)));
+    const mont = fs.filter(f => !deja.has(f.id)).map(f => {
+      const sents = (rxPlain(RX.mont[f.id].join(" ")) + " " + rxPlain(f.accroche)).split(/(?<=[.!?;])\s+/);
+      let best = "", bs = 0;
+      sents.forEach(s => { const st = rxToks(s); let k = 0; T.forEach(t => { if (st.some(x => x.startsWith(t) || (x.length > 3 && t.startsWith(x)))) k++; }); if (k > bs) { bs = k; best = s; } });
+      const nom = rxToks(f.nom); T.forEach(t => { if (nom.some(x => x.startsWith(t))) bs += .5; });
+      return { f: f, s: bs, best: best };
+    }).filter(x => T.length && x.s >= Math.max(1, Math.ceil(T.length * .5))).sort((a, b) => b.s - a.s).slice(0, 8);
+    const gras = s => { let r = esc(s); T.forEach(t => { if (t.length < 3) return; r = r.replace(new RegExp("(^|[^\\wÀ-ÿ])(" + t.replace(/[^a-z0-9]/g, "") + "[\\wÀ-ÿ'-]*)", "gi"), "$1<b>$2</b>"); }); return r; };
+    let h = "";
+    if (auts.length) h += '<div class="rx-ttl"><h2>Auteurs</h2></div>' + rxVerre(auts.map(a => '<a class="rx-gl rx-mini" href="#referentiel/esh/a/' + encodeURIComponent(a) + '">' + rxHl(a, q) + '<i>' + RX.aut[a].length + '</i></a>').join(""), "rx-minis");
+    if (byName.length) h += '<div class="rx-ttl"><h2>Théories et notions</h2></div>' + rxVerre(byName.map(rxFi).join(""), "rx-grid rx-4");
+    if (mont.length) h += '<div class="rx-ttl"><h2>Pour montrer ça</h2><span class="label muted">' + mont.length + ' fiche' + (mont.length > 1 ? "s" : "") + '</span></div>' + rxVerre(mont.map(x => '<button type="button" class="rx-gl rx-mo" data-rx="' + esc(x.f.id) + '"><span class="nm">' + esc(x.f.nom) + '</span><span class="au">' + esc(x.f.auteur) + ', ' + esc(x.f.annee) + '</span><span class="sn">' + gras(x.best) + '</span></button>').join(""), "rx-mont");
+    return h || '<p class="rx-empty">Rien pour « ' + esc(raw) + ' ». Essaie un autre mot.</p>';
+  }
+  function rxListe(titre, sous, fs, kick) {
+    app.innerHTML = '<div class="rx-page"><a class="back label" href="#referentiel/esh">← Référentiel ESH</a><div class="rx-thead"><span class="label muted">' + kick + '</span><h1>' + esc(titre) + '</h1>' + (sous ? '<p>' + esc(sous) + '</p>' : '') + '</div>' + rxVerre(rxSort(fs).map(rxFi).join(""), "rx-grid rx-4") + '</div>';
+    window.scrollTo(0, 0);
+  }
+  async function rxApercu(id) {
+    const ref = await referentiel(); const f = ref.fiches.find(x => x.id === id); if (!f) return;
+    const c = ref.categories.find(x => x.id === f.categorie);
+    const b = (f.blocs || []).find(b => b.type === "texte" && /montrer/i.test(b.titre));
+    let sh = document.getElementById("rx-sheet");
+    if (!sh) { document.body.insertAdjacentHTML("beforeend", '<div class="rx-scrim" id="rx-scrim"></div><aside class="rx-sheet" id="rx-sheet" role="dialog" aria-modal="true" aria-hidden="true"></aside>'); sh = document.getElementById("rx-sheet"); document.getElementById("rx-scrim").onclick = rxFermer; }
+    sh.innerHTML = '<button type="button" class="x" data-rx-close aria-label="Fermer">✕</button><span class="label muted">' + esc(f.type) + ' · ' + esc(f.annee) + (c ? ' · ' + esc(c.nom) : '') + '</span><h2>' + esc(f.nom) + '</h2><span class="label" style="color:var(--accent)">' + esc(f.auteur) + '</span><p class="ac2">' + fmt(f.accroche) + '</p>' +
+      (b ? '<div class="box"><span class="label">' + esc(b.titre) + '</span>' + b.paras.map(p => '<p>' + fmt(p) + '</p>').join("") + '</div>' : '') +
+      '<a class="rx-go label" href="#' + esc(f.id) + '" data-rx-go>Ouvrir la fiche complète →</a>';
+    document.body.classList.add("rx-open"); sh.setAttribute("aria-hidden", "false"); sh.scrollTop = 0;
+  }
+  function rxFermer() { document.body.classList.remove("rx-open"); const sh = document.getElementById("rx-sheet"); if (sh) sh.setAttribute("aria-hidden", "true"); }
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && document.body.classList.contains("rx-open")) rxFermer(); });
+  window.addEventListener("hashchange", rxFermer);
+  document.addEventListener("click", e => {
+    const t = e.target.closest("[data-rx],[data-rx-ex],[data-rx-close],[data-rx-go]"); if (!t) return;
+    if (t.dataset.rx != null) { e.preventDefault(); state.refBack = location.hash || "#referentiel/esh"; rxApercu(t.dataset.rx); }
+    else if (t.dataset.rxEx != null) { state.refQ = t.dataset.rxEx; const i = document.getElementById("ref-search"); if (i) { i.value = state.refQ; i.dispatchEvent(new Event("input")); i.focus(); } }
+    else if (t.dataset.rxClose != null) rxFermer();
+  });
   const REF_STOP = new Set(["de","du","des","la","le","les","et","en","au","aux","par","pour","sur","dans","un","une","theorie","theories","modele","loi","trois","ses","son","sa","ce","qui","que"]);
   const REF_GENERIC = new Set(["productivite","croissance","investissement","chomage","inflation","concurrence","fiscalite","monnaie","commerce","economie","politique","industrie","entreprise","marche","developpement","mondialisation"]);
   function refNorm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\([^)]*\)/g, " ").replace(/[^a-z0-9]+/g, " ").trim(); }
@@ -1882,7 +2024,8 @@ a.rail-box:hover .t { color: var(--accent); }
     const f = ref.fiches.find(x => x.id === id);
     const cat = ref.categories.find(c => c.id === f.categorie);
     const va = voirAussi(ref, f);
-    let backHtml = '<a class="back label" href="#referentiel/esh">← Référentiel ESH</a>';
+    const rb = state.refBack && state.refBack.startsWith("#referentiel/esh") ? state.refBack : "#referentiel/esh";
+    let backHtml = '<a class="back label" href="' + esc(rb) + '">← ' + (rb.startsWith("#referentiel/esh/") ? "Retour" : "Référentiel ESH") + '</a>';
     if (state.fromCarte) backHtml = '<div class="fiche-back"><a class="back label" href="#' + esc(state.fromCarte) + '">← Retour à l\'actu</a><a class="back label muted" href="#referentiel/esh">Référentiel ESH</a></div>';
     let h = '<div class="narrow">' + backHtml + '<article class="card">';
     h += '<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap" class="label"><span class="pill">' + esc(f.type) + ' · ' + esc(f.annee) + '</span><span class="muted">' + esc(cat ? cat.nom : "") + '</span></div>';
@@ -2427,7 +2570,7 @@ a.rail-box:hover .t { color: var(--accent); }
       else if (h === "notes" || h.startsWith("notes/")) { state.fromCarte = null; state.view = "refhub"; setNav(); viewNotes(h.split("/").slice(1).map(decodeURIComponent)); }
       else if (h === "debats" || h.startsWith("debats/")) { state.fromCarte = null; state.view = "refhub"; setNav(); await viewDebats(h.split("/").slice(1)); }
       else if (h === "lecons" || h.startsWith("lecons/")) { state.fromCarte = null; state.view = "refhub"; setNav(); await viewLecons(h.split("/").slice(1)); }
-      else if (h === "referentiel/esh") { state.fromCarte = null; state.view = "referentiel"; setNav(); await viewReferentiel(); }
+      else if (h === "referentiel/esh" || h.startsWith("referentiel/esh/")) { state.fromCarte = null; state.view = "referentiel"; setNav(); await viewReferentiel(h.split("/").slice(2)); }
       else if (h === "cg" || h.startsWith("cg/")) { state.fromCarte = null; state.view = "cg"; setNav(); await viewCG(h.split("/").slice(1)); }
       else if (h === "cg-peaknews" || h.startsWith("cg-peaknews/")) { state.fromCarte = null; state.view = "cg"; setNav(); await viewCG(h.split("/").slice(1), "peaknews"); }
       else if (h === "archives" || h.startsWith("archives/")) { state.fromCarte = null; state.view = "archives"; setNav(); await viewArchives(h.split("/").slice(1)); }
@@ -2440,6 +2583,7 @@ a.rail-box:hover .t { color: var(--accent); }
       }
       else { state.fromCarte = null; state.view = "accueil"; setNav(); await viewAccueil(); }
       const tg = document.getElementById("edit-toggle"); if (tg) { const cg = h === "cg" || h.startsWith("cg/") || h === "cg-peaknews" || h.startsWith("cg-peaknews/"); tg.hidden = !cg; if (!cg && document.body.classList.contains("edit-on")) { document.body.classList.remove("edit-on"); tg.textContent = "Modifier"; tg.classList.remove("on"); } }
+      if (state.view !== "fiche") state.refBack = null;
       if (!/^\d{4}-\d{2}-\d{2}-/.test(h)) decorate(h);
       sideCur(); sideFavs();
     } catch (e) {
