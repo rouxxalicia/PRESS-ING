@@ -485,6 +485,8 @@ body.rx-open .rx-sheet { transform: none; }
 body.edit-on [contenteditable=true] { outline: 1px dashed var(--line); outline-offset: 4px; border-radius: 4px; cursor: text; }
 body.edit-on [contenteditable=true]:focus { outline: 1px solid var(--fg); }
 [contenteditable=true]:empty::before { content: attr(data-ph); color: var(--muted); }
+.sec-body b, .sec-body strong, [data-k] b, [data-k] strong { font-weight: 600; }
+.sec-body u, [data-k] u { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .sk-txt { min-height: 60px; font-size: 16px; line-height: 1.75; }
 .trash { margin-left: auto; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: 99px; color: var(--muted); flex-shrink: 0; }
 .trash:hover { color: var(--fg); background: var(--soft); }
@@ -2525,6 +2527,16 @@ a.rail-box:hover .t { color: var(--accent); }
     if (body) { const k = body.dataset.key; if (body.innerHTML !== body.dataset.o) { edits[k] = body.innerHTML; body.dataset.o = body.innerHTML; persist("Modifie une section"); } return; }
     const el = e.target.closest("[data-k]");
     if (el) { const k = el.dataset.k, v = el.innerHTML.trim(); if (!el.textContent.trim()) edits[k] = "__SUPPR__"; else edits[k] = v; persist("Modifie un texte"); }
+  });
+  // raccourcis de mise en forme en mode « Modifier » : ⌘/Ctrl + B gras, U souligné, I italique
+  document.addEventListener("keydown", e => {
+    if (!editOn() || !(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey) return;
+    if (!e.target.closest || !e.target.closest("[contenteditable=true]")) return;
+    const cmd = { b: "bold", u: "underline", i: "italic" }[e.key.toLowerCase()];
+    if (!cmd) return;
+    e.preventDefault();
+    try { document.execCommand("styleWithCSS", false, false); } catch (_) {}
+    document.execCommand(cmd, false, null);
   });
   document.addEventListener("click", e => {
     if (!editOn()) return;
