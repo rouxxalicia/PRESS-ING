@@ -9787,6 +9787,520 @@
           ]
         }
       ]
+    },
+    {
+      "id": "socialisme-de-marche-aglietta-bai",
+      "nom": "Socialisme de marché et capitalisme d'État chinois",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "2012",
+      "auteur": "Michel Aglietta et Guo Bai",
+      "accroche": "La Chine combine contrôle public des secteurs stratégiques et mécanismes de marché pour orienter l'accumulation du capital vers les priorités de l'État.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Michel Aglietta et Guo Bai**, *La voie chinoise. Capitalisme et empire* (2012).",
+            "Contre la thèse d'une convergence mécanique vers le capitalisme libéral occidental, les auteurs analysent la trajectoire chinoise comme un **« socialisme de marché »** original. L'État-parti pilote les grands choix macroéconomiques tout en laissant la concurrence et les prix jouer un rôle croissant dans l'allocation des ressources."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Libéralisation graduelle (à partir de 1978)** : ouverture agricole, zones économiques spéciales et essor d'entreprises privées sans privatisation brutale (« thérapie de choc »).",
+            "**Accélération industrielle (après 1994)** : réforme fiscale et bancaire, intégration à l'OMC (2001) et mobilisation massive de l'épargne nationale vers les infrastructures et l'exportation.",
+            "**Pilotage stratégique par les grandes entreprises publiques** : l'État conserve le contrôle des secteurs clés (énergie, finance, réseaux) tout en créant des **marchés régulés** pour améliorer l'efficacité."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Un pays émergent peut réussir son rattrapage sans appliquer le **Consensus de Washington** : l'État stratège oriente l'investissement vers les secteurs d'avenir tout en utilisant la concurrence marchande comme outil de discipline.",
+            "Cela éclaire aussi la **transition écologique chinoise** : Pékin fixe des objectifs contraignants sur les renouvelables et le charbon tout en construisant un marché national de l'électricité pour optimiser les prix et le réseau."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Dani Rodrik (2011)",
+              "d": "L'efficacité des **institutions hétérodoxes** : la Chine a libéralisé à la marge tout en protégeant ses secteurs stratégiques."
+            },
+            {
+              "t": "Surinvestissement et dette locale",
+              "d": "Le modèle tiré par l'investissement public génère des **surcapacités industrielles** et une dette élevée des collectivités locales."
+            },
+            {
+              "t": "Rééquilibrage vers la demande intérieure",
+              "d": "Le vieillissement démographique et les tensions commerciales obligent Pékin à passer d'une croissance **extravertie** à une croissance plus durable."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Ce modèle comporte de fortes fragilités : l'allocation administrative du crédit par les banques publiques entretient des **surcapacités** (acier, solaire, automobile) qui alimentent les tensions commerciales avec l'Europe et les États-Unis. De plus, l'absence d'État de droit indépendant fragilise la confiance des investisseurs privés lorsque l'État durcit son contrôle politique."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le marché national de l'électricité verte en Chine",
+              "d": "Pékin introduit des échanges d'électricité en temps réel pour absorber l'éolien et le solaire sans renoncer à la planification énergétique."
+            },
+            {
+              "t": "La montée en gamme technologique chinoise",
+              "d": "Batteries, véhicules électriques et IA soutenus par la commande publique et la concurrence intense entre firmes locales."
+            },
+            {
+              "t": "Le débat État contre marché dans le développement",
+              "d": "Comparaison entre le gradualisme chinois et la « thérapie de choc » russe des années 1990."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Mariana Mazzucato (2013)",
+              "idee": "l'État entrepreneur crée et façonne les marchés d'innovation"
+            },
+            {
+              "sens": "=",
+              "nom": "Friedrich List (1841)",
+              "idee": "le développement exige une protection stratégique des industries naissantes"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Williamson (1989)",
+              "idee": "le Consensus de Washington prône privatisations et retrait de l'État"
+            },
+            {
+              "sens": "≠",
+              "nom": "Daron Acemoglu et James Robinson (2012)",
+              "idee": "des institutions politiques non inclusives finissent par brider l'innovation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadow-banking-couppey-soubeyran",
+      "nom": "Finance de l'ombre (shadow banking) et régulation",
+      "categorie": "monnaie",
+      "type": "Notion",
+      "annee": "2015",
+      "auteur": "Jézabel Couppey-Soubeyran",
+      "accroche": "Encadrer uniquement les banques traditionnelles reste inefficace tant que les activités risquées se déplacent vers la finance de l'ombre non régulée.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Jézabel Couppey-Soubeyran**, *Blablabanque. Le discours de l'inaction* (2015).",
+            "Après la crise financière de 2008, les accords de **Bâle III** ont durci les exigences de fonds propres des banques commerciales. L'autrice montre toutefois que cette régulation laisse de côté la **finance de l'ombre** (*shadow banking*), c'est-à-dire l'intermédiation financière assurée hors du bilan bancaire traditionnel."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Arbitrage réglementaire** : lorsque les règles prudentielles se durcissent pour les banques, les flux de capitaux migrent vers des acteurs moins contraints (fonds spéculatifs, fonds monétaires, plateformes crypto).",
+            "**Transformation de liquidité sans filet de sécurité** : ces acteurs financent des actifs risqués ou illiquides par des ressources à court terme, sans garantie des dépôts ni accès direct au **prêteur en dernier ressort**.",
+            "**Risque systémique** : en cas de perte de confiance, les retraits massifs déclenchent des ventes forcées d'actifs qui contaminent les banques et l'économie réelle."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une régulation financière crédible doit suivre une approche **fonctionnelle** (« mêmes risques, mêmes règles ») plutôt qu'une simple approche par statut bancaire. C'est précisément la logique du règlement européen **MiCA**, qui impose aux plateformes de crypto-actifs des exigences de transparence, de réserves et d'agrément similaires à celles de la finance régulée."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Hyman Minsky (1986)",
+              "d": "L'**instabilité financière endogène** : l'innovation financière contourne les règles durant les phases d'euphorie."
+            },
+            {
+              "t": "La séparation bancaire (Krugman, 2009)",
+              "d": "Isoler la banque de détail (« ennuyeuse » et sûre) des activités de marché spéculatives."
+            },
+            {
+              "t": "Les crypto-actifs et stablecoins",
+              "d": "Nouvelle frontière du shadow banking exposée aux ruées numériques (faillite de FTX en 2022)."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La finance non bancaire peut aussi diversifier les sources de financement des entreprises dans une économie trop dépendante du crédit bancaire, notamment en Europe. Une régulation mal calibrée ou asymétrique entre zones géographiques peut entraîner une fuite des capitaux et des acteurs innovants vers des juridictions plus permissives."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le retrait européen de Binance faute d'agrément MiCA",
+              "d": "Illustration concrète de la mise au pas d'un acteur majeur du shadow banking crypto par le régulateur européen."
+            },
+            {
+              "t": "La crise des subprimes (2007-2008)",
+              "d": "La titrisation hors bilan et les véhicules spéciaux ont propagé la crise au cœur du système bancaire."
+            },
+            {
+              "t": "Les fonds de dette privée et le financement de l'IA",
+              "d": "Essor de prêts accordés hors des banques classiques, sous surveillance croissante des banques centrales."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Charles Kindleberger (1988)",
+              "idee": "la stabilité financière est un bien public mondial nécessitant une régulation coordonnée"
+            },
+            {
+              "sens": "=",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "la finance innove pour contourner les contraintes et nourrit des bulles endogènes"
+            },
+            {
+              "sens": "=",
+              "nom": "Paul Krugman (2009)",
+              "idee": "la déréglementation mêle dépôts sûrs et spéculation risquée"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1976)",
+              "idee": "la concurrence entre monnaies privées discipline mieux les émetteurs que la tutelle publique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consommation-ostentatoire-veblen",
+      "nom": "Consommation ostentatoire et effet Veblen",
+      "categorie": "societe",
+      "type": "Effet",
+      "annee": "1899",
+      "auteur": "Thorstein Veblen",
+      "accroche": "Pour les biens de prestige, une hausse de prix peut stimuler la demande parce que le prix élevé signale le statut social de l'acheteur.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Thorstein Veblen**, *Théorie de la classe de loisir* (1899).",
+            "Fondateur de l'institutionnalisme américain, Veblen critique l'homo œconomicus utilitariste : les individus consomment aussi pour affirmer leur rang social par la **consommation ostentatoire** (*conspicuous consumption*), c'est-à-dire la dépense visible de biens coûteux et parfois superflus."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Émulation pécuniaire** : les classes sociales se comparent et cherchent à imiter les codes de consommation des élites fortunées.",
+            "**Le prix comme signal de distinction** : un tarif élevé garantit la rareté et l'exclusivité du bien, empêchant sa banalisation.",
+            "**Inversion locale de la loi de la demande** : la valeur symbolique du produit croît avec son prix (**effet Veblen**), permettant aux marques de luxe d'augmenter leurs marges."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'effet Veblen explique le succès économique de la **compétitivité hors-prix** dans le luxe (haute horlogerie suisse, maroquinerie française) : la cherté et la rareté deviennent des avantages concurrentiels qui protègent les marges.",
+            "Mais il montre aussi les limites d'une montée en gamme extrême : si les prix excluent trop de clients et que l'emploi industriel dépendait des volumes d'entrée de gamme, le secteur fragilise ses sous-traitants."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Pierre Bourdieu (1979)",
+              "d": "Dans *La Distinction*, la consommation obéit autant au **capital culturel** qu'au seul coût ostentatoire."
+            },
+            {
+              "t": "John Kenneth Galbraith (1958)",
+              "d": "L'**effet de filière inversée** : les grandes firmes créent le désir par la publicité plutôt qu'elles ne répondent à des besoins innés."
+            },
+            {
+              "t": "Le paradoxe de la montée en gamme",
+              "d": "La polarisation sur l'ultraluxe soutient la valeur exportée tout en réduisant parfois les volumes produits et les emplois."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'effet Veblen ne concerne qu'une fraction étroite des biens de statut et reste sensible aux retournements macroéconomiques ou géopolitiques. Lorsque la confiance des ménages aisés recule en Chine ou au Moyen-Orient, ou que des droits de douane renchérissent les produits importés, même les marques de prestige subissent une baisse de demande."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'horlogerie suisse face aux limites de l'ultraluxe",
+              "d": "La hausse des prix compense la baisse des volumes à l'exportation, mais menace les manufactures intermédiaires et l'emploi."
+            },
+            {
+              "t": "La stratégie des champions français du luxe (LVMH, Hermès)",
+              "d": "Contrôle strict de la distribution, rareté organisée et pouvoir de fixation des prix."
+            },
+            {
+              "t": "La polarisation de la consommation",
+              "d": "Contraste entre le dynamisme du très haut de gamme et le succès du low cost (Dacia, Shein), au détriment du milieu de gamme."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Pierre Bourdieu (1979)",
+              "idee": "la consommation sert à marquer sa position et sa distinction sociale"
+            },
+            {
+              "sens": "=",
+              "nom": "Michael Porter (1985)",
+              "idee": "la différenciation et l'image de marque fondent la compétitivité hors-prix"
+            },
+            {
+              "sens": "≠",
+              "nom": "Patrick Artus (2020)",
+              "idee": "si la montée en gamme répond au piège du milieu de gamme, elle réduit aussi les débouchés de masse"
+            },
+            {
+              "sens": "≠",
+              "nom": "Léon Walras / théorie néoclassique",
+              "idee": "la demande est censée être une fonction décroissante du prix"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulation-shadow-banking",
+      "nom": "Régulation du shadow banking",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "2015",
+      "auteur": "Jézabel Couppey-Soubeyran",
+      "accroche": "Encadrer uniquement les banques traditionnelles est inefficace si la finance parallèle (shadow banking) et les plateformes non régulées captent les risques.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Jézabel Couppey-Soubeyran**, *Blablabanque. Le discours de l'inaction* (2015).",
+            "Après la crise financière de 2008, les accords de Bâle III ont renforcé les exigences de fonds propres des banques commerciales. Couppey-Soubeyran montre que ce durcissement partiel déplace l'intermédiation et la prise de risque vers la **finance de l'ombre** (*shadow banking*) : fonds spéculatifs, véhicules hors bilan, gestionnaires d'actifs et aujourd'hui plateformes de cryptoactifs."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les autorités imposent des règles prudentielles strictes aux banques traditionnelles (ratios de solvabilité et de liquidité).",
+            "Pour contourner ces coûts réglementaires, les capitaux et les opérations à effet de levier migrent vers des acteurs non bancaires moins surveillés : c'est l'**arbitrage réglementaire**.",
+            "Ces acteurs parallèles recréent de la **transformation d'échéances** et du **risque systémique** hors du contrôle des banques centrales.",
+            "En cas de panique, la contagion frappe tout de même le système bancaire régulé via les marchés interbancaires et la perte de confiance."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Toute régulation financière qui laisse des zones grises est vouée à être contournée : la **stabilité financière** exige d'étendre les règles prudentielles et de transparence à l'ensemble des intermédiaires (régulation par les activités plutôt que par le seul statut bancaire). C'est la justification directe de règlements européens comme **MiCA** pour les cryptoactifs."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Hyman Minsky (1986)",
+              "d": "L'**instabilité financière est endogène** : les innovations financières contournent toujours les garde-fous en phase d'euphorie."
+            },
+            {
+              "t": "Règlement européen MiCA",
+              "d": "L'Union européenne impose aux plateformes de cryptoactifs agrément, réserves garanties et lutte antiblanchiment sous peine d'exclusion du marché unique."
+            },
+            {
+              "t": "Séparation bancaire",
+              "d": "Avec Paul Krugman (*Making Banking Boring*, 2009), distinguer la banque de dépôt protégée par l'État des activités de marché spéculatives."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Une régulation trop lourde ou fragmentée entre juridictions peut réduire l'innovation financière, renchérir le coût du financement des entreprises et pousser les plateformes vers des places *offshore* moins regardantes, posant un défi de coordination mondiale."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Faillite de FTX (2022) et sorties de MiCA",
+              "d": "Des plateformes crypto non agréées se retirent d'Europe ou font défaut faute de ségrégation des fonds clients."
+            },
+            {
+              "t": "Crise des subprimes (2007-2008)",
+              "d": "Les véhicules hors bilan et la titrisation ont propagé le risque immobilier américain à toute la finance mondiale."
+            },
+            {
+              "t": "Essor de la dette privée",
+              "d": "Les fonds de crédit non bancaires financent de plus en plus les entreprises hors du bilan des banques surveillées par la BCE."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Charles Kindleberger (1988)",
+              "idee": "la stabilité financière est un bien public mondial exigeant une régulation coordonnée"
+            },
+            {
+              "sens": "=",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "l'innovation financière engendre périodiquement des bulles hors du contrôle prudentiel"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1976)",
+              "idee": "la concurrence libre entre monnaies privées suffit à discipliner les émetteurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marche-permis-crocker-dales",
+      "nom": "Marché de permis d'émissions négociables",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "1968",
+      "auteur": "Thomas Crocker et John Harkness Dales",
+      "accroche": "Fixer un plafond global de pollution et laisser les entreprises échanger des droits d'émission permet d'atteindre l'objectif écologique au moindre coût économique.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Thomas Crocker** (*The Economics of Air Pollution*, 1966) et **John Harkness Dales** (*Pollution, Property and Prices*, 1968).",
+            "En prolongeant les travaux de Ronald Coase sur les droits de propriété (1960), ils proposent une alternative à la norme réglementaire uniforme et à la taxe pigouvienne : créer un **marché artificiel de droits à polluer** (*cap-and-trade*)."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'autorité publique fixe une quantité maximale d'émissions ou une cible d'énergie propre (**plafond** ou *cap*), en définissant des droits de propriété sur l'environnement.",
+            "Les quotas ou certificats sont distribués gratuitement ou vendus aux enchères aux entreprises.",
+            "Les firmes dont le **coût marginal d'abattement** est faible dépolluent davantage et vendent leurs permis excédentaires ; celles pour qui dépolluer coûte cher achètent ces permis.",
+            "Le prix de marché qui s'établit égalise les coûts marginaux de réduction entre tous les acteurs."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Un mécanisme de marché bien conçu garantit le respect d'un objectif quantitatif (contrairement à une taxe dont l'effet sur les volumes est incertain) tout en minimisant le **coût global de la transition écologique** grâce au signal-prix. Il s'applique tant au carbone (marché ETS européen) qu'aux certificats d'électricité renouvelable."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Taxe carbone contre marché de quotas",
+              "d": "La taxe fixe le prix mais laisse la quantité incertaine ; le marché de permis fixe la quantité mais laisse le prix fluctuer (Weitzman, 1974)."
+            },
+            {
+              "t": "Marché européen du carbone (EU ETS)",
+              "d": "Créé en 2005, il couvre l'industrie lourde et l'électricité, complété par le mécanisme d'ajustement carbone aux frontières (MACF)."
+            },
+            {
+              "t": "Fuites de carbone",
+              "d": "Un prix local trop élevé sans barrière aux frontières risque de pousser les industries intensives en énergie à délocaliser."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Si les quotas initiaux sont trop généreux ou mal calibrés, le prix s'effondre et n'incite plus à décarboner ; à l'inverse, une forte volatilité des prix complique les investissements de long terme des industriels et peut peser sur les ménages modestes."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Marché de l'électricité verte en Chine",
+              "d": "Les échanges en temps réel et les certificats verts orientent la production renouvelable vers les zones industrielles déficitaires."
+            },
+            {
+              "t": "Réforme du marché carbone européen (EU ETS 2)",
+              "d": "L'extension aux transports et au bâtiment pose la question de la compensation sociale des ménages."
+            },
+            {
+              "t": "Marché du dioxyde de soufre aux États-Unis (1990)",
+              "d": "Premier grand succès historique du *cap-and-trade*, ayant réduit les pluies acides plus vite et à moindre coût que prévu."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Ronald Coase (1960)",
+              "idee": "définir des droits de propriété échangeables permet d'internaliser les externalités"
+            },
+            {
+              "sens": "≠",
+              "nom": "Arthur Cecil Pigou (1920)",
+              "idee": "préfère fixer directement le prix de l'externalité par une taxe publique"
+            },
+            {
+              "sens": "≠",
+              "nom": "Christian Gollier (2019)",
+              "idee": "insiste sur l'acceptabilité sociale et la redistribution des recettes climatiques"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

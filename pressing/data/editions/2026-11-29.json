@@ -1,0 +1,1172 @@
+{
+ "date": "2026-11-29",
+ "cards": [
+  {
+   "id": "2026-11-29-esh-1",
+   "matiere": "esh",
+   "source": "AP News",
+   "url": "https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767",
+   "minutes": 3,
+   "titre": "Taïwan vote la fin de la sortie du nucléaire pour sécuriser son énergie face à l'essor de l'IA",
+   "dossier": "nucleaire-taiwan-ia",
+   "faits": "Le 28 novembre 2026, les électeurs taïwanais ont approuvé par référendum l'abandon de la politique dite de « patrie sans nucléaire », en place depuis 2016 sous l'impulsion du Parti démocrate progressiste (DPP). Le oui l'a emporté avec 61,99 % des suffrages exprimés, soit environ 7,43 millions de voix, dépassant largement le seuil légal de 25 % du corps électoral avec une participation de 62,79 %. Le dernier réacteur nucléaire de l'île avait pourtant été mis à l'arrêt en mai 2025 conformément au calendrier initial de sortie de l'atome. Soutenue par l'opposition du Kuomintang (KMT) et du Parti populaire taïwanais (TPP), l'initiative vise à rouvrir la porte au nucléaire pour stabiliser les coûts de l'électricité. L'industrie des semi-conducteurs et les centres de données dédiés à l'intelligence artificielle exercent en effet une pression croissante sur un réseau électrique insulaire très dépendant des importations d'énergies fossiles. Le vote crée un mandat politique fort mais n'entraîne pas un redémarrage immédiat, chaque centrale devant encore franchir des inspections de sûreté et résoudre la question des déchets.",
+   "enjeux": "Ce scrutin illustre le **trilemme énergétique** auquel sont confrontées les économies industrielles avancées : garantir la **sécurité d'approvisionnement**, contenir les prix de l'énergie et décarboner la production. Pour un pôle mondial des semi-conducteurs comme Taïwan, l'électricité pilotable constitue un **facteur de production stratégique** et un déterminant direct de la **compétitivité hors-prix** et de l'attractivité industrielle. La diffusion de l'intelligence artificielle et des fonderies de puces révèle la contrainte matérielle qui pèse sur la **croissance endogène** : le numérique, loin d'être immatériel, accroît l'intensité électrique de l'économie. Le cas taïwanais montre également le coût de l'incertitude des choix énergétiques de long terme sur les anticipations d'investissement des entreprises. Il éclaire enfin le retour en grâce du nucléaire dans plusieurs pays asiatiques et européens soucieux de réduire leur **dépendance énergétique** extérieure.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hengchun_Taiwan_Maanshan-Nuclear-Power-Plant-02.jpg/1280px-Hengchun_Taiwan_Maanshan-Nuclear-Power-Plant-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "La centrale nucléaire de Maanshan dans le sud de Taïwan",
+    "credit": "CEphoto, Uwe Aranas / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hengchun_Taiwan_Maanshan-Nuclear-Power-Plant-02.jpg"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Robert Solow",
+     "ouvrage": "« We'd Better Watch Out »",
+     "annee": "1987",
+     "ref": "paradoxe-de-solow",
+     "cours": "1A-croissance",
+     "texte": "Solow formule le **paradoxe de la productivité** : « on voit des ordinateurs partout sauf dans les statistiques de productivité ». Une technologie de rupture comme l'IA ne génère des gains de **productivité globale des facteurs** qu'à condition que les infrastructures complémentaires — à commencer par un réseau électrique fiable et abondant — soient adaptées. À mobiliser dans un sujet sur la croissance tirée par l'innovation ou les limites matérielles du numérique."
+    },
+    {
+     "nom": "William Stanley Jevons",
+     "ouvrage": "The Coal Question",
+     "annee": "1865",
+     "ref": "effet-rebond-jevons",
+     "texte": "Jevons montre par l'**effet rebond** que les gains d'efficacité énergétique d'une technologie ne réduisent pas la consommation totale d'énergie, mais l'augmentent en abaissant son coût d'usage et en multipliant les applications. La montée en puissance des semi-conducteurs et des modèles d'IA illustre ce mécanisme : plus les puces gagnent en efficience, plus les usages se généralisent, contraignant Taïwan à relancer une production électrique massive via le nucléaire. Utile pour nuancer l'idée d'une croissance numérique spontanément sobre."
+    }
+   ],
+   "notions": [
+    [
+     "Sécurité énergétique",
+     "Capacité d'un État à garantir un approvisionnement continu en énergie à un coût soutenable pour son appareil productif."
+    ],
+    [
+     "Effet rebond",
+     "Mécanisme par lequel les gains d'efficacité énergétique entraînent une hausse de la demande globale d'énergie."
+    ],
+    [
+     "Énergie pilotable",
+     "Source d'électricité modulable selon la demande, indépendamment des aléas météorologiques (nucléaire, hydraulique, thermique)."
+    ],
+    [
+     "Productivité globale des facteurs (PGF)",
+     "Part de la croissance qui ne s'explique pas par l'accumulation de travail et de capital, mais par le progrès technique et l'organisation."
+    ]
+   ],
+   "sujets": [
+    "La transition énergétique est-elle compatible avec la réindustrialisation et l'essor de l'intelligence artificielle ?",
+    "L'innovation numérique permet-elle de s'affranchir des contraintes matérielles de la croissance ?"
+   ],
+   "anki": [
+    {
+     "q": "Résultat du référendum taïwanais sur le nucléaire (28 novembre 2026)",
+     "r": "C{61,99 %} de oui (participation de C{62,79 %}) pour abroger l'objectif de sortie du nucléaire décidé en D{2016}.\n→ Illustre le B{trilemme énergétique} et l'effet rebond (A{Jevons}, O{The Coal Question}, D{1865}) face aux besoins électriques des semi-conducteurs et de l'IA."
+    },
+    {
+     "q": "Date de mise à l'arrêt du dernier réacteur nucléaire taïwanais avant le référendum de 2026",
+     "r": "D{Mai 2025}.\n→ Accroche sur les revirements de B{politique énergétique} lorsque la contrainte de sécurité d'approvisionnement prime."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-esh-2",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/au-venezuela-la-dette-abyssale-complique-la-tache-de-matthieu-pigasse-20261128",
+   "minutes": 3,
+   "titre": "Venezuela : une dette publique de 237,5 milliards de dollars complique la restructuration financière",
+   "dossier": "dette-publique-venezuela",
+   "faits": "Le 25 novembre 2026, le gouvernement vénézuélien dirigé par la présidente par intérim Delcy Rodríguez a publié pour la première fois depuis plus de dix ans un chiffrage officiel de la dette publique du pays. Celle-ci atteint 237,5 milliards de dollars (environ 217 milliards d'euros), soit 242 % du PIB à la fin de l'année 2025. Caracas reconnaît officiellement que cette dette se trouve « dans un état de défaut de paiement prolongé et est insoutenable ». La publication de ce bilan macroéconomique vise à préparer une vaste opération de restructuration financière, confiée au printemps à l'équipe parisienne de la banque d'affaires Centerview Partners dirigée par Matthieu Pigasse. L'architecture de la dette rend toutefois la négociation très complexe en raison de l'hétérogénéité des créanciers : détenteurs privés d'euro-obligations, créances bilatérales envers la Chine et la Russie, et litiges arbitraux liés aux anciennes nationalisations. Après une décennie d'effondrement économique et de sanctions, le pays cherche ainsi à retrouver l'accès aux marchés internationaux de capitaux.",
+   "enjeux": "Le cas vénézuélien met en évidence les mécanismes du **défaut souverain** dans les économies rentières et émergentes. En l'absence de transparence statistique et de gouvernance crédible, la **prime de risque** explose et le coût du refinancement coupe le pays des financements extérieurs, bloquant l'investissement productif notamment dans les infrastructures pétrolières. La **restructuration de dette** se heurte aujourd'hui à la fragmentation du paysage des créanciers : contrairement aux crises des années 1980-1990 dominées par le Club de Paris et les banques occidentales, la présence de créanciers bilatéraux comme Pékin et de fonds spéculatifs (« fonds vautours ») complique l'action collective et retarde l'accord sur une décote (*haircut*). Ce dossier illustre aussi la vulnérabilité des États touchés par le « **péché originel** » financier lorsqu'ils s'endettent en devises étrangères tout en dépendant d'une seule matière première volatile.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/11/27/f7937081b4111964fcf5d6503c5f1058f43d85a39263a405dabd62483b4b9ec4.jpg",
+    "alt": "La présidente par intérim du Venezuela Delcy Rodríguez lors d'une prise de parole officielle",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/conjoncture/au-venezuela-la-dette-abyssale-complique-la-tache-de-matthieu-pigasse-20261128"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.2 – La dynamique de la mondialisation financière : balance des paiements, cours de change et SMI"
+   },
+   "auteurs": [
+    {
+     "nom": "Barry Eichengreen et Ricardo Hausmann",
+     "ouvrage": "« Exchange Rates and Financial Fragility »",
+     "annee": "1999",
+     "ref": "peche-originel-eichengreen-hausmann",
+     "cours": "2A-05-smi-change",
+     "texte": "Eichengreen et Hausmann définissent le **péché originel** comme l'incapacité des pays émergents à emprunter à long terme dans leur propre monnaie sur les marchés internationaux. Lorsque les recettes d'exportation en dollars s'effondrent et que la monnaie nationale se déprécie, le poids réel de la dette libellée en dollars explose mécaniquement, comme l'illustrent les 242 % du PIB atteints par la dette vénézuélienne. À mobiliser dans un sujet sur la vulnérabilité financière des émergents et les crises de dette souveraine."
+    },
+    {
+     "nom": "Daron Acemoglu et James Robinson",
+     "ouvrage": "Prospérité, puissance et pauvreté",
+     "annee": "2012",
+     "ref": "institutions-inclusives-acemoglu-robinson",
+     "cours": "2A-06-globalisation-financiere",
+     "texte": "Acemoglu et Robinson montrent qu'un pays ne tire durablement profit de l'ouverture financière et de ses ressources naturelles que s'il dispose d'**institutions inclusives** garantissant les droits de propriété et le contrôle démocratique. Des **institutions extractives** transforment au contraire la rente pétrolière en captation et en surendettement opaque, privant le pays de la confiance indispensable des créanciers lors d'une restructuration. Utile pour montrer que la solvabilité d'un État est d'abord une question institutionnelle."
+    }
+   ],
+   "notions": [
+    [
+     "Défaut souverain",
+     "Situation dans laquelle un État cesse d'honorer tout ou partie du remboursement du principal ou des intérêts de sa dette publique."
+    ],
+    [
+     "Restructuration de dette",
+     "Renégociation entre un débiteur et ses créanciers visant à alléger le fardeau de la dette par allongement des maturités, baisse des taux ou décote."
+    ],
+    [
+     "Péché originel financier",
+     "Incapacité d'un pays à s'endetter auprès des non-résidents dans sa propre devise, l'exposant au risque de change."
+    ],
+    [
+     "Soutenabilité de la dette",
+     "Capacité d'un État à assurer durablement le service de sa dette sans défaut ni ajustement budgétaire économiquement destructeur."
+    ]
+   ],
+   "sujets": [
+    "Les crises de dette souveraine des pays émergents sont-elles avant tout des crises institutionnelles ou financières ?",
+    "La fragmentation géopolitique rend-elle le règlement des crises financières internationales plus difficile ?"
+   ],
+   "anki": [
+    {
+     "q": "Montant officiel de la dette publique du Venezuela révélé en novembre 2026",
+     "r": "C{237,5 milliards de dollars}, soit C{242 % du PIB} fin D{2025}.\n→ Illustre l'engrenage du B{défaut souverain} dans un pays rentier frappé par le péché originel (A{Eichengreen et Hausmann}, O{Exchange Rates and Financial Fragility}, D{1999}) et des institutions extractives (A{Acemoglu et Robinson}, D{2012})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-esh-3",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/economie/pour-alleger-l-impot-sur-les-societes-des-pme-marine-le-pen-veut-alourdir-celui-des-grandes-entreprises-20261127",
+   "minutes": 3,
+   "titre": "Impôt sur les sociétés : le RN propose de baisser la fiscalité des PME en surtaxant les grandes entreprises",
+   "dossier": "fiscalite-entreprises-france",
+   "faits": "Fin novembre 2026, dans la perspective de l'élection présidentielle de 2027, Marine Le Pen a présenté une réforme de l'impôt sur les sociétés (IS) visant à instaurer un barème progressif par tranches. Le projet du Rassemblement national prévoit de réduire d'environ 6 milliards d'euros la charge fiscale des très petites, petites et moyennes entreprises (TPE et PME). En contrepartie, l'imposition serait alourdie de plus de 5 milliards d'euros pour environ 840 grandes entreprises réalisant les bénéfices les plus élevés. Les organisations patronales représentant les artisans et les petites entreprises ont accueilli favorablement l'idée, soulignant que les grands groupes disposent de moyens d'optimisation fiscale inaccessibles aux PME et acquittent de ce fait un taux effectif souvent inférieur. À l'inverse, les représentants des grandes entreprises et de nombreux économistes mettent en garde contre les risques d'effets de seuil, de perte de compétitivité et de délocalisation des investissements productifs.",
+   "enjeux": "Ce projet ravive un débat classique de finances publiques sur l'**équité fiscale** et l'efficacité des **politiques de l'offre**. En France, l'écart entre le taux nominal de l'IS (25 %) et le taux effectif acquitté selon la taille des firmes nourrit le sentiment d'une **concurrence fiscale** interne biaisée en faveur des multinationales capables de localiser leurs profits à l'étranger. Toutefois, rendre l'impôt sur les sociétés fortement progressif pose deux problèmes économiques majeurs : un risque de **désincitation à la croissance** des PME qui hésiteraient à franchir les seuils fiscaux (renforçant le déficit français d'ETI), et un risque d'érosion de l'assiette si les grands groupes réagissent par l'investissement hors de France ou le report de projets. La réforme interroge ainsi l'arbitrage entre justice fiscale entre firmes et **attractivité du territoire** dans une économie ouverte.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/11/27/e570d8c01c66b603d4da0df980a82fbc074fe84d03265ad67d551e5c7ebbf199.jpg",
+    "alt": "Marine Le Pen lors d'une prise de parole devant des entrepreneurs du bâtiment",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/economie/pour-alleger-l-impot-sur-les-societes-des-pme-marine-le-pen-veut-alourdir-celui-des-grandes-entreprises-20261127"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Richard Musgrave",
+     "ouvrage": "Théorie des finances publiques",
+     "annee": "1959",
+     "ref": "fonctions-etat",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Musgrave distingue trois fonctions économiques de l'État : l'**allocation des ressources**, la **redistribution** et la **stabilisation**. Transformer l'IS en impôt progressif revient à utiliser un impôt normalement pensé pour ne pas fausser l'allocation du capital comme un instrument de redistribution entre petites et grandes entreprises, au risque de créer des distorsions sur la taille optimale des firmes. À mobiliser dans tout sujet sur le rôle de la fiscalité et les fonctions de l'État."
+    },
+    {
+     "nom": "Gabriel Zucman",
+     "ouvrage": "La richesse cachée des nations",
+     "annee": "2013",
+     "ref": "paradis-fiscaux-zucman",
+     "cours": "2A-03-gouvernance",
+     "texte": "Zucman montre que **55 % des profits étrangers** des multinationales américaines sont déclarés dans six territoires à faible fiscalité, creusant l'écart entre taux légal et taux effectif d'imposition. Ce constat éclaire pourquoi les PME domestiques s'estiment fiscalement pénalisées par rapport aux grands groupes, mais suggère aussi qu'une hausse unilatérale de l'IS national reste vulnérable à l'évasion si elle n'est pas accompagnée d'une **coopération fiscale internationale** comme l'impôt minimal mondial. Utile pour nuancer les réformes fiscales strictement nationales."
+    }
+   ],
+   "notions": [
+    [
+     "Taux effectif d'imposition",
+     "Part réelle des bénéfices ou des revenus prélevée par l'impôt après déductions, niches et optimisation fiscale."
+    ],
+    [
+     "Effet de seuil",
+     "Distorsion de comportement d'une entreprise qui freine sa croissance ou ses embauches pour éviter de franchir un palier réglementaire ou fiscal."
+    ],
+    [
+     "Optimisation fiscale",
+     "Utilisation légale des disparités fiscales entre États ou des dispositifs dérogatoires pour réduire la charge d'impôt d'une firme."
+    ],
+    [
+     "Attractivité économique",
+     "Capacité d'un territoire à attirer et retenir les investissements productifs, les capitaux et les centres de décision des entreprises."
+    ]
+   ],
+   "sujets": [
+    "Une fiscalité des entreprises plus progressive nuit-elle à la compétitivité et à la croissance ?",
+    "Comment concilier justice fiscale et attractivité économique dans une économie mondialisée ?"
+   ],
+   "anki": [
+    {
+     "q": "Réforme de l'IS proposée par le RN en novembre 2026 (masses financières)",
+     "r": "Baisse de C{6 Md€} pour les TPE-PME financée par une hausse de plus de C{5 Md€} sur C{840 grandes entreprises}.\n→ Illustre l'arbitrage entre B{équité fiscale} face à l'optimisation (A{Zucman}, O{La richesse cachée des nations}, D{2013}) et risques de B{distorsions allocatives} (A{Musgrave}, O{Théorie des finances publiques}, D{1959})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-esh-4",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html",
+   "minutes": 3,
+   "titre": "Faute d'agrément MiCA, le géant des cryptomonnaies Binance prépare sa sortie de plusieurs pays européens",
+   "dossier": "regulation-crypto-europe",
+   "faits": "À la suite de la fin de la période transitoire du règlement européen MiCA (Markets in Crypto-Assets) le 1er juillet 2026, la première plateforme mondiale d'échange de cryptomonnaies, Binance, n'a pas obtenu le passeport réglementaire indispensable pour opérer dans l'Union européenne. Après avoir retiré sa demande d'agrément en Grèce en juin 2026 et vu ses activités limitées par les superviseurs nationaux, l'entreprise a engagé son retrait de plusieurs grands marchés européens, dont la France, l'Espagne, l'Italie et la Pologne. Les nouveaux enregistrements et dépôts sur les entités concernées ont été suspendus. Depuis le 29 novembre 2026, Binance applique des frais d'inactivité et de gestion mensuels de 0,025 % (avec un minimum de 10 USDC) sur les comptes non vidés, avant leur clôture définitive programmée le 31 décembre 2026. Les épargnants européens doivent transférer leurs avoirs vers des portefeuilles personnels ou des acteurs titulaires d'une licence MiCA.",
+   "enjeux": "Cette sortie contrainte marque un test décisif de la **souveraineté réglementaire** de l'Union européenne face aux géants mondiaux de la finance numérique. En créant un cadre harmonisé d'autorisation, de ségrégation des fonds clients et de lutte contre le blanchiment, MiCA vise à prévenir le **risque systémique** et à protéger les épargnants après des faillites retentissantes comme celle de FTX en 2022. L'épisode illustre l'« **effet Bruxelles** » : l'accès au marché unique reste conditionné au respect de normes strictes, mais la fermeté des régulateurs pousse certains acteurs hors du territoire européen vers des juridictions *offshore* moins exigeantes. Il éclaire enfin l'opposition structurelle entre la promesse initiale des **cryptoactifs** — contourner les intermédiaires étatiques — et les exigences d'une **stabilité financière** garantie par la supervision publique.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/11/16/0/0/4656/2328/644/322/60/0/b8c3060_ftp-1-4doluul0sbdg-2026-11-16t200850z-790274751-rc28poa9xzzi-rtrmadp-3-usa-tech-semafor.JPG",
+    "alt": "Illustration du secteur des technologies et de la finance numérique lors d'une conférence internationale",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Friedrich Hayek",
+     "ouvrage": "Pour une vraie concurrence des monnaies",
+     "annee": "1976",
+     "ref": "concurrence-des-monnaies",
+     "cours": "1A-monnaie",
+     "texte": "Hayek propose de retirer à l'État le monopole d'émission monétaire afin que la concurrence entre **monnaies privées** sélectionne les moyens de paiement les plus fiables. La résistance des plateformes de cryptoactifs à la tutelle des régulateurs publics s'inscrit dans cette philosophie libérale d'autorégulation par le marché, que l'Union européenne rejette précisément en imposant l'agrément MiCA. À mobiliser pour situer les fondements théoriques des cryptomonnaies face aux banques centrales."
+    },
+    {
+     "nom": "Jézabel Couppey-Soubeyran",
+     "ouvrage": "Blablabanque. Le discours de l'inaction",
+     "annee": "2015",
+     "ref": "regulation-shadow-banking",
+     "cours": "2A-06-globalisation-financiere",
+     "texte": "Couppey-Soubeyran soutient que toute régulation limitée aux seules banques traditionnelles est vouée à l'échec tant que le **shadow banking** et les acteurs financiers non bancaires échappent aux règles prudentielles. L'exclusion de Binance faute de conformité à MiCA illustre la nécessité d'étendre la supervision à toutes les entités exerçant une intermédiation financière pour éviter l'**arbitrage réglementaire**. Utile dans un sujet sur la régulation financière internationale et les nouvelles formes de monnaie."
+    }
+   ],
+   "notions": [
+    [
+     "Cryptoactif",
+     "Actif numérique émis et échangé sur un registre distribué (blockchain), sans cours légal ni garantie directe d'une banque centrale."
+    ],
+    [
+     "Arbitrage réglementaire",
+     "Stratégie d'acteurs financiers qui déplacent leurs activités vers des juridictions aux normes prudentielles ou fiscales plus souples."
+    ],
+    [
+     "Shadow banking",
+     "Ensemble des intermédiaires et activités de crédit ou de marché situés hors du périmètre bancaire traditionnel et de sa supervision."
+    ],
+    [
+     "Règlement MiCA",
+     "Cadre juridique harmonisé de l'Union européenne encadrant l'émission et les prestataires de services sur cryptoactifs depuis 2024-2026."
+    ]
+   ],
+   "sujets": [
+    "Les cryptomonnaies remettent-elles en cause la souveraineté monétaire et la stabilité financière ?",
+    "La régulation financière européenne est-elle un frein à l'innovation ou une protection indispensable ?"
+   ],
+   "anki": [
+    {
+     "q": "Date de clôture des comptes Binance non conformes à MiCA en France et dans plusieurs pays de l'UE",
+     "r": "D{31 décembre 2026} (après la fin de la transition MiCA le D{1er juillet 2026}).\n→ Montre comment la B{régulation financière} doit couvrir les acteurs non bancaires pour empêcher l'arbitrage réglementaire (A{Couppey-Soubeyran}, O{Blablabanque}, D{2015})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-esh-5",
+   "matiere": "esh",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+   "minutes": 3,
+   "titre": "La Chine unifie son marché de l'électricité verte pour absorber le solaire et l'éolien",
+   "dossier": "marche-electricite-chine",
+   "faits": "Selon le *Financial Times* du 29 novembre 2026, Pékin déploie un marché national unifié destiné à échanger en temps réel l'électricité d'origine solaire et éolienne afin de réduire le recours au charbon. Jusqu'ici, les échanges électriques chinois étaient fragmentés entre réseaux provinciaux cloisonnés, provoquant d'importants gaspillages (« écrêtement ») lorsque les régions productrices du Nord-Ouest ne pouvaient écouler leurs surplus vers les centres industriels et les pôles de centres de données de la côte Est. La réforme fusionne les règles d'échanges intra-provinciaux et inter-provinciaux sous un cadre national unique. Les autorités chinoises visent ainsi à faire passer à 70 % d'ici à 2030 la part de la consommation électrique échangée via des mécanismes de marché. Ce tournant vise à améliorer l'équilibre offre-demande face à l'intermittence des énergies renouvelables tout en sécurisant l'alimentation des industries stratégiques.",
+   "enjeux": "Cette réforme illustre la capacité de l'économie chinoise à combiner **planification stratégique** et **mécanismes de marché** pour réussir la **transition énergétique**. Le problème central des énergies renouvelables n'est plus seulement leur coût de production — devenu très compétitif grâce aux économies d'échelle chinoises — mais leur **intégration au réseau** et leur adéquation spatiale et temporelle avec la demande. En instaurant un **signal-prix** en temps réel à l'échelle continentale, Pékin cherche à réduire les distorsions provinciales et à orienter les investissements vers le stockage et l'interconnexion. Ce chantier montre aussi que la décarbonation d'une économie émergente exige une modernisation profonde des **institutions économiques** et de la régulation des infrastructures de réseau, au-delà du seul déploiement de capacités industrielles.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F67032a2a-d798-4150-9e98-3f73dbea491b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Installations solaires et éoliennes raccordées au réseau électrique en Chine",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Michel Aglietta et Guo Bai",
+     "ouvrage": "La voie chinoise. Capitalisme et empire",
+     "annee": "2012",
+     "ref": "socialisme-de-marche-aglietta-bai",
+     "cours": "1A-inegalites-developpement",
+     "texte": "Aglietta et Guo Bai analysent le développement chinois comme un « **socialisme de marché** » où l'État garde la maîtrise des infrastructures et des objectifs stratégiques tout en recourant à la concurrence marchande pour gagner en efficacité. L'unification du marché national de l'électricité verte illustre exactement ce modèle hybride : c'est l'État central qui brise les féodalités provinciales pour instaurer un marché efficace au service de la transition énergétique. À mobiliser sur le rôle de l'État dans le développement chinois et la transition écologique."
+    },
+    {
+     "nom": "Thomas Crocker et John Harkness Dales",
+     "ouvrage": "Pollution, Property and Prices",
+     "annee": "1968",
+     "ref": "marche-permis-crocker-dales",
+     "cours": "1A-soutenabilite",
+     "texte": "Crocker et Dales montrent que l'instauration d'un **marché d'échanges** et de permis environnementaux permet d'atteindre les objectifs écologiques au moindre coût en égalisant les coûts marginaux entre acteurs. En laissant un prix en temps réel orienter l'électricité solaire et éolienne des zones excédentaires vers les métropoles industrielles, la Chine applique cette logique d'allocation marchande plutôt que de simples quotas administratifs rigides. Pertinent pour comparer instruments de marché et normes réglementaires."
+    }
+   ],
+   "notions": [
+    [
+     "Socialisme de marché",
+     "Modèle économique combinant contrôle public des secteurs stratégiques et allocation des ressources par les prix et la concurrence."
+    ],
+    [
+     "Signal-prix",
+     "Information transmise par la variation des prix de marché, qui incite producteurs et consommateurs à ajuster leurs comportements."
+    ],
+    [
+     "Intermittence énergétique",
+     "Caractère variable et non pilotable de la production d'électricité solaire ou éolienne selon les conditions météorologiques."
+    ],
+    [
+     "Économies d'échelle",
+     "Baisse du coût unitaire de production permise par l'augmentation du volume produit ou la taille du marché desservi."
+    ]
+   ],
+   "sujets": [
+    "Les instruments de marché sont-ils suffisants pour réussir la transition écologique ?",
+    "Le modèle économique chinois est-il condamné à la planification ou capable d'innovations marchandes ?"
+   ],
+   "anki": [
+    {
+     "q": "Objectif chinois de part de l'électricité échangée via des mécanismes de marché d'ici 2030",
+     "r": "C{70 %} de la consommation électrique nationale (unification des échanges en temps réel en D{2026}).\n→ Illustre le B{socialisme de marché} chinois (A{Aglietta et Guo Bai}, O{La voie chinoise}, D{2012}) mobilisant le signal-prix pour décarboner."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-esh-6",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261128-la-flamb%C3%A9e-des-prix-du-k%C3%A9ros%C3%A8ne-met-%C3%A0-mal-les-compagnies-a%C3%A9riennes-low-cost",
+   "minutes": 3,
+   "titre": "Transport aérien : la flambée du kérosène pousse le low-cost Norse Atlantic Airways à la faillite",
+   "dossier": "transport-aerien-low-cost",
+   "faits": "Selon RFI le 28 novembre 2026, l'envolée des prix du kérosène provoquée par les tensions et conflits au Moyen-Orient fragilise gravement le modèle économique des compagnies aériennes à bas coûts. Le 26 novembre 2026, la compagnie norvégienne Norse Atlantic Airways, spécialisée dans les liaisons long-courriers à bas prix, a été contrainte d'annuler l'ensemble de ses vols avant de déposer le bilan. Dépourvue de mécanismes suffisants de couverture financière contre la hausse du carburant (*hedging*) et incapable de répercuter intégralement ce surcoût sur des tarifs d'appel bas, l'entreprise s'est retrouvée à court de liquidités. Après l'effondrement de son cours à la Bourse d'Oslo, l'échec d'une levée de fonds d'urgence et des retards de salaires, les baux de ses Boeing 787 ont été résiliés. Cette défaillance révèle la vulnérabilité particulière des transporteurs low-cost les plus endettés face aux chocs exogènes sur les intrants énergétiques.",
+   "enjeux": "Cette faillite illustre l'impact microéconomique d'un **choc d'offre négatif** sur la structure de coûts des entreprises. Dans le transport aérien, le carburant représente l'un des principaux coûts variables ; les compagnies historiques disposent souvent de réserves de trésorerie et de contrats de **couverture à terme** pour lisser la volatilité des prix, contrairement aux acteurs low-cost long-courriers aux **marges unitaires** très étroites. Lorsque les coûts marginaux bondissent mais que l'**élasticité-prix de la demande** empêche d'augmenter les billets sans perdre les clients, les entreprises les moins capitalisées sont évincées du marché. Cet épisode amorce une probable **reconcentration du secteur** aérien autour des grands groupes capables d'absorber le risque énergétique.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/c2b5948c-eab5-11f1-8162-1991d4929b54/w:1024/p:16x9/2026-11-26T120918Z-1278258324-RC2KVS9WDC0S-RTRMADP-3-IRAN-CRISIS-AIRLINES-DEBT.jpg",
+    "alt": "Avions de ligne stationnés sur le tarmac d'un aéroport international",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/%C3%A9conomie/20261128-la-flamb%C3%A9e-des-prix-du-k%C3%A9ros%C3%A8ne-met-%C3%A0-mal-les-compagnies-a%C3%A9riennes-low-cost"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Joseph Schumpeter",
+     "ouvrage": "Capitalisme, socialisme et démocratie",
+     "annee": "1942",
+     "ref": "destruction-creatrice",
+     "cours": "1A-croissance",
+     "texte": "Schumpeter décrit par la **destruction créatrice** le processus de sélection permanente des entreprises, où aucune position sur le marché n'est définitivement acquise. Lorsqu'un choc énergétique modifie brutalement les coûts relatifs, les modèles d'affaires les plus fragiles (ici le low-cost long-courrier sans couverture financière) disparaissent au profit d'acteurs plus solides ou mieux capitalisés. À mobiliser dans un sujet sur la dynamique des marchés, les faillites et la concentration sectorielle."
+    },
+    {
+     "nom": "Frank Knight",
+     "ouvrage": "Risk, Uncertainty and Profit",
+     "annee": "1921",
+     "ref": "risque-incertitude-knight",
+     "texte": "Knight distingue le **risque probabilisable** — que les firmes peuvent assurer ou couvrir par des produits dérivés — de l'**incertitude radicale**, impossible à modéliser face à des chocs géopolitiques majeurs. La faillite de Norse Atlantic montre le coût de la sous-assurance face à la volatilité énergétique, mais aussi la difficulté pour les acteurs peu capitalisés de se couvrir contre une crise géopolitique durable. Utile pour analyser la prise de risque entrepreneurial et la vulnérabilité des entreprises aux chocs exogènes."
+    }
+   ],
+   "notions": [
+    [
+     "Choc d'offre négatif",
+     "Perturbation exogène (hausse du prix des matières premières ou de l'énergie) qui renchérit les coûts de production et freine l'activité."
+    ],
+    [
+     "Couverture financière (hedging)",
+     "Opération sur les marchés à terme permettant à une entreprise de fixer à l'avance le prix d'un intrant afin de se protéger contre sa volatilité."
+    ],
+    [
+     "Élasticité-prix de la demande",
+     "Sensibilité de la quantité demandée d'un bien ou service à la variation de son prix."
+    ],
+    [
+     "Coût marginal",
+     "Coût supplémentaire supporté par une entreprise pour produire une unité additionnelle de bien ou de service."
+    ]
+   ],
+   "sujets": [
+    "Les chocs énergétiques favorisent-ils la concentration économique et l'éviction des acteurs à bas coûts ?",
+    "Comment les entreprises gèrent-elles l'incertitude face à la volatilité des matières premières ?"
+   ],
+   "anki": [
+    {
+     "q": "Compagnie aérienne low-cost poussée à l'arrêt de ses vols et au dépôt de bilan par la hausse du kérosène (26 novembre 2026)",
+     "r": "B{Norse Atlantic Airways} (long-courrier norvégien), dépourvue de B{couverture carburant} suffisante et incapable de répercuter la hausse sur ses billets.\n→ Illustre l'effet sélectif d'un choc d'offre négatif (A{Schumpeter}, D{1942}) et la gestion du risque contre l'incertitude (A{Knight}, D{1921})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-anglais-1",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+   "minutes": 3,
+   "titre": "Australie : la coalition libérale-nationale l'emporte largement dans l'État de Victoria après douze ans de pouvoir travailliste",
+   "dossier": "elections-victoria-australie",
+   "faits": "Lors des élections de l'État de Victoria du 28 novembre 2026, la coalition conservatrice libérale-nationale dirigée par Jess Wilson a remporté une victoire écrasante, mettant fin à douze ans de gouvernement travailliste. À 36 ans, Jess Wilson devient la plus jeune dirigeante de l'histoire de l'État depuis la fédération et la première femme élue Première ministre de Victoria par les urnes. Le Parti travailliste a subi un effondrement historique de son vote de première préférence. Le Premier ministre sortant, Ben Carroll, a reconnu sa défaite et perdu son propre siège pourtant sûr de Niddrie, dans le nord-ouest de Melbourne, tenu par les travaillistes depuis cinquante ans — une première pour un chef du gouvernement victorien en exercice. Dans le même temps, les partis tiers comme les Verts et la formation populiste One Nation ont fortement progressé, accentuant la pression sur le gouvernement fédéral travailliste d'Anthony Albanese.",
+   "enjeux": "Cette alternance spectaculaire dépasse le seul cadre régional de Melbourne et révèle l'usure politique liée à la **crise du coût de la vie**, à la dette publique de l'État et aux difficultés des services publics après plus d'une décennie au pouvoir. Comme dans d'autres démocraties anglophones, le scrutin montre l'érosion des grands partis de gouvernement au profit d'un **vote de rejet** et d'une **fragmentation partisane** croissante. Pour le Premier ministre fédéral Anthony Albanese, dont le gouvernement doit affronter des échéances nationales d'ici dix-sept mois, la perte d'un bastion traditionnel comme Victoria sonne comme un avertissement majeur sur le mécontentement économique des classes moyennes. L'arrivée au pouvoir de Jess Wilson illustre également un renouvellement générationnel à la tête du centre-droit australien.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Melbourne_%28AU%29%2C_Parliament_House_--_2019_--_1576.jpg/1280px-Melbourne_%28AU%29%2C_Parliament_House_--_2019_--_1576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Façade à colonnades du Parlement de l'État de Victoria à Melbourne",
+    "credit": "Dietmar Rabich / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Parliament_House_--_2019_--_1576.jpg"
+   },
+   "vo": {
+    "titre": "Australia: Liberal-National Coalition sweeps Victoria after 12 years of Labor rule",
+    "faits": "In Victoria's state election on 28 November 2026, the Liberal-National Coalition led by Jess Wilson secured a decisive majority, ending twelve years of Labor government. At 36, Wilson becomes the state's youngest leader since federation and its first popularly elected female premier. Labor suffered a historic collapse in its primary vote, forcing outgoing Premier Ben Carroll to concede defeat. Carroll also lost his long-held seat of Niddrie in north-west Melbourne—held by Labor for fifty years—making him the first sitting Victorian premier to lose his own constituency. Meanwhile, minor parties including the Greens and One Nation posted sharp gains, intensifying political pressure on Prime Minister Anthony Albanese's federal Labor government.",
+    "enjeux": "This landslide extends well beyond state politics, reflecting voter backlash over the **cost-of-living crisis**, mounting state debt and strained public services after more than a decade of incumbency. Echoing trends across Anglophone democracies, the outcome underlines the erosion of traditional catch-all parties amid rising **electoral volatility** and **party fragmentation**. For federal Prime Minister Anthony Albanese, who faces a general election within seventeen months, the loss of a traditional heartland sends an acute warning about middle-class economic discontent. Jess Wilson's victory also signals a generational shift within Australia's centre-right opposition."
+   },
+   "vocab": [
+    [
+     "a landslide victory",
+     "une victoire écrasante (raz-de-marée électoral)",
+     "The opposition secured a landslide victory after twelve years out of office."
+    ],
+    [
+     "incumbency",
+     "le fait d'être au pouvoir / le statut de sortant",
+     "Long incumbency often leaves governments vulnerable to voter fatigue."
+    ],
+    [
+     "to concede defeat",
+     "reconnaître sa défaite",
+     "The outgoing premier conceded defeat once early returns confirmed the swing."
+    ],
+    [
+     "a stronghold / heartland",
+     "un bastion électoral",
+     "Losing a fifty-year heartland seat shocked party strategists."
+    ],
+    [
+     "primary vote",
+     "le vote de première préférence (dans le système préférentiel australien)",
+     "Both major parties saw their share of the primary vote decline."
+    ],
+    [
+     "cost-of-living pressures",
+     "les tensions liées au coût de la vie",
+     "Household cost-of-living pressures dominated the entire campaign."
+    ]
+   ],
+   "sujets": [
+    "Are traditional parties of government losing their hold on voters across Western democracies?",
+    "To what extent do economic grievances determine regional and national election outcomes?"
+   ],
+   "anki": [
+    {
+     "q": "Outcome of Victoria's state election (28 November 2026)",
+     "r": "Liberal-National Coalition led by A{Jess Wilson} ended C{12 years} of Labor rule; Premier Ben Carroll lost his own seat of Niddrie (held for C{50 years}).\n→ Key Commonwealth example of B{anti-incumbent backlash} driven by cost-of-living pressures."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-anglais-2",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o",
+   "minutes": 3,
+   "titre": "Royaume-Uni : l'école va rendre obligatoires l'éducation financière et la lutte contre la désinformation",
+   "dossier": "education-litteratie-financiere-uk",
+   "faits": "Le gouvernement travailliste britannique s'apprête à annoncer officiellement le 30 novembre 2026 une refonte des programmes scolaires en Angleterre. Les cours d'éducation civique deviendront obligatoires dès l'école primaire et intégreront une formation approfondie à l'éducation financière ainsi qu'à la littératie numérique et médiatique. Les élèves apprendront à repérer les biais, les informations trompeuses et les contenus générés par l'intelligence artificielle, ainsi qu'à gérer un budget et à se prémunir contre les arnaques et l'endettement. Une évaluation de l'expression orale et de l'écoute (« oracy ») sera également instaurée en fin de primaire, aux côtés d'un temps quotidien ou hebdomadaire consacré à la lecture plaisir et d'un nouveau GCSE en informatique. Si l'expert en finances personnelles Martin Lewis salue un rempart contre les escroqueries, la porte-parole conservatrice pour l'Éducation, Laura Trott, critique des réformes qui risquent selon elle de diluer les savoirs fondamentaux en lecture, mathématiques et sciences.",
+   "enjeux": "Cette réforme illustre la redéfinition du rôle de l'école publique à l'ère de la **désinformation algorithmique** et de la **financiarisation** du quotidien. Au Royaume-Uni, où le crédit à la consommation, les paiements fractionnés (*buy now, pay later*) et les fraudes en ligne touchent fortement les jeunes adultes, l'éducation financière apparaît comme une politique préventive de protection des ménages et de **justice sociale**. L'accent mis sur l'oralité (*oracy*) répond quant à lui aux travaux sociologiques montrant que la maîtrise du débat argumenté reste un marqueur puissant d'inégalité entre écoles privées et publiques. Le clivage politique avec les conservateurs renvoie enfin au débat récurrent entre approche utilitariste des « compétences de vie » et défense d'un socle académique classique.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/230d/live/2166ce90-eb76-11f1-8090-899b04cabb99.jpg",
+    "alt": "Des élèves travaillant en classe dans une école en Angleterre",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o"
+   },
+   "vo": {
+    "titre": "UK: English schools to make financial literacy and spotting misinformation compulsory",
+    "faits": "The British government is set to formally unveil sweeping updates to England's national curriculum on 30 November 2026. Citizenship lessons will become compulsory from primary school, embedding financial literacy alongside digital and media literacy to help pupils identify bias, misleading claims and AI-generated content. Children will also undergo a speaking and listening assessment—known as 'oracy'—at the end of primary school, alongside dedicated reading-for-pleasure slots and a reformed computing GCSE. Education Secretary Lucy Powell argued the overhaul is essential to prepare pupils for a fast-changing economy, a view backed by consumer champion Martin Lewis as protection against scams and debt. However, Shadow Education Secretary Laura Trott criticised the plans as 'policy based on vibes', warning they could dilute the core academic knowledge that keeps England in the global top ten.",
+    "enjeux": "The reform underscores how governments are rethinking **state education** in an era of **AI-driven misinformation** and complex household finance. In Britain, where buy-now-pay-later credit and online scams disproportionately hit young adults, teaching money management serves as a preventive tool for consumer protection and **social mobility**. Expanding structured speaking skills ('oracy') directly addresses a long-standing divide between state comprehensives and fee-paying private schools, where debating confidence is heavily cultivated. Politically, the clash with the Conservatives revives the enduring British debate between practical life skills and a traditional **knowledge-rich curriculum**."
+   },
+   "vocab": [
+    [
+     "financial literacy",
+     "la culture / l'éducation financière",
+     "Improving financial literacy early helps young adults avoid high-interest debt."
+    ],
+    [
+     "the national curriculum",
+     "les programmes scolaires nationaux",
+     "Ministers regularly debate which subjects belong in the national curriculum."
+    ],
+    [
+     "misleading information",
+     "des informations trompeuses",
+     "Teenagers struggle to distinguish journalism from misleading information online."
+    ],
+    [
+     "oracy",
+     "la maîtrise de l'expression orale et de l'argumentation",
+     "Supporters view oracy as vital for civic participation and career progression."
+    ],
+    [
+     "to erode core knowledge",
+     "éroder / affaiblir les savoirs fondamentaux",
+     "Critics fear extra modules could erode core knowledge in mathematics."
+    ],
+    [
+     "a fast-changing future",
+     "un avenir en mutation rapide",
+     "Schools must equip students for a fast-changing future shaped by automation."
+    ]
+   ],
+   "sujets": [
+    "Should schools prioritise practical life skills such as financial and media literacy over traditional academic knowledge?",
+    "Can education policy effectively counter the spread of AI-generated misinformation?"
+   ],
+   "anki": [
+    {
+     "q": "New compulsory primary-school subjects announced for England (November 2026)",
+     "r": "Compulsory B{citizenship} lessons from primary school covering B{financial literacy}, spotting AI/media misinformation, plus an B{oracy} assessment.\n→ Useful example of adapting the welfare state and education to digital and household-debt risks."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-anglais-3",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared",
+   "minutes": 3,
+   "titre": "Royaume-Uni : des patients refusent des soins psychiatriques du NHS par crainte pour la confidentialité de leurs dossiers",
+   "dossier": "sante-mentale-donnees-nhs",
+   "faits": "D'après une enquête publiée le 28 novembre 2026 par *The Guardian*, un nombre croissant de patients souffrant de troubles psychiques au Royaume-Uni refusent des soins au sein du National Health Service (NHS) ou censurent leurs confidences en thérapie. Cette défiance fait suite au versement de notes cliniques détaillées et de comptes rendus de séances psychothérapeutiques dans des dossiers médicaux partagés à l'échelle régionale, tel que le *London Care Record*, accessibles à des dizaines de milliers de professionnels de santé. L'autorité britannique de protection des données, l'Information Commissioner's Office (ICO), a ouvert une enquête sur ces atteintes à la confidentialité. Des membres de la Chambre des Lords ont alerté sur le risque sanitaire grave créé par la rupture du secret thérapeutique. Les associations de patients réclament un cloisonnement strict des dossiers psychiatriques et un consentement explicite avant tout partage numérique.",
+   "enjeux": "Cette affaire met en lumière le conflit entre la **numérisation des services publics** et le **secret médical** dans le système de santé britannique. Le NHS cherche depuis des années à intégrer ses systèmes informatiques régionaux pour améliorer la coordination des soins et réduire les coûts administratifs d'un service public sous tension budgétaire. Mais en traitant les notes intimes de santé mentale comme de simples données administratives interopérables, les autorités compromettent la confiance indispensable à l'efficacité des thérapies et produisent un **effet pervers** de renoncement aux soins. L'épisode pose ainsi la question de la **gouvernance des données sensibles** à l'heure où le Royaume-Uni veut bâtir un dossier médical national unifié.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/St._Thomas%27_Hospital_-_London_-_NHS.jpg/1280px-St._Thomas%27_Hospital_-_London_-_NHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Bâtiment de l'hôpital St Thomas relevant du NHS à Londres",
+    "credit": "Tony Webster / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Thomas%27_Hospital_-_London_-_NHS.jpg"
+   },
+   "vo": {
+    "titre": "UK: Mental health patients refuse NHS care over shared therapy records",
+    "faits": "An investigation by The Guardian on 28 November 2026 revealed that growing numbers of mental health patients in the UK are turning down NHS treatment or withholding sensitive information during sessions. The backlash stems from the uploading of intimate therapy transcripts and psychiatric notes onto regional shared record platforms, such as the London Care Record, which can be accessed by tens of thousands of NHS staff. The Information Commissioner's Office (ICO) has launched an investigation into the privacy breaches. Peers in the House of Lords warned that eroding therapeutic confidentiality poses severe clinical risks by deterring vulnerable patients from seeking help. Campaigners are demanding strict firewalls and explicit patient consent before psychiatric records are shared digitally.",
+    "enjeux": "The controversy highlights the clash between **public-sector digitisation** and **medical confidentiality** inside Britain's stretched healthcare system. NHS trusts have pushed for integrated electronic records to streamline care pathways and cut administrative costs across overburdened services. Yet treating deeply personal psychotherapy notes as standard interoperable data undermines the trust required for effective mental healthcare, creating a counterproductive **chilling effect** where patients avoid treatment. The row raises pressing questions about **health-data governance** as ministers seek to roll out a single national patient record."
+   },
+   "vocab": [
+    [
+     "patient confidentiality",
+     "le secret médical / la confidentialité des patients",
+     "Without strict patient confidentiality, vulnerable people avoid medical help."
+    ],
+    [
+     "to withhold information",
+     "dissimuler / taire des informations",
+     "Fear of wider disclosure led patients to withhold vital symptoms."
+    ],
+    [
+     "a chilling effect",
+     "un effet dissuasif",
+     "Shared databases can have a chilling effect on honest clinical dialogue."
+    ],
+    [
+     "privacy safeguards",
+     "des garanties de protection de la vie privée",
+     "The watchdog urged NHS trusts to tighten digital privacy safeguards."
+    ],
+    [
+     "care pathways",
+     "les parcours de soins",
+     "Digital records were intended to coordinate care pathways across hospitals."
+    ],
+    [
+     "to opt out",
+     "se retirer / refuser un dispositif",
+     "Many patients were unaware they could opt out of regional data sharing."
+    ]
+   ],
+   "sujets": [
+    "Does the digitisation of public services inevitably threaten individual privacy?",
+    "How can the NHS modernise its infrastructure without eroding public trust?"
+   ],
+   "anki": [
+    {
+     "q": "UK data watchdog investigating NHS shared mental health records (November 2026)",
+     "r": "The B{Information Commissioner's Office (ICO)} is investigating uploads of therapy notes to systems like the B{London Care Record} after patients began refusing care.\n→ Sharp illustration of the tension between public-service efficiency and B{digital privacy}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-anglais-4",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+   "minutes": 3,
+   "titre": "États-Unis : la percée de l'IA pousse les grands cabinets d'avocats à reporter leurs opérations de capital-investissement",
+   "dossier": "ia-cabinets-avocats-etats-unis",
+   "faits": "Selon le *Financial Times* du 29 novembre 2026, plusieurs grands cabinets d'avocats américains ont suspendu ou retardé leurs projets d'ouverture de capital à des fonds de capital-investissement (*private equity*). Les règles déontologiques américaines interdisant à des non-avocats de détenir un cabinet, ces opérations passent par la création d'entités de services de gestion (MSO) chargées de la technologie et du back-office, dans lesquelles les fonds peuvent investir. Mais l'automatisation par l'intelligence artificielle générative des tâches traditionnellement facturées aux heures de jeunes collaborateurs bouleverse les modèles économiques du secteur. Les grandes entreprises clientes, notamment les banques de Wall Street, contestent désormais la facturation horaire. Avant de s'engager, les investisseurs exigent des garanties sur la capacité des cabinets, tels que Cohen & Gresser ou d'autres grands noms de la place, à basculer vers des honoraires forfaitaires et à préserver leurs marges.",
+   "enjeux": "Cette pause illustre comment l'intelligence artificielle transforme l'**emploi qualifié** et la **valorisation financière** des services professionnels aux États-Unis. Contrairement aux vagues d'automatisation précédentes qui frappaient surtout les tâches manuelles, l'IA générative menace directement le modèle économique fondé sur la **facturation horaire** du travail analytique junior. L'épisode montre aussi la prudence du **capital-investissement** face à l'incertitude technologique : lorsque la technologie remet en cause la rente d'information d'une profession réglementée, les prévisions de flux de trésorerie futurs deviennent fragiles. Ce blocage préfigure une recomposition plus large des professions intellectuelles (droit, conseil, audit) entre baisse des effectifs juniors et nouveaux modes de tarification à la valeur.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6f93d197-fb8e-4256-bb7a-a0b57894cabc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Quartier d'affaires et tours de bureaux abritant des cabinets juridiques aux États-Unis",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1"
+   },
+   "vo": {
+    "titre": "US: AI disruption prompts law firms to delay private equity deals",
+    "faits": "According to the Financial Times on 29 November 2026, several US corporate law firms have postponed plans to sell stakes to private equity investors because of uncertainty over artificial intelligence. Since US professional rules bar non-lawyers from owning legal practices, deals rely on Management Services Organisation (MSO) structures that carve out technology and administrative operations for outside capital. However, generative AI is rapidly automating routine research and drafting traditionally handled by junior associates, prompting Wall Street banks and corporate clients to push back against steep hourly billing. Private equity buyers now demand proof that firms can shift toward fixed-fee pricing before committing funds, slowing negotiations at practices such as Cohen & Gresser and stalling wider Big Law dealmaking.",
+    "enjeux": "The freeze demonstrates how generative AI is reshaping **white-collar professions** and **asset valuations** in the US service economy. Unlike earlier waves of automation centred on manufacturing, AI directly challenges the **billable-hour model** that underpins law firm profitability and junior recruitment. It also reveals private equity's caution when technological disruption threatens the traditional **information rents** of regulated professions, making long-term cash flows harder to price. The standoff points to a broader restructuring across legal, consulting and audit services around value-based pricing and leaner entry-level cohorts."
+   },
+   "vocab": [
+    [
+     "billable hours",
+     "les heures facturables",
+     "AI tools threaten a business model built around thousands of billable hours."
+    ],
+    [
+     "private equity",
+     "le capital-investissement",
+     "Private equity investors seek predictable cash flows before buying into service firms."
+    ],
+    [
+     "to carve out",
+     "scinder / externaliser une entité",
+     "Law firms carve out back-office units to comply with ownership restrictions."
+    ],
+    [
+     "fixed-fee pricing",
+     "la tarification au forfait",
+     "Corporate clients increasingly demand fixed-fee pricing instead of open-ended retainers."
+    ],
+    [
+     "junior associates",
+     "les jeunes collaborateurs (en cabinet d'avocats)",
+     "Routine document review was historically the training ground for junior associates."
+    ],
+    [
+     "to stall negotiations",
+     "bloquer / ralentir les négociations",
+     "Disagreements over AI-era revenue forecasts stalled negotiations for months."
+    ]
+   ],
+   "sujets": [
+    "Is artificial intelligence disrupting white-collar professions faster than firms can adapt their business models?",
+    "How is AI transforming the relationship between capital investors and knowledge-intensive industries in the US?"
+   ],
+   "anki": [
+    {
+     "q": "Why US law firms are delaying private equity MSO deals (November 2026)",
+     "r": "Generative AI automates junior tasks, making Wall Street clients resist B{billable-hour pricing} and forcing investors to demand new fee models.\n→ Concrete US example of AI disrupting B{white-collar business models}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-anglais-5",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+   "minutes": 3,
+   "titre": "États-Unis : le géant pharmaceutique Eli Lilly investit 34 milliards de dollars pour diversifier sa rente de l'obésité",
+   "dossier": "eli-lilly-acquisitions-pharma",
+   "faits": "Le *Financial Times* rapporte le 29 novembre 2026 que le laboratoire américain Eli Lilly a conclu en 2026 environ 34 milliards de dollars d'acquisitions et d'accords de licence, dépassant le total cumulé de ses opérations des dix années précédentes (32 milliards). Cette accélération spectaculaire — à comparer aux 4,6 milliards d'opérations conclues en 2025 — est alimentée par les profits records tirés de ses traitements phares contre le diabète et l'obésité (GLP-1, tels que Mounjaro et Zepbound). Ces médicaments représentent désormais près de 70 % du chiffre d'affaires du groupe. Pour préparer l'après-monopole face à la concurrence croissante, aux baisses de prix et à l'arrivée future des génériques, Eli Lilly rachète des biotechs en oncologie, immunologie, neurosciences et thérapies psychédéliques, à l'image de la britannique LoQus23 et d'AtaiBeckley.",
+   "enjeux": "La stratégie d'Eli Lilly illustre les paradoxes de l'**économie de l'innovation pharmaceutique** aux États-Unis. Les brevets et le pouvoir de marché sur les traitements GLP-1 procurent une **rente d'innovation** colossale qui finance une croissance externe massive mais expose l'entreprise à un **risque de concentration** majeur et à l'échéance inéluctable de la « falaise des brevets » (*patent cliff*). En rachetant des start-up de biotechnologie plutôt que de tout développer en interne, les grands groupes américains fonctionnent comme des intégrateurs financiers de l'innovation biomédicale. Cette vague de concentration relance aussi le débat américain sur le coût élevé des médicaments brevetés pour les assureurs et les finances publiques fédérales.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Feb19c954-27b1-4a18-9dd4-6c8af1b141b9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Laboratoire pharmaceutique de recherche et développement aux États-Unis",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1"
+   },
+   "vo": {
+    "titre": "US: Eli Lilly deploys obesity-drug windfall on $34bn dealmaking spree",
+    "faits": "The Financial Times reported on 29 November 2026 that US pharmaceutical giant Eli Lilly has agreed roughly $34bn in acquisitions and licensing deals this year, surpassing the $32bn combined total of the previous decade. The surge—up sharply from $4.6bn in deals during 2025—is fuelled by blockbuster revenues from its GLP-1 diabetes and weight-loss drugs, Mounjaro and Zepbound, which now generate around 70% of group sales. Seeking to hedge against intensifying competition, pricing pressure and eventual generic rivals, Lilly is deploying its cash windfall into oncology, immunology, vaccines and neuroscience. Notable targets include UK biotech LoQus23 and psychedelic drug developer AtaiBeckley.",
+    "enjeux": "Eli Lilly's acquisition drive highlights the dynamics of **innovation rents** and **corporate concentration** in the US pharmaceutical sector. Temporary monopoly protection on GLP-1 blockbusters has generated immense free cash flow, yet heavy reliance on a single drug class exposes the firm to future price erosion and the inevitable **patent cliff**. Rather than relying solely on in-house research, American Big Pharma increasingly acts as a financial aggregator absorbing smaller biotech pioneers. The windfall also fuels US political scrutiny over prescription drug pricing and healthcare affordability."
+   },
+   "vocab": [
+    [
+     "a cash windfall",
+     "une manne financière inattendue / exceptionnelle",
+     "Management used the cash windfall to diversify away from its flagship product."
+    ],
+    [
+     "to hedge against",
+     "se prémunir contre",
+     "Acquisitions help pharmaceutical giants hedge against future patent expirations."
+    ],
+    [
+     "a blockbuster drug",
+     "un médicament vedette (générant plus d'un milliard de dollars de ventes)",
+     "Over-reliance on one blockbuster drug poses long-term strategic risks."
+    ],
+    [
+     "the patent cliff",
+     "la falaise des brevets (chute brutale des revenus à l'expiration d'un brevet)",
+     "Drugmakers race to rebuild their pipelines ahead of the next patent cliff."
+    ],
+    [
+     "a dealmaking spree",
+     "une frénésie d'acquisitions",
+     "Low borrowing costs and excess cash often trigger a corporate dealmaking spree."
+    ],
+    [
+     "drug pricing",
+     "la fixation des prix des médicaments",
+     "Federal lawmakers continue to clash with industry lobbies over drug pricing."
+    ]
+   ],
+   "sujets": [
+    "Do high monopoly profits in the US pharmaceutical industry accelerate medical innovation or worsen healthcare inequality?",
+    "How do Big Pharma giants manage the risks of innovation concentration and patent expiration?"
+   ],
+   "anki": [
+    {
+     "q": "Value of Eli Lilly's 2026 acquisition and licensing spree funded by GLP-1 sales",
+     "r": "About C{$34bn} (more than the C{$32bn} total of the previous decade; GLP-1 drugs make up C{70 %} of revenue).\n→ Illustrates how B{patent rents} finance biotech consolidation ahead of future generic competition."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-espagnol-1",
+   "matiere": "espagnol",
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/economia/empresas/2026/11/28/6b087459e9cf4a3f3c8b457b.html",
+   "minutes": 3,
+   "titre": "Espagne : la saturation du réseau électrique freine les bénéfices du « miracle renouvelable » pour les consommateurs",
+   "dossier": "reseau-electrique-espagne",
+   "faits": "Dans une enquête publiée le 29 novembre 2026, *El Mundo* analyse les failles structurelles du système électrique espagnol mises en lumière par la grande panne générale (*apagón*) du 28 avril 2025. Entre 2018 et 2025, la part des énergies renouvelables dans la production d'électricité est passée de 38,4 % à 55,5 % (et 56,5 % début 2026), avec un bond spectaculaire du photovoltaïque passé de 4 714 MW à environ 32 000 MW. Pourtant, le coût final de l'électricité acquitté par les consommateurs en 2026 atteint 106 €/MWh, soit 75 % de plus qu'en 2018 (60 €/MWh), en raison de l'explosion des « services d'ajustement » facturés par l'opérateur Red Eléctrica pour stabiliser un réseau sous-dimensionné. Parallèlement, l'électrification de l'économie stagne à 25 % de la consommation finale d'énergie, où les combustibles fossiles représentent encore 66 %, maintenant la dépendance énergétique extérieure à 68,4 %. Pour débloquer les raccordements des industries, logements et centres de données, le ministère de la Transition écologique vient d'approuver un plan de 17 000 millions d'euros pour les réseaux jusqu'en 2030.",
+   "enjeux": "Ce bilan met en évidence un **paradoxe de la transition énergétique** souvent cité en civilisation hispanique : produire davantage d'électricité verte ne suffit ni à décarboner l'ensemble de l'économie ni à baisser automatiquement la facture si les **infrastructures de réseau** et le stockage ne suivent pas. La saturation des points de raccordement devient un goulot d'étranglement direct pour l'**industrialisation** et la **compétitivité** des régions espagnoles, créant des rivalités territoriales comme au Pays basque pour l'accès à la puissance électrique. Le décalage entre l'image d'un « miracle vert » et la persistance d'une forte dépendance au pétrole et au gaz dans les transports (92 %) et l'industrie (56 %) constitue enfin l'un des principaux défis économiques légués au prochain gouvernement issu des urnes.",
+   "image": {
+    "url": "https://e01-phantom-elmundo.uecdn.es/2ee26a112b89b90fe654fbeb6996c4ab/resize/1200/f/webp/assets/multimedia/imagenes/2025/05/06/17465381780275.jpg",
+    "alt": "Passants s'éclairant avec leur téléphone dans les rues de Madrid lors de la panne électrique générale",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/economia/empresas/2026/11/28/6b087459e9cf4a3f3c8b457b.html"
+   },
+   "vo": {
+    "titre": "España: la saturación de la red eléctrica frena el impacto del «milagro renovable» en el recibo",
+    "faits": "Un análisis publicado por El Mundo el 29 de noviembre de 2026 examina las fragilidades estructurales del sistema eléctrico español reveladas por el gran apagón del 28 de abril de 2025. Aunque la cuota de energías renovables en la generación eléctrica saltó del 38,4 % en 2018 al 55,5 % en 2025 —impulsada por la explosión fotovoltaica de 4.714 MW a 32.000 MW—, la factura final para el consumidor ha subido un 75 % desde 2018, pasando de 60 a 106 euros/MWh. Este encarecimiento responde sobre todo a la multiplicación de los servicios de ajuste aplicados por Red Eléctrica para estabilizar una red saturada. Además, los combustibles fósiles aún suponen el 66 % del consumo final de energía, debido al estancamiento de la electrificación en el 25 %, manteniendo la dependencia exterior en el 68,4 %. Para desbloquear conexiones industriales y centros de datos, el Ejecutivo aprobó un plan de 17.000 millones de euros para la red hasta 2030.",
+    "enjeux": "El caso español ilustra una **paradoja de la transición energética**: multiplicar la generación verde no garantiza ni la descarbonización total ni el abaratamiento del recibo si las **redes de transporte y almacenamiento** quedan rezagadas. El colapso de los puntos de acceso eléctrico se ha convertido en un freno directo para la **inversión industrial** y la competitividad territorial, desatando pugnas entre comunidades autónomas por la potencia disponible. La brecha entre el éxito de la generación eléctrica y la persistente dependencia fósil en el transporte (92 %) y la industria (56 %) representa uno de los mayores retos económicos para la próxima legislatura."
+   },
+   "vocab": [
+    [
+     "el apagón",
+     "la panne d'électricité / le black-out",
+     "El apagón general evidenció la fragilidad de las interconexiones eléctricas."
+    ],
+    [
+     "el recibo de la luz",
+     "la facture d'électricité",
+     "Los hogares lamentan que el auge solar apenas rebaje el recibo de la luz."
+    ],
+    [
+     "la dependencia energética",
+     "la dépendance énergétique",
+     "Electrificar el transporte es clave para reducir la dependencia energética exterior."
+    ],
+    [
+     "la red de transporte eléctrico",
+     "le réseau de transport d'électricité",
+     "La red de transporte eléctrico requiere inversiones urgentes para evitar cuellos de botella."
+    ],
+    [
+     "los combustibles fósiles",
+     "les combustibles fossiles",
+     "Los combustibles fósiles siguen dominando el consumo final en la industria."
+    ],
+    [
+     "desbloquear la inversión",
+     "débloquer l'investissement",
+     "Ampliar la capacidad de la red permitirá desbloquear la inversión en centros de datos."
+    ]
+   ],
+   "sujets": [
+    "¿Es España un modelo exitoso de transición energética o persisten desequilibrios estructurales?",
+    "¿Cómo conciliar el despliegue de las energías renovables con la competitividad industrial y el poder adquisitivo?"
+   ],
+   "anki": [
+    {
+     "q": "Evolución de las renovables en España y del precio final de la luz (2018-2026)",
+     "r": "Generación renovable del C{38,4 %} al C{56,5 %}, pero el coste final subió un C{75 %} (de C{60} a C{106 €/MWh}) por los servicios de ajuste y la saturación de la red.\n→ Ejemplo clave sobre los límites del «milagro verde» español y el reto de las infraestructuras."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-espagnol-2",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/mexico/2026-11-29/mexico-hace-equilibrios-para-luchar-con-ee-uu-contra-el-narco-y-alejar-a-la-vez-el-fantasma-del-intervencionismo.html",
+   "minutes": 3,
+   "titre": "Mexique : Claudia Sheinbaum coopère avec Washington contre les cartels tout en écartant une ingérence américaine",
+   "dossier": "securite-mexique-etats-unis",
+   "faits": "Selon un reportage publié par *El País* le 29 novembre 2026, le gouvernement de Claudia Sheinbaum mène une délicate politique d'équilibre sécuritaire face aux États-Unis. Sous la pression persistante de l'administration de Donald Trump pour obtenir des résultats tangibles contre le trafic de fentanyl et le crime organisé, Mexico a infléchi sa stratégie en multipliant les opérations d'envergure contre des chefs de cartels, notamment grâce à un partage accru de renseignements avec Washington. L'exécutif mexicain trace toutefois une ligne rouge stricte en refusant toute présence opérationnelle ou intervention directe d'agents et de forces américaines sur le sol mexicain. Ce positionnement vise à désamorcer les menaces de mesures unilatérales ou de représailles commerciales venues de la Maison-Blanche. Sur le plan intérieur, la présidente cherche simultanément à démontrer l'autorité de l'État sans apparaître subordonnée aux exigences de son voisin du Nord.",
+   "enjeux": "Cette séquence révèle l'asymétrie structurelle de la relation bilatérale entre le **Mexique et les États-Unis**, liée par une intégration économique profonde mais exposée aux tensions sécuritaires et commerciales. En brandissant la menace de tarifs douaniers ou d'actions unilatérales contre les cartels, Washington pousse Mexico à durcir son appareil répressif tout en mettant à l'épreuve le principe historique de **souveraineté nationale** au cœur de la diplomatie mexicaine. Pour Claudia Sheinbaum, l'enjeu est double : préserver la coopération indispensable en matière de renseignement et d'accès au marché américain, tout en contenant la violence intérieure que déclenche parfois la stratégie d'arrestation des chefs de cartels.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/6A6XYPBQWRBHDAOXHS3OSM74ZE.jpg?auth=003cc6ff979a83edaa97ea33b8d92e0be09da2c7fc7fc668fae8b3c3ed5f32d6",
+    "alt": "Forces de sécurité mexicaines en opération contre le narcotrafic",
+    "credit": "El País",
+    "source": "https://elpais.com/mexico/2026-11-29/mexico-hace-equilibrios-para-luchar-con-ee-uu-contra-el-narco-y-alejar-a-la-vez-el-fantasma-del-intervencionismo.html"
+   },
+   "vo": {
+    "titre": "México hace equilibrios para cooperar con EE UU contra el narco sin ceder soberanía",
+    "faits": "Según un análisis publicado por El País el 29 de noviembre de 2026, el Gobierno de Claudia Sheinbaum mantiene un delicado equilibrio en su política de seguridad frente a Washington. Ante la presión de la Administración de Donald Trump para lograr golpes contundentes contra el tráfico de fentanilo y el crimen organizado, México ha intensificado los operativos contra líderes de los cárteles apoyándose en el intercambio de inteligencia con Estados Unidos. Sin embargo, el Ejecutivo mexicano rechaza de plano cualquier despliegue operativo o intervención directa de fuerzas y agentes estadounidenses en su territorio. Con esta postura, Ciudad de México pretende desactivar las amenazas de acciones unilaterales o represalias arancelarias desde la Casa Blanca, al tiempo que intenta proyectar firmeza interna sin parecer subordinada a su vecino del norte.",
+    "enjeux": "Este pulso refleja la asimetría estructural de la relación entre **México y Estados Unidos**, marcada por una profunda integración comercial pero sometida a constantes presiones políticas y de seguridad. Al vincular la lucha antidrogas con amenazas comerciales o injerencias militares, Washington somete a prueba el principio histórico de **soberanía nacional** que vertebra la diplomacia mexicana. Para Sheinbaum, el reto consiste en sostener la cooperación en inteligencia necesaria para estabilizar el vínculo bilateral sin desatar nuevas oleadas de violencia territorial tras la captura de capos."
+   },
+   "vocab": [
+    [
+     "el intervencionismo",
+     "l'interventionnisme / l'ingérence",
+     "México rechaza cualquier forma de intervencionismo extranjero en su territorio."
+    ],
+    [
+     "el crimen organizado",
+     "le crime organisé",
+     "La lucha contra el crimen organizado exige cooperación internacional en inteligencia."
+    ],
+    [
+     "trazar una línea roja",
+     "tracer une ligne rouge",
+     "El Gobierno trazó una línea roja respecto a la presencia de agentes armados."
+    ],
+    [
+     "las represalias arancelarias",
+     "les représailles douanières",
+     "La amenaza de represalias arancelarias condiciona las negociaciones bilaterales."
+    ],
+    [
+     "la soberanía nacional",
+     "la souveraineté nationale",
+     "La defensa de la soberanía nacional sigue siendo un eje central de la diplomacia mexicana."
+    ],
+    [
+     "hacer equilibrios",
+     "jouer les équilibristes / ménager des équilibres",
+     "La presidenta debe hacer equilibrios entre la firmeza de seguridad y el diálogo comercial."
+    ]
+   ],
+   "sujets": [
+    "¿Puede México combatir eficazmente al narcotráfico preservando su soberanía frente a Estados Unidos?",
+    "¿En qué medida la seguridad y el comercio se han vuelto inseparables en las relaciones entre México y Washington?"
+   ],
+   "anki": [
+    {
+     "q": "Estrategia de Claudia Sheinbaum ante la presión de EE UU contra el narco (noviembre 2026)",
+     "r": "Intensifica el intercambio de B{inteligencia} y golpes a capos con Washington, pero veta cualquier B{intervención operativa} estadounidense en suelo mexicano.\n→ Ilustra el dilema entre cooperación asimétrica y B{soberanía nacional}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-espagnol-3",
+   "matiere": "espagnol",
+   "source": "Expansión",
+   "url": "https://www.expansion.com/economia/2026/11/27/asi-quedan-pensiones-2027-revalorizacion-3-5.html",
+   "minutes": 3,
+   "titre": "Espagne : les retraites contributives revalorisées de 3,5 % en 2027, pour un surcoût de 8,2 milliards d'euros",
+   "dossier": "retraites-pensions-espagne",
+   "suite": "Le gouvernement annonce officiellement une hausse de 3,5 % des pensions contributives en 2027 (et jusqu'à 14,2 % pour les minima), portant la facture annuelle près des 240 milliards d'euros.",
+   "faits": "À la suite de la publication le 27 novembre 2026 de l'indice avancé des prix à la consommation (4,1 % sur un an en novembre), le ministère espagnol de la Sécurité sociale a annoncé une revalorisation de 3,5 % des 10,5 millions de pensions contributives pour 2027. Il s'agit de la troisième hausse la plus élevée depuis 2019, portant la pension moyenne de retraite à 1 635,90 euros par mois sur quatorze versements (1 799,73 euros pour le régime général des salariés). Les pensions minimales, non contributives et le revenu minimum vital (IMV) augmenteront quant à eux de 8,8 % à 14,2 % pour converger vers 75 % du seuil de pauvreté. Selon le cercle de réflexion Funcas, cette seule indexation sur l'inflation coûtera 8,2 milliards d'euros supplémentaires, portant la facture annuelle totale des retraites près des 240 milliards d'euros. Le Conseil des ministres a engagé la procédure d'urgence pour valider le décret-loi dès la confirmation définitive de l'IPC le 15 décembre.",
+   "enjeux": "Cette décision illustre la tension croissante entre **protection du pouvoir d'achat** des retraités et **soutenabilité des finances publiques** en Espagne. Le mécanisme d'indexation automatique sur l'inflation, rétabli en 2019, protège efficacement le niveau de vie des seniors — groupe électoral décisif — dans un contexte de poussée inflationniste dépassant 4 %. Mais le poids démographique du vieillissement et l'« effet de substitution » (les nouvelles pensions liquidées étant en moyenne 20 % plus élevées que celles qui s'éteignent) font croître la dépense deux fois plus vite que la simple revalorisation (6,2 % de hausse de la facture en 2026 pour 2,7 % d'indexation). Ce poste budgétaire massif réduit les marges de manœuvre du futur Parlement espagnol face aux règles budgétaires de Bruxelles.",
+   "image": {
+    "url": "https://e00-xlk-ue-expansion.uecdn.es/files/article_main_microformat/uploads/2026/11/27/6b09e2bd782e4.jpeg",
+    "alt": "Retraités espagnols dans une rue commerçante",
+    "credit": "EXPANSION",
+    "source": "https://www.expansion.com/economia/2026/11/27/asi-quedan-pensiones-2027-revalorizacion-3-5.html"
+   },
+   "vo": {
+    "titre": "España: las pensiones contributivas subirán un 3,5 % en 2027 con un coste de 8.200 millones",
+    "faits": "Tras conocerse el dato adelantado del IPC de noviembre de 2026 (4,1 % interanual), el Ministerio de Seguridad Social anunció el 27 de noviembre una revalorización del 3,5 % para los 10,5 millones de pensiones contributivas en 2027. Se trata de la tercera mayor subida desde 2019 y situará la pensión media de jubilación en 1.635,90 euros mensuales en catorce pagas. Además, las prestaciones mínimas, las no contributivas y el ingreso mínimo vital crecerán entre un 8,8 % y un 14,2 % para acercarse al 75 % del umbral de pobreza. Según estimaciones de Funcas, esta actualización supondrá un gasto adicional de 8.200 millones de euros y elevará la factura anual total cerca de los 240.000 millones. El Consejo de Ministros ya ha activado la tramitación urgente del decreto ley a la espera del dato definitivo del INE el 15 de diciembre.",
+    "enjeux": "La medida pone de relieve la tensión estructural entre **protección del poder adquisitivo** y **sostenibilidad fiscal** del sistema público español. La indexación automática al IPC, recuperada en 2019, blinda la renta de un colectivo electoral clave frente a repuntes inflacionistas superiores al 4 %. Sin embargo, el envejecimiento demográfico y el efecto de sustitución —las nuevas altas superan en un 20 % a las bajas— disparan el desembolso total muy por encima de la revalorización nominal. Este compromiso de gasto limita estrechamente el margen presupuestario del próximo Gobierno ante las exigencias fiscales de Bruselas."
+   },
+   "vocab": [
+    [
+     "la revalorización de las pensiones",
+     "la revalorisation des retraites",
+     "La revalorisation de las pensiones al IPC protege el poder adquisitivo de los mayores."
+    ],
+    [
+     "el umbral de pobreza",
+     "le seuil de pauvreté",
+     "Las prestaciones no contributivas buscan converger hacia el 75 % del umbral de pobreza."
+    ],
+    [
+     "el poder adquisitivo",
+     "le pouvoir d'achat",
+     "La persistencia de la inflación erosiona el poder adquisitivo de las rentas fijas."
+    ],
+    [
+     "la sostenibilidad financiera",
+     "la soutenabilité financière",
+     "El envejecimiento demográfico cuestiona la sostenibilidad financiera del reparto."
+    ],
+    [
+     "el desembolso público",
+     "la dépense / le décaissement public",
+     "El desembolso público en pensiones ya equivale a casi dos puntos del PIB mensual."
+    ],
+    [
+     "el ingreso mínimo vital (IMV)",
+     "le revenu minimum vital espagnol",
+     "El ingreso mínimo vital subirá un 14,1 % para reforzar la red contra la exclusión."
+    ]
+   ],
+   "sujets": [
+    "¿Es sostenible a largo plazo la indexación automática de las pensiones a la inflación en España?",
+    "¿Cómo conciliar la protección social de los mayores con el equilibrio presupuestario y la inversión para los jóvenes?"
+   ],
+   "anki": [
+    {
+     "q": "Revalorización de las pensiones en España para 2027 y su coste según Funcas",
+     "r": "C{3,5 %} para pensiones contributivas (hasta C{14,2 %} en mínimas/IMV), con un coste de C{8.200 M€} y una factura total cercana a C{240.000 M€}.\n→ Dato clave para ilustrar la presión del B{envejecimiento} sobre las finanzas públicas españolas."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/america-colombia/2026-11-29/la-escalada-de-violencia-en-colombia-refuerza-las-criticas-a-la-estrategia-militar-de-de-la-espriella-las-guerras-no-se-ganan-en-los-microfonos.html",
+   "minutes": 3,
+   "titre": "Colombie : la flambée de violence fragilise la stratégie du tout-militaire du président De la Espriella",
+   "dossier": "securite-colombie-espriella",
+   "faits": "Dans un article du 29 novembre 2026, *El País* analyse la dégradation rapide de la situation sécuritaire en Colombie durant les premiers mois du mandat du président Abelardo De la Espriella. Le pays a été secoué par une vague d'attentats à la voiture piégée et d'attaques armées dans plusieurs régions, illustrant l'échec de l'offensive sécuritaire promise pendant la campagne. Après avoir rompu avec la politique de négociation (« paz total ») du gouvernement précédent pour privilégier la confrontation militaire directe contre les groupes armés et les dissidences, l'exécutif fait face à des critiques croissantes d'analystes militaires et politiques. Ces experts dénoncent l'absence d'une doctrine globale associant présence civile de l'État, développement territorial et renseignement. Selon eux, la rhétorique martiale ne suffit pas à contenir des réseaux armés solidement implantés dans les économies illégales rurales.",
+   "enjeux": "Cette crise illustre le dilemme sécuritaire récurrent de la **Colombie contemporaine** entre négociation politique et réponse purement répressive. Dix ans après l'accord de paix de 2016 avec les FARC, la fragmentation des groupes armés et le contrôle des filières de cocaïne et d'orpaillage illégal rendent inopérantes tant les concessions sans contreparties que les offensives militaires sans ancrage social. L'affaiblissement rapide de la crédibilité sécuritaire d'Abelardo De la Espriella rappelle les limites du modèle de fermeté inspiré de Nayib Bukele au Salvador dans un pays beaucoup plus vaste et géographiquement morcelé. L'insécurité pèse en outre directement sur le climat d'investissement et les priorités budgétaires d'un État déjà confronté à de fortes tensions fiscales.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/OIS343A7GNOE7O2YH5GECNZ4JU.jpg?auth=6d8d1dfb550c560866994df2fb073de8edbf82f1d3b4c8177f285b41a178f8ad",
+    "alt": "Dispositif militaire et policier déployé en Colombie face aux attaques armées",
+    "credit": "El País",
+    "source": "https://elpais.com/america-colombia/2026-11-29/la-escalada-de-violencia-en-colombia-refuerza-las-criticas-a-la-estrategia-militar-de-de-la-espriella-las-guerras-no-se-ganan-en-los-microfonos.html"
+   },
+   "vo": {
+    "titre": "Colombia: la escalada de violencia debilita la estrategia militar del presidente De la Espriella",
+    "faits": "Según informa El País el 29 de noviembre de 2026, el recrudecimiento de la violencia en Colombia está minando la estrategia de seguridad del presidente Abelardo De la Espriella en los primeros meses de su mandato. Una oleada de atentados con carros bomba y ataques armados en distintas regiones ha puesto en entredicho la ofensiva de mano dura prometida por el Ejecutivo tras abandonar los diálogos de paz de la administración anterior. Especialistas en defensa y analistas políticos critican la falta de una estrategia integral a largo plazo que combine operaciones militares con inteligencia y presencia civil del Estado en las zonas periféricas. Los críticos advierten que los discursos beligerantes no bastan para derrotar a estructuras armadas profundamente arraigadas en economías ilícitas.",
+    "enjeux": "La crisis refleja el dilema histórico de **Colombia** entre la vía negociada y la respuesta exclusivamente militar frente a los grupos armados. Diez años después del acuerdo de paz de 2016, la atomización de disidencias y su control sobre economías ilegales demuestran que la fuerza sin reconstrucción institucional en el mundo rural resulta insuficiente. El rápido desgaste de la política de seguridad de De la Espriella evidencia también los límites de trasladar modelos de mano dura centroamericanos a un territorio extenso y complejo. Además, el repunte de la inseguridad condiciona el debate presupuestario y las perspectivas económicas del país."
+   },
+   "vocab": [
+    [
+     "la escalada de violencia",
+     "l'escalade de la violence",
+     "La escalada de violencia en las regiones rurales preocupa a los analistas de seguridad."
+    ],
+    [
+     "el carro bomba",
+     "la voiture piégée",
+     "Varios ataques con carro bomba marcaron el inicio de la nueva legislatura."
+    ],
+    [
+     "la mano dura",
+     "la ligne dure / politique de fermeté",
+     "Los críticos cuestionan que la mano dura por sí sola garantice la paz."
+    ],
+    [
+     "la presencia estatal",
+     "la présence de l'État",
+     "Sin presencia estatal ni servicios públicos, los grupos ilegales sustituyen a la autoridad."
+    ],
+    [
+     "las economías ilícitas",
+     "les économies illicites",
+     "La minería ilegal y el narcotráfico alimentan las economías ilícitas."
+    ],
+    [
+     "poner en entredicho",
+     "remettre en question / discréditer",
+     "Los recientes atentados ponen en entredicho la eficacia de la ofensiva militar."
+    ]
+   ],
+   "sujets": [
+    "¿Es viable una estrategia exclusivamente militar para pacificar las zonas rurales de Colombia?",
+    "¿Por qué persiste la violencia armada en Colombia diez años después del acuerdo de paz con las FARC?"
+   ],
+   "anki": [
+    {
+     "q": "Crítica central a la política de seguridad de Abelardo De la Espriella en Colombia (noviembre 2026)",
+     "r": "Pese al giro de B{mano dura} tras romper los diálogos de paz, una ola de atentados revela la falta de estrategia integral e institucional en zonas rurales.\n→ Ilustra los límites del enfoque exclusivamente militar en América Latina."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-espagnol-5",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o",
+   "minutes": 3,
+   "titre": "Îles Malouines : le Tribunal du droit de la mer rejette le recours de l'Argentine contre le projet pétrolier britannique Sea Lion",
+   "dossier": "malouines-tribunal-mar",
+   "faits": "Le Tribunal international du droit de la mer (ITLOS), basé à Hambourg, a rejeté le recours d'urgence déposé par l'Argentine pour bloquer le projet d'exploitation pétrolière offshore Sea Lion au large des îles Malouines (Falklands), porté par des entreprises britanniques et israéliennes. La décision, prise par 18 des 21 juges et lue par le président Maurice Kamga, conclut que le tribunal n'est pas compétent car le litige porte sur une question préalable de souveraineté territoriale. Buenos Aires accusait Londres de violer une résolution de l'ONU proscrivant les actes unilatéraux tant que le différend territorial n'est pas réglé. Le ministre britannique des Affaires étrangères, Ed Miliband, a salué l'arrêt en appelant l'Argentine à respecter le droit des habitants à l'autodétermination et à cesser ses pressions économiques. Le gouvernement de Javier Milei a annoncé qu'il demanderait la constitution d'un tribunal arbitral, conformément à l'invitation des juges à coopérer.",
+   "enjeux": "Ce revers juridique ravive l'un des contentieux territoriaux et maritimes les plus emblématiques entre l'Amérique latine et l'Europe, plus de quarante ans après la guerre de 1982. Au-delà de la souveraineté symbolique inscrite dans la Constitution argentine, l'enjeu devient fortement **géoéconomique** avec le développement d'hydrocarbures offshore dans l'Atlantique Sud et l'accès stratégique à l'Antarctique. L'arrêt souligne également les limites du **droit international** lorsque les juridictions spécialisées, comme l'ITLOS, se déclarent incompétentes pour trancher des conflits territoriaux sous-jacents. Pour Javier Milei, qui affiche par ailleurs des positions très alignées sur l'Occident et l'économie de marché, la question des Malouines reste un impératif politique intérieur incontournable.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/84be/live/00fc7a60-eb30-11f1-8c00-ff7035d56586.jpg",
+    "alt": "Paysage côtier des îles Malouines dans l'Atlantique Sud",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o"
+   },
+   "vo": {
+    "titre": "Malvinas: el Tribunal del Mar rechaza el recurso argentino contra el proyecto petrolero británico Sea Lion",
+    "faits": "El Tribunal Internacional del Derecho del Mar (ITLOS), con sede en Hamburgo, rechazó la petición urgente de Argentina para paralizar el proyecto petrolero Sea Lion frente a las islas Malvinas/Falklands, impulsado por compañías británicas e israelíes. Por 18 votos contra 3, la corte presidida por Maurice Kamga dictaminó que carece de competencia porque la disputa exige resolver previamente una cuestión de soberanía territorial. Buenos Aires sostenía que Londres vulnera resoluciones de la ONU que prohíben medidas unilaterales mientras persista el contencioso. El ministro británico de Exteriores, Ed Miliband, celebró el fallo e instó a Argentina a respetar la autodeterminación de los isleños y levantar la presión económica. Pese al revés, el Gobierno de Javier Milei anunció que solicitará la constitución de un tribunal arbitral.",
+    "enjeux": "El dictamen reaviva una de las controversias territoriales más simbólicas entre América Latina y Europa, más de cuatro décadas después de la guerra de 1982. Más allá de la reivindicación histórica consagrada en la Constitución argentina, el conflicto adquiere una clara dimensión **geoeconómica** por las reservas de hidrocarburos en el Atlántico Sur y la proyección hacia la Antártida. La resolución evidencia además los límites del **derecho internacional** cuando las cortes sectoriales se inhiben ante litigios de soberanía. Para Milei, alineado en otros frentes con Occidente, la causa Malvinas sigue siendo un imperativo político interno ineludible."
+   },
+   "vocab": [
+    [
+     "el fallo / dictamen",
+     "le verdict / la décision judiciaire",
+     "El fallo del tribunal internacional supone un revés diplomático para Buenos Aires."
+    ],
+    [
+     "la soberanía territorial",
+     "la souveraineté territoriale",
+     "La corte se declaró incompetente al existir un litigio de soberanía territorial."
+    ],
+    [
+     "las medidas unilaterales",
+     "les mesures unilatérales",
+     "Argentina acusó al Reino Unido de adoptar medidas unilaterales en aguas disputadas."
+    ],
+    [
+     "la autodeterminación",
+     "l'autodétermination",
+     "Londres defiende el derecho a la autodeterminación de los habitantes del archipiélago."
+    ],
+    [
+     "la explotación petrolífera",
+     "l'exploitation pétrolière",
+     "La explotación petrolífera en alta mar abre nuevos focos de tensión geopolítica."
+    ],
+    [
+     "el tribunal arbitral",
+     "le tribunal arbitral",
+     "Las partes podrían acudir ahora a un tribunal arbitral internacional."
+    ]
+   ],
+   "sujets": [
+    "¿Pueden los tribunales internacionales resolver disputas económicas cuando subyace un conflicto de soberanía?",
+    "¿Qué papel desempeñan los recursos energéticos en el contencioso entre Argentina y el Reino Unido por las Malvinas?"
+   ],
+   "anki": [
+    {
+     "q": "Decisión del Tribunal del Mar (ITLOS) sobre el proyecto petrolero Sea Lion en Malvinas (noviembre 2026)",
+     "r": "Por C{18} votos contra C{3}, rechaza la petición de Argentina por falta de competencia al implicar una cuestión de B{soberanía territorial}.\n→ Ilustra los límites del derecho internacional y la dimensión energética del Atlántico Sur."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El País",
+   "url": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html",
+   "minutes": 3,
+   "titre": "Culture : les « musées-marques » atteignent leurs limites après trois décennies d'expansion mondiale",
+   "dossier": "museos-marca-espana",
+   "faits": "Dans un reportage publié le 29 novembre 2026 depuis Paris par Álex Vicente, *El País* dresse le bilan d'essoufflement des grands « musées-marques » internationaux après trente ans d'essor mondialisé. Si des projets longtemps différés aboutissent encore — tels que le Guggenheim d'Abu Dhabi conçu par Frank Gehry (près de vingt ans après son annonce) ou le centre Kanal-Pompidou à Bruxelles —, ces inaugurations apparaissent comme les derniers feux d'un modèle à bout de souffle. L'article rappelle la multiplication des revers et abandons dus aux coûts budgétaires et aux oppositions locales : le rejet du Guggenheim à Helsinki en 2016, l'abandon définitif du projet de l'Ermitage à Barcelone en 2022, le retrait du Pompidou à Jersey City et la suspension de l'extension du Guggenheim dans la réserve naturelle basque d'Urdaibai. Ébranlés depuis la pandémie par la vulnérabilité du tourisme de masse, les grands musées révisent leurs ambitions de franchises physiques.",
+   "enjeux": "Cette remise en question touche directement l'Espagne, berceau mondial du modèle avec l'inauguration du **Guggenheim de Bilbao** en 1997, qui avait transformé une ville industrielle en déclin en vitrine culturelle planétaire (« **effet Bilbao** »). Pendant deux décennies, l'Espagne a multiplié les équipements culturels emblématiques — de la Cité des arts de Valence au Centre Pompidou de Málaga en 2015 — en misant sur l'architecture spectaculaire et le tourisme international. La contestation récente du Guggenheim Urdaibai au nom de la protection écologique et le refus barcelonais de l'Ermitage montrent que l'Espagne passe d'une logique d'attractivité touristique à tout prix à un débat plus exigeant sur l'ancrage territorial, la **soutenabilité culturelle** et le soutien aux scènes locales.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/5OSIEPN4QFB7PHKAU26A27INPA.jpg?auth=554061654ab867083176dbae4985ff0ece379a0b849529cccb27d767dfbf6ba9",
+    "alt": "Architecture contemporaine d'un grand musée international emblématique",
+    "credit": "El País",
+    "source": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html"
+   },
+   "vo": {
+    "titre": "Los museos-marca tocan techo tras décadas de expansión internacional",
+    "faits": "Un reportaje de El País publicado el 29 de noviembre de 2026 analiza el agotamiento del modelo de expansión internacional de los grandes «museos-marca» tras casi tres décadas de auge. Aunque todavía ven la luz proyectos dilatados durante años, como el Guggenheim Abu Dabi de Frank Gehry o el centro Kanal-Pompidou en Bruselas, el sector acumula cancelaciones y resistencias ciudadanas. El diario repasa fracasos significativos como el rechazo al Guggenheim de Helsinki (2016), la renuncia definitiva al Hermitage de Barcelona (2022), la retirada del Pompidou en Jersey City y la suspensión de la ampliación del Guggenheim en la reserva de Urdaibai, en el País Vasco. Golpeadas desde la pandemia por su dependencia del turismo de masas y los elevados costes, las grandes pinacotecas replantean ahora su estrategia de franquicias.",
+    "enjeux": "El debate interpela directamente a España, país que inauguró este paradigma global con el **Guggenheim de Bilbao** en 1997, convirtiendo una ciudad siderúrgica en crisis en símbolo de regeneración urbana (el llamado **«efecto Bilbao»**). Durante años, distintas ciudades apostaron por la arquitectura icónica y las sucursales internacionales —como el Centre Pompidou Málaga en 2015— como motor económico. Sin embargo, el freno al proyecto de Urdaibai por razones ambientales y el rechazo vecinal al Hermitage en Barcelona reflejan un cambio de sensibilidad social hacia un modelo cultural menos dependiente del **turismo masivo** y más arraigado en el territorio."
+   },
+   "vocab": [
+    [
+     "el museo-marca",
+     "le musée-marque (franchise muséale mondiale)",
+     "El modelo de los museos-marca pierde impulso frente al aumento de los costes."
+    ],
+    [
+     "tocar techo",
+     "atteindre un plafond / toucher ses limites",
+     "Tras treinta años de apertura de sucursales, la expansión cultural parece tocar techo."
+    ],
+    [
+     "la sucursal / franquicia",
+     "la succursale / franchise culturelle",
+     "Málaga acogió en 2015 la primera sucursal del Centre Pompidou fuera de Francia."
+    ],
+    [
+     "la regeneración urbana",
+     "la régénération urbaine",
+     "El Guggenheim impulsó una profunda regeneración urbana de la ría de Bilbao."
+    ],
+    [
+     "el turismo de masas",
+     "le tourisme de masse",
+     "Muchas ciudades españolas cuestionan hoy las externalidades del turismo de masas."
+    ],
+    [
+     "la pinacoteca",
+     "la pinacothèque / le grand musée de peinture",
+     "Las grandes pinacotecas buscan fórmulas de cooperación más sostenibles."
+    ]
+   ],
+   "reperes": [
+    [
+     "Le Guggenheim de Bilbao et Frank Gehry (1997)",
+     "Inauguré en 1997 sur les anciens chantiers navals de la ría del Nervión, le bâtiment en titane de Frank Gehry a symbolisé la reconversion post-industrielle du Pays basque et donné son nom à l'« effet Bilbao », imité dans le monde entier."
+    ],
+    [
+     "Le « Triangle d'or » madrilène (Prado, Reina Sofía, Thyssen)",
+     "À l'opposé du modèle franchisé, Madrid s'appuie sur trois institutions patrimoniales historiques concentrées sur le Paseo del Prado (inscrit à l'Unesco en 2021), allant des maîtres classiques (Velázquez, Goya) à l'art moderne (*Guernica* de Picasso)."
+    ],
+    [
+     "Le Centre Pompidou Málaga (2015) et le pari culturel andalou",
+     "En accueillant la première antenne étrangère de Beaubourg dans « El Cubo » du port, Málaga a reproduit la stratégie de régénération par l'offre culturelle aux côtés du Musée Picasso, tout en s'interrogeant aujourd'hui sur le surtourisme."
+    ],
+    [
+     "Le débat sur Urdaibai et l'Ermitage de Barcelone",
+     "Le blocage de l'extension du Guggenheim dans la réserve de biosphère d'Urdaibai et l'abandon de la franchise de l'Ermitage à Barcelone illustrent la montée d'une conscience écologique et citoyenne face à l'urbanisme culturel."
+    ]
+   ],
+   "entretien": "En entretien, je peux amener ce sujet naturellement en évoquant la manière dont j'ai été frappée, lors de mes voyages en Espagne, par le contraste entre des villes transformées par leur architecture culturelle comme Bilbao et les tensions actuelles autour du surtourisme à Barcelone ou Málaga. Je défendrais l'idée que l'« effet Bilbao » de 1997 a été un coup de génie irrépétible, et qu'aujourd'hui multiplier les franchises de grands musées risque de standardiser la culture au profit d'un tourisme hors-sol au lieu de valoriser les artistes locaux et le patrimoine vivant. Cet angle permet de relier mon goût pour l'architecture, le design et les voyages en Espagne à une réflexion mature sur l'économie de la culture et la durabilité des territoires. Si le jury me relance en demandant si un grand projet culturel n'est pas malgré tout un investissement rentable pour une ville, je répondrai par la nuance en opposant le succès fondateur du Guggenheim Bilbao — accompagné d'un vrai plan urbain (métro de Norman Foster, assainissement de la ría) — aux projets isolés comme l'Ermitage de Barcelone ou Jersey City qui s'essoufflent faute d'adhésion locale.",
+   "sujets": [
+    "¿Sigue siendo viable el «efecto Bilbao» como modelo de desarrollo cultural y turístico en España?",
+    "¿Deben las ciudades españolas priorizar las grandes franquicias internacionales o el apoyo al tejido cultural local?"
+   ],
+   "anki": [
+    {
+     "q": "Año de inauguración del Guggenheim de Bilbao (origen del «efecto Bilbao»)",
+     "r": "D{1997} (arquitecto Frank Gehry), paradigma hoy cuestionado tras cancelaciones como el B{Hermitage} de Barcelona (D{2022}) o la suspensión de B{Urdaibai}.\n→ Referencia cultural clave sobre modelo urbano y límites de los museos-marca en España."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "« Les auditeurs auraient dû être le rempart face aux manipulations comptables de dirigeants peu scrupuleux » : le gendarme de l'audit réclame une lourde sanction contre les commissaires aux comptes d'Orpea",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/les-auditeurs-auraient-du-etre-le-rempart-face-aux-manipulations-comptables-de-dirigeants-peu-scrupuleux-le-gendarme-de-laudit-reclame-une-lourde-sanction-contre-les-commissaires-aux-comptes-dorpea-2265015",
+   "pourquoi": "Un cas d'école pour illustrer l'**asymétrie d'information**, les failles de la **gouvernance d'entreprise** et les limites du contrôle externe des comptes lors de la chute d'Orpea."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Bilans carbone « vérifiés » des entreprises : « Soit on fait des tests très légers, soit on travaille à perte »",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/bilans-carbone-verifies-des-entreprises-soit-on-fait-des-tests-tres-legers-soit-on-travaille-a-perte-2265120",
+   "pourquoi": "Une enquête précieuse sur les limites de la **comptabilité extra-financière** et de l'autorégulation RSE face aux conflits d'incitations économiques des auditeurs."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "« Cela a bel et bien failli échouer » : le jour où l'industrie allemande a assoupli les 35 heures",
+   "url": "https://www.lesechos.fr/industrie-services/automobile/cela-a-bel-et-bien-failli-echouer-le-jour-ou-lindustrie-allemande-a-assoupli-les-35-heures-2265154",
+   "pourquoi": "Un éclairage comparatif très utile pour les dissertations sur le **temps de travail**, les négociations de branche et la **compétitivité industrielle** franco-allemande."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+   "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+   "pourquoi": "Permet de nourrir le débat sur le **partage de la valeur ajoutée**, l'épargne salariale et l'arbitrage entre incitations fiscales et financement de la protection sociale."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html",
+   "pourquoi": "Un exemple concret pour discuter l'efficacité redistributive des **minima sociaux** et les effets sociaux des économies budgétaires sur les ménages vulnérables."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
+   "pourquoi": "Utile pour analyser la formation des **prix alimentaires**, le rapport de force entre industriels, distributeurs et agriculteurs lors des négociations commerciales, et son impact sur les **inégalités de pouvoir d'achat**."
+  }
+ ]
+}
