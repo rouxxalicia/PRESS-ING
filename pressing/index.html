@@ -698,8 +698,20 @@ body.fs-lock { overflow: hidden; }
 .cg-use strong { background: none; color: var(--fg); }
 .cg-q2 { margin: 2px 0; padding: 2px 0 2px 14px; border-left: 2px solid var(--accent); font-size: 15px; font-style: italic; line-height: 1.55; }
 .cg-q2 cite { display: block; margin-top: 4px; font-size: 12.5px; font-style: normal; color: var(--muted); }
-.cg-ex2 { margin: 0; padding: 11px 14px; border-radius: 14px; background: #e3f1db; color: #1a1a1a; font-size: 14.5px; line-height: 1.55; }
-:root[data-theme="dark"] .cg-ex2 { background: rgba(126,186,108,.2); color: var(--fg); }
+.cg-ex2 { margin: 0; padding: 11px 14px; border-radius: 14px; background: rgba(17,17,16,.06); color: var(--fg); font-size: 14.5px; line-height: 1.55; }
+:root[data-theme="dark"] .cg-ex2 { background: rgba(255,255,255,.08); }
+.cg-card3.lim { background: #1c1c1b; border-color: rgba(255,255,255,.1); color: #fff; box-shadow: 0 24px 50px -30px rgba(0,0,0,.55); }
+.cg-card3.lim .cg-pill.lim { background: #fff; color: #1c1c1b; }
+.cg-card3.lim .cg-src .nom { color: #ffc29e; }
+.cg-card3.lim .cg-src .ref, .cg-card3.lim .cg-src .ref .w { color: rgba(255,255,255,.7); }
+.cg-card3.lim strong, .cg-card3.lim .cg-u { color: #fff; background: linear-gradient(transparent 58%, rgba(255,255,255,.22) 58%); }
+.cg-card3.lim .cg-these strong { background: none; }
+.cg-card3.lim .cg-ex2 { background: rgba(255,255,255,.12); color: #fff; }
+.cg-card3.lim .cg-q2 { border-left-color: rgba(255,255,255,.6); }
+.cg-card3.lim .cg-q2 cite { color: rgba(255,255,255,.7); }
+.cg-card3.lim .cg-a + .cg-a { border-top-color: rgba(255,255,255,.2); }
+.cg-card3.lim .cg-bulb { color: rgba(255,255,255,.75); }
+.cg-card3.lim .cg-bulb:hover, .cg-card3.lim .cg-bulb[aria-expanded="true"] { color: #fff; border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.12); }
 .cg-hint { margin: -10px 0 0; }
 .cg-app .notes-box, .cg-app .mes-notes { margin-top: 40px; }
 @media (max-width: 760px) { .cg-card3 { flex-basis: 88%; padding: 18px 18px 20px; } .cg-wrap { padding: 0 16px 50px; } }
