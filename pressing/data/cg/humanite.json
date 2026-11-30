@@ -141,12 +141,273 @@
       ],
       "auteur": "Aristote",
       "reponse": "Oui : l'homme est un animal rationnel, fait pour vivre dans la cité."
+     },
+     {
+      "type": "debat",
+      "titre": "Descartes : la chose qui pense",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Descartes",
+      "reponse": "Oui : l'homme est une chose qui pense, étroitement unie à un corps.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'essence de l'homme se découvre de l'intérieur : je suis une chose qui pense",
+        "def": [
+         {
+          "m": "Cogito",
+          "d": "« Je suis, j'existe » : la seule certitude qui résiste au doute."
+         },
+         {
+          "m": "Res cogitans",
+          "d": "une chose qui pense."
+         },
+         {
+          "m": "Introspection",
+          "d": "se connaître de l'intérieur, en s'observant soi-même."
+         }
+        ],
+        "p": [
+         "[a:Descartes], [w:Méditations métaphysiques] (1641)\nDescartes refuse la méthode d'Aristote mais garde l'idée d'une essence : il la trouve par l'introspection.\nDéfinir l'homme par son genre et son espèce renverrait à l'infini : il faudrait définir « animal », puis chacun des termes de cette définition. Par le **doute hyperbolique**, Descartes cherche une certitude absolue : c'est le **cogito**. Ce qu'il découvre d'abord, c'est qu'il est une **chose qui pense** (*res cogitans*). Aristote définissait l'homme **de l'extérieur**, par spécification ; Descartes le définit **de l'intérieur**, puis étend ce qu'il sait de lui-même à tout homme."
+        ],
+        "ex": [
+         "Les Méditations sont écrites à la première personne : c'est une expérience de pensée, pas une classification des vivants."
+        ],
+        "clair": "On ne trouve plus l'essence de l'homme en le comparant aux animaux, mais en se regardant penser."
+       },
+       {
+        "sens": "oui",
+        "t": "L'homme est une âme étroitement unie à un corps : un dualisme",
+        "def": [
+         {
+          "m": "Dualisme",
+          "d": "l'homme est l'union de deux substances radicalement distinctes : la pensée (res cogitans) et la matière (res extensa)."
+         },
+         {
+          "m": "Mécanisme",
+          "d": "la nature est une grande machine sans finalité, faite de corps qui obéissent à des lois mathématiques."
+         }
+        ],
+        "p": [
+         "[a:Descartes], [w:Méditations métaphysiques], VI\nL'âme n'est pas dans le corps comme un pilote dans son navire : elle forme un tout avec lui.\nMais en théorie, l'âme et le corps sont deux **substances** distinctes. Le reste de la nature n'est que matière, une grande **machine** dont Dieu est le grand horloger. Ce qui distingue l'homme de l'animal, c'est donc la **pensée** : être homme, c'est être un **sujet connaissant**, capable de science."
+        ],
+        "ex": [
+         "Par les sens, on ne peut pas se représenter un chiliogone (une figure à mille côtés) ; par la pensée, on peut calculer son aire : c'est sans le corps que l'âme connaît le mieux."
+        ],
+        "clair": "L'homme se distingue de tout le reste de la nature par la pensée : lui seul est un sujet, tout le reste est objet."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Bossuet : l'image de Dieu",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Bossuet",
+      "reponse": "Oui : l'homme connaît Dieu, et cela le sépare de l'animal par une différence de nature.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Entre l'homme et l'animal, la différence n'est pas de degré mais de nature",
+        "p": [
+         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même], V, 6\nL'homme connaît Dieu, et cette seule connaissance place les animaux au-dessous de lui « jusqu'à l'infini ».\nSeul l'homme connaît des vérités éternelles et se sait **image de Dieu**. Il doit donc aimer tous les hommes, qui portent cette ressemblance : de là naissent la **fraternité**, la **justice** et les sociétés. La preuve de la différence est l'**invention** : les animaux n'ont rien inventé depuis l'origine du monde."
+        ],
+        "ex": [
+         "Les sourds-muets inventent un langage avec leurs doigts, et les hommes les plus « stupides » trouvent au moins un signe ; les animaux, eux, n'ont jamais inventé un signal pour s'entendre contre l'homme."
+        ],
+        "clair": "L'homme n'est pas un animal un peu plus doué : il appartient à un autre ordre, parce qu'il connaît Dieu."
+       },
+       {
+        "sens": "oui",
+        "t": "L'essence se mesure à l'espèce, pas à l'individu",
+        "p": [
+         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même]\nBossuet répond directement à Montaigne : la perfection de l'âme se mesure à la capacité de l'**espèce**, non à celle de l'individu.\nLe moins doué des hommes appartient donc pleinement à la nature humaine. Une définition par l'espèce **inclut** ceux qu'une définition par la performance exclurait."
+        ],
+        "clair": "Définir l'homme par une essence commune à l'espèce protège ceux qui ne remplissent pas les critères."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Montaigne : l'orgueil de la raison",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Montaigne",
+      "reponse": "Non : définir l'homme par la raison, c'est un préjugé d'orgueil.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Chercher l'essence de l'homme dans la raison, c'est supposer ce qu'on veut prouver",
+        "def": [
+         {
+          "m": "Suffisance",
+          "d": "la présomption, l'orgueil."
+         },
+         {
+          "m": "Différence de degré / de nature",
+          "d": "de degré : une continuité entre l'homme et l'animal ; de nature : une rupture."
+         }
+        ],
+        "p": [
+         "[a:Montaigne], [w:Apologie de Raymond Sebond], Essais, II, 12 (1580)\nMontaigne humilie la raison, rabaisse l'homme et élève l'animal, si bien qu'il finit par les rapprocher.\nLes animaux font preuve de connaissances, et même de science. On objecte que ce n'est qu'instinct ; Montaigne retourne l'objection : la raison peut se tromper, alors que la nature ne peut pas déraisonner. La prétendue supériorité humaine n'est que **suffisance**. Il refuse toute **hiérarchie** entre l'homme et l'animal : la différence est **de degré**, pas de nature."
+        ],
+        "cit": {
+         "t": "« Il y a plus de différence de tel homme à tel homme que de tel animal à tel homme. »",
+         "src": "Montaigne, Essais, II, 12"
+        },
+        "ex": [
+         "La tortue qui a mangé une vipère sait se soigner ; les éléphants sont capables d'entraide et de réflexion."
+        ],
+        "clair": "L'homme se croit supérieur parce qu'il se définit lui-même par ce qu'il croit être le seul à avoir."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Les sciences du vivant : des humanités",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Naturalisme",
+      "reponse": "Non : la biologie ne permet pas de fixer une définition stricte de l'espèce humaine.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Il n'y a pas de définition biologique fixe de l'homme",
+        "p": [
+         "[a:Le naturalisme contemporain]\nLe programme naturaliste se heurte à l'impossibilité de fixer une définition stricte de l'espèce humaine.\nL'espèce n'est que la **photographie**, à un instant donné, d'une lignée en transformation. Il a existé plusieurs espèces humaines (*sapiens*, Néandertal, *floresiensis*) : il n'y a pas une humanité, mais **des humanités**."
+        ],
+        "clair": "Même la science ne donne pas d'essence de l'homme : l'espèce change, et elle n'a jamais été seule."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Pic de la Mirandole : la plasticité",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Pic de la Mirandole",
+      "reponse": "Non : l'homme n'a ni place ni nature fixées, et c'est ce qui fait sa dignité.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme est admirable parce qu'il n'a pas de nature fixée",
+        "def": [
+         {
+          "m": "Plasticité",
+          "d": "la capacité d'être modelé sans se briser."
+         }
+        ],
+        "p": [
+         "[a:Pic de la Mirandole], [w:De la dignité de l'homme] (1486)\nDieu crée l'homme en dernier, sans qualités propres : ce manque devient sa force.\nLes raisons habituelles d'admirer l'homme (intermédiaire entre les êtres, interprète de la nature) ne le distinguent pas des anges. Sa dignité tient à sa **plasticité**, qui vient de son **libre arbitre** : il peut se placer où il veut dans la hiérarchie des êtres, **dégénérer en bête** ou **se régénérer en être divin**, selon ce qu'il cultive en lui."
+        ],
+        "clair": "L'homme n'est pas défini d'avance : il se fait lui-même, en bien ou en mal."
+       },
+       {
+        "sens": "limite",
+        "t": "Cette liberté reste orientée sur une échelle des êtres",
+        "p": [
+         "[a:Pic de la Mirandole]\n__Limite__ : l'homme est sans essence figée, mais il garde un horizon, entre la bête et l'ange.\nL'humanité n'est pas un état mais un **choix permanent**, et le choix peut être mauvais : on peut **perdre son humanité** sans cesser d'appartenir à l'espèce. La liberté de Sartre sera, elle, sans modèle préétabli."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Stiegler : le défaut d'origine",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Stiegler",
+      "reponse": "Non : l'homme n'a pas d'origine, il n'est qu'en devenant.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme est un être sans qualités, que la technique compense",
+        "p": [
+         "[a:Stiegler], [w:Philosopher par accident] (2004)\nDans le mythe de Prométhée, l'homme a été oublié dans la distribution des qualités.\nÉpiméthée a tout donné aux animaux ; Prométhée vole alors les **techniques** pour combler ce manque. L'homme est un être **prothétique** et **sans qualités**, à la différence de l'animal, dont les qualités sont fixées d'emblée. **Il n'a donc pas d'origine : il n'est que par défaut, il n'est qu'en devenant.**"
+        ],
+        "ex": [
+         "Pic et Stiegler partent du même constat (l'homme est sans qualités) : pour Pic, c'est un privilège qui ouvre la liberté ; pour Stiegler, un défaut que la technique compense."
+        ],
+        "clair": "L'homme n'a pas de nature à lui : il doit tout inventer, à commencer par ses outils."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Sartre : l'existence précède l'essence",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Sartre",
+      "reponse": "Non : il n'y a pas de nature humaine, l'homme n'est rien d'autre que ce qu'il se fait.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Sans Dieu pour le concevoir, aucune essence ne précède l'homme",
+        "p": [
+         "[a:Sartre], [w:L'existentialisme est un humanisme] (1946)\nSartre renverse le schéma de la tradition platonicienne et chrétienne.\nPour cette tradition, Dieu est un **Dieu artisan** qui conçoit l'homme comme l'ouvrier conçoit un coupe-papier : avec un plan et une finalité, d'où l'on déduit une morale. Sans créateur, aucun plan ne précède l'homme : il existe d'abord, surgit dans le monde, puis **se définit** par son projet. Il n'y a donc **pas de nature humaine**."
+        ],
+        "cit": {
+         "t": "« L'homme n'est rien d'autre que ce qu'il se fait. »",
+         "src": "Sartre, L'existentialisme est un humanisme"
+        },
+        "ex": [
+         "La pierre, la table ou le chou-fleur sont déjà ce qu'ils sont ; l'homme est un projet qui se vit."
+        ],
+        "clair": "On ne naît pas avec une essence : on la construit par ses choix, et on en est responsable."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Nisand : l'être incomplet",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Nisand",
+      "reponse": "Oui comme première nature, mais elle est dépassée par une seconde nature, culturelle.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "L'homme naît incomplet et se donne une seconde nature",
+        "def": [
+         {
+          "m": "Néoténie",
+          "d": "le fait d'atteindre la maturité en conservant des caractères juvéniles : l'homme naît incomplet."
+         }
+        ],
+        "p": [
+         "[a:Nisand], [w:Où va l'humanité ?] (2013)\nL'homme est le seul être vivant qui naît incomplet : faute de nature, il est obligé de se donner la culture.\nIl naît deux fois : dans une **première nature**, biologique, puis dans une **seconde nature**, culturelle, faite de **récits**, de **grammaires** et de **prothèses**."
+        ],
+        "ex": [
+         "Naître sourd profond empêche de rencontrer correctement la seconde nature, ce qui n'est pas le cas de la cécité."
+        ]
+       },
+       {
+        "sens": "limite",
+        "t": "Les prothèses peuvent aujourd'hui refaire la première nature",
+        "p": [
+         "[a:Nisand]\n__Limite__ : la convergence NBIC vise la refonte de la première nature par la seconde.\nLes nanotechnologies, les biotechnologies, l'informatique et les sciences cognitives permettent à l'homme de se refaire : l'évolution devient artificielle. Nisand pense que cela pourrait mal tourner si l'on supprime notre nature."
+        ],
+        "ex": [
+         "Bienvenue à Gattaca : une société qui classe les individus selon leur génétique."
+        ],
+        "clair": "Si l'homme est libre de se définir, peut-il se définir en dehors de l'humain ?"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Ferry : la liberté, seul propre de l'homme",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Ferry",
+      "reponse": "Non : le propre de l'homme n'est pas une nature, c'est une absence de nature, la liberté.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Le critère de l'humanité est la liberté, comme distance par rapport à la nature",
+        "p": [
+         "[a:Ferry], [w:Qu'est-ce que l'homme ?] (2010)\nLe propre de l'homme défini par Ferry n'est pas une nature, c'est une absence de nature.\nLa **liberté**, capacité de s'écarter de tout enracinement, est la condition de la culture et de la morale : sans distance à la nature, on ne pourrait pas juger moralement le réel. **Lui assigner une nature, c'est ouvrir la voie à la discrimination** : le sexisme et le racisme supposent une essence de « la » femme, du « Noir » ou du « Juif »."
+        ],
+        "clair": "Dire que l'homme a une nature fixe, c'est préparer le tri entre les hommes ; sa dignité vient au contraire de sa liberté."
+       }
+      ]
      }
     ],
     "sujets": [
      {
       "s": "Y a-t-il une nature humaine ?",
-      "u": "**Oui** avec [a:Aristote] : l'homme a une essence (un vivant doué de logos, fait pour la cité). **Limite** : cette essence fait de l'homme le sommet du vivant."
+      "u": "**Oui** avec [a:Aristote], [a:Descartes] et [a:Bossuet] : l'homme a une essence (le logos, la pensée, la connaissance de Dieu). **Non** avec [a:Pic de la Mirandole], [a:Sartre] et [a:Ferry] : l'homme n'a pas de nature fixée, il se fait. **Limite** : fixer une nature fonde une hiérarchie et la discrimination."
      },
      {
       "s": "Qu'est-ce qui distingue l'homme de l'animal ?",

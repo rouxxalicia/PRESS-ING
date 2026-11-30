@@ -675,6 +675,7 @@ body.fs-lock { overflow: hidden; }
 .cg-card3 { flex: 0 0 calc(50% - 9px); scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px; padding: 22px 24px 24px; }
 .cg-pill { align-self: flex-start; padding: 4px 12px; border-radius: 999px; background: rgba(17,17,16,.07); font-size: 10.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .cg-pill.lim { background: var(--accent); color: #fff; }
+.cg-pill.non { background: #1c1c1b; color: #fff; }
 .cg-t3 { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; letter-spacing: -0.015em; }
 .cg-card3 .dbf-body { display: flex; flex-direction: column; gap: 10px; transition: filter .2s; }
 .cg-a + .cg-a { padding-top: 12px; border-top: 1px solid rgba(17,17,16,.08); }
@@ -2210,7 +2211,7 @@ a.rail-box:hover .t { color: var(--accent); }
       h += '<details class="cg-deb" open><summary><span class="cg-sum"><span class="cg-who">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || b.ti || "") + '</span></span><span class="cg-chev" aria-hidden="true"></span></summary>';
       if (b.ti) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
       h += '<div class="cg-rail" aria-label="Arguments : fais glisser">' + b.sp.map(sp => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
-        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : '') + '">' + (lim ? 'Limite' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
+        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
           arg(sp.p, sp.clair) +
           (sp.cit ? '<blockquote class="cg-q2">' + F(sp.cit.t) + '<cite>' + esc(sp.cit.src) + '</cite></blockquote>' : '') +
           (sp.ex || []).map(x => '<p class="cg-ex2">' + F(x) + '</p>').join("") + '</div></article>'; }).join("") + '</div>';
