@@ -733,59 +733,73 @@
     "sujets": [
      {
       "s": "Y a-t-il une nature humaine ?",
-      "u": "**Oui** avec [a:Aristote], [a:Descartes] et [a:Bossuet] : l'homme a une essence (le logos, la pensée, la connaissance de Dieu). **Non** avec [a:Pic de la Mirandole], [a:Sartre] et [a:Ferry] : l'homme n'a pas de nature fixée, il se fait. **Limite** : fixer une nature fonde une hiérarchie et la discrimination."
+      "u": "**Oui** avec [a:Aristote], [a:Descartes] et [a:Bossuet] : l'homme a une essence (le logos, la pensée, la connaissance de Dieu). **Non** avec [a:Pic de la Mirandole], [a:Sartre] et [a:Ferry] : l'homme n'a pas de nature fixée, il se fait. **Limite** : fixer une nature fonde une hiérarchie et la discrimination.",
+      "d": 0
      },
      {
       "s": "Qu'est-ce qui distingue l'homme de l'animal ?",
-      "u": "Les abeilles vivent ensemble mais obéissent à l'instinct ; les hommes se donnent des lois. La voix (*phônè*) exprime un affect, le logos dit le juste et l'injuste : différence **de nature**, pas de degré."
+      "u": "Les abeilles vivent ensemble mais obéissent à l'instinct ; les hommes se donnent des lois. La voix (*phônè*) exprime un affect, le logos dit le juste et l'injuste : différence **de nature**, pas de degré.",
+      "d": 0
      },
      {
       "s": "Y a-t-il un propre de l'homme ?",
-      "u": "Distinguer un propre (le rire, que la hyène partage aussi) de la **différence spécifique** : chez Aristote, être rationnel et politique."
+      "u": "Distinguer un propre (le rire, que la hyène partage aussi) de la **différence spécifique** : chez Aristote, être rationnel et politique.",
+      "d": 0
      },
      {
       "s": "La morale est-elle le propre de l'homme ?",
-      "u": "Le logos permet de juger ensemble du juste et de l'injuste : la morale **découle** de la raison et de la vie dans la cité."
+      "u": "Le logos permet de juger ensemble du juste et de l'injuste : la morale **découle** de la raison et de la vie dans la cité.",
+      "d": 0
      },
      {
       "s": "Définir l'homme, est-ce exclure ?",
-      "u": "**Oui** : toute définition trace un partage (les frontières de l'humanité), et une définition par la capacité trie les hommes ([a:Fontenay], [a:Singer]). **Non** si l'on définit par l'espèce ([a:Bossuet]) ou si l'on respecte l'homme indépendamment de ses capacités (humanisme abstrait de [a:Ferry]). **Dépassement** : l'humanité comme devoir ([a:Fontenay])."
+      "u": "**Oui** : toute définition trace un partage (les frontières de l'humanité), et une définition par la capacité trie les hommes ([a:Fontenay], [a:Singer]). **Non** si l'on définit par l'espèce ([a:Bossuet]) ou si l'on respecte l'homme indépendamment de ses capacités (humanisme abstrait de [a:Ferry]). **Dépassement** : l'humanité comme devoir ([a:Fontenay]).",
+      "d": 1
      },
      {
       "s": "Y a-t-il des degrés d'humanité ?",
-      "u": "[a:Singer] en admet en fonction des capacités ; [a:Guillebaud] montre qu'une gradation mène à l'idée de sous-humanité."
+      "u": "[a:Singer] en admet en fonction des capacités ; [a:Guillebaud] montre qu'une gradation mène à l'idée de sous-humanité.",
+      "d": 1
      },
      {
       "s": "Faut-il un critère de l'humanité ?",
-      "u": "Sans critère, on ne sait plus qui protéger (l'humanitaire retrouve la dignité) ; avec un critère, on exclut ([a:Fontenay] contre [a:Descartes])."
+      "u": "Sans critère, on ne sait plus qui protéger (l'humanitaire retrouve la dignité) ; avec un critère, on exclut ([a:Fontenay] contre [a:Descartes]).",
+      "d": 1
      },
      {
       "s": "Tout être humain mérite-t-il le même respect ?",
-      "u": "Humanisme abstrait de [a:Ferry] contre l'utilitarisme de [a:Singer] (l'exemple du bateau)."
+      "u": "Humanisme abstrait de [a:Ferry] contre l'utilitarisme de [a:Singer] (l'exemple du bateau).",
+      "d": 1
      },
      {
       "s": "Le handicap interroge-t-il notre humanité ?",
-      "u": "[a:Fontenay] et Gaspard, le Vinatier, De Gaulle et sa fille Anne."
+      "u": "[a:Fontenay] et Gaspard, le Vinatier, De Gaulle et sa fille Anne.",
+      "d": 1
      },
      {
       "s": "La définition de l'homme est-elle un constat ou une décision ?",
-      "u": "**Constat** : [a:Hume] et les sciences humaines, mais l'homme y est juge et partie et finit dissous. **Construction** : [a:Foucault], [a:Marx]. **Décision** : [a:Wolff], [a:Vercors], [a:Sartre], et décision culturelle chez [a:Descola]."
+      "u": "**Constat** : [a:Hume] et les sciences humaines, mais l'homme y est juge et partie et finit dissous. **Construction** : [a:Foucault], [a:Marx]. **Décision** : [a:Wolff], [a:Vercors], [a:Sartre], et décision culturelle chez [a:Descola].",
+      "d": 2
      },
      {
       "s": "Peut-on connaître l'homme scientifiquement ?",
-      "u": "[a:Hume] (méthode expérimentale) et [a:Durkheim] ; limite : l'homme juge et partie, et un homme entièrement déterminé n'est plus libre."
+      "u": "[a:Hume] (méthode expérimentale) et [a:Durkheim] ; limite : l'homme juge et partie, et un homme entièrement déterminé n'est plus libre.",
+      "d": 2
      },
      {
       "s": "Les sciences humaines font-elles disparaître l'homme ?",
-      "u": "[a:Lévi-Strauss] (« dissoudre » l'homme), [a:Freud] (le moi n'est pas maître chez lui), [a:Foucault] (« un visage de sable »)."
+      "u": "[a:Lévi-Strauss] (« dissoudre » l'homme), [a:Freud] (le moi n'est pas maître chez lui), [a:Foucault] (« un visage de sable »).",
+      "d": 2
      },
      {
       "s": "Sommes-nous responsables de l'humanité ?",
-      "u": "[a:Sartre] : en me choisissant, je choisis l'homme."
+      "u": "[a:Sartre] : en me choisissant, je choisis l'homme.",
+      "d": 2
      },
      {
       "s": "La frontière de l'humanité est-elle naturelle ou culturelle ?",
-      "u": "[a:Vercors] (une décision politique) et [a:Descola] (une ontologie parmi quatre)."
+      "u": "[a:Vercors] (une décision politique) et [a:Descola] (une ontologie parmi quatre).",
+      "d": 2
      }
     ]
    }

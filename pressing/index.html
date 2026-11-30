@@ -671,6 +671,21 @@ body.fs-lock { overflow: hidden; }
 .cg-sens .cg-seg { margin: 4px 0 16px; }
 .cg-sensp { padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
 .cg-sensp[hidden] { display: none; }
+.cg-sjh { margin: -2px 0 16px; }
+.cg-sgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; align-items: start; }
+.cg-sj { border-radius: 18px; background: rgba(17,17,16,.045); transition: background .2s; }
+.cg-sj[hidden] { display: none; }
+.cg-sj:hover, .cg-sj[open] { background: rgba(17,17,16,.075); }
+.cg-sj > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 16px 18px; font-size: 16.5px; font-weight: 650; line-height: 1.35; letter-spacing: -0.01em; }
+.cg-sj > summary::-webkit-details-marker { display: none; }
+.cg-sjp { flex: none; position: relative; width: 22px; height: 22px; margin-top: 1px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px -2px rgba(20,20,18,.25); }
+.cg-sjp::before, .cg-sjp::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 1.6px; background: var(--fg); transform: translate(-50%, -50%); transition: transform .2s; }
+.cg-sjp::after { transform: translate(-50%, -50%) rotate(90deg); }
+.cg-sj[open] .cg-sjp::after { transform: translate(-50%, -50%) rotate(0deg); }
+.cg-sju { padding: 0 18px 16px; font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+.cg-sju strong { background: none; color: var(--fg); }
+:root[data-theme="dark"] .cg-sj { background: rgba(255,255,255,.06); }
+:root[data-theme="dark"] .cg-sjp { background: rgba(255,255,255,.18); }
 .cg-sensp h3 { margin: 0; font-size: clamp(20px, 2.6vw, 24px); font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
 .cg-sensp p { margin: 0; font-size: 16px; line-height: 1.65; }
 .cg-sensp .w { color: #ec5c07; font-style: italic; }
@@ -2246,13 +2261,15 @@ a.rail-box:hover .t { color: var(--accent); }
     });
     if (curQ !== null && qs.length > 1) h += '</div>';
     const suj = e.dossier.sujets || [];
-    if (suj.length) h += '<section class="cg-suj"><h2 class="art-h"><span class="label">Sujets possibles</span></h2><ol class="art-suj">' + suj.map((x, i) => '<li><b>' + pad2(i + 1) + '</b><span>' + esc(x.s) + (x.u ? '<span class="cg-use">' + F(x.u) + '</span>' : '') + '</span></li>').join("") + '</ol></section>';
+    const sujD = x => qs.length > 1 && x.d != null ? x.d : null;
+    if (suj.length) h += '<section class="cg-suj"><h2 class="art-h"><span class="label">Sujets possibles</span></h2><p class="label muted cg-sjh">Touche un sujet pour voir quoi mobiliser</p><div class="cg-sgrid">' + suj.map(x => { const dq = sujD(x); return '<details class="cg-sj"' + (dq != null ? ' data-d="' + dq + '"' + (dq === qSel ? '' : ' hidden') : '') + '><summary>' + esc(x.s) + '<span class="cg-sjp" aria-hidden="true"></span></summary>' + (x.u ? '<div class="cg-sju">' + F(x.u) + '</div>' : '') + '</details>'; }).join("") + '</div></section>';
     h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom) + '</div></div>';
     app.innerHTML = h; window.scrollTo(0, 0);
     const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
     card.querySelectorAll(".cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.q;
       card.querySelectorAll(".cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
       card.querySelectorAll(".cg-dset").forEach(x => { x.hidden = x.dataset.q !== i; });
+      card.querySelectorAll(".cg-sj[data-d]").forEach(x => { x.hidden = x.dataset.d !== i; });
       try { sessionStorage.setItem("cgq:" + e.id, i); } catch (er) {} }));
     hb.addEventListener("click", () => { const on = card.classList.toggle("dbf-hide"); hb.setAttribute("aria-pressed", on); card.querySelectorAll(".dbf-body.open").forEach(x => x.classList.remove("open")); });
     card.querySelectorAll(".dbf-body").forEach(el => { el.tabIndex = 0; el.addEventListener("click", ev => { if (ev.target.closest(".cg-tip") && !card.classList.contains("dbf-hide")) return; if (card.classList.contains("dbf-hide")) el.classList.toggle("open"); }); });
