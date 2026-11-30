@@ -668,31 +668,68 @@ body.fs-lock { overflow: hidden; }
 :root[data-theme="dark"] .cg-seg { background: rgba(255,255,255,.08); }
 :root[data-theme="dark"] .cg-segb[aria-selected="true"] { background: rgba(255,255,255,.16); color: #fff; }
 .cg-dset[hidden] { display: none; }
-.cg-board { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); gap: 18px; margin-top: 30px; align-items: start; }
-.cg-col { display: flex; flex-direction: column; gap: 10px; }
-.cg-colh { display: flex; align-items: center; justify-content: space-between; padding: 0 4px 6px; }
-.cg-colh .cg-pill { font-size: 11px; padding: 6px 14px; }
-.cg-ac { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 16px; border-radius: 22px; background: rgba(255,255,255,.62); border: 1px solid rgba(255,255,255,.9); box-shadow: inset 0 1px 0 rgba(255,255,255,.95), 0 14px 30px -24px rgba(20,20,18,.4); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); transition: transform .2s, box-shadow .2s, background .2s; }
-.cg-ac:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.95), 0 20px 36px -22px rgba(20,20,18,.45); }
-.cg-ac:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.cg-acn { font-size: clamp(21px, 2.2vw, 25px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; color: var(--fg); transition: color .2s; }
-.cg-acr { font-size: 14.5px; line-height: 1.5; color: var(--muted); }
-.cg-acr strong { background: none; color: inherit; }
-.cg-acx { align-self: flex-end; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); opacity: 0; transition: opacity .2s; }
-.cg-ac:hover .cg-acx, .cg-ac.on .cg-acx { opacity: 1; }
-.cg-ac.on { background: #fff; box-shadow: 0 0 0 2px #ec5c07, 0 20px 36px -22px rgba(20,20,18,.45); }
-.cg-ac.on .cg-acn { color: #ec5c07; }
-.cg-pan { margin-top: 26px; padding: 26px 0 6px; border-top: 1px solid var(--line); scroll-margin-top: 90px; animation: cgpan .35s ease; }
-.cg-pan[hidden] { display: none; }
-@keyframes cgpan { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-.cg-panh { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
-.cg-panh > div { display: flex; flex-direction: column; gap: 4px; }
-.cg-pann { font-size: clamp(30px, 4vw, 42px); font-weight: 700; letter-spacing: -0.025em; color: #ec5c07; line-height: 1.05; }
-.cg-panx { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 0; background: var(--soft); color: var(--fg); font-size: 15px; cursor: pointer; }
-:root[data-theme="dark"] .cg-ac { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.1); box-shadow: none; }
-:root[data-theme="dark"] .cg-ac.on { background: rgba(255,255,255,.1); box-shadow: 0 0 0 2px #ec5c07; }
 #app.wrap:has(.cg-wrap) { max-width: 1400px; }
-@media (max-width: 760px) { .cg-board { grid-template-columns: 1fr; gap: 22px; } .cg-acx { opacity: 1; } }
+.cg-modes { display: inline-flex; gap: 4px; padding: 4px; margin: 26px 0 16px; border-radius: 12px; background: rgba(17,17,16,.06); }
+.cg-mode { font: inherit; font-size: 13.5px; font-weight: 600; padding: 8px 16px; border: 0; border-radius: 9px; background: transparent; color: var(--muted); cursor: pointer; }
+.cg-mode[aria-pressed="true"] { background: #fff; color: #111; box-shadow: 0 4px 12px -8px rgba(20,20,18,.4); }
+.cg-split { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 22px; background: rgba(255,255,255,.7); overflow: hidden; }
+.cg-list { border-right: 1px solid var(--line); padding: 14px 0 18px; position: sticky; top: 70px; align-self: start; max-height: calc(100vh - 90px); overflow-y: auto; }
+.cg-lg + .cg-lg { margin-top: 14px; }
+.cg-lgh { padding: 0 18px 6px; }
+.cg-lgh .cg-pill { font-size: 10px; }
+.cg-li { all: unset; box-sizing: border-box; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; padding: 10px 18px; border-left: 3px solid transparent; font-size: 15.5px; font-weight: 600; letter-spacing: -0.01em; color: var(--fg); transition: background .15s; }
+.cg-li:hover { background: rgba(17,17,16,.04); }
+.cg-li:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cg-li.on { background: rgba(17,17,16,.06); border-left-color: #111; }
+.cg-li.onb { border-left-color: #ec5c07; color: #ec5c07; }
+.cg-split[data-mode="1"] .cg-li.on { border-left-color: #ec5c07; color: #ec5c07; }
+.cg-lis { flex: none; min-width: 20px; height: 20px; border-radius: 6px; font-size: 11px; font-weight: 700; display: grid; place-items: center; }
+.cg-lis:empty { display: none; }
+.cg-li.on .cg-lis { background: #111; color: #fff; }
+.cg-li.onb .cg-lis { background: #ec5c07; color: #fff; }
+.cg-read { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; min-width: 0; }
+.cg-split[data-mode="2"] .cg-read { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.cg-split[data-mode="2"] .cg-ap + .cg-ap, .cg-split[data-mode="2"] .cg-ap ~ .cg-pick { border-left: 1px solid var(--line); }
+.cg-pick { margin: 0; padding: 40px 28px; order: 3; }
+.cg-pick[hidden] { display: none; }
+.cg-ap { padding: 30px clamp(22px, 3vw, 40px) 40px; min-width: 0; }
+.cg-ap[hidden] { display: none; }
+.cg-aph { display: flex; flex-direction: column; gap: 8px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.cg-aph .cg-pill { align-self: flex-start; }
+.cg-apn { margin: 0; font-size: clamp(32px, 3.6vw, 46px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; color: #ec5c07; }
+.cg-apo { margin: 0; font-size: 14.5px; }
+.cg-apo .w { color: #ec5c07; font-style: italic; }
+.cg-apo .dt { color: #38761d; font-weight: 700; }
+.cg-apo .sep { color: var(--muted); }
+.cg-apr { margin: 4px 0 0; font-size: 17px; line-height: 1.55; font-weight: 500; }
+.cg-arg { padding: 24px 0 4px; display: flex; flex-direction: column; gap: 10px; }
+.cg-arg + .cg-arg { border-top: 1px solid var(--line); }
+.cg-argh { display: flex; align-items: center; gap: 10px; }
+.cg-argi { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-size: 13px; font-weight: 700; background: #111; color: #fff; }
+.cg-arg.lim .cg-argi { background: var(--soft); color: var(--fg); }
+.cg-argt { margin: 0; font-size: clamp(19px, 1.9vw, 22px); font-weight: 700; line-height: 1.3; letter-spacing: -0.015em; }
+.cg-arg .dbf-body { display: flex; flex-direction: column; gap: 10px; transition: filter .2s; }
+.cg-arg.lim { margin-top: 18px; padding: 22px 22px 18px; border-radius: 18px; background: #1c1c1b; color: #fff; border-top: 0 !important; }
+.cg-arg.lim .cg-pill.lim { background: #fff; color: #1c1c1b; }
+.cg-arg.lim .cg-src .nom { color: #ffc29e; }
+.cg-arg.lim .cg-src .ref, .cg-arg.lim .w { color: rgba(255,255,255,.75); }
+.cg-arg.lim strong, .cg-arg.lim .cg-u { color: #fff; background: linear-gradient(transparent 58%, rgba(255,255,255,.22) 58%); }
+.cg-arg.lim .cg-ex2 { background: rgba(255,255,255,.12); color: #fff; }
+.cg-arg.lim .cg-bulb { color: rgba(255,255,255,.75); }
+.cg-split[data-mode="2"] .cg-apn { font-size: clamp(26px, 2.6vw, 34px); }
+.cg-split[data-mode="2"] .cg-argt { font-size: 18px; }
+:root[data-theme="dark"] .cg-split { background: rgba(255,255,255,.03); }
+:root[data-theme="dark"] .cg-mode[aria-pressed="true"] { background: rgba(255,255,255,.16); color: #fff; }
+:root[data-theme="dark"] .cg-li.on .cg-lis { background: #fff; color: #111; }
+@media (max-width: 900px) {
+  .cg-split { grid-template-columns: 1fr; }
+  .cg-list { position: static; max-height: none; border-right: 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 14px 16px; }
+  .cg-lg { display: contents; }
+  .cg-lgh { width: 100%; padding: 6px 0 0; }
+  .cg-li { width: auto; padding: 8px 12px; border-left: 0; border-radius: 10px; background: rgba(17,17,16,.05); font-size: 14.5px; }
+  .cg-split[data-mode="2"] .cg-read { grid-template-columns: 1fr; }
+  .cg-split[data-mode="2"] .cg-ap + .cg-ap { border-left: 0; border-top: 1px solid var(--line); }
+}
 .cg-sens .cg-seg { margin: 4px 0 16px; }
 .cg-sensp { padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
 .cg-sensp[hidden] { display: none; }
@@ -2293,18 +2330,29 @@ a.rail-box:hover .t { color: var(--accent); }
           (sp.cit ? '<blockquote class="cg-q2">' + F(sp.cit.t) + '<cite>' + esc(sp.cit.src) + '</cite></blockquote>' : '') +
           (sp.ex || []).map(x => '<p class="cg-ex2">' + F(x) + '</p>').join("") + '</div></article>'; }).join("") + '</div>';
     const groups = qs.length ? qs.map(q => debs.filter(b => b.ti === q)) : [debs];
+    const autOf = b => b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
+    const oeuvres = b => { const o = []; b.sp.forEach(sp => (sp.p || []).forEach(x => { const m = String(x).split("\n")[0].match(/^\[a:[^\]]+\],?\s*(.+)$/); if (m && m[1] && !o.includes(m[1])) o.push(m[1]); })); return o; };
+    const pageOf = b => {
+      const s0 = b.sp.find(x => x.sens !== "limite") || b.sp[0];
+      let x = '<article class="cg-ap" data-k="' + b._k + '" hidden><header class="cg-aph">' + pillOf(s0) + '<h2 class="cg-apn">' + esc(autOf(b)) + '</h2>';
+      const ov = oeuvres(b); if (ov.length) x += '<p class="cg-apo">' + ov.map(o => F(o).replace(/\((\d{3,4}[^()]*)\)/g, '(<span class="dt">$1</span>)')).join('<span class="sep"> · </span>') + '</p>';
+      x += '<p class="cg-apr">' + F(b.reponse || "") + '</p></header>';
+      x += b.sp.map((sp, i) => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
+        return '<section class="cg-arg' + (lim ? ' lim' : '') + '"><div class="cg-argh"><span class="cg-argi">' + (lim ? '!' : (i + 1)) + '</span>' + pillOf(sp) + '</div><h3 class="cg-argt">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' + arg(sp.p, sp.clair) +
+          (sp.cit ? '<blockquote class="cg-q2">' + F(sp.cit.t) + '<cite>' + esc(sp.cit.src) + '</cite></blockquote>' : '') +
+          (sp.ex || []).map(z => '<p class="cg-ex2">' + F(z) + '</p>').join("") + '</div></section>'; }).join("");
+      return x + '</article>'; };
     let bk = 0;
     groups.forEach((gb, qi) => {
       h += '<div class="cg-dset" data-q="' + qi + '"' + (qs.length > 1 && qi !== qSel ? ' hidden' : '') + '>';
       if (qs.length < 2 && gb[0] && gb[0].ti) h += '<p class="cg-dq">' + F(gb[0].ti) + '</p>';
+      gb.forEach(b => { b._k = "b" + (bk++); });
       const cols = [];
       gb.forEach(b => { const s0 = b.sp.find(x => x.sens !== "limite") || b.sp[0]; const key = s0.lab || s0.sens; let c = cols.find(x => x.key === key); if (!c) { c = { key: key, sp: s0, items: [] }; cols.push(c); } c.items.push(b); });
-      h += '<div class="cg-board" style="--cols:' + Math.min(cols.length, 3) + '">' + cols.map(c => '<div class="cg-col"><div class="cg-colh">' + pillOf(c.sp) + '<span class="label muted">' + c.items.length + (c.items.length > 1 ? ' positions' : ' position') + '</span></div>' + c.items.map(b => { b._k = "b" + (bk++);
-          const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
-          let rep = (b.reponse || "").replace(/^[^:]{1,48}\s:\s*/, ""); rep = rep.charAt(0).toUpperCase() + rep.slice(1);
-          return '<button type="button" class="cg-ac" data-k="' + b._k + '" aria-expanded="false"><span class="cg-acn">' + esc(aut) + '</span><span class="cg-acr">' + F(rep) + '</span><span class="cg-acx" aria-hidden="true">' + b.sp.length + ' carte' + (b.sp.length > 1 ? 's' : '') + ' →</span></button>'; }).join("") + '</div>').join("") + '</div>';
-      h += gb.map(b => { const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
-        return '<section class="cg-pan" data-k="' + b._k + '" hidden><div class="cg-panh"><div><span class="cg-pann">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || "") + '</span></div><button type="button" class="cg-panx" aria-label="Fermer">✕</button></div>' + railOf(b) + '<p class="cg-hint label muted">Fais glisser →</p></section>'; }).join("");
+      h += '<div class="cg-modes" role="group" aria-label="Affichage"><button type="button" class="cg-mode" data-m="1" aria-pressed="true">Lire un auteur</button><button type="button" class="cg-mode" data-m="2" aria-pressed="false">Comparer deux</button></div>';
+      h += '<div class="cg-split" data-mode="1"><nav class="cg-list" aria-label="Auteurs">' + cols.map(c => '<div class="cg-lg"><div class="cg-lgh">' + pillOf(c.sp) + '</div>' + c.items.map(b =>
+          '<button type="button" class="cg-li" data-k="' + b._k + '"><span class="cg-lin">' + esc(autOf(b)) + '</span><span class="cg-lis" aria-hidden="true"></span></button>').join("") + '</div>').join("") + '</nav>';
+      h += '<div class="cg-read">' + gb.map(pageOf).join("") + '<p class="cg-pick label muted">Choisis un deuxième auteur dans la liste</p></div></div>';
       h += '</div>';
     });
     const suj = e.dossier.sujets || [];
@@ -2313,11 +2361,22 @@ a.rail-box:hover .t { color: var(--accent); }
     h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom) + '</div></div>';
     app.innerHTML = h; window.scrollTo(0, 0);
     const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
-    const closeAll = root => { root.querySelectorAll(".cg-pan").forEach(x => { x.hidden = true; }); root.querySelectorAll(".cg-ac").forEach(x => { x.classList.remove("on"); x.setAttribute("aria-expanded", "false"); }); };
-    card.querySelectorAll(".cg-ac").forEach(bt => bt.addEventListener("click", () => { const set = bt.closest(".cg-dset"), pan = set.querySelector('.cg-pan[data-k="' + bt.dataset.k + '"]'), was = !pan.hidden;
-      closeAll(set); if (was) return; pan.hidden = false; bt.classList.add("on"); bt.setAttribute("aria-expanded", "true");
-      const y = pan.getBoundingClientRect().top + window.scrollY - 90; window.scrollTo({ top: y, behavior: "smooth" }); }));
-    card.querySelectorAll(".cg-panx").forEach(bt => bt.addEventListener("click", () => { const set = bt.closest(".cg-dset"), k = bt.closest(".cg-pan").dataset.k; closeAll(set); const ac = set.querySelector('.cg-ac[data-k="' + k + '"]'); if (ac) ac.scrollIntoView({ block: "center", behavior: "smooth" }); }));
+    card.querySelectorAll(".cg-dset").forEach(set => {
+      const st = { a: null, b: null, m: 1 }, split = set.querySelector(".cg-split");
+      const paint = () => {
+        split.dataset.mode = st.m;
+        set.querySelectorAll(".cg-ap").forEach(p => { const k = p.dataset.k; p.hidden = !(k === st.a || (st.m === 2 && k === st.b)); p.style.order = k === st.a ? 1 : 2; });
+        set.querySelector(".cg-pick").hidden = !(st.m === 2 && !st.b);
+        set.querySelectorAll(".cg-li").forEach(li => { const k = li.dataset.k, sl = li.querySelector(".cg-lis"); li.classList.toggle("on", k === st.a || (st.m === 2 && k === st.b)); li.classList.toggle("onb", st.m === 2 && k === st.b); sl.textContent = st.m === 2 ? (k === st.a ? "A" : k === st.b ? "B" : "") : ""; });
+        set.querySelectorAll(".cg-mode").forEach(x => x.setAttribute("aria-pressed", String(+x.dataset.m === st.m)));
+      };
+      const first = set.querySelector(".cg-li"); if (first) st.a = first.dataset.k;
+      set.querySelectorAll(".cg-li").forEach(li => li.addEventListener("click", () => { const k = li.dataset.k;
+        if (st.m === 1) st.a = k; else if (k === st.a) { if (st.b) { st.a = st.b; st.b = null; } } else if (k === st.b) st.b = null; else st.b = k;
+        paint(); if (window.innerWidth < 900) set.querySelector(".cg-read").scrollIntoView({ behavior: "smooth", block: "start" }); }));
+      set.querySelectorAll(".cg-mode").forEach(x => x.addEventListener("click", () => { st.m = +x.dataset.m; if (st.m === 1) st.b = null; paint(); }));
+      paint();
+    });
     card.querySelectorAll(".cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.q;
       card.querySelectorAll(".cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
       card.querySelectorAll(".cg-dset").forEach(x => { x.hidden = x.dataset.q !== i; });
