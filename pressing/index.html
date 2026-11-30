@@ -2299,7 +2299,7 @@ a.rail-box:hover .t { color: var(--accent); }
     const rubNom = id => (cg.rubriques.find(r => r.id === id) || {}).nom || "";
     const back = (href, txt) => '<a class="back label" href="' + href + '">← ' + txt + '</a>';
     if (!parts.length) {
-      let h = '<div class="narrow">' + back("#referentiel", "Référentiel") + '<div class="cg-head"><span class="label muted">Culture générale · ' + esc(cg.annee) + '</span><h1>' + esc(cg.theme) + '</h1><p>' + esc(cg.desc || "Le thème de l'année, référence par référence : ce qu'il faut savoir décrire, ce que ça montre, et où le placer dans une copie.") + '</p></div>' + cgTabs(base);
+      let h = '<div class="narrow cg-wide">' + back("#referentiel", "Référentiel") + '<div class="cg-head"><span class="label muted">Culture générale · ' + esc(cg.annee) + '</span><h1>' + esc(cg.theme) + '</h1><p>' + esc(cg.desc || "Le thème de l'année, référence par référence : ce qu'il faut savoir décrire, ce que ça montre, et où le placer dans une copie.") + '</p></div>' + cgTabs(base);
       const themes = cg.enjeux.filter(e => e.code);
       if ((cg.sens || []).length) { const SF = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
         h += '<section class="sec cg-sens"><h2 class="label">Les ' + cg.sens.length + ' sens du mot « humanité »</h2><div class="cg-seg" role="tablist" aria-label="Les sens du mot humanité">' + cg.sens.map((x, i) => '<button type="button" role="tab" class="cg-segb" data-s="' + i + '" aria-selected="' + (i === 0) + '">' + (i + 1) + ' · ' + esc(x.s) + '</button>').join("") + '</div>' +
