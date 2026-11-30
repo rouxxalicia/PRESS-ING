@@ -710,7 +710,9 @@ body.fs-lock { overflow: hidden; }
 .cg-psrc { color: var(--muted); }
 .cg-psrc .w { color: #ec5c07; font-style: italic; }
 .cg-psrc .dt { color: #38761d; font-weight: 700; }
-.cg-psrc::after { content: " —"; }
+.cg-psrc { margin: 0 0 4px; font-size: 15px; color: var(--muted); }
+.cg-pblk + .cg-pblk .cg-psrc:first-child, .cg-psrc:not(:first-child) { margin-top: 10px; }
+.cg-psrc .a { color: #ec5c07; font-weight: 700; }
 .cg-lesson .a, .cg-lesson .nom { color: #ec5c07; font-weight: 700; background: none; }
 .cg-lesson .w { color: #ec5c07; font-style: italic; }
 .cg-pq { margin: 4px 0 16px; padding: 4px 0 4px 20px; border-left: 3px solid var(--accent); font-size: 18px; font-style: italic; line-height: 1.6; }
@@ -718,6 +720,7 @@ body.fs-lock { overflow: hidden; }
 .cg-pblk .cg-ex2 { margin: 0 0 14px; font-size: 16px; line-height: 1.65; padding: 14px 18px; }
 .cg-pblk.lim { margin-top: 18px; padding: 18px 22px 8px; border-radius: 18px; background: rgba(17,17,16,.045); }
 .cg-pblk .dbf-body { transition: filter .2s; }
+.cg-pblk .cg-ex2.dbf-body, .cg-pq.dbf-body { display: block !important; }
 .cg-pp .dbf-body { display: inline !important; flex-direction: initial; gap: 0; }
 .cg-plead { display: inline; }
 .cg-lsh { margin: 0 0 14px; font-size: 12.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
@@ -2351,7 +2354,8 @@ a.rail-box:hover .t { color: var(--accent); }
       let h = '<div class="cg-app dbf cg-lesson" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base + "/e/" + e.id, e.nom);
       h += '<p class="label cg-kick">Culture G' + (e.code ? ' / ' + esc(e.code) : '') + (qi >= 0 ? ' / Débat ' + (qi + 1) : '') + ' / ' + F(b.ti || e.question || "") + '</p>';
       h += '<header class="cg-lh"><h1 class="cg-ln' + (NA.test(aut) ? ' na' : '') + '">' + esc(aut) + '</h1>';
-      const ov = oeuvres(b); if (ov.length) h += '<p class="cg-lo">' + ov.map(o => dateG(F(o))).join('<span class="sep"> · </span>') + '</p>';
+      const ov = oeuvres(b), auts = new Set(); b.sp.forEach(sp => (sp.p || []).forEach(x => { const m = String(x).match(/^\[a:([^\]]+)\]/); if (m) auts.add(m[1]); }));
+      if (ov.length && ov.length <= 2 && auts.size <= 1) h += '<p class="cg-lo">' + ov.map(o => dateG(F(o))).join('<span class="sep"> · </span>') + '</p>';
       h += '</header><div class="cg-lgrid"><div class="cg-lmain">';
       h += '<p class="cg-lr">' + pillOf(campOf(b)) + ' ' + F(repOf(b)) + '</p>';
       h += '<div class="dbf-tools"><button type="button" class="cm-btn" id="dbf-hide" aria-pressed="false">Mode révision</button><span class="muted">Tout est flouté sauf les phrases surlignées : récite, puis touche pour vérifier.</span></div>';
@@ -2360,12 +2364,12 @@ a.rail-box:hover .t { color: var(--accent); }
         let out = '', first = true;
         blocks.forEach(bl => { const lines = bl[0].split("\n"); let hd = lines[0], rest = lines.slice(1); const m = hd.match(/^\[a:([^\]]+)\],?\s*(.*)$/);
           if (!m) { rest = [hd].concat(rest); hd = ""; }
-          const src = m && m[2] ? '<span class="cg-psrc">' + dateG(F(m[2])) + '</span>' : '';
+          const src = m ? '<p class="cg-psrc">' + F('[a:' + m[1] + ']') + (m[2] ? ', ' + dateG(F(m[2])) : '') + '</p>' : '';
           let txt = rest.join(" ").replace(/^__Limite__\s*:\s*/, "");
           let b1 = "", bb = "";
           if (first && sp.clair) { b1 = bulb(sp.clair); bb = bulbBtn(); }
           const leadH = first ? '<strong class="cg-plead">' + (lim ? 'Limite : ' : '') + F(lead.replace(/\.?$/, ".")) + '</strong> ' : '';
-          out += '<p class="cg-pp">' + leadH + '<span class="dbf-body">' + (src ? src + ' ' : '') + F(txt) + bb + '</span></p>' + b1;
+          out += src + '<p class="cg-pp">' + leadH + '<span class="dbf-body">' + F(txt) + bb + '</span></p>' + b1;
           bl.slice(1).forEach(x => { out += '<p class="cg-pp"><span class="dbf-body">' + F(x.replace(/^__Limite__\s*:\s*/, "")) + '</span></p>'; });
           first = false; });
         if (!blocks.length) out += '<p class="cg-pp"><strong class="cg-plead">' + F(lead) + '</strong></p>';
