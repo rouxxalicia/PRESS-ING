@@ -738,6 +738,9 @@ a.cg-lli:hover .cg-lln { text-decoration: underline; }
 .cg-lnav a:hover { border-color: var(--fg); background: #fff; }
 .cg-lnav a.nx { text-align: right; }
 .cg-lnav b { font-size: 20px; letter-spacing: -0.015em; color: #ec5c07; }
+.cg-lesson .na, .cg-lesson .a.na, .cg-lln.na, .cg-lnav b.na { color: var(--fg) !important; }
+.cg-ln.na { color: var(--fg); }
+.cg-app .a.na { color: inherit; font-weight: 700; }
 :root[data-theme="dark"] .cg-ldp, :root[data-theme="dark"] .cg-lnav a:hover { background: rgba(255,255,255,.06); }
 :root[data-theme="dark"] .cg-pblk.lim, :root[data-theme="dark"] .cg-lj li { background: rgba(255,255,255,.06); }
 @media (max-width: 980px) { .cg-lgrid { grid-template-columns: 1fr; gap: 30px; } .cg-laside { position: static; padding-left: 0; border-left: 0; border-top: 1px solid var(--fg); padding-top: 24px; } }
@@ -2312,7 +2315,8 @@ a.rail-box:hover .t { color: var(--accent); }
   // fiche de thème en philo : style appli, cartes de verre qu'on fait glisser, un bloc dépliable par auteur
   const BULB = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>';
   function cgArticle(cg, e, base, isPeak, back, rs) {
-    const F = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, '<u class="cg-u">$1</u>');
+    const NA = /^(Naturalisme|Le |La |Les |L'|L’)/;
+    const F = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, '<u class="cg-u">$1</u>').replace(/<span class="a">((?:Naturalisme|Le |La |Les |L'|L’)[^<]*)<\/span>/g, '<span class="a na">$1</span>');
     const debs = e.dossier.blocs.filter(b => b.type === "debat");
     const defs = []; debs.forEach(b => b.sp.forEach(sp => (sp.def || []).forEach(d => { if (!defs.some(x => x.m === d.m)) defs.push(d); })));
     let bulbN = 0;
@@ -2341,7 +2345,7 @@ a.rail-box:hover .t { color: var(--accent); }
       try { sessionStorage.setItem("cgq:" + e.id, Math.max(0, qi)); } catch (er) {}
       let h = '<div class="cg-app dbf cg-lesson" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base + "/e/" + e.id, e.nom);
       h += '<p class="label cg-kick">Culture G' + (e.code ? ' / ' + esc(e.code) : '') + (qi >= 0 ? ' / Débat ' + (qi + 1) : '') + ' / ' + F(b.ti || e.question || "") + '</p>';
-      h += '<header class="cg-lh"><h1 class="cg-ln">' + esc(aut) + '</h1>';
+      h += '<header class="cg-lh"><h1 class="cg-ln' + (NA.test(aut) ? ' na' : '') + '">' + esc(aut) + '</h1>';
       const ov = oeuvres(b); if (ov.length) h += '<p class="cg-lo">' + ov.map(o => dateG(F(o))).join('<span class="sep"> · </span>') + '</p>';
       h += '</header><div class="cg-lgrid"><div class="cg-lmain">';
       h += '<p class="cg-lr">' + pillOf(campOf(b)) + ' ' + F(repOf(b)) + '</p>';
@@ -2367,7 +2371,7 @@ a.rail-box:hover .t { color: var(--accent); }
       if (b.diss) h += '<section class="cg-ld"><h2 class="cg-lsh">En dissertation</h2>' + (b.diss.montre ? '<p class="cg-ldm">' + F(b.diss.montre) + '</p>' : '') + (b.diss.phrase ? '<div class="cg-ldp"><span class="label">Comment le formuler</span><p>' + F(b.diss.phrase) + '</p></div>' : '') + '</section>';
       h += '</div><aside class="cg-laside">';
       if ((b.liens || []).length) h += '<section class="cg-ll"><h2 class="cg-lsh">Liens</h2>' + b.liens.map(l => { const t = debs.find(x => autOf(x) === l.nom && x.ti === b.ti) || debs.find(x => autOf(x) === l.nom);
-          const inner = '<b class="cg-lls">' + esc(l.sens) + '</b><span><b class="cg-lln">' + esc(l.nom) + '</b> <span class="muted">' + F(l.idee) + '</span></span>';
+          const inner = '<b class="cg-lls">' + esc(l.sens) + '</b><span><b class="cg-lln' + (NA.test(l.nom) ? ' na' : '') + '">' + esc(l.nom) + '</b> <span class="muted">' + F(l.idee) + '</span></span>';
           return t ? '<a class="cg-lli" href="' + href(t._i) + '">' + inner + '</a>' : '<div class="cg-lli">' + inner + '</div>'; }).join("") + '<p class="label muted" style="margin:8px 0 0">= même sens · ≠ contre ou nuance</p></section>';
       const sj = suj.filter(x => (x.u || "").includes("[a:" + aut + "]") || (x.u || "").includes(aut));
       if (sj.length) h += '<section class="cg-lj"><h2 class="cg-lsh">Sujets où l\'utiliser</h2><ul>' + sj.map(x => '<li><b>' + esc(x.s) + '</b></li>').join("") + '</ul></section>';
