@@ -301,7 +301,7 @@
         "sens": "non",
         "t": "Il n'y a pas de définition biologique fixe de l'homme",
         "p": [
-         "[a:Le naturalisme contemporain]\nLe programme naturaliste se heurte à l'impossibilité de fixer une définition stricte de l'espèce humaine.\nL'espèce n'est que la **photographie**, à un instant donné, d'une lignée en transformation. Il a existé plusieurs espèces humaines (*sapiens*, Néandertal, *floresiensis*) : il n'y a pas une humanité, mais **des humanités**."
+         "[a:Naturalisme]\nLe programme naturaliste se heurte à l'impossibilité de fixer une définition stricte de l'espèce humaine.\nL'espèce n'est que la **photographie**, à un instant donné, d'une lignée en transformation. Il a existé plusieurs espèces humaines (*sapiens*, Néandertal, *floresiensis*) : il n'y a pas une humanité, mais **des humanités**."
         ],
         "clair": "Même la science ne donne pas d'essence de l'homme : l'espèce change, et elle n'a jamais été seule.",
         "def": [
@@ -1448,6 +1448,27 @@
          "[a:Aristote]\n__Limite__ : ce modèle est **anthropocentré**.\nL'homme ne découvre pas sa supériorité : il la pose au départ, en jugeant tous les vivants à son image. C'est exactement ce que Montaigne appelle la « suffisance »."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Aristote : l'animal se mesure à l'homme : la différence est de **nature**, parce que seul l'homme a une âme intellective.",
+       "phrase": "Pour Aristote, l'homme possède en plus des âmes végétative et sensitive une âme intellective : les animaux ne sont que « des imitations de l'homme »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Bossuet",
+        "idee": "une différence de nature, pas de degré"
+       },
+       {
+        "sens": "≠",
+        "nom": "Montaigne",
+        "idee": "cette supériorité n'est que suffisance"
+       },
+       {
+        "sens": "≠",
+        "nom": "Naturalisme",
+        "idee": "les propres de l'homme se retrouvent chez l'animal"
+       }
       ]
      },
      {
@@ -1477,6 +1498,27 @@
          "[a:Montaigne]\n__Limite__ : dire qu'il y a plus d'écart entre deux hommes qu'entre un homme et un animal, c'est **classer les hommes entre eux**.\n**Fontenay** refuse justement cette comparaison, qui finit par exclure les plus faibles."
         ]
        }
+      ],
+      "diss": {
+       "montre": "La supériorité de l'homme n'est pas constatée mais **présupposée** : c'est l'homme qui se juge lui-même supérieur.",
+       "phrase": "Montaigne retourne la raison contre l'orgueil humain : il y a « plus de différence de tel homme à tel homme que de tel animal à tel homme »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Plutarque",
+        "idee": "l'animal peut valoir mieux que l'homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Bossuet",
+        "idee": "« a pitié » de cette formule"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "l'homme, modèle du vivant"
+       }
       ]
      },
      {
@@ -1495,7 +1537,29 @@
         "lab": "Nature",
         "ex": [
          "Les sourds-muets inventent un langage avec leurs doigts ; les animaux n'ont jamais inventé un signal pour s'entendre contre l'homme."
-        ]
+        ],
+        "clair": "Depuis toujours, les animaux font la même chose ; l'homme, lui, invente : c'est le signe d'une autre nature."
+       }
+      ],
+      "diss": {
+       "montre": "La différence se voit dans l'**invention** : l'animal refait toujours la même chose, l'homme crée parce qu'il connaît des vérités éternelles.",
+       "phrase": "Pour Bossuet, la preuve que l'homme est d'une autre nature est qu'il invente, alors que les animaux n'ont rien inventé depuis l'origine du monde."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Pascal",
+        "idee": "l'instinct reste le même, la raison progresse"
+       },
+       {
+        "sens": "=",
+        "nom": "Aristote",
+        "idee": "une différence de nature"
+       },
+       {
+        "sens": "≠",
+        "nom": "Montaigne",
+        "idee": "la perfection se mesure à l'espèce, pas à l'individu"
        }
       ]
      },
@@ -1522,6 +1586,79 @@
          "src": "Pascal, Préface sur le Traité du vide (1651)"
         }
        }
+      ],
+      "diss": {
+       "montre": "Le propre de l'homme est d'avoir une **histoire** : il transmet et accumule ce qu'il apprend, là où l'instinct ne change pas.",
+       "phrase": "Pascal fait de l'humanité « un même homme qui subsiste toujours et qui apprend continuellement » : c'est cette mémoire cumulative qui la sépare de l'animal."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Rousseau",
+        "idee": "la perfectibilité donne une histoire à l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Bossuet",
+        "idee": "seul l'homme invente"
+       },
+       {
+        "sens": "≠",
+        "nom": "Naturalisme",
+        "idee": "la culture n'est que le bras armé de la nature"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Rousseau",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Rousseau",
+      "reponse": "Différence de nature : l'homme est perfectible, l'animal reste ce qu'il est.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme se distingue de l'animal par la perfectibilité : il change, apprend et a une histoire",
+        "p": [
+         "[a:Rousseau], [w:Discours sur l'origine et les fondements de l'inégalité parmi les hommes] (1755)\nCe qui sépare l'homme de l'animal n'est pas la raison, mais la **perfectibilité**, la faculté de se perfectionner.\nUn animal est au bout de quelques mois ce qu'il sera toute sa vie, et son espèce au bout de mille ans ce qu'elle était la première année. L'homme, lui, n'est enfermé dans aucun code : il **apprend**, accumule, et son espèce a une **histoire**."
+        ],
+        "lab": "Nature",
+        "ex": [
+         "Le castor construit son barrage comme ses ancêtres le faisaient ; l'homme est passé de la hutte au gratte-ciel."
+        ],
+        "clair": "L'animal est fixé dès le départ ; l'homme ne cesse de se transformer."
+       },
+       {
+        "sens": "limite",
+        "t": "La perfectibilité est ambivalente : elle fait de l'homme le tyran de lui-même et de la nature",
+        "p": [
+         "[a:Rousseau]\n__Limite__ : la perfectibilité fait éclore les vertus comme les vices.\nElle arrache l'homme à l'état de nature et le rend « le tyran de lui-même et de la nature », au point que Rousseau se demande si elle n'est pas « la source de tous les malheurs de l'homme ». Seul l'homme peut même « devenir imbécile » : en perdant par la vieillesse ce qu'il avait acquis, il retombe « plus bas que la bête même »."
+        ],
+        "ex": [
+         "Voltaire se moque de ce « livre contre le genre humain » : « il prend envie de marcher à quatre pattes quand on lit votre ouvrage »."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "Le propre de l'homme n'est pas une qualité fixe, mais la **capacité de changer** : c'est ce qui lui donne une histoire, pour le meilleur et pour le pire.",
+       "phrase": "Pour Rousseau, l'homme se distingue de l'animal par sa perfectibilité : il a une histoire, mais c'est aussi par elle qu'il peut tomber « plus bas que la bête même »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Pascal",
+        "idee": "l'humanité apprend continuellement"
+       },
+       {
+        "sens": "=",
+        "nom": "Mill",
+        "idee": "la perfectibilité, sans réserve"
+       },
+       {
+        "sens": "≠",
+        "nom": "Montaigne",
+        "idee": "une simple différence de degré"
+       }
       ]
      },
      {
@@ -1547,20 +1684,41 @@
          "[a:Ferry]\n__Limite__ assumée : savoir qui remplit le critère est une **question empirique**.\nSi un animal se révélait capable de cette distance, il faudrait cesser de lui faire du mal. La frontière n'est donc pas dogmatique : seul le critère est fixé."
         ]
        }
+      ],
+      "diss": {
+       "montre": "On peut fixer un critère sans dogmatisme : la **liberté** comme distance à la nature, qui rend possible le désintéressement.",
+       "phrase": "Pour Ferry, la communication du bonobo est impérative, celle de l'homme aussi déclarative : l'homme peut parler pour rien, pour partager, parce qu'il se met à distance de lui-même."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Rousseau",
+        "idee": "la liberté et la perfectibilité séparent l'homme de l'animal"
+       },
+       {
+        "sens": "≠",
+        "nom": "Naturalisme",
+        "idee": "un animal parmi les autres"
+       },
+       {
+        "sens": "≠",
+        "nom": "Singer",
+        "idee": "le critère moral est la souffrance"
+       }
       ]
      },
      {
       "type": "debat",
       "titre": "Le naturalisme : un animal parmi les autres",
       "ti": "Y a-t-il un propre de l'homme ?",
-      "auteur": "Le naturalisme contemporain",
+      "auteur": "Naturalisme",
       "reponse": "Différence de degré : ce qu'on croyait propre à l'homme se retrouve chez d'autres animaux.",
       "sp": [
        {
         "sens": "oui",
         "t": "Les sciences de la nature effacent la barrière entre l'homme et l'animal",
         "p": [
-         "[a:Le naturalisme contemporain]\nPour les neurosciences, les phénomènes mentaux ne diffèrent pas des autres phénomènes naturels : l'homme est **un animal parmi les autres**.\nLa vision **moniste** écarte le dualisme corps-esprit. Ce que l'on pensait spécifique à l'homme vaut pour d'autres animaux, et même la diversité des langues s'explique comme un avantage adaptatif : la culture devient « le bras armé de la nature »."
+         "[a:Naturalisme]\nPour les neurosciences, les phénomènes mentaux ne diffèrent pas des autres phénomènes naturels : l'homme est **un animal parmi les autres**.\nLa vision **moniste** écarte le dualisme corps-esprit. Ce que l'on pensait spécifique à l'homme vaut pour d'autres animaux, et même la diversité des langues s'explique comme un avantage adaptatif : la culture devient « le bras armé de la nature »."
         ],
         "lab": "Degré",
         "ex": [
@@ -1573,8 +1731,29 @@
         "sens": "limite",
         "t": "Réduire l'homme à la biologie, c'est biologiser les sciences humaines",
         "p": [
-         "[a:Le naturalisme contemporain]\n__Limite__ : ce programme conduit à une **biologisation** des sciences humaines, dont les objets sont réduits à la physique-chimie.\nIl ne dit plus rien de ce qui fait le sens d'une vie humaine : la morale, l'histoire, la culture."
+         "[a:Naturalisme]\n__Limite__ : ce programme conduit à une **biologisation** des sciences humaines, dont les objets sont réduits à la physique-chimie.\nIl ne dit plus rien de ce qui fait le sens d'une vie humaine : la morale, l'histoire, la culture."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "Les sciences de la nature effacent la frontière : ce qu'on croyait **propre à l'homme** se retrouve chez d'autres animaux.",
+       "phrase": "Pour le naturalisme contemporain, l'homme est un animal parmi les autres : les céphalopodes jouent et apprennent, et la culture devient « le bras armé de la nature »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Montaigne",
+        "idee": "il n'y a qu'une différence de degré"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "une âme de plus"
+       },
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "la liberté reste un critère"
        }
       ]
      },
@@ -1594,6 +1773,22 @@
         "lab": "Degré",
         "clair": "Même transformé en bête, on peut préférer rester bête : être homme n'est pas forcément un progrès."
        }
+      ],
+      "diss": {
+       "montre": "Le mythe renverse la hiérarchie : l'homme n'est pas forcément **meilleur** que la bête.",
+       "phrase": "Chez Plutarque, Gryllos, changé en porc par Circé, refuse de redevenir homme : être homme n'est pas, à ses yeux, un progrès."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Montaigne",
+        "idee": "la supériorité humaine est un préjugé"
+       },
+       {
+        "sens": "≠",
+        "nom": "Mill",
+        "idee": "mieux vaut un homme insatisfait qu'un porc satisfait"
+       }
       ]
      },
      {
@@ -1609,7 +1804,31 @@
         "p": [
          "[a:Bentham], [w:Introduction aux principes de la morale et de la législation], chap. XVII (1789)\nFondateur de l'**utilitarisme**, Bentham remplace la question de la raison par une autre : « **Peuvent-ils souffrir ?** »\nIl distingue la **sensibilité physique** (éprouver douleur et plaisir), partagée avec les animaux, et la **sensibilité morale** (discerner le bien du mal, percevoir la souffrance de l'autre). Dire que l'homme est sensible ne le distingue donc pas vraiment de l'animal."
         ],
-        "clair": "Peu importe que l'animal parle ou raisonne : s'il souffre, sa souffrance compte."
+        "clair": "Peu importe que l'animal parle ou raisonne : s'il souffre, sa souffrance compte.",
+        "ex": [
+         "Un chien adulte est plus raisonnable et communicatif qu'un nourrisson d'un jour : si la raison était le critère, il faudrait respecter le chien plus que le bébé."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "Le critère moral n'est pas la raison mais la **souffrance** : dès qu'un être souffre, nous avons des devoirs envers lui.",
+       "phrase": "Bentham déplace la question : il ne s'agit pas de savoir si les animaux peuvent raisonner ou parler, mais s'ils peuvent souffrir."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Singer",
+        "idee": "en tire l'antispécisme"
+       },
+       {
+        "sens": "=",
+        "nom": "Rousseau",
+        "idee": "la pitié vaut pour tout être sensible"
+       },
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "des devoirs, mais pas de droits"
        }
       ]
      },
@@ -1627,6 +1846,27 @@
          "[a:Rousseau], [w:Discours sur l'origine et les fondements de l'inégalité parmi les hommes] (1755)\nDeux sentiments innés précèdent la raison : l'**amour de soi** et la **pitié**, répugnance à voir souffrir un être semblable.\nLa pitié tempère l'instinct de conservation et rend possible la vie en société. Comme nous avons conscience de notre sensibilité et de celle de l'animal, il est de notre **devoir** de faire en sorte qu'il ne souffre pas."
         ],
         "clair": "On n'a pas besoin de raisonner pour ne pas vouloir faire souffrir : ce sentiment vaut aussi pour les bêtes."
+       }
+      ],
+      "diss": {
+       "montre": "Le devoir envers l'animal vient d'un **sentiment** antérieur à la raison : la pitié, répugnance à voir souffrir.",
+       "phrase": "Pour Rousseau, la pitié précède la raison et s'étend à tout être sensible : nous devons faire en sorte que l'animal ne souffre pas."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Bentham",
+        "idee": "la souffrance est le critère"
+       },
+       {
+        "sens": "=",
+        "nom": "Montaigne",
+        "idee": "la cruauté envers les bêtes"
+       },
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "le devoir vient de la liberté humaine"
        }
       ]
      },
@@ -1649,7 +1889,24 @@
         "cit": {
          "t": "« Nature a, ce crains-je, elle-même attaché à l'homme quelque instinct à l'inhumanité. »",
          "src": "Montaigne, Essais, II, 11"
-        }
+        },
+        "clair": "Maltraiter les bêtes habitue à la cruauté : c'est déjà un pas vers la cruauté envers les hommes."
+       }
+      ],
+      "diss": {
+       "montre": "Protéger l'animal, c'est aussi **se protéger** de sa propre cruauté : l'inhumanité envers les bêtes prépare l'inhumanité envers les hommes.",
+       "phrase": "Montaigne remarque qu'à Rome on est passé des combats de bêtes aux gladiateurs : la cruauté s'apprend sur les animaux."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Rousseau",
+        "idee": "la pitié envers tout être sensible"
+       },
+       {
+        "sens": "=",
+        "nom": "Bentham",
+        "idee": "la souffrance animale compte"
        }
       ]
      },
@@ -1675,6 +1932,27 @@
          "[a:Guillebaud], [w:Le Principe d'humanité] (2001)\n__Limite__ : le raisonnement est **réversible**. Élever l'animal peut aussi rabaisser l'humain.\nSinger en vient à sacrifier le handicapé mental plutôt que le chien : la gradation ouvre la voie à l'idée de **sous-humanité**."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Si le critère est la souffrance, préférer l'homme à l'animal **parce qu'il est homme** devient une discrimination.",
+       "phrase": "Singer fonde l'antispécisme : privilégier son espèce est aussi injuste que privilégier sa race, et les intérêts de tous les êtres sensibles doivent compter également."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Bentham",
+        "idee": "« Peuvent-ils souffrir ? »"
+       },
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "seul celui qui a des devoirs a des droits"
+       },
+       {
+        "sens": "≠",
+        "nom": "Descola",
+        "idee": "élargir le club reste naturaliste"
+       }
       ]
      },
      {
@@ -1699,6 +1977,27 @@
         "p": [
          "[a:Ferry]\n__Limite__ : si les droits supposent des devoirs, le nourrisson ou le handicapé sévère n'en ont pas non plus.\nFerry répond par la **trajectoire** (le nourrisson deviendra actif), mais l'argument ne vaut pas pour celui qui ne le deviendra jamais : c'est là que Singer attaque."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "On peut avoir des **devoirs** envers l'animal sans lui reconnaître de **droits** : seul un être capable de devoirs peut avoir des droits.",
+       "phrase": "Pour Ferry, les droits des animaux ne sont qu'« objectifs », comme ceux d'un monument : nous devons les protéger, mais ce ne sont pas eux qui réclament."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Singer",
+        "idee": "les animaux ont des intérêts égaux"
+       },
+       {
+        "sens": "=",
+        "nom": "Bentham",
+        "idee": "ne pas faire souffrir inutilement"
+       },
+       {
+        "sens": "≠",
+        "nom": "Descola",
+        "idee": "le problème est la séparation elle-même"
        }
       ]
      },
@@ -1727,6 +2026,27 @@
         "p": [
          "[a:Descola]\n__Limite__ pour Singer : étendre les droits aux animaux sensibles, c'est garder l'idée que certains êtres ont **intrinsèquement** des propriétés qui leur donnent des droits, avec un « club » simplement élargi.\nCe n'est pas une sortie du naturalisme. On peut rapprocher Descola de **Canguilhem** : le dualisme homme/animal mène à un rapport destructeur à l'environnement."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "Le vrai problème est d'avoir **séparé** l'homme du vivant : l'opposition nature/culture est une idéologie occidentale.",
+       "phrase": "Descola montre que pour les Achuar, les animaux sont des presque-humains dotés d'un esprit : la frontière que nous croyons naturelle est culturelle."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Singer",
+        "idee": "étendre les droits reste naturaliste"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "l'animal se comprend à partir de l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Neyret et Morizot",
+        "idee": "l'homme est un vivant parmi les vivants"
        }
       ]
      }
@@ -1769,7 +2089,354 @@
    "id": "t3",
    "code": "T3",
    "nom": "L'homme et la nature",
-   "question": "Hors de la nature ou dedans ?"
+   "question": "Hors de la nature ou dedans ?",
+   "dossier": {
+    "chapo": "L'homme vit de la nature, mais il la pense, la transforme et s'en sépare. Toute la question est de savoir s'il en est la **fin** et le maître, ou un **vivant parmi les vivants**, et ce que chaque réponse autorise dans notre rapport à la Terre.",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Aristote",
+      "ti": "L'homme est-il dans la nature ou hors d'elle ?",
+      "auteur": "Aristote",
+      "reponse": "Hors d'elle, au sommet : l'homme est la fin pour laquelle la nature a fait tout le reste.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La nature ne fait rien en vain : elle a tout fait pour l'homme",
+        "p": [
+         "[a:Aristote], [w:Politique], I, 8\nDans un cosmos ordonné, chaque être a une fin, et l'homme est la fin des autres vivants.\nL'homme occupe une **place intermédiaire** : le plus haut des êtres mortels du monde **sublunaire**, le plus bas des êtres divins par sa raison. Il est donc le sommet de la nature, et le **modèle** à partir duquel on comprend tous les vivants."
+        ],
+        "lab": "Hors d'elle",
+        "ex": [
+         "Seul animal à se tenir droit, l'homme a « le haut de l'homme dirigé vers le haut de l'univers »."
+        ],
+        "cit": {
+         "t": "« Les plantes existent pour les animaux et les animaux pour les êtres humains […]. Si donc la nature ne fait rien d'inachevé ni rien en vain, il est nécessaire que ce soit pour les êtres humains qu'elle les ait tous faits. »",
+         "src": "Aristote, Politique, I, 8"
+        },
+        "clair": "L'homme est bien dans la nature, mais comme son sommet : tout le reste existe pour lui."
+       },
+       {
+        "sens": "limite",
+        "t": "Cette place au sommet autorise à mettre la nature à son service",
+        "p": [
+         "[a:Aristote]\n__Limite__ : un cosmos **anthropocentré** fait de la nature un ensemble de moyens.\nSi les animaux existent pour l'homme, rien n'interdit de les exploiter : la hiérarchie n'est pas découverte, elle est posée au départ."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "Penser la nature comme un ordre orienté vers une fin fait de l'homme son **sommet** : il en fait partie, mais tout le reste existe pour lui.",
+       "phrase": "Pour Aristote, la nature ne fait rien en vain : elle a fait les plantes pour les animaux et les animaux pour l'homme, qui se trouve ainsi au sommet du vivant."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descola",
+        "idee": "cette hiérarchie n'a rien d'universel"
+       },
+       {
+        "sens": "≠",
+        "nom": "Neyret et Morizot",
+        "idee": "l'homme dépend de ce que les autres vivants produisent"
+       },
+       {
+        "sens": "=",
+        "nom": "Descartes",
+        "idee": "l'homme, à part du reste de la nature"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Descartes",
+      "ti": "L'homme est-il dans la nature ou hors d'elle ?",
+      "auteur": "Descartes",
+      "reponse": "Hors d'elle : la nature est une machine, l'homme un sujet qui la connaît, pour s'en rendre « comme » maître.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La nature n'est qu'une matière sans intention, que l'homme peut connaître par les mathématiques",
+        "p": [
+         "[a:Descartes], [w:Principes de la philosophie], IV, 203 (1644)\nLa nature n'est ni « quelque Déesse » ni une puissance imaginaire : elle est « la Matière même ».\nDescartes abandonne la **finalité** d'Aristote : la nature est faite de corpuscules qui ne se distinguent que par leur figure et leur mouvement. C'est le **mécanisme** : le monde est une grande machine dont Dieu est le grand horloger, et dont l'homme, petit horloger, peut déchiffrer les rouages. Il le fait dans la lignée de **Galilée**, pour qui le livre de l'univers est « écrit en langue mathématique ».",
+         "[a:Descartes], [w:Méditations métaphysiques] (1641)\nSeul l'homme échappe à cette machine, parce qu'il pense.\nLe **dualisme** sépare la chose qui pense (*res cogitans*) de la matière étendue (*res extensa*). L'homme devient un **sujet** face à une nature devenue **objet**."
+        ],
+        "lab": "Hors d'elle",
+        "ex": [
+         "Pour Descartes, la seule différence entre un arbre et une montre est d'échelle : les ressorts de l'arbre sont trop petits pour être vus."
+        ],
+        "clair": "Tout le reste de la nature est une machine ; l'homme, lui, est le seul à la penser.",
+        "def": [
+         {
+          "m": "Mécanisme",
+          "d": "Conception d'une nature matérielle sans finalité, composée de corpuscules et régie comme une machine par des lois mathématiques universelles (Galilée, Descartes)."
+         }
+        ]
+       },
+       {
+        "sens": "oui",
+        "t": "Connaître la nature pour s'en rendre « comme maîtres et possesseurs », au service de tous les hommes",
+        "p": [
+         "[a:Descartes], [w:Discours de la méthode], 6e partie (1637)\nLa science ne doit plus seulement contempler : elle doit être utile au « bien général de tous les hommes ».\nLe **« comme »** est décisif : seul Dieu, créateur du monde, en est vraiment maître. Il s'agit de comprendre les lois naturelles pour **prévoir** et se prémunir de ce qu'on ne faisait que subir. La priorité est la **médecine** : la santé du corps conditionne celle de l'esprit."
+        ],
+        "ex": [
+         "Le tremblement de terre de Lisbonne, les sécheresses, une espérance de vie de 40 à 45 ans : voilà ce que la science doit permettre d'anticiper."
+        ],
+        "clair": "Il ne s'agit pas de détruire la nature, mais de la comprendre assez pour ne plus la subir."
+       },
+       {
+        "sens": "limite",
+        "t": "Une nature réduite à de la matière inerte ouvre la voie à son exploitation",
+        "p": [
+         "[a:Descartes]\n__Limite__ : même humaniste, le projet fait de la nature un **objet** sans valeur propre.\nUne fois la nature vidée de toute fin, rien ne la protège plus d'un usage purement utilitaire : c'est ce que dénonceront Horkheimer et Adorno et la pensée écologique."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "La science moderne place l'homme **face** à la nature : sujet pensant devant une matière-machine, il la connaît pour ne plus la subir.",
+       "phrase": "Pour Descartes, la nature est « la Matière même » ; en la connaissant, l'homme peut se rendre « comme maître et possesseur » de la nature, au service de la santé de tous."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Aristote",
+        "idee": "l'homme à part du reste"
+       },
+       {
+        "sens": "≠",
+        "nom": "Descola",
+        "idee": "le dualisme est une idéologie occidentale"
+       },
+       {
+        "sens": "≠",
+        "nom": "Horkheimer et Adorno",
+        "idee": "la maîtrise devient raison instrumentale"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Rousseau",
+      "ti": "L'homme est-il dans la nature ou hors d'elle ?",
+      "auteur": "Rousseau",
+      "reponse": "Dans la nature à l'origine, puis arraché à elle par la perfectibilité, au point d'en devenir le tyran.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "L'homme naturel est un vivant paisible ; c'est la perfectibilité qui l'en arrache",
+        "p": [
+         "[a:Rousseau], [w:Discours sur l'origine et les fondements de l'inégalité parmi les hommes] (1755)\nL'**état de nature** n'est pas une époque réelle, mais une hypothèse : retirer à l'homme tout ce qu'il doit à la société.\nIl reste un être solitaire, sans besoins superflus : « L'homme sauvage, quand il a dîné, est en paix avec toute la nature ». Mais l'homme est **perfectible** : il sort de cet état, et cette faculté le rend « le **tyran** de lui-même et de la nature »."
+        ],
+        "lab": "Entre les deux",
+        "clair": "L'homme commence dans la nature comme les autres vivants ; c'est son pouvoir de changer qui l'en fait sortir, et le pousse à la dominer."
+       }
+      ],
+      "diss": {
+       "montre": "L'homme n'est ni simplement dans la nature ni simplement hors d'elle : il en **sort** par la perfectibilité, et c'est ce qui le rend capable de la dominer.",
+       "phrase": "Pour Rousseau, l'homme sauvage « est en paix avec toute la nature » ; c'est la perfectibilité qui l'en arrache et le rend « le tyran de lui-même et de la nature »."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "sortir de la nature n'est pas un pur progrès"
+       },
+       {
+        "sens": "=",
+        "nom": "Neyret et Morizot",
+        "idee": "la domination dégrade la Terre"
+       },
+       {
+        "sens": "=",
+        "nom": "Nisand",
+        "idee": "l'homme sort de sa première nature"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Naturalisme",
+      "ti": "L'homme est-il dans la nature ou hors d'elle ?",
+      "auteur": "Naturalisme",
+      "reponse": "Dans la nature : l'homme est un animal parmi les autres, et sa pensée un phénomène naturel.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Les sciences de la nature font de l'homme un vivant comme les autres",
+        "p": [
+         "[a:Naturalisme]\nPour les **neurosciences** et la biologie de l'évolution, les phénomènes mentaux ne diffèrent pas des autres phénomènes naturels.\nLa pensée et la conscience sont ramenées au fonctionnement d'un organe : c'est un **monisme**, qui écarte le dualisme de Descartes. L'espèce n'est que la photographie, à un instant donné, d'une lignée en évolution."
+        ],
+        "lab": "Dans la nature",
+        "ex": [
+         "Plusieurs espèces humaines ont coexisté (*Homo sapiens*, *Homo floresiensis*, *Homo neanderthalensis*) : biologiquement, il n'y a pas une humanité mais des humanités."
+        ],
+        "clair": "L'homme n'est pas à part : il est un produit de la nature, comme le reste du vivant."
+       }
+      ],
+      "diss": {
+       "montre": "Les sciences de la nature réinscrivent l'homme **dans** le vivant : la pensée elle-même devient un phénomène naturel.",
+       "phrase": "Pour le naturalisme contemporain, l'homme est un animal parmi les autres : sa conscience s'explique par son cerveau, et son espèce par l'évolution."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "le dualisme âme/corps"
+       },
+       {
+        "sens": "=",
+        "nom": "Descola",
+        "idee": "pas de rupture entre l'homme et le vivant"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "l'homme, fin de la nature"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Descola",
+      "ti": "L'homme est-il dans la nature ou hors d'elle ?",
+      "auteur": "Descola",
+      "reponse": "Dans la nature : la séparer de la culture est une idéologie propre à l'Occident moderne.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'opposition entre nature et culture n'a rien d'universel",
+        "p": [
+         "[a:Descola], [w:Par-delà nature et culture] (2005)\nOpposer la nature à la culture, ou l'homme à l'animal, n'est pas un fait mais une **ontologie** propre à l'Occident moderne, le **naturalisme**.\nChez les Achuar d'Amazonie, la forêt n'est pas un milieu hostile mais un espace humanisé, où les animaux sont des presque-humains dotés d'un esprit : il n'y a pas de rupture, seulement des continuités."
+        ],
+        "lab": "Dans la nature",
+        "ex": [
+         "Là où l'Occident voit dans la forêt une ressource ou une menace, les Achuar y voient une société de presque-humains qu'on respecte comme des hommes."
+        ],
+        "clair": "C'est nous qui avons mis l'homme hors de la nature ; d'autres sociétés ne l'ont jamais fait."
+       },
+       {
+        "sens": "limite",
+        "t": "Ce dualisme nourrit une relation de domination",
+        "p": [
+         "[a:Descola]\n__Limite__ du modèle occidental : il nourrit l'illusion d'une supériorité et un rapport **extractiviste** à une nature réduite à de la matière.\nC'est aussi le diagnostic de **Canguilhem** ([w:La Connaissance de la vie], 1952) : ces dualismes induisent un rapport destructeur à l'environnement."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "Placer l'homme hors de la nature n'est pas une évidence mais un **choix culturel**, qui justifie la domination du vivant.",
+       "phrase": "Descola montre que le partage entre nature et culture est propre à l'Occident : chez les Achuar, les animaux sont des presque-humains et la forêt un espace humanisé."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "la nature, matière inerte"
+       },
+       {
+        "sens": "=",
+        "nom": "Neyret et Morizot",
+        "idee": "l'homme, vivant parmi les vivants"
+       },
+       {
+        "sens": "=",
+        "nom": "Naturalisme",
+        "idee": "pas de rupture homme/animal"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Neyret et Morizot",
+      "ti": "L'homme est-il dans la nature ou hors d'elle ?",
+      "auteur": "Neyret et Morizot",
+      "reponse": "Dans la nature : l'homme dépend de conditions que la vie produit, et il peut les détruire.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme participe à l'habitabilité de la Terre, que la vie fabrique",
+        "p": [
+         "[a:Neyret et Morizot], [w:Liberté, dignité, habitabilité] (2026)\nL'habitabilité n'est pas un décor donné une fois pour toutes, mais le produit continu de la vie.\nLes humains, comme manifestation de la vie, peuvent l'**amplifier**, quand ils entretiennent des relations riches avec les interdépendances du vivant, ou la **dégrader**. Et en la dégradant, ils portent atteinte à la capacité de la vie à habiter la Terre, la leur y compris."
+        ],
+        "lab": "Dans la nature",
+        "ex": [
+         "L'air respirable n'est pas un donné immuable : il est produit par le monde végétal et les interactions de milliards d'organismes."
+        ],
+        "cit": {
+         "t": "« Ce que nous appelons \"habitabilité\", c'est cela : non pas les conditions physico-chimiques inertes qui ont permis l'apparition du vivant, mais les conditions que la vie elle-même produit et maintient pour permettre à la vie de continuer. »",
+         "src": "Neyret et Morizot, Liberté, dignité, habitabilité (2026)"
+        },
+        "clair": "L'homme ne vit pas sur la nature comme sur un décor : il vit de ce que les autres vivants produisent sans cesse.",
+        "def": [
+         {
+          "m": "Habitabilité",
+          "d": "Les conditions que la vie elle-même fabrique et maintient pour permettre à la vie de continuer et de s'épanouir (Neyret et Morizot)."
+         }
+        ]
+       },
+       {
+        "sens": "limite",
+        "t": "L'homme, hôte et parasite : l'Anthropocène",
+        "p": [
+         "[a:Neyret et Morizot]\n__Limite__ : se savoir dans la nature ne protège pas de la détruire.\nÀ la fois **hôte et parasite**, l'humanité menace sa propre existence : c'est l'idée d'**Anthropocène**, une nouvelle époque géologique marquée par l'impact humain, même si une époque ne se caractérise en général qu'après coup."
+        ],
+        "def": [
+         {
+          "m": "Anthropocène",
+          "d": "Nouvelle époque géologique marquée par l'impact destructeur de l'homme sur la Terre, difficile à caractériser car une époque s'établit en général a posteriori."
+         }
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'homme n'est pas hors de la nature : il **dépend** de conditions que la vie produit, et sa puissance lui permet de les détruire.",
+       "phrase": "Neyret et Morizot définissent l'habitabilité comme les conditions que la vie produit pour que la vie continue : l'homme y participe, et peut la dégrader au point de menacer sa propre existence."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Descola",
+        "idee": "l'homme, vivant parmi les vivants"
+       },
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "la nature, simple matière à connaître"
+       },
+       {
+        "sens": "=",
+        "nom": "Anders",
+        "idee": "l'humanité peut disparaître"
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "L'homme fait-il partie de la nature ?",
+      "u": "**Hors d'elle** : [a:Aristote] (la fin de la nature), [a:Descartes] (sujet face à une nature-machine). **Entre les deux** : [a:Rousseau]. **Dedans** : le naturalisme, [a:Descola] (les Achuar), [a:Neyret et Morizot] (l'habitabilité).",
+      "d": 0
+     },
+     {
+      "s": "Faut-il dominer la nature ?",
+      "u": "[a:Descartes] : « comme maîtres et possesseurs », au service de la médecine ; limite : [a:Rousseau] (le tyran de la nature), [a:Neyret et Morizot] (l'Anthropocène).",
+      "d": 0
+     },
+     {
+      "s": "La nature a-t-elle une valeur en elle-même ?",
+      "u": "[a:Aristote] : elle existe pour l'homme ; [a:Descola] : le dualisme fonde la domination ; [a:Neyret et Morizot] : l'air respirable est produit par le vivant.",
+      "d": 0
+     },
+     {
+      "s": "La culture s'oppose-t-elle à la nature ?",
+      "u": "[a:Descola] : une opposition occidentale ; [a:Rousseau] : la perfectibilité arrache à l'état de nature.",
+      "d": 0
+     },
+     {
+      "s": "L'homme peut-il habiter la Terre sans la détruire ?",
+      "u": "[a:Neyret et Morizot] : amplifier ou dégrader l'habitabilité ; [a:Descartes] : connaître la nature pour la comprendre, non pour la détruire.",
+      "d": 0
+     }
+    ]
+   }
   },
   {
    "id": "t4",
@@ -1806,6 +2473,27 @@
          "Le téléphone ou l'intelligence artificielle sont des avancées technologiques, pas des améliorations morales."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Le mot « humanité » réunit un **fait** (l'espèce) et une **valeur** (la qualité morale) : on reçoit le premier, on conquiert la seconde.",
+       "phrase": "Wolff distingue « être un humain » et « être humain » : naître dans l'espèce ne donne aucune vertu, l'humanité morale reste à conquérir."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Mill",
+        "idee": "l'homme est inachevé"
+       },
+       {
+        "sens": "=",
+        "nom": "Cicéron",
+        "idee": "les lettres font grandir l'humain"
+       },
+       {
+        "sens": "≠",
+        "nom": "Nisand",
+        "idee": "il y a bien une première nature"
+       }
       ]
      },
      {
@@ -1831,6 +2519,27 @@
          "[a:Mill]\n__Limite__ : le **transhumanisme** prolonge l'idée de perfectibilité (Rousseau, Mill) : l'homme serait en marche constante vers un mieux.\nMais il importe dans le corps la logique de croissance du capitalisme : devenir humain risque de devenir dépasser l'humain."
         ]
        }
+      ],
+      "diss": {
+       "montre": "L'homme se distingue par sa **perfectibilité** : il ne se contente pas de ce qu'il est, il doit se développer.",
+       "phrase": "Pour Mill, « il vaut mieux être un homme insatisfait qu'un porc satisfait » : l'homme choisit la dignité exigeante de l'intelligence plutôt que le confort animal."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Rousseau",
+        "idee": "la perfectibilité, mais ambivalente"
+       },
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "être humain se conquiert"
+       },
+       {
+        "sens": "≠",
+        "nom": "Le transhumanisme",
+        "idee": "détourne la perfectibilité en homme augmenté"
+       }
       ]
      },
      {
@@ -1852,6 +2561,27 @@
         ],
         "clair": "Lire les grands auteurs, ce n'est pas un loisir : c'est une manière de devenir plus humain."
        }
+      ],
+      "diss": {
+       "montre": "La culture est un **chemin moral** : la fréquentation des œuvres donne des modèles et fait grandir l'humanité en chacun.",
+       "phrase": "Dans le Pro Archia, Cicéron montre que les lettres nous mettent en contact avec des vies exemplaires : elles ne font pas que distraire, elles rendent humain."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "être humain est une conquête"
+       },
+       {
+        "sens": "=",
+        "nom": "Nisand",
+        "idee": "la seconde nature culturelle"
+       },
+       {
+        "sens": "≠",
+        "nom": "Horkheimer et Adorno",
+        "idee": "la culture n'empêche pas la barbarie"
+       }
       ]
      },
      {
@@ -1872,6 +2602,27 @@
          "Naître sourd profond empêche de rencontrer correctement cette seconde nature, ce qui n'est pas le cas de la cécité."
         ],
         "clair": "Il y a bien une nature humaine, mais elle ne suffit pas : sans culture, l'homme reste inachevé."
+       }
+      ],
+      "diss": {
+       "montre": "Il y a bien une **nature humaine**, mais elle est incomplète : l'homme doit naître une seconde fois dans la culture.",
+       "phrase": "Pour Nisand, l'homme naît inachevé (néoténie) : récits, grammaires et prothèses forment une seconde nature sans laquelle il ne devient pas pleinement homme."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Wolff",
+        "idee": "rien d'humain n'est donné à la naissance"
+       },
+       {
+        "sens": "=",
+        "nom": "Stiegler",
+        "idee": "un être prothétique"
+       },
+       {
+        "sens": "=",
+        "nom": "Truffaut",
+        "idee": "sans transmission, les dispositions restent vides"
        }
       ]
      },
@@ -1900,6 +2651,27 @@
          "[a:Truffaut]\n__Limite__ : Victor ne parlera jamais. L'éducation n'humanise pas tout : c'est la **relation** entre Victor et Itard qui le fait avancer.\nLe film ruine aussi le mythe du **bon sauvage** : l'état de nature ne rend pas Victor heureux. Et la frontière passe ici **à l'intérieur** de l'espèce : on peut être humain par la biologie sans l'être encore par la culture."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Les dispositions humaines ne suffisent pas : sans **relation** et sans transmission, elles restent lettre morte.",
+       "phrase": "Dans L'Enfant sauvage, Victor a toutes les dispositions naturelles, mais rien ne lui a été transmis : c'est sa relation avec Itard qui le fait avancer."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Arendt",
+        "idee": "on s'humanise en parlant ensemble"
+       },
+       {
+        "sens": "=",
+        "nom": "Kant",
+        "idee": "la discipline vient des autres"
+       },
+       {
+        "sens": "≠",
+        "nom": "Rousseau",
+        "idee": "le bon sauvage n'existe pas"
+       }
       ]
      },
      {
@@ -1919,6 +2691,27 @@
          "Ne pas nommer revient à circonscrire, comme Voldemort, « celui dont on ne doit pas prononcer le nom »."
         ],
         "clair": "Le monde ne devient humain que quand on en parle à plusieurs."
+       }
+      ],
+      "diss": {
+       "montre": "Le monde ne devient humain que dans le **discours partagé** : parler ensemble, c'est faire du monde notre monde.",
+       "phrase": "Pour Arendt, le « parler ensemble » fonde l'amitié et humanise le monde : nommer, c'est pouvoir maîtriser."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Aristote",
+        "idee": "le logos fonde la cité"
+       },
+       {
+        "sens": "=",
+        "nom": "Truffaut",
+        "idee": "la relation humanise"
+       },
+       {
+        "sens": "≠",
+        "nom": "Truffaut",
+        "idee": "Victor ne parlera jamais et reste humain"
        }
       ]
      },
@@ -1943,6 +2736,74 @@
         "p": [
          "[a:Elias]\n__Limite__ : si la civilisation est construite, elle peut se défaire : **l'humanité est fragile**.\nLe XXe siècle montre que l'on peut organiser la barbarie au cœur d'une société très civilisée (Horkheimer et Adorno)."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "La civilisation est un **apprentissage collectif** : les contraintes extérieures deviennent, au fil des siècles, des contraintes intérieures.",
+       "phrase": "Elias montre que la maîtrise de soi n'est pas naturelle : la société l'impose, puis chacun l'intériorise, si bien qu'on devient civilisé par les autres."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Kant",
+        "idee": "la discipline arrache à la liberté sauvage"
+       },
+       {
+        "sens": "≠",
+        "nom": "Horkheimer et Adorno",
+        "idee": "une société civilisée peut organiser la barbarie"
+       },
+       {
+        "sens": "=",
+        "nom": "Freud",
+        "idee": "la culture contient la pulsion"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Kant",
+      "ti": "Peut-on devenir humain sans les autres ?",
+      "auteur": "Kant",
+      "reponse": "Non : sans instinct, l'homme doit recevoir des autres la discipline qui l'arrache à sa « liberté sauvage ».",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Faute d'instinct, l'homme a besoin d'une discipline qui le soumet à la raison",
+        "p": [
+         "[a:Kant], [w:Réflexions sur l'éducation] (1803)\nL'animal n'a pas besoin d'être discipliné : « une raison étrangère a déjà pris soin de tout pour lui ».\nL'homme, sans instinct, a un penchant naturel pour la **liberté sauvage** : refuser toute contrainte et obéir à ses caprices. La **discipline** a donc un rôle négatif mais décisif : elle dépouille l'homme de son animalité et l'habitue tôt à se soumettre aux lois de la raison, pour qu'il devienne capable de se gouverner lui-même."
+        ],
+        "ex": [
+         "On envoie d'abord les enfants à l'école pour qu'ils apprennent à rester assis tranquilles, pas seulement pour qu'ils apprennent."
+        ],
+        "clair": "Personne ne devient libre tout seul : il faut d'abord que d'autres nous apprennent à ne pas obéir à tous nos caprices.",
+        "def": [
+         {
+          "m": "Discipline",
+          "d": "Contrainte négative indispensable qui arrache l'homme à sa « liberté sauvage » (soumission à ses caprices) et à son animalité pour l'habituer à se soumettre aux lois de la raison (Kant)."
+         }
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "La liberté humaine n'est pas un point de départ : il faut d'abord une **discipline** reçue des autres pour sortir de la liberté sauvage.",
+       "phrase": "Pour Kant, l'homme, dépourvu d'instinct, doit être discipliné par d'autres pour que la liberté sauvage devienne la capacité de se gouverner selon la raison."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Elias",
+        "idee": "la contrainte extérieure devient intérieure"
+       },
+       {
+        "sens": "=",
+        "nom": "Truffaut",
+        "idee": "Itard éduque Victor"
+       },
+       {
+        "sens": "≠",
+        "nom": "Sartre",
+        "idee": "l'homme se fait librement"
        }
       ]
      }
@@ -1985,7 +2846,370 @@
    "id": "t5",
    "code": "T5",
    "nom": "Un seul genre humain ?",
-   "question": "Unité, diversité, exclusions"
+   "question": "L'humanité est-elle une ?",
+   "dossier": {
+    "chapo": "Parler de « l'humanité », c'est supposer un seul **genre humain**, uni par une même dignité. Mais l'histoire est faite de partages et d'exclusions, et même l'amour de l'humanité peut servir à rejeter les autres. L'unité de l'humanité est-elle un **fait**, ou une **tâche** ?",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Térence",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Térence",
+      "reponse": "Une : « je suis homme, et rien de ce qui est humain ne m'est étranger ».",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Une formule qui fonde, d'époque en époque, une humanité commune",
+        "p": [
+         "[a:Térence], [w:Le Bourreau de soi-même] (163 av. J.-C.)\nLe personnage de Chrémès déclare : « *Homo sum : humani nil a me alienum puto* » (« Je suis homme, et je pense que rien de ce qui est humain ne m'est étranger »).\nChez Térence, il revendique simplement le droit de se mêler des affaires de son voisin. Mais la phrase est reprise à toutes les époques et reçoit des couches de sens successives : elle permet de suivre l'histoire de l'idée d'**humanité commune**.",
+         "[a:Cicéron], [w:Des devoirs] (44 av. J.-C.)\nCicéron y lit une **miséricorde** : ressentir les malheurs des autres comme les siens est une qualité rare.",
+         "[w:L'Encyclopédie], article « Amour »\nAux Lumières, la formule devient une devise : « la qualité d'homme que nous portons tous, fait cette bienveillance générale que nous appelons **humanité** ».\nL'humanité n'est plus une addition d'individus, mais un **collectif** soudé par la solidarité."
+        ],
+        "lab": "Une",
+        "clair": "Être homme, c'est être concerné par tout ce qui arrive aux autres hommes, parce qu'on partage avec eux la même condition."
+       },
+       {
+        "sens": "oui",
+        "t": "L'humanité commune, c'est la fraternité contre la tyrannie",
+        "p": [
+         "[a:Hugo], [w:William Shakespeare] (1864)\nDans la préface des [w:Contemplations] (1856), Hugo fonde sur *Homo sum* le pacte entre l'auteur et le lecteur : quelque chose reste commun à tous.\nPuis il en fait un principe politique : appartenir à l'humanité, c'est vivre la **fraternité** dans l'égalité, contre le tyran qui se prétend d'une humanité supérieure."
+        ],
+        "cit": {
+         "t": "« Entre l'État c'est moi et homo sum, il y a toute la distance de la fraternité à la tyrannie. »",
+         "src": "Hugo, William Shakespeare (1864)"
+        }
+       },
+       {
+        "sens": "limite",
+        "t": "Ce qui nous est commun, c'est aussi la faiblesse",
+        "p": [
+         "[a:Montaigne], [w:Essais], II, 2, « De l'ivrognerie » (1580)\n__Limite__ : Montaigne retourne la formule contre l'orgueil.\nL'ivresse retire même aux meilleurs le gouvernement d'eux-mêmes : rien d'humain ne m'est étranger, **y compris les vices**. L'unité de l'humanité est aussi celle de sa faillibilité."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'unité du genre humain s'exprime dans une **expérience partagée** : tout homme peut se reconnaître dans un autre homme, dans sa grandeur comme dans sa faiblesse.",
+       "phrase": "Le vers de Térence, « je suis homme, et rien de ce qui est humain ne m'est étranger », devient aux Lumières la devise d'une bienveillance universelle, et chez Hugo celle de la fraternité contre la tyrannie."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "l'humanisme abstrait respecte tout homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Jaurès",
+        "idee": "une humanité unie par la paix"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les frontières de l'humanité",
+        "idee": "l'histoire est faite de partages"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Ferry",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Ferry",
+      "reponse": "Une : on respecte l'homme indépendamment de ses appartenances.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'humanisme abstrait fonde l'unité sur ce qui échappe à toute appartenance",
+        "p": [
+         "[a:Ferry], [w:Qu'est-ce que l'homme ?] (2010)\nL'humanisme moderne est **abstrait** : il respecte l'homme indépendamment de sa nation, de sa culture, de son sexe ou de ses capacités.\nC'est précisément parce que l'homme n'est défini par aucune nature particulière, mais par sa **liberté**, que tous les hommes sont égaux : rien de ce qui les distingue ne peut fonder une hiérarchie."
+        ],
+        "lab": "Une",
+        "clair": "Ce qui unit les hommes n'est pas ce qu'ils ont en commun de visible, mais leur liberté, que personne ne peut leur retirer."
+       }
+      ],
+      "diss": {
+       "montre": "L'humanité est une parce que le respect dû à l'homme est **abstrait** : il ne dépend d'aucune appartenance.",
+       "phrase": "Pour Ferry, l'humanisme abstrait respecte chaque homme indépendamment de ses appartenances : c'est ce qui fonde l'égalité de tous."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Térence",
+        "idee": "rien d'humain ne m'est étranger"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les frontières de l'humanité",
+        "idee": "les partages de l'histoire"
+       },
+       {
+        "sens": "≠",
+        "nom": "Fontenay",
+        "idee": "une définition par la capacité exclut"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Les frontières de l'humanité",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Les frontières de l'humanité",
+      "reponse": "Divisée : chaque époque a tracé ses partages entre les hommes.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Définir l'humanité, c'est toujours opérer un partage",
+        "p": [
+         "[a:Les frontières de l'humanité]\nLe **partage** a un double sens : séparer ce qui est humain de ce qui ne l'est pas, et mettre en commun une langue, des lois, une culture.\nLes lignes changent selon les époques : dans l'Antiquité, Grec/Barbare, libre/esclave, citoyen/étranger, homme/femme ; à l'ère chrétienne, chrétiens et non-chrétiens ; à la Renaissance, colonisateurs et indigènes ; à l'époque moderne, des frontières internes (le fou, l'âge, le sexe, bourgeois et prolétaires chez Marx)."
+        ],
+        "lab": "Divisée",
+        "ex": [
+         "La pleine humanité des femmes n'a été admise que tardivement, et les droits de l'enfant ne datent que de 1989 : avant, l'enfant était tenu pour la propriété de ses parents."
+        ],
+        "clair": "L'humanité n'a jamais été donnée d'un bloc : on a toujours décidé qui en faisait partie, et qui non.",
+        "def": [
+         {
+          "m": "Partage",
+          "d": "Opération ambivalente qui sépare l'humain du non-humain tout en mettant en commun des règles et une identité entre semblables."
+         }
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'unité de l'humanité n'est pas un fait historique : chaque époque a **partagé** les hommes, et l'extension du mot n'a cessé de varier.",
+       "phrase": "L'humanité a toujours été partagée : Grecs et Barbares, libres et esclaves, colonisateurs et indigènes ; les droits de l'enfant ne datent que de 1989."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Foucault",
+        "idee": "la raison exclut le fou"
+       },
+       {
+        "sens": "≠",
+        "nom": "Térence",
+        "idee": "une humanité commune"
+       },
+       {
+        "sens": "=",
+        "nom": "Fanon",
+        "idee": "le dominant fixe le modèle d'homme"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Foucault",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Foucault",
+      "reponse": "Divisée : la raison moderne s'est définie en excluant son autre, le fou.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Le grand renfermement : la norme fabrique l'anormal",
+        "p": [
+         "[a:Foucault], [w:Histoire de la folie à l'âge classique] (1961)\nAu Moyen Âge, les fous vivaient au sein de leur communauté ; à l'âge classique, avec le triomphe de la raison, la folie devient « **déraison** ».\nC'est le **grand renfermement** : en 1656, un Parisien sur cent est interné à l'Hôpital général. Pour Foucault, la raison se définit en excluant son autre : ce qu'on présente comme un progrès de l'humanité serait un progrès de l'**exclusion**."
+        ],
+        "lab": "Divisée",
+        "ex": [
+         "Dans [w:Madame Bovary] (1857), le pharmacien Homais, homme de science et de progrès, fait enfermer le mendiant aveugle au nom de la salubrité publique."
+        ],
+        "clair": "Plus une société se veut raisonnable, plus elle met à l'écart ceux qui ne le sont pas."
+       },
+       {
+        "sens": "limite",
+        "t": "La démocratie fait au contraire du fou un semblable",
+        "p": [
+         "[a:Foucault]\n__Limite__ avec Tocqueville et Ferry : le Moyen Âge tolérait le fou parce qu'il ne le tenait pas pour pleinement homme.\nDans une société hiérarchique, sa proximité cachait une distance de droit infinie. Dans la société **démocratique**, où tous naissent égaux, le fou devient un **alter ego** : on l'enferme au XIXe siècle pour le soigner et le ramener parmi nous. Pour Freud, entre lui et nous, la différence est de **degré**."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'universel peut **exclure** : en se définissant par la raison, la modernité a mis hors de l'humanité commune ceux qui en manquaient.",
+       "phrase": "Pour Foucault, le grand renfermement de 1656 montre que la raison classique se définit en excluant le fou ; Tocqueville et Ferry répondent que l'égalité démocratique en fait au contraire un semblable."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Les frontières de l'humanité",
+        "idee": "le fou, frontière interne"
+       },
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "l'égalité démocratique inclut le fou"
+       },
+       {
+        "sens": "=",
+        "nom": "Fontenay",
+        "idee": "définir par une capacité exclut"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Freud",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Freud",
+      "reponse": "Divisée : un groupe ne s'unit qu'en tournant son agressivité contre ceux du dehors.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'amour qui unit un groupe se paie de la haine envers l'extérieur",
+        "p": [
+         "[a:Freud], [w:Le Malaise dans la culture] (1930)\nOn peut unir par l'amour une grande masse d'hommes, à condition qu'il en reste d'autres à l'extérieur pour recevoir les coups.\nL'agressivité ne disparaît pas : elle se **détourne** vers le dehors. Et faute d'ennemi lointain, on hait en priorité son voisin le plus proche : c'est le **narcissisme des petites différences**. Une humanité sans dehors est donc très difficile à penser."
+        ],
+        "lab": "Divisée",
+        "ex": [
+         "Dans les années 1990, Serbes et Croates se massacrent alors qu'ils parlent la même langue et se marient entre eux."
+        ],
+        "clair": "Pour se sentir « nous », les hommes ont besoin d'un « eux » à détester.",
+        "def": [
+         {
+          "m": "Narcissisme des petites différences",
+          "d": "Mécanisme par lequel un groupe soudé par l'amour interne détourne son agressivité vers l'extérieur et, faute d'ennemi lointain, hait en priorité son voisin le plus proche (Freud)."
+         }
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'unité d'un groupe se construit **contre** un dehors : une humanité qui n'exclurait personne n'aurait plus d'extérieur où décharger son agressivité.",
+       "phrase": "Pour Freud, on n'unit une masse d'hommes par l'amour qu'à condition d'en laisser d'autres dehors : c'est le narcissisme des petites différences, qui fait haïr d'abord son voisin."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Térence",
+        "idee": "l'humanité, une communauté"
+       },
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "la violence entre hommes est propre à l'homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Jaurès",
+        "idee": "une humanité réconciliée par la paix"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Fontenay",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Fontenay",
+      "reponse": "Ni un fait ni une exclusion : l'humanité est un devoir.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "L'unité du genre humain ne se constate pas, elle s'exige",
+        "p": [
+         "[a:Fontenay], [w:Gaspard de la nuit. Autobiographie de mon frère] (2018)\nDéfinir l'homme par une **capacité** revient à trier les hommes : ceux qui ne l'ont pas sortent de l'humanité.\nÀ partir de la vie de son frère Gaspard, handicapé, Fontenay refuse de faire de l'humanité un **constat**. Il faut traiter chacun **comme s'il possédait pleinement l'humanité** : l'unité du genre humain devient une **décision** et un **devoir**, non une propriété qu'on vérifierait."
+        ],
+        "lab": "À faire",
+        "clair": "On ne demande pas à quelqu'un de prouver qu'il est humain : on lui doit de le traiter comme tel."
+       }
+      ],
+      "diss": {
+       "montre": "L'unité de l'humanité ne peut pas reposer sur une capacité commune, sinon elle exclut : elle est un **devoir**, pas un constat.",
+       "phrase": "Fontenay fait de l'humanité un devoir et non un constat : on doit traiter chacun comme s'il possédait pleinement l'humanité, sans exiger de lui une capacité."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Foucault",
+        "idee": "la raison qui exclut"
+       },
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "respecter l'homme sans condition"
+       },
+       {
+        "sens": "=",
+        "nom": "Jaurès",
+        "idee": "l'humanité reste à faire"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Jaurès",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Jaurès",
+      "reponse": "Pas encore : l'humanité est un idéal à réaliser par la paix et la justice sociale.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "L'humanité n'existe pas encore : elle est brisée par la lutte des classes et la guerre",
+        "p": [
+         "[a:Jaurès], éditorial du premier numéro de [w:L'Humanité] (18 avril 1904)\nJaurès donne à son journal le nom d'un idéal encore absent.\nÀ l'intérieur de chaque nation, l'humanité est brisée par l'**antagonisme des classes** ; entre les nations, elle est menacée par la **guerre**. Elle n'adviendra que par la paix durable et la justice sociale. Le journal, tenu par des intellectuels (Mirbeau, Renard, Anatole France, Briand) et autofinancé pour rester indépendant, doit donner aux ouvriers des outils pour comprendre le monde et s'émanciper."
+        ],
+        "lab": "À faire",
+        "cit": {
+         "t": "« L'humanité n'existe point encore ou elle existe à peine. À l'intérieur de chaque nation, elle est compromise et comme brisée par l'antagonisme des classes. »",
+         "src": "Jaurès, L'Humanité, 18 avril 1904"
+        },
+        "clair": "L'humanité unie n'est pas derrière nous mais devant nous : c'est un combat politique.",
+        "def": [
+         {
+          "m": "Humanité (sens politique)",
+          "d": "Horizon à réaliser par la paix et la justice sociale (Jaurès)."
+         }
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'unité de l'humanité n'est ni un fait ni une illusion, mais un **projet politique** : elle reste à faire, contre la guerre et les inégalités.",
+       "phrase": "Pour Jaurès, « l'humanité n'existe point encore ou elle existe à peine » : brisée par la lutte des classes et la guerre, elle ne naîtra que de la paix et de la justice sociale."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Fontenay",
+        "idee": "l'humanité comme devoir"
+       },
+       {
+        "sens": "≠",
+        "nom": "Freud",
+        "idee": "l'agressivité ne disparaît pas"
+       },
+       {
+        "sens": "=",
+        "nom": "Térence",
+        "idee": "Hugo : la fraternité contre l'oppression"
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "L'humanité est-elle une ?",
+      "u": "**Une** : [a:Térence] (*Homo sum*, l'Encyclopédie, Hugo), [a:Ferry] (l'humanisme abstrait). **Divisée** : les frontières de l'humanité, [a:Foucault] (le grand renfermement), [a:Freud] (les petites différences). **À faire** : [a:Fontenay], [a:Jaurès].",
+      "d": 0
+     },
+     {
+      "s": "Y a-t-il une seule humanité ou des humanités ?",
+      "u": "[a:Térence] et l'Encyclopédie contre les partages de l'histoire ; biologiquement, plusieurs espèces humaines ont coexisté (naturalisme).",
+      "d": 0
+     },
+     {
+      "s": "Qui fait partie de l'humanité ?",
+      "u": "Les femmes, l'enfant (1989), le fou : [a:Foucault] contre Tocqueville et [a:Ferry] ; [a:Fontenay] : l'humanité comme devoir.",
+      "d": 0
+     },
+     {
+      "s": "Peut-on aimer l'humanité ?",
+      "u": "Oui : la « bienveillance générale » de l'Encyclopédie ([a:Térence]). Non sans dehors : [a:Freud]. À construire : [a:Jaurès].",
+      "d": 0
+     },
+     {
+      "s": "La fraternité humaine est-elle une illusion ?",
+      "u": "[a:Hugo] : la fraternité contre la tyrannie ; [a:Freud] : Serbes et Croates ; [a:Jaurès] : la paix et la justice sociale.",
+      "d": 0
+     }
+    ]
+   }
   },
   {
    "id": "t6",
@@ -2039,6 +3263,27 @@
          "[a:Levi]\n__Limite__ : Levi dit que l'existence dépend « **pour une bonne part** » du regard des autres, pas entièrement.\n**Steinlauf** se lave dans l'eau sale pour refuser son consentement à sa propre dégradation : la dignité reste possible, mais héroïque et rare. **Antelme** ([w:L'Espèce humaine], 1947) soutient que les SS ne peuvent pas faire sortir les déportés de l'espèce."
         ]
        }
+      ],
+      "diss": {
+       "montre": "L'humanité est un **édifice** qu'on peut démolir sans tuer : on peut rester biologiquement homme et perdre ce qui fait une personne.",
+       "phrase": "Levi parle de « la démolition d'un homme » : à Auschwitz, on retire le nom, les vêtements, les cheveux, jusqu'à faire de l'homme un objet aux yeux de l'homme."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Glazer",
+        "idee": "le même camp, vu du côté des bourreaux"
+       },
+       {
+        "sens": "≠",
+        "nom": "Kant",
+        "idee": "la dignité serait inconditionnelle"
+       },
+       {
+        "sens": "=",
+        "nom": "Camus",
+        "idee": "l'humanité tient à ce qu'on s'interdit"
+       }
       ]
      },
      {
@@ -2058,6 +3303,27 @@
          "Les ingénieurs de Topf & Söhne présentent un four crématoire « continu » comme dans une réunion d'affaires."
         ],
         "clair": "On peut être un bon père de famille et gérer un camp d'extermination."
+       }
+      ],
+      "diss": {
+       "montre": "L'inhumain n'est pas une **monstruosité** : il naît chez des hommes ordinaires qui cessent de voir l'autre comme un semblable.",
+       "phrase": "Dans La Zone d'intérêt, Glazer montre une famille parfaitement humaine au sens social, qui a perdu l'humanité morale : voir l'autre comme un semblable."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Levi",
+        "idee": "l'homme devenu objet aux yeux de l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Horkheimer et Adorno",
+        "idee": "la barbarie organisée"
+       },
+       {
+        "sens": "≠",
+        "nom": "Wolff",
+        "idee": "seul un homme peut être inhumain"
        }
       ]
      },
@@ -2090,6 +3356,27 @@
          "[a:Horkheimer et Adorno]\n__Limite__ : la **théorie critique** veut défendre la raison comme idéal émancipateur.\nMoins je pense, moins je résiste à la tyrannie : la « mystérieuse disposition des masses à se laisser fasciner par n'importe quel despotisme » vient d'un recul de la pensée. La solution est une raison qui se critique elle-même."
         ]
        }
+      ],
+      "diss": {
+       "montre": "La barbarie du XXe siècle ne vient pas d'un manque de culture mais d'une **raison instrumentale** qui calcule les moyens sans juger les fins.",
+       "phrase": "Pour Horkheimer et Adorno, l'homme se savait inhumain par défaut de culture, il ne se savait pas inhumain par excès de culture."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Glazer",
+        "idee": "l'extermination gérée comme une entreprise"
+       },
+       {
+        "sens": "=",
+        "nom": "Freud",
+        "idee": "la culture ne garantit rien"
+       },
+       {
+        "sens": "≠",
+        "nom": "Russell",
+        "idee": "seule la raison peut identifier les causes du mal"
+       }
       ]
      },
      {
@@ -2106,6 +3393,27 @@
          "[a:Wolff], [w:Notre humanité, d'Aristote aux neurosciences] (2010)\nL'homme n'est pas un loup pour l'homme : le loup ne l'est pas pour le loup. **La violence entre hommes est propre à l'homme**.\nCe n'est jamais l'espèce que l'on veut massacrer, mais d'autres hommes, et au nom d'un idéal humain. **La barbarie est une manière de définir l'humanité, pas son absence.**"
         ],
         "clair": "Un animal n'est jamais inhumain ; seul un homme peut l'être, et toujours au nom d'une certaine idée de l'homme."
+       }
+      ],
+      "diss": {
+       "montre": "L'inhumain reste **humain** : seule l'espèce humaine s'efforce de s'autodétruire, et seul un homme peut être jugé inhumain.",
+       "phrase": "Wolff montre que « l'homme est un loup pour l'homme » est faux du loup : la violence entre hommes est propre à l'homme, ce qui en fait une possibilité de l'humanité."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Freud",
+        "idee": "la pulsion d'agression est en l'homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Levi",
+        "idee": "on peut défaire l'humanité d'un homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Glazer",
+        "idee": "ce qui disparaît est l'humanité morale"
        }
       ]
      },
@@ -2124,6 +3432,69 @@
         ],
         "lab": "Nuance",
         "clair": "La civilisation est un combat jamais gagné contre notre propre violence."
+       }
+      ],
+      "diss": {
+       "montre": "La menace est **permanente** : la culture n'élimine pas la pulsion d'agression, elle doit sans cesse la contenir.",
+       "phrase": "Pour Freud, le destin de l'espèce dépend d'un combat incertain entre la pulsion d'agression et d'auto-anéantissement et l'Éros."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "l'inhumain est en l'homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Rousseau",
+        "idee": "l'homme naît bon, la société le corrompt"
+       },
+       {
+        "sens": "=",
+        "nom": "Horkheimer et Adorno",
+        "idee": "la civilisation peut basculer"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Camus",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Camus",
+      "reponse": "Oui, mais elle se garde dans ce qu'on s'interdit : un homme, ça s'empêche.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "L'humanité se mesure moins à ce qu'on peut faire qu'à ce qu'on s'interdit",
+        "p": [
+         "[a:Camus], [w:Le Premier Homme] (1994, posthume)\nEnvoyé combattre au Maroc en 1905, le père du héros découvre le cadavre d'un soldat français atrocement mutilé.\nÀ son camarade qui accuse la sauvagerie de l'ennemi, il répond sobrement : « **Un homme ça s'empêche.** Voilà ce que c'est qu'un homme, ou sinon… ». Même dans la guerre, quand la vengeance semble permise, l'humanité tient dans la **retenue** : elle n'est jamais acquise, elle se maintient à chaque instant."
+        ],
+        "lab": "Nuance",
+        "ex": [
+         "Le père n'est ni philosophe ni instruit : un ouvrier agricole pauvre, qui sait pourtant où passe la limite."
+        ],
+        "clair": "On reste humain tant qu'on garde des limites qu'on se fixe soi-même, même quand tout autorise à les franchir."
+       }
+      ],
+      "diss": {
+       "montre": "L'humanité peut se perdre, car elle ne se possède pas : elle se **maintient** par la retenue, ce qu'on refuse de faire même quand on le pourrait.",
+       "phrase": "Dans Le Premier Homme, Camus fait dire au père du héros : « Un homme ça s'empêche » ; l'humanité se définit par ce qu'on s'interdit plus que par ce qu'on peut."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Kant",
+        "idee": "la discipline et la loi qu'on se donne"
+       },
+       {
+        "sens": "=",
+        "nom": "Levi",
+        "idee": "Steinlauf refuse sa propre dégradation"
+       },
+       {
+        "sens": "≠",
+        "nom": "Freud",
+        "idee": "la pulsion d'agression reste là"
        }
       ]
      },
@@ -2171,6 +3542,27 @@
          "[a:Pascal]\n__Limite__ : chez Pascal, l'animal ne pense pas, et la dignité est réservée à l'homme.\nMais si la dignité tient à la pensée, que dire de l'homme qui ne pense plus ou ne pensera jamais ? C'est l'objection de **Fontenay** à toute définition par une capacité."
         ]
        }
+      ],
+      "diss": {
+       "montre": "La dignité vient de la **pensée** : l'homme est faible, mais il se sait mortel, et c'est ce savoir qui le rend plus noble que l'univers.",
+       "phrase": "Pour Pascal, l'homme n'est qu'un roseau, mais un « roseau pensant » : « toute notre dignité consiste donc en la pensée »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Kant",
+        "idee": "la dignité tient à une capacité de l'esprit"
+       },
+       {
+        "sens": "≠",
+        "nom": "Fontenay",
+        "idee": "fonder la dignité sur une capacité, c'est exclure"
+       },
+       {
+        "sens": "=",
+        "nom": "Pic de la Mirandole",
+        "idee": "la grandeur de l'homme est sa liberté"
+       }
       ]
      },
      {
@@ -2207,6 +3599,27 @@
          "[a:Kant]\n__Limite__ : au camp, quand la survie est en jeu à chaque instant, « bien » et « mal » perdent leur prise (Levi, chap. 8-9).\nLa capacité morale a des **conditions matérielles**. Steinlauf, qui refuse son consentement, est la défense de Kant, mais elle est héroïque et rare."
         ]
        }
+      ],
+      "diss": {
+       "montre": "La personne a une **dignité**, pas un prix : on doit la traiter comme une fin, jamais seulement comme un moyen.",
+       "phrase": "Pour Kant, respecter autrui, c'est le reconnaître comme un sujet capable de se donner ses propres buts, et non l'utiliser comme une chose."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Pascal",
+        "idee": "la dignité vient de l'esprit"
+       },
+       {
+        "sens": "≠",
+        "nom": "Levi",
+        "idee": "la capacité morale a des conditions matérielles"
+       },
+       {
+        "sens": "=",
+        "nom": "La dignité en droit",
+        "idee": "traduction juridique de la fin en soi"
+       }
       ]
      },
      {
@@ -2235,6 +3648,22 @@
          "[a:La dignité en droit]\n__Limite__ : ils définissent l'humanité par **ce qui lui porte atteinte**.\nIl faut protéger universellement l'humanité tout en préservant la dignité de chaque être particulier, et la dignité peut entrer en conflit avec la **liberté** (le nain voulait se produire)."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Après 1945, l'humanité se définit **en creux**, par ce qui lui porte atteinte : la dignité devient une règle de droit.",
+       "phrase": "Du procès de Nuremberg à l'affaire du lancer de nain, la dignité devient une notion juridique qui s'impose même contre le consentement de la personne."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Kant",
+        "idee": "la personne n'est jamais un moyen"
+       },
+       {
+        "sens": "=",
+        "nom": "Humaniser la guerre",
+        "idee": "protéger même l'ennemi"
+       }
       ]
      },
      {
@@ -2259,6 +3688,22 @@
         "p": [
          "[a:Humaniser la guerre]\n__Limite__ : l'**humanitaire** prend le pas sur l'**humanisme**. L'humanisme créait des conditions durables pour que les générations progressent ; l'humanitaire vit dans le temps court de l'urgence.\nIl préserve la dignité sans se demander ce qui s'est passé avant ni ce qui se passera après."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "Même au cœur du conflit, l'ennemi reste un **homme** : l'unité de l'humanité limite la violence.",
+       "phrase": "Dès Sun Tzu, la guerre doit être gagnée par la ruse plutôt que par le massacre : épargner les civils, c'est reconnaître que l'ennemi reste un être humain."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "La dignité en droit",
+        "idee": "les crimes contre l'humanité"
+       },
+       {
+        "sens": "=",
+        "nom": "L'humanitaire",
+        "idee": "soigner la victime et le bourreau"
        }
       ]
      }
@@ -2301,13 +3746,717 @@
    "id": "t7",
    "code": "T7",
    "nom": "Humanité et technique",
-   "question": "La technique fait-elle ou défait-elle l'homme ?"
+   "question": "La technique fait-elle ou défait-elle l'homme ?",
+   "dossier": {
+    "chapo": "L'homme n'a pas de qualités naturelles : il survit par la technique, qui le fait naître comme homme. Mais elle peut aussi le dépasser, le menacer, et même lui faire vouloir **dépasser l'humain**. La question est de savoir si elle accomplit l'homme ou le défait.",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Stiegler",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Stiegler",
+      "reponse": "Non : la technique ne s'ajoute pas à l'homme, elle le constitue.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme a été oublié dans la distribution des qualités : la technique comble ce défaut d'origine",
+        "p": [
+         "[a:Stiegler], [w:Philosopher par accident] (2004)\nDans le mythe de Prométhée, Épiméthée a donné aux animaux toutes les qualités (force, vitesse, ailes) et n'a rien laissé à l'homme.\nProméthée vole alors le feu et les **techniques** : l'homme est un être **prothétique**, sans qualités propres, qui ne vit que par ses outils. Il n'y a pas d'abord un homme, puis des techniques : l'homme naît avec elles."
+        ],
+        "ex": [
+         "Le feu est « l'outil à faire des outils » : c'est l'intelligence même."
+        ],
+        "clair": "Sans technique, il n'y aurait tout simplement pas d'homme : elle est sa manière d'exister."
+       }
+      ],
+      "diss": {
+       "montre": "La technique ne rend pas l'homme moins humain, puisqu'elle **constitue** l'homme : né sans qualités, il n'existe que par ses prothèses.",
+       "phrase": "Pour Stiegler, relisant le mythe de Prométhée, l'homme est un être prothétique : faute de qualités naturelles, il ne vit que par la technique."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Leroi-Gourhan",
+        "idee": "l'hominisation passe par l'outil"
+       },
+       {
+        "sens": "=",
+        "nom": "Nisand",
+        "idee": "la seconde nature et ses prothèses"
+       },
+       {
+        "sens": "≠",
+        "nom": "Anders",
+        "idee": "le corps devient une enveloppe obsolète"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Leroi-Gourhan",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Leroi-Gourhan",
+      "reponse": "Non, elle fait naître l'espèce ; mais un progrès technique n'est pas un progrès moral.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme est apparu avec l'outil : l'hominisation est technique",
+        "p": [
+         "[a:Leroi-Gourhan], [w:Le Geste et la Parole] (1964-1965)\nL'**hominisation**, l'apparition de l'espèce humaine, repose sur trois critères : la **station verticale**, la **libération de la main** et la **face courte**.\nLa main libérée tient l'outil, la vue remplace l'odorat, et le cerveau ne se développe qu'ensuite. C'est donc la technique qui a rendu possible l'homme."
+        ],
+        "clair": "Ce n'est pas un cerveau plus gros qui a inventé l'outil : c'est l'outil qui a fait l'homme."
+       },
+       {
+        "sens": "limite",
+        "t": "L'hominisation n'est pas l'humanisation",
+        "p": [
+         "[a:Leroi-Gourhan]\n__Limite__ : devenir une espèce technique ne suffit pas à devenir humain.\nL'**humanisation**, le fait de devenir humain au sens moral, n'est jamais acquise : la technique progresse, la morale pas forcément."
+        ],
+        "ex": [
+         "Le téléphone ou l'intelligence artificielle sont des avancées techniques, pas des améliorations morales."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "La technique fait l'**espèce** humaine, mais pas l'**humanité** morale : un progrès technique n'est pas un progrès de l'homme.",
+       "phrase": "Leroi-Gourhan distingue l'hominisation, rendue possible par l'outil, de l'humanisation, qui n'est jamais acquise : la technique fait l'homme, pas l'homme bon."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Stiegler",
+        "idee": "l'homme naît avec la technique"
+       },
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "être un humain n'est pas être humain"
+       },
+       {
+        "sens": "≠",
+        "nom": "Le transhumanisme",
+        "idee": "le progrès technique comme progrès humain"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Descartes",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Descartes",
+      "reponse": "Non : bien orientée vers le bien de tous, la technique accomplit l'humanité.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "La science doit devenir technique pour être utile au bien général de tous les hommes",
+        "p": [
+         "[a:Descartes], [w:Discours de la méthode], 6e partie (1637)\nDescartes rompt avec une philosophie spéculative et veut une philosophie **pratique**, qui nous rende « **comme** maîtres et possesseurs de la nature ».\nLe « comme » rappelle que seul Dieu est maître du monde : l'homme veut comprendre pour **prévoir** et soulager. La priorité absolue est la **médecine**, car l'esprit dépend du corps. Descartes publie en français, et non en latin : la science est un **patrimoine commun** de l'humanité."
+        ],
+        "ex": [
+         "Une époque où l'espérance de vie est de 40 à 45 ans et la mortalité infantile très élevée : soigner les corps, c'est permettre aux esprits de se développer."
+        ],
+        "cit": {
+         "t": "« S'il est possible de trouver quelque moyen qui rende communément les hommes plus sages et plus habiles qu'ils n'ont été jusques ici, je crois que c'est dans la médecine qu'on doit le chercher. »",
+         "src": "Descartes, Discours de la méthode, 6e partie"
+        },
+        "clair": "La technique n'est pas un danger en soi : tout dépend de savoir si elle sert tous les hommes."
+       },
+       {
+        "sens": "limite",
+        "t": "La science ne doit jamais se développer pour elle-même",
+        "p": [
+         "[a:Descartes]\n__Limite__ posée par Descartes lui-même : toutes les retombées ne se valent pas.\nUne science qui progresse sans bénéfice humain trahit son but : Descartes trouverait absurde un développement de l'IA déconnecté du bien commun."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "La technique accomplit l'humanité quand elle reste **au service de tous** les hommes, à commencer par leur santé.",
+       "phrase": "Descartes veut nous rendre « comme maîtres et possesseurs de la nature », non pour la dominer, mais pour soigner les hommes : la médecine est la priorité."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Horkheimer et Adorno",
+        "idee": "la raison devient instrumentale"
+       },
+       {
+        "sens": "≠",
+        "nom": "Anders",
+        "idee": "la technique rend l'homme obsolète"
+       },
+       {
+        "sens": "=",
+        "nom": "Pascal",
+        "idee": "l'humanité progresse d'une génération à l'autre"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Nisand",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Nisand",
+      "reponse": "Pas forcément, mais elle peut désormais refaire l'homme lui-même.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "Avec la convergence NBIC, la seconde nature peut refondre la première",
+        "p": [
+         "[a:Nisand], [w:Où va l'humanité ?] (2013)\nL'homme naît incomplet et se donne une **seconde nature** culturelle, faite de récits, de grammaires et de **prothèses**.\nAvec la convergence **NBIC** (nanotechnologies, biotechnologies, informatique, sciences cognitives), la technique ne s'ajoute plus seulement à l'homme : elle peut **refaire sa première nature**. L'évolution devient artificielle, et Nisand craint que cela tourne mal si l'homme s'y engage sans réfléchir."
+        ],
+        "lab": "Nuance",
+        "clair": "La technique a toujours complété l'homme ; aujourd'hui, elle peut le transformer de l'intérieur."
+       }
+      ],
+      "diss": {
+       "montre": "La technique ne déshumanise pas tant qu'elle **complète** l'homme ; le danger commence quand elle prétend **refaire** sa nature.",
+       "phrase": "Pour Nisand, la convergence NBIC permet à la seconde nature de refondre la première : l'homme peut désormais se transformer lui-même, sans savoir où cela mène."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Stiegler",
+        "idee": "l'homme vit de prothèses"
+       },
+       {
+        "sens": "=",
+        "nom": "Le transhumanisme",
+        "idee": "l'évolution devenue artificielle"
+       },
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "une technique au service de la santé"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Anders",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Anders",
+      "reponse": "Oui : l'homme se sent dépassé par ses machines, et devient capable de s'anéantir.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Face à ses machines, l'homme méprise son propre corps",
+        "p": [
+         "[a:Anders], [w:L'Obsolescence de l'homme] (1956)\nLa technique moderne pousse l'homme à regarder son corps comme « **une enveloppe obsolète** ».\nComparé à la perfection de ses machines, l'homme se trouve lent, fragile, périssable : il a honte d'être né plutôt que fabriqué. Le progrès technique crée ainsi une humiliation nouvelle, qui nourrit le désir de dépasser la condition humaine."
+        ],
+        "ex": [
+         "Le rêve de télécharger son esprit sur un ordinateur pour échapper à la mort."
+        ],
+        "clair": "Plus nos machines sont parfaites, plus nous avons honte d'être de simples humains."
+       },
+       {
+        "sens": "oui",
+        "t": "Depuis Hiroshima, la technique donne à l'humanité le pouvoir de disparaître",
+        "p": [
+         "[a:Anders], [w:Le Temps de la fin] (1960)\nHiroshima (1945) change le statut métaphysique de l'homme.\nAutrefois, l'individu était mortel et le genre humain immortel ; désormais, avec l'arme nucléaire, **le genre lui-même devient mortel**. À l'angoisse de notre mort s'ajoute celle de la fin de toute l'humanité."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "La technique peut rendre l'homme moins humain en le **dépassant** : il méprise son corps et devient capable de détruire l'espèce entière.",
+       "phrase": "Pour Anders, l'homme moderne voit son corps comme « une enveloppe obsolète » face à ses machines, et depuis Hiroshima le genre humain lui-même est devenu mortel."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "la technique au service de la santé"
+       },
+       {
+        "sens": "=",
+        "nom": "Le transhumanisme",
+        "idee": "le corps à dépasser"
+       },
+       {
+        "sens": "=",
+        "nom": "Horkheimer et Adorno",
+        "idee": "le progrès se retourne contre l'homme"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Horkheimer et Adorno",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Horkheimer et Adorno",
+      "reponse": "Oui : la raison technique devient instrumentale et fait reculer la pensée.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Le progrès des pouvoirs de la raison fait reculer la raison elle-même",
+        "p": [
+         "[a:Horkheimer et Adorno], [w:La Dialectique de la raison] (1944)\nLa maîtrise technique de la nature repose sur une raison **instrumentale**, qui calcule les moyens sans juger les fins.\nElle réduit la nature, puis l'homme lui-même, à des **objets manipulables**. L'accumulation des connaissances s'accompagne d'un « **déclin croissant de la conscience théorique** » : moins on pense, moins on résiste à l'oppression."
+        ],
+        "ex": [
+         "L'intelligence artificielle accroît nos connaissances, mais fait reculer notre raison dès qu'on lui délègue la pensée."
+        ],
+        "clair": "On sait de plus en plus de choses, mais on pense de moins en moins par soi-même."
+       }
+      ],
+      "diss": {
+       "montre": "La technique déshumanise quand la raison devient un pur **calcul** : elle traite l'homme comme un objet et le dispense de penser.",
+       "phrase": "Pour Horkheimer et Adorno, le progrès technique s'accompagne d'un « déclin croissant de la conscience théorique » : la raison instrumentale finit par anéantir la raison."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "une science orientée vers le bien de tous"
+       },
+       {
+        "sens": "=",
+        "nom": "Anders",
+        "idee": "l'homme dépassé par ses machines"
+       },
+       {
+        "sens": "≠",
+        "nom": "Russell",
+        "idee": "la raison reste le seul remède"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Le transhumanisme",
+      "ti": "La technique rend-elle l'homme moins humain ?",
+      "auteur": "Le transhumanisme",
+      "reponse": "Non, disent-ils : la technique doit aller au-delà de l'homme. Mais c'est renoncer à l'humain.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Il faut augmenter l'homme pour l'affranchir de sa condition",
+        "p": [
+         "[a:Le transhumanisme]\nRay Kurzweil, Max More, Nick Bostrom ou Anders Sandberg veulent un **homme augmenté**, affranchi par la technique du vieillissement, de la maladie et même de la mort.\nLe transhumanisme garde la frontière homme/animal et se concentre sur l'homme, surtout sur son **cerveau**, jusqu'à une fusion cerveau/machine. Il se présente comme le prolongement de la **perfectibilité** des Lumières (Rousseau, Mill)."
+        ],
+        "ex": [
+         "Nanomédecine contre le vieillissement, téléchargement de l'esprit, exosquelettes : la frontière homme/machine se brouille."
+        ],
+        "clair": "Pour les transhumanistes, la technique n'abîme pas l'homme : elle lui permet enfin de dépasser ses limites."
+       },
+       {
+        "sens": "limite",
+        "t": "Une technolâtrie qui importe le capitalisme dans le corps humain",
+        "p": [
+         "[a:Le transhumanisme]\n__Limite__ : le transhumanisme **idolâtre** la technique et croit en un progrès exponentiel.\nLa logique de **croissance** ne porte plus sur la nature, mais sur le corps et la pensée, soumis à l'impératif de performance. Il revendique la perfectibilité de façon malhonnête : vouloir aller au-delà de l'humain, ce n'est plus prolonger l'humanisme, c'est en sortir."
+        ],
+        "ex": [
+         "Le posthumanisme (Braidotti, Hayles) va plus loin : il efface aussi la frontière homme/animal et abandonne toute valeur propre de l'homme."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "Vouloir **augmenter** l'homme par la technique, c'est faire du dépassement de l'humain le but de l'humanité, et transformer la perfectibilité en logique de performance.",
+       "phrase": "Le transhumanisme veut un homme augmenté, affranchi du vieillissement et de la mort ; il se dit héritier de la perfectibilité, mais il importe la logique de croissance dans le corps humain."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Mill",
+        "idee": "la perfectibilité est morale, pas technique"
+       },
+       {
+        "sens": "=",
+        "nom": "Nisand",
+        "idee": "la convergence NBIC"
+       },
+       {
+        "sens": "≠",
+        "nom": "Leroi-Gourhan",
+        "idee": "un progrès technique n'est pas moral"
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "La technique rend-elle l'homme moins humain ?",
+      "u": "**Non** : [a:Stiegler] (l'homme prothétique), [a:Leroi-Gourhan] (l'hominisation), [a:Descartes] (le bien de tous). **Oui** : [a:Anders] (l'enveloppe obsolète, Hiroshima), [a:Horkheimer et Adorno] (la raison instrumentale). **Dépassement** : [a:Nisand] et le transhumanisme.",
+      "d": 0
+     },
+     {
+      "s": "La science et la technique menacent-elles ou accomplissent-elles l'humanité ?",
+      "u": "Accomplir : [a:Descartes] (la médecine). Menacer : [a:Anders] (le genre humain devient mortel). Limite : [a:Leroi-Gourhan], le progrès technique n'est pas moral.",
+      "d": 0
+     },
+     {
+      "s": "Le progrès technique est-il un progrès humain ?",
+      "u": "[a:Leroi-Gourhan] : hominisation n'est pas humanisation ; [a:Horkheimer et Adorno] : le déclin de la conscience théorique.",
+      "d": 0
+     },
+     {
+      "s": "Vouloir dépasser sa condition, est-ce encore être humain ?",
+      "u": "Le transhumanisme contre [a:Anders] ; [a:Nisand] : refaire la première nature.",
+      "d": 0
+     },
+     {
+      "s": "L'intelligence artificielle menace-t-elle l'humanité ?",
+      "u": "[a:Horkheimer et Adorno] : déléguer la pensée ; [a:Descartes] : une science sans bénéfice humain est absurde.",
+      "d": 0
+     }
+    ]
+   }
   },
   {
    "id": "t8",
    "code": "T8",
    "nom": "L'avenir de l'humanité",
-   "question": "Survivre, transmettre, répondre de ceux qui viennent"
+   "question": "L'humanité peut-elle disparaître ?",
+   "dossier": {
+    "chapo": "La « fin de l'humanité » a deux sens : la **disparition** physique de l'espèce, que la technique et la crise écologique rendent possible, et l'**abandon** de ce qui fait sa valeur, quand on ne croit plus en l'homme. Face aux deux, reste-t-il des raisons d'espérer ?",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Anders",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Anders",
+      "reponse": "Oui, comme espèce : depuis Hiroshima, le genre humain est devenu mortel.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'humanité a acquis le pouvoir de s'anéantir elle-même",
+        "p": [
+         "[a:Anders], [w:Le Temps de la fin] (1960)\nPour Aristote, l'individu meurt mais le genre humain est **immortel**. Hiroshima (1945) change ce statut métaphysique.\nAvec l'arme nucléaire, le genre lui-même devient mortel : l'humanité jouait une pièce sans fin réelle, et elle découvre que le spectacle peut s'arrêter. À l'angoisse de notre mort s'ajoute celle de la **fin de toute l'humanité**. La menace ne change pas seulement nos conditions de vie, mais la manière dont l'homme se pense."
+        ],
+        "lab": "Comme espèce",
+        "ex": [
+         "Aujourd'hui, les démissions de chercheurs en intelligence artificielle comme Evan Hubinger ou Jacob Coxon, inquiets de ce qu'ils développent, rendent cet horizon encore plus plausible."
+        ],
+        "clair": "Pendant des siècles, on pouvait mourir, mais l'humanité continuait ; depuis 1945, elle peut finir."
+       }
+      ],
+      "diss": {
+       "montre": "La fin de l'humanité n'est plus un mythe : la technique a donné à l'homme le **pouvoir** de s'auto-anéantir, ce qui change la manière dont il se pense.",
+       "phrase": "Pour Anders, Hiroshima fait basculer l'humanité : autrefois seul l'individu était mortel, désormais le genre humain lui-même peut disparaître."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Neyret et Morizot",
+        "idee": "une disparition par l'habitabilité dégradée"
+       },
+       {
+        "sens": "=",
+        "nom": "Freud",
+        "idee": "s'exterminer jusqu'au dernier"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "le genre humain immortel"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Neyret et Morizot",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Neyret et Morizot",
+      "reponse": "Oui, comme espèce : en dégradant l'habitabilité de la Terre, l'humanité menace sa propre existence.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'habitabilité n'est pas un acquis : l'humanité peut la détruire",
+        "p": [
+         "[a:Neyret et Morizot], [w:Liberté, dignité, habitabilité] (2026)\nLa crise climatique, les pollutions et l'extinction progressive des espèces menacent l'existence même de l'humanité.\nL'habitabilité est produite par la vie elle-même ; les activités **extractivistes** perturbent ces équilibres. Agissant à la fois comme **hôte et parasite**, l'humanité peut disparaître du fait de son propre impact : c'est l'idée d'**Anthropocène**."
+        ],
+        "lab": "Comme espèce",
+        "clair": "L'humanité peut disparaître sans guerre ni bombe, simplement en rendant la Terre inhabitable."
+       }
+      ],
+      "diss": {
+       "montre": "L'humanité peut disparaître non par une catastrophe soudaine, mais par la **dégradation** lente des conditions qui rendent la vie possible.",
+       "phrase": "Pour Neyret et Morizot, l'habitabilité de la Terre est produite par la vie et l'humanité peut la dégrader au point de menacer sa propre existence."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Anders",
+        "idee": "le genre humain devenu mortel"
+       },
+       {
+        "sens": "=",
+        "nom": "Descola",
+        "idee": "le dualisme fonde l'extractivisme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "connaître la nature pour s'en protéger"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Freud",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Freud",
+      "reponse": "Oui : la puissance technique permet à la pulsion d'agression d'aller jusqu'au bout.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Les hommes peuvent désormais s'exterminer jusqu'au dernier",
+        "p": [
+         "[a:Freud], [w:Le Malaise dans la culture] (1930)\nÀ la fin du livre, Freud formule l'inquiétude majeure du XXe siècle.\nL'agressivité est une **pulsion** innée, que la culture contient sans jamais l'abolir. Or la domination technique de la nature donne à cette pulsion des moyens sans précédent. Le destin de l'espèce dépend d'un combat incertain entre la pulsion d'agression et d'auto-anéantissement et l'**Éros**."
+        ],
+        "lab": "Comme espèce",
+        "cit": {
+         "t": "« Les hommes sont maintenant parvenus si loin dans la domination des forces de la nature qu'avec l'aide de ces dernières il leur est facile de s'exterminer les uns les autres jusqu'au dernier. »",
+         "src": "Freud, Le Malaise dans la culture (1930)"
+        },
+        "clair": "La violence humaine a toujours existé ; ce qui est nouveau, c'est qu'elle a maintenant les moyens de tout détruire."
+       }
+      ],
+      "diss": {
+       "montre": "La disparition de l'humanité naît de la rencontre entre une **pulsion** destructrice permanente et une puissance technique sans limite.",
+       "phrase": "Freud conclut Le Malaise dans la culture sur une inquiétude : avec la maîtrise des forces de la nature, il est devenu facile aux hommes de « s'exterminer les uns les autres jusqu'au dernier »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Anders",
+        "idee": "Hiroshima"
+       },
+       {
+        "sens": "=",
+        "nom": "Horkheimer et Adorno",
+        "idee": "le progrès se retourne en barbarie"
+       },
+       {
+        "sens": "≠",
+        "nom": "Russell",
+        "idee": "la raison peut encore remédier"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Nietzsche",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Nietzsche",
+      "reponse": "Oui, comme idéal : avec la mort de Dieu, les valeurs humanistes s'effondrent, et il faut dépasser l'homme.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Le nihilisme : plus rien ne fonde nos valeurs",
+        "p": [
+         "[a:Nietzsche], [w:Le Gai Savoir] (1882) et [w:La Volonté de puissance]\n« **Dieu est mort** » : le recul de la religion fait s'effondrer le monde de valeurs construit sur elle.\nLe **nihilisme** affirme qu'il n'existe aucune transcendance, aucun fondement ultime à nos valeurs. L'homme occidental découvre un monde « scandaleusement inhumain », qu'aucune valeur ne dirige. Face à ce nihilisme **négatif**, la seule issue est un nihilisme **positif**, créateur de valeurs nouvelles."
+        ],
+        "lab": "Comme idéal",
+        "cit": {
+         "t": "« Ce que je raconte, c'est l'histoire des deux prochains siècles […] : l'avènement du nihilisme. »",
+         "src": "Nietzsche, La Volonté de puissance"
+        },
+        "clair": "Si plus rien ne fonde la valeur de l'homme, l'humanisme lui-même peut s'écrouler.",
+        "def": [
+         {
+          "m": "Nihilisme",
+          "d": "Remise en cause radicale de toute transcendance et de tout fondement ultime des valeurs (« Dieu est mort »)."
+         }
+        ]
+       },
+       {
+        "sens": "oui",
+        "t": "Le Surhomme : vouloir abandonner l'homme pour un homme nouveau",
+        "p": [
+         "[a:Nietzsche], [w:Ainsi parlait Zarathoustra] (1883-1885)\nLe **Surhomme** désigne le dépassement de l'homme, trop marqué par l'insuffisance.\nS'il faut un surhomme, c'est qu'on veut abandonner l'homme et l'humanisme : l'homme doit être repensé de fond en comble. La fin de l'humanité n'est plus une catastrophe subie, mais un **dépassement voulu**."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'humanité peut finir comme **idéal** : quand plus rien ne fonde la valeur de l'homme, on peut vouloir le dépasser plutôt que l'accomplir.",
+       "phrase": "Pour Nietzsche, la mort de Dieu annonce « l'avènement du nihilisme » ; le Surhomme, dépassement de l'homme, suppose d'abandonner l'humanisme."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Le transhumanisme",
+        "idee": "un homme nouveau"
+       },
+       {
+        "sens": "≠",
+        "nom": "Russell",
+        "idee": "garder foi en la raison"
+       },
+       {
+        "sens": "≠",
+        "nom": "Jaurès",
+        "idee": "l'humanité comme idéal à réaliser"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Le transhumanisme",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Le transhumanisme",
+      "reponse": "Oui, comme idéal : posthumanisme et transhumanisme discréditent l'humanisme au profit d'un autre homme.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Le posthumanisme : en finir avec la valeur irréductible de l'homme",
+        "p": [
+         "[a:Le transhumanisme]\nLe **posthumanisme** (Rosi Braidotti, N. Katherine Hayles, Cary Wolfe) estime que l'humanisme a fait son temps.\nIl brouille deux frontières : homme/**animal** (l'homme, être terrestre parmi le vivant) et homme/**machine** (l'idéal du cyborg). Il abandonne l'**anthropocentrisme**, d'où l'antispécisme. C'est un anti-humanisme, pas une anti-humanité : il ne veut pas éradiquer les hommes, mais en finir avec l'idée que l'homme a une valeur à part."
+        ],
+        "lab": "Comme idéal",
+        "clair": "On ne supprime pas les hommes ; on supprime l'idée qu'ils valent plus que le reste.",
+        "def": [
+         {
+          "m": "Posthumanisme / Transhumanisme",
+          "d": "Le posthumanisme prépare l'après-humanisme en abolissant l'anthropocentrisme et les partages homme/animal et homme/machine ; le transhumanisme veut aller au-delà des limites humaines par la technique (homme augmenté) en gardant la frontière homme/animal."
+         }
+        ]
+       },
+       {
+        "sens": "oui",
+        "t": "Le transhumanisme : aller au-delà de l'homme",
+        "p": [
+         "[a:Le transhumanisme]\nLe transhumanisme (Kurzweil, Bostrom) garde la frontière homme/animal mais veut un **homme augmenté**, libéré du vieillissement et de la mort.\nIl ne détruit pas l'homme : il lui donne une **nouvelle fin**, le dépassement de lui-même. L'humanisme est abandonné au profit d'un autre programme."
+        ]
+       },
+       {
+        "sens": "limite",
+        "t": "Une humanité qui renoncerait à elle-même pour ne plus souffrir",
+        "p": [
+         "[a:Le transhumanisme]\n__Limite__ : c'est le scénario des [w:Particules élémentaires] de **Houellebecq** (1998).\nUne espèce nouvelle, clonée, asexuée et immortelle, remplace l'homme, qui consent à s'éteindre. Là où Ulysse refusait l'immortalité offerte par Calypso pour rester lui-même, l'humanité accepte le marché : pour supprimer la souffrance, elle supprime l'homme."
+        ],
+        "ex": [
+         "Le livre se termine sur un hommage du narrateur post-humain : « Ce livre est dédié à l'homme. »"
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "La fin de l'humanité peut être **voulue** : posthumanisme et transhumanisme abandonnent l'idéal humaniste au profit d'un autre homme.",
+       "phrase": "Le posthumanisme veut en finir avec la valeur irréductible de l'homme, le transhumanisme avec ses limites : dans les deux cas, l'humanisme est abandonné."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Nietzsche",
+        "idee": "le Surhomme"
+       },
+       {
+        "sens": "=",
+        "nom": "Singer",
+        "idee": "l'antispécisme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Russell",
+        "idee": "un humanisme qui garde foi en la raison"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Russell",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Russell",
+      "reponse": "Non : malgré tout, la raison peut encore identifier les causes du mal et y porter remède.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Seule une pensée rigoureuse peut sauver l'humanité de ses dérives",
+        "p": [
+         "[a:Russell], [w:Essais sceptiques] (1928)\nTrès critique envers la violence du capitalisme, la mécanisation, la centralisation autoritaire du pouvoir et l'émergence d'une **société de surveillance**, Russell garde pourtant espoir.\nIl reconnaît l'**ambivalence** de la raison : réduite à un rôle instrumental, elle peut produire le pire. Mais seule une pensée bien menée peut identifier les causes de la souffrance humaine et du déclin social, et y remédier."
+        ],
+        "lab": "Sursaut",
+        "clair": "La raison a servi au pire, mais c'est encore elle qui peut nous en sortir."
+       }
+      ],
+      "diss": {
+       "montre": "Le pessimisme n'est pas une fatalité : la raison qui a produit le pire reste le seul **outil** pour comprendre et corriger nos dérives.",
+       "phrase": "Russell, conscient des dérives d'une raison instrumentale, maintient que seule une pensée rigoureuse peut identifier les causes de la souffrance humaine et y porter remède."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Horkheimer et Adorno",
+        "idee": "la théorie critique défend la raison émancipatrice"
+       },
+       {
+        "sens": "≠",
+        "nom": "Nietzsche",
+        "idee": "le nihilisme"
+       },
+       {
+        "sens": "=",
+        "nom": "Jaurès",
+        "idee": "l'espoir d'une humanité meilleure"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Jaurès",
+      "ti": "L'humanité peut-elle disparaître ?",
+      "auteur": "Jaurès",
+      "reponse": "Non : l'humanité n'est pas derrière nous mais devant nous, à faire advenir.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'humanité est un horizon : elle ne peut pas disparaître si elle reste à construire",
+        "p": [
+         "[a:Jaurès], éditorial de [w:L'Humanité] (18 avril 1904)\n« L'humanité n'existe point encore ou elle existe à peine » : pour Jaurès, elle n'est pas un acquis qu'on pourrait perdre, mais un **idéal** à réaliser.\nMenacée par la guerre et brisée par la lutte des classes, elle exige la **paix durable** et la **justice sociale**. Penser l'humanité comme un projet, c'est refuser le fatalisme : sa fin n'est écrite nulle part."
+        ],
+        "lab": "Sursaut",
+        "clair": "On ne peut pas perdre ce qu'on n'a pas encore fini de construire : l'humanité est une tâche."
+       }
+      ],
+      "diss": {
+       "montre": "Si l'humanité est un **projet**, sa fin n'est pas un destin : elle dépend de ce que les hommes feront pour la paix et la justice.",
+       "phrase": "Pour Jaurès, « l'humanité n'existe point encore » : c'est un idéal à réaliser par la paix et la justice sociale, et non un acquis condamné à disparaître."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Russell",
+        "idee": "l'espoir d'un sursaut"
+       },
+       {
+        "sens": "≠",
+        "nom": "Nietzsche",
+        "idee": "l'abandon de l'humanisme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Anders",
+        "idee": "l'humanité peut finir"
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "L'humanité peut-elle disparaître ?",
+      "u": "**Comme espèce** : [a:Anders] (Hiroshima, l'IA), [a:Neyret et Morizot] (l'habitabilité), [a:Freud] (« jusqu'au dernier »). **Comme idéal** : [a:Nietzsche] (le nihilisme), le transhumanisme et Houellebecq. **Sursaut** : [a:Russell], [a:Jaurès].",
+      "d": 0
+     },
+     {
+      "s": "L'humanisme a-t-il encore un sens aujourd'hui ?",
+      "u": "Non : [a:Nietzsche] (Dieu est mort), le posthumanisme. Oui : [a:Russell], [a:Jaurès], la théorie critique.",
+      "d": 0
+     },
+     {
+      "s": "Faut-il craindre l'avenir de l'humanité ?",
+      "u": "[a:Anders] et [a:Freud] contre [a:Russell] ; [a:Jaurès] : l'humanité est à faire.",
+      "d": 0
+     },
+     {
+      "s": "Vouloir dépasser l'homme, est-ce encore être humain ?",
+      "u": "[a:Nietzsche] (le Surhomme), le transhumanisme ; limite : Houellebecq, l'humanité qui consent à s'éteindre.",
+      "d": 0
+     },
+     {
+      "s": "Sommes-nous responsables des générations futures ?",
+      "u": "[a:Neyret et Morizot] : l'habitabilité à préserver ; [a:Anders] : le pouvoir de tout détruire.",
+      "d": 0
+     }
+    ]
+   }
   }
  ],
  "refs": [
