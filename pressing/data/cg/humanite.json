@@ -110,7 +110,33 @@
        }
       ],
       "auteur": "Aristote",
-      "reponse": "Oui : l'homme est un animal rationnel, fait pour vivre dans la cité."
+      "reponse": "Oui : l'homme est un animal rationnel, fait pour vivre dans la cité.",
+      "diss": {
+       "montre": "On peut définir l'homme comme on définit toute chose : par son genre (le vivant) et ce qui le distingue des autres vivants, le **logos**. C'est le modèle de la définition par l'**essence**.",
+       "phrase": "Pour Aristote, l'homme est un « animal politique » doué de logos : sa raison et sa vie dans la cité suffisent à le distinguer de tous les autres vivants."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Descartes",
+        "idee": "garde l'idée d'une essence, mais la trouve par l'introspection"
+       },
+       {
+        "sens": "=",
+        "nom": "Bossuet",
+        "idee": "une différence de nature, pas de degré"
+       },
+       {
+        "sens": "≠",
+        "nom": "Montaigne",
+        "idee": "définir l'homme par la raison, c'est de l'orgueil"
+       },
+       {
+        "sens": "≠",
+        "nom": "Sartre",
+        "idee": "aucune essence ne précède l'existence"
+       }
+      ]
      },
      {
       "type": "debat",
@@ -147,6 +173,27 @@
         ],
         "clair": "L'homme se distingue de tout le reste de la nature par la pensée : lui seul est un sujet, tout le reste est objet."
        }
+      ],
+      "diss": {
+       "montre": "Même en rejetant la méthode d'Aristote, on retrouve une essence : l'homme se découvre de l'intérieur comme une **chose qui pense**, unie à un corps.",
+       "phrase": "Descartes ne définit plus l'homme de l'extérieur, comme Aristote, mais de l'intérieur : en doutant de tout, il découvre qu'il est d'abord une chose qui pense."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Aristote",
+        "idee": "une essence, mais trouvée autrement"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les sciences humaines",
+        "idee": "le sujet cartésien devient un sujet assujetti"
+       },
+       {
+        "sens": "≠",
+        "nom": "Montaigne",
+        "idee": "la raison n'est pas un titre de supériorité"
+       }
       ]
      },
      {
@@ -175,6 +222,27 @@
         ],
         "clair": "Définir l'homme par une essence commune à l'espèce protège ceux qui ne remplissent pas les critères."
        }
+      ],
+      "diss": {
+       "montre": "La connaissance de Dieu sépare l'homme de l'animal par une **différence de nature**, et cette essence appartient à toute l'espèce, même au moins doué.",
+       "phrase": "Selon Bossuet, l'homme est séparé de l'animal « jusqu'à l'infini » parce qu'il connaît Dieu : la différence n'est pas de degré mais de nature."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Montaigne",
+        "idee": "Bossuet lui répond directement"
+       },
+       {
+        "sens": "=",
+        "nom": "Aristote",
+        "idee": "une essence propre à l'homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Naturalisme",
+        "idee": "l'homme n'est qu'un animal parmi les autres"
+       }
       ]
      },
      {
@@ -199,6 +267,27 @@
         ],
         "clair": "L'homme se croit supérieur parce qu'il se définit lui-même par ce qu'il croit être le seul à avoir."
        }
+      ],
+      "diss": {
+       "montre": "Chercher l'essence de l'homme dans la raison, c'est **supposer ce qu'on veut prouver** : la supériorité humaine n'est qu'un préjugé d'orgueil.",
+       "phrase": "Montaigne rabaisse la raison et élève l'animal : il y a selon lui « plus de différence de tel homme à tel homme que de tel animal à tel homme »."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Bossuet",
+        "idee": "qui « a pitié » de cette formule"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "la raison comme propre de l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Naturalisme",
+        "idee": "la frontière homme/animal s'efface"
+       }
       ]
      },
      {
@@ -221,6 +310,27 @@
           "d": "Le réductionnisme est le courant qui réduit l'ensemble des phénomènes humains à des phénomènes physico-chimiques."
          }
         ]
+       }
+      ],
+      "diss": {
+       "montre": "Même la science ne fournit pas d'essence : l'espèce humaine change et n'a jamais été seule, il y a eu **des humanités**.",
+       "phrase": "La biologie ne donne pas de définition fixe de l'homme : l'espèce n'est que la photographie, à un moment donné, d'une lignée en transformation."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "une essence fixe de l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Montaigne",
+        "idee": "l'homme n'est pas à part"
+       },
+       {
+        "sens": "=",
+        "nom": "Stiegler",
+        "idee": "l'homme est en devenir"
        }
       ]
      },
@@ -252,6 +362,27 @@
          "[a:Pic de la Mirandole]\n__Limite__ : l'homme est sans essence figée, mais il garde un horizon, entre la bête et l'ange.\nL'humanité n'est pas un état mais un **choix permanent**, et le choix peut être mauvais : on peut **perdre son humanité** sans cesser d'appartenir à l'espèce. La liberté de Sartre sera, elle, sans modèle préétabli."
         ]
        }
+      ],
+      "diss": {
+       "montre": "L'homme n'a pas de nature fixée, et c'est justement ce qui fait sa **dignité** : il peut se faire lui-même, en bien comme en mal.",
+       "phrase": "Pour Pic de la Mirandole, l'homme est admirable non parce qu'il a une nature supérieure, mais parce qu'il n'en a aucune : sa plasticité lui permet de se faire lui-même."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Sartre",
+        "idee": "l'homme se fait lui-même, mais sans modèle préétabli"
+       },
+       {
+        "sens": "=",
+        "nom": "Stiegler",
+        "idee": "le même manque, lu comme un défaut"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "une place fixée dans la nature"
+       }
       ]
      },
      {
@@ -271,6 +402,27 @@
          "Pic et Stiegler partent du même constat (l'homme est sans qualités) : pour Pic, c'est un privilège qui ouvre la liberté ; pour Stiegler, un défaut que la technique compense."
         ],
         "clair": "L'homme n'a pas de nature à lui : il doit tout inventer, à commencer par ses outils."
+       }
+      ],
+      "diss": {
+       "montre": "L'homme est **sans qualités** : il n'a pas d'origine fixe et ne se constitue que par la technique, en devenant.",
+       "phrase": "Stiegler relit le mythe de Prométhée : oublié dans la distribution des qualités, l'homme n'est que par défaut, et c'est la technique qui le fait être."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Pic de la Mirandole",
+        "idee": "le même manque, lu comme un privilège"
+       },
+       {
+        "sens": "=",
+        "nom": "Nisand",
+        "idee": "l'homme naît incomplet"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "une essence donnée d'avance"
        }
       ]
      },
@@ -295,6 +447,27 @@
          "La pierre, la table ou le chou-fleur sont déjà ce qu'ils sont ; l'homme est un projet qui se vit."
         ],
         "clair": "On ne naît pas avec une essence : on la construit par ses choix, et on en est responsable."
+       }
+      ],
+      "diss": {
+       "montre": "Il n'y a pas de nature humaine : **l'existence précède l'essence**, et l'homme est responsable de ce qu'il se fait.",
+       "phrase": "Pour Sartre, l'homme existe d'abord et se définit ensuite : il n'est rien d'autre que ce qu'il se fait, et on ne peut donc pas se cacher derrière une nature."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Pic de la Mirandole",
+        "idee": "une liberté sans nature fixée"
+       },
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "pas de nature, donc pas de discrimination"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "l'essence précède l'existence"
        }
       ]
      },
@@ -326,6 +499,27 @@
         ],
         "clair": "Si l'homme est libre de se définir, peut-il se définir en dehors de l'humain ?"
        }
+      ],
+      "diss": {
+       "montre": "L'homme a bien une **première nature**, biologique, mais elle ne suffit pas : il naît incomplet et doit se donner une seconde nature, culturelle.",
+       "phrase": "Nisand montre que l'homme naît deux fois : dans une première nature biologique, puis dans une seconde nature faite de récits, de grammaires et de prothèses."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Stiegler",
+        "idee": "l'homme se complète par la technique"
+       },
+       {
+        "sens": "≠",
+        "nom": "Sartre",
+        "idee": "il reste une première nature"
+       },
+       {
+        "sens": "=",
+        "nom": "Pic de la Mirandole",
+        "idee": "se refaire, jusqu'où ?"
+       }
       ]
      },
      {
@@ -342,6 +536,27 @@
          "[a:Ferry], [w:Qu'est-ce que l'homme ?] (2010)\nLe propre de l'homme défini par Ferry n'est pas une nature, c'est une absence de nature.\nLa **liberté**, capacité de s'écarter de tout enracinement, est la condition de la culture et de la morale : sans distance à la nature, on ne pourrait pas juger moralement le réel. **Lui assigner une nature, c'est ouvrir la voie à la discrimination** : le sexisme et le racisme supposent une essence de « la » femme, du « Noir » ou du « Juif »."
         ],
         "clair": "Dire que l'homme a une nature fixe, c'est préparer le tri entre les hommes ; sa dignité vient au contraire de sa liberté."
+       }
+      ],
+      "diss": {
+       "montre": "Le propre de l'homme n'est pas une nature mais une **absence de nature** : la liberté, et fixer une nature mène à la discrimination.",
+       "phrase": "Ferry fait de la liberté, comme capacité de s'arracher à la nature, le seul critère de l'humanité, et montre qu'assigner une nature à l'homme ouvre la voie au racisme et au sexisme."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Sartre",
+        "idee": "pas de nature humaine"
+       },
+       {
+        "sens": "=",
+        "nom": "Pic de la Mirandole",
+        "idee": "la liberté comme dignité"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "une nature fixée"
        }
       ]
      },
@@ -395,6 +610,22 @@
         ],
         "clair": "Renoncer à l'essence, c'est laisser la question de l'homme à la philosophie."
        }
+      ],
+      "diss": {
+       "montre": "Quand on prend l'homme pour objet de science, on ne trouve jamais « l'homme », mais des déterminismes et des structures qui le dissolvent.",
+       "phrase": "En étudiant l'homme scientifiquement, les sciences humaines découvrent un sujet assujetti à la société, à l'économie et à l'inconscient, plutôt qu'une essence."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Descartes",
+        "idee": "le sujet maître de lui-même"
+       },
+       {
+        "sens": "=",
+        "nom": "Foucault",
+        "idee": "l'homme est une invention récente"
+       }
       ]
      },
      {
@@ -414,6 +645,22 @@
          "Ces lignes bougent avec les époques : Grec et Barbare, homme libre et esclave, homme et femme dans l'Antiquité ; chrétien et non-chrétien ; colonisateur et colonisé à la Renaissance. Au XVIIe siècle, être fou, c'est ne pas être homme, et l'enfant n'a de droits propres qu'avec la Convention de 1989."
         ],
         "clair": "Dire qui est un homme, c'est forcément dire aussi qui ne l'est pas."
+       }
+      ],
+      "diss": {
+       "montre": "Toute définition de l'homme trace un **partage** : elle crée du commun, mais aussi un dehors (l'animal, le barbare, le sous-homme).",
+       "phrase": "Définir l'humanité, c'est toujours la partager : on dit ce que les hommes ont en commun, mais on fixe aussi une frontière au-delà de laquelle les règles ne valent plus."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Fontenay",
+        "idee": "le critère qui définit l'homme permet de trier"
+       },
+       {
+        "sens": "≠",
+        "nom": "Bossuet",
+        "idee": "une définition par l'espèce peut inclure"
        }
       ]
      },
@@ -450,6 +697,27 @@
          "[a:Ferry]\n__Limite__ : l'argument de la trajectoire est fragile.\nIl ne vaut pas pour la personne qui ne sera jamais capable de réciprocité. C'est précisément sur ce point que **Singer** attaque."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Fixer une nature humaine prépare la discrimination, mais l'**humanisme abstrait** permet de respecter tout homme indépendamment de ses capacités.",
+       "phrase": "Ferry montre que le racisme et le sexisme supposent une essence de « la femme » ou du « Noir », et lui oppose un humanisme qui respecte l'homme quelles que soient ses appartenances."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Singer",
+        "idee": "la valeur dépend des capacités actuelles"
+       },
+       {
+        "sens": "=",
+        "nom": "Fontenay",
+        "idee": "traiter chacun comme pleinement humain"
+       },
+       {
+        "sens": "=",
+        "nom": "Sartre",
+        "idee": "pas de nature, donc pas d'essence de groupe"
+       }
       ]
      },
      {
@@ -480,6 +748,27 @@
          "Vacher de Lapouge, théoricien du racisme (1854-1936), proposait de « fabriquer » des ouvriers dociles, des « demi-hommes », par hybridation avec des grands singes."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Si l'on juge un être sur ses capacités, certains humains passent après certains animaux : Singer **assume** cette exclusion.",
+       "phrase": "Singer refuse le « privilège de l'espèce » : seule compte la capacité de souffrir, au risque de placer certains handicapés en dessous de certains animaux."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "l'humanisme abstrait"
+       },
+       {
+        "sens": "≠",
+        "nom": "Fontenay",
+        "idee": "une analyse « indécente »"
+       },
+       {
+        "sens": "≠",
+        "nom": "Bossuet",
+        "idee": "l'espèce inclut le moins doué"
+       }
       ]
      },
      {
@@ -503,6 +792,27 @@
         "p": [
          "[a:Bossuet]\n__Limite__ : comme Descartes, Bossuet fait reposer la différence sur une capacité, l'**invention**.\nLes hommes les plus « stupides » trouvent au moins un signe : celui qui n'en trouverait aucun serait-il encore homme ? Le critère reste là, même placé très bas."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "Une définition par l'**espèce** n'exclut pas : elle protège ceux qu'une définition par la performance laisserait dehors.",
+       "phrase": "Pour Bossuet, la perfection de l'âme se mesure à l'espèce et non à l'individu : le moins doué des hommes reste donc pleinement homme."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Singer",
+        "idee": "la valeur selon les capacités"
+       },
+       {
+        "sens": "=",
+        "nom": "Fontenay",
+        "idee": "ne pas définir l'homme par une performance"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les frontières de l'humanité",
+        "idee": "toute définition exclut"
        }
       ]
      },
@@ -537,6 +847,22 @@
          "[a:L'humanitaire]\n__Limite__ : l'humanitaire agit au nom de la **dignité**, et se référer à la dignité, c'est déjà définir l'homme.\nPour protéger l'homme, il faut savoir qui l'on protège. On retrouve un minimum : appartenir à l'humanité, c'est être reconnu comme **libre**, **conscient**, **égal** à ses semblables, et capable à ce titre de **fraternité**. Toute la question est alors de savoir qui est mon semblable."
         ]
        }
+      ],
+      "diss": {
+       "montre": "On ne peut pas protéger l'homme sans savoir qui l'on protège : même l'humanitaire, qui refuse de définir, retrouve la **dignité**.",
+       "phrase": "L'humanitaire soigne le bourreau comme la victime pour n'exclure personne, mais en agissant au nom de la dignité, il retrouve malgré lui une définition minimale de l'homme."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "respecter tout homme"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les frontières de l'humanité",
+        "idee": "refuser de tracer une frontière"
+       }
       ]
      },
      {
@@ -567,6 +893,27 @@
          "Anne, la fille trisomique de De Gaulle, meurt en 1948. Sur sa tombe, il dit : « Maintenant elle est comme les autres. » Fontenay y voit un « désespérant aveu : la mort a réussi là où l'homme a échoué »."
         ],
         "clair": "On ne vérifie pas si quelqu'un est humain : on décide de le traiter comme tel."
+       }
+      ],
+      "diss": {
+       "montre": "Définir l'humanité par une capacité, c'est exclure ; il faut donc en faire un **devoir** : traiter chacun comme pleinement humain.",
+       "phrase": "Fontenay montre que tout critère de l'humanité finit par trier les hommes, et propose de faire de l'humanité non plus un constat mais une exigence morale."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Singer",
+        "idee": "une hiérarchie entre les êtres"
+       },
+       {
+        "sens": "=",
+        "nom": "Bossuet",
+        "idee": "l'espèce plutôt que la performance"
+       },
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "l'humanisme abstrait"
        }
       ]
      },
@@ -603,6 +950,22 @@
         ],
         "clair": "La langue fait de l'homme blanc, ou masculin, la norme de l'humain."
        }
+      ],
+      "diss": {
+       "montre": "La définition de l'homme peut être imposée par le **dominant** : celui qui n'y correspond pas doit s'y conformer pour être reconnu.",
+       "phrase": "Fanon montre que le colonisé doit adopter la langue et le modèle du colonisateur pour être reconnu comme homme : la définition de l'humanité devient un instrument de domination."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Les frontières de l'humanité",
+        "idee": "colonisateur et colonisé"
+       },
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "une essence assignée pour discriminer"
+       }
       ]
      },
      {
@@ -627,6 +990,22 @@
         "p": [
          "[a:Hume], [w:Traité de la nature humaine] (1739-1740)\n__Limite__ : « nous-mêmes ne sommes pas seulement les êtres qui raisonnent, mais aussi l'un des objets sur lesquels nous raisonnons ».\nC'est le problème de l'**objectivité** : des hommes prennent pour objet d'autres hommes. Et l'homme n'est pas une chose qu'on peut manipuler à volonté : l'expérimentation y est limitée, et il faut se garder de généraliser trop vite."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "On peut chercher à **constater** ce qu'est l'homme par la méthode expérimentale, mais l'homme y est juge et partie.",
+       "phrase": "Hume veut fonder une science de l'homme sur l'observation et l'expérience, mais reconnaît que nous sommes à la fois ceux qui raisonnent et l'objet sur lequel nous raisonnons."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Les sciences humaines",
+        "idee": "son projet s'accomplit au XIXe siècle"
+       },
+       {
+        "sens": "≠",
+        "nom": "Wolff",
+        "idee": "définir l'homme est une décision"
        }
       ]
      },
@@ -711,6 +1090,27 @@
          "[a:Les sciences humaines]\n__Limite__ : cette définition a une portée **critique**, mais elle pose un problème moral.\nElle montre que ce qu'on croyait naturel (une hiérarchie sociale, un rôle assigné à un sexe) est produit par l'histoire. Mais un homme sans liberté n'est plus responsable. On peut répondre que **connaître ses déterminismes, c'est déjà commencer à s'en libérer** : le sujet assujetti reste capable de se savoir assujetti."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Le constat scientifique ne trouve pas l'homme : il le **dissout** dans des déterminismes, ce qui pose la question de la liberté.",
+       "phrase": "En voulant constater ce qu'est l'homme, les sciences humaines montrent qu'il est déterminé par la société, l'économie et l'inconscient, au point de « dissoudre » l'homme."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Hume",
+        "idee": "le projet d'une science de l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Foucault",
+        "idee": "l'homme comme figure du savoir"
+       },
+       {
+        "sens": "≠",
+        "nom": "Sartre",
+        "idee": "l'homme se fait librement"
+       }
       ]
      },
      {
@@ -732,6 +1132,22 @@
          "src": "Foucault, Les Mots et les Choses (1966)"
         },
         "clair": "« L'homme » n'est pas une chose qu'on a découverte : c'est une manière de penser apparue à un moment de l'histoire."
+       }
+      ],
+      "diss": {
+       "montre": "« L'homme » n'est ni découvert ni librement choisi : c'est une **construction historique** du savoir, récente et peut-être provisoire.",
+       "phrase": "Pour Foucault, l'homme comme objet de savoir est une invention du XIXe siècle, qui pourrait s'effacer « comme à la limite de la mer un visage de sable »."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Les sciences humaines",
+        "idee": "elles ont inventé leur objet"
+       },
+       {
+        "sens": "≠",
+        "nom": "Hume",
+        "idee": "un constat objectif"
        }
       ]
      },
@@ -765,6 +1181,27 @@
          "Même le crime contre l'humanité est commis au nom d'une idée de l'humanité : le bourreau ne pense pas détruire l'humanité, il pense défendre la sienne."
         ]
        }
+      ],
+      "diss": {
+       "montre": "Définir l'homme, c'est toujours dire ce qu'il **doit être** : chaque époque s'autodétermine, et l'humanité est un concept normatif.",
+       "phrase": "Wolff montre que chaque définition de l'homme, de l'animal rationnel à l'animal comme les autres, est un acte d'autodétermination qui dessine un idéal humain."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Sartre",
+        "idee": "en me choisissant, je choisis l'homme"
+       },
+       {
+        "sens": "=",
+        "nom": "Vercors",
+        "idee": "la frontière est décidée"
+       },
+       {
+        "sens": "≠",
+        "nom": "Hume",
+        "idee": "un simple constat"
+       }
       ]
      },
      {
@@ -793,6 +1230,27 @@
          "[a:Vercors]\n__Limite__ : la décision de Vercors tranche encore par un **critère**, la rupture revendiquée avec la nature.\nOn peut lui objecter, avec **Fontenay**, qu'un être incapable de rien revendiquer, comme son frère Gaspard, serait exclu par cette définition. Fontenay fait aussi de l'humanité une décision, mais une décision qui refuse tout critère."
         ]
        }
+      ],
+      "diss": {
+       "montre": "La science ne peut pas trancher où commence l'homme : la frontière est **décidée**, et cette décision est politique.",
+       "phrase": "Dans Les Animaux dénaturés, faute de critère scientifique, c'est le Parlement qui décide que l'homme est un « animal dénaturé » : la définition de l'homme est une décision politique."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "définir, c'est décider"
+       },
+       {
+        "sens": "≠",
+        "nom": "Fontenay",
+        "idee": "un critère décidé peut encore exclure"
+       },
+       {
+        "sens": "=",
+        "nom": "Descola",
+        "idee": "la frontière dépend d'une culture"
+       }
       ]
      },
      {
@@ -813,6 +1271,22 @@
          "Se marier, avoir des enfants : même ces choix personnels proposent un modèle d'homme à tous."
         ],
         "clair": "Définir l'homme n'est pas l'affaire des savants : chacun le fait, à chaque choix, et en est responsable."
+       }
+      ],
+      "diss": {
+       "montre": "Chacun **décide** de l'homme par ses actes : en se choisissant, il choisit une image de l'homme pour toute l'humanité.",
+       "phrase": "Pour Sartre, définir l'homme n'est pas l'affaire des savants : chacun le fait à chaque choix, et en est responsable devant l'humanité entière."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Wolff",
+        "idee": "l'autodétermination"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les sciences humaines",
+        "idee": "un homme entièrement déterminé"
        }
       ]
      },
@@ -841,6 +1315,27 @@
         "p": [
          "[a:Descola]\n__Limite__ pour les autres positions : on croit constater, on décide déjà dans un cadre culturel.\nLe critère de **Ferry** (la liberté comme distance à la nature) suppose déjà le **naturalisme**. L'extension des droits aux animaux chez **Singer** reste elle aussi naturaliste : un « club » des porteurs de droits simplement élargi. La vraie question n'est plus « qu'est-ce que l'homme ? », mais « **quelle humanité voulons-nous ?** »."
         ]
+       }
+      ],
+      "diss": {
+       "montre": "La frontière entre humains et non-humains dépend de l'**ontologie** de chaque société : ce que nous croyons constater est déjà une décision culturelle.",
+       "phrase": "Descola montre qu'il existe quatre manières de séparer ou de relier humains et non-humains, et que notre coupure entre l'homme et la nature n'est que celle de l'Occident moderne."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Vercors",
+        "idee": "une frontière qui n'est pas naturelle"
+       },
+       {
+        "sens": "≠",
+        "nom": "Hume",
+        "idee": "un constat universel"
+       },
+       {
+        "sens": "≠",
+        "nom": "Ferry",
+        "idee": "son critère suppose déjà le naturalisme"
        }
       ]
      }
