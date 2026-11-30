@@ -2340,7 +2340,7 @@ a.rail-box:hover .t { color: var(--accent); }
       const b = debs[+sub[1]], aut = autOf(b), qi = qs.indexOf(b.ti), same = debs.filter(x => x.ti === b.ti), k = same.indexOf(b);
       try { sessionStorage.setItem("cgq:" + e.id, Math.max(0, qi)); } catch (er) {}
       let h = '<div class="cg-app dbf cg-lesson" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base + "/e/" + e.id, e.nom);
-      h += '<p class="label cg-kick">Culture G.' + (e.code ? ' · ' + esc(e.code) : '') + (qi >= 0 ? ' · Débat ' + (qi + 1) : '') + ' · ' + F(b.ti || e.question || "") + '</p>';
+      h += '<p class="label cg-kick">Culture G' + (e.code ? ' / ' + esc(e.code) : '') + (qi >= 0 ? ' / Débat ' + (qi + 1) : '') + ' / ' + F(b.ti || e.question || "") + '</p>';
       h += '<header class="cg-lh"><h1 class="cg-ln">' + esc(aut) + '</h1>';
       const ov = oeuvres(b); if (ov.length) h += '<p class="cg-lo">' + ov.map(o => dateG(F(o))).join('<span class="sep"> · </span>') + '</p>';
       h += '</header><div class="cg-lgrid"><div class="cg-lmain">';
@@ -2378,7 +2378,7 @@ a.rail-box:hover .t { color: var(--accent); }
       app.innerHTML = h; window.scrollTo(0, 0);
     } else {
     let h = '<div class="cg-app dbf" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base, cg.theme);
-    h += '<p class="label cg-kick">Culture G.' + (e.code ? ' · ' + esc(e.code) : '') + ' · ' + esc(e.nom) + '</p><h1 class="cg-title">' + esc(e.question || e.nom) + '</h1>';
+    h += '<p class="label cg-kick">Culture G' + (e.code ? ' / ' + esc(e.code) : '') + ' / ' + esc(e.nom) + '</p><h1 class="cg-title">' + esc(e.question || e.nom) + '</h1>';
     h += '<p class="cg-intro">' + fmt(e.dossier.chapo) + '</p>';
     if (defs.length) h += '<section class="cg-voc"><h2 class="cg-h2">Vocabulaire</h2><div class="cg-voc-grid">' + defs.map(d => '<div class="cg-glass cg-vc"><span class="t">' + esc(d.m) + '</span><span class="d">' + F(d.d) + '</span></div>').join("") + '</div></section>';
     let qSel = 0;
