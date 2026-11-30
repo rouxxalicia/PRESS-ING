@@ -644,7 +644,7 @@ body.fs-lock { overflow: hidden; }
 .cg-app { position: relative; isolation: isolate; }
 .cg-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(60% 50% at 12% 18%, rgba(140,136,130,.16), transparent 70%), radial-gradient(50% 45% at 88% 62%, rgba(150,146,140,.14), transparent 70%), radial-gradient(40% 40% at 45% 95%, rgba(107,20,36,.05), transparent 70%), linear-gradient(180deg, #fff, #f7f6f4); }
 :root[data-theme="dark"] .cg-bg { background: radial-gradient(60% 50% at 12% 18%, rgba(255,255,255,.05), transparent 70%), linear-gradient(180deg, #0c0c0b, #121211); }
-.cg-wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px 60px; }
+.cg-wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px 60px; }
 .cg-kick { margin: 26px 0 8px; color: var(--accent); }
 .cg-title { margin: 0; font-size: clamp(34px, 6.2vw, 64px); font-weight: 700; line-height: 1.02; letter-spacing: -0.03em; text-wrap: balance; max-width: 18ch; }
 .cg-intro { margin: 18px 0 0; max-width: 68ch; font-size: 17px; line-height: 1.65; color: var(--fg); opacity: .85; }
@@ -668,6 +668,31 @@ body.fs-lock { overflow: hidden; }
 :root[data-theme="dark"] .cg-seg { background: rgba(255,255,255,.08); }
 :root[data-theme="dark"] .cg-segb[aria-selected="true"] { background: rgba(255,255,255,.16); color: #fff; }
 .cg-dset[hidden] { display: none; }
+.cg-board { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); gap: 18px; margin-top: 30px; align-items: start; }
+.cg-col { display: flex; flex-direction: column; gap: 10px; }
+.cg-colh { display: flex; align-items: center; justify-content: space-between; padding: 0 4px 6px; }
+.cg-colh .cg-pill { font-size: 11px; padding: 6px 14px; }
+.cg-ac { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 16px; border-radius: 22px; background: rgba(255,255,255,.62); border: 1px solid rgba(255,255,255,.9); box-shadow: inset 0 1px 0 rgba(255,255,255,.95), 0 14px 30px -24px rgba(20,20,18,.4); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); transition: transform .2s, box-shadow .2s, background .2s; }
+.cg-ac:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.95), 0 20px 36px -22px rgba(20,20,18,.45); }
+.cg-ac:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.cg-acn { font-size: clamp(21px, 2.2vw, 25px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; color: var(--fg); transition: color .2s; }
+.cg-acr { font-size: 14.5px; line-height: 1.5; color: var(--muted); }
+.cg-acr strong { background: none; color: inherit; }
+.cg-acx { align-self: flex-end; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); opacity: 0; transition: opacity .2s; }
+.cg-ac:hover .cg-acx, .cg-ac.on .cg-acx { opacity: 1; }
+.cg-ac.on { background: #fff; box-shadow: 0 0 0 2px #ec5c07, 0 20px 36px -22px rgba(20,20,18,.45); }
+.cg-ac.on .cg-acn { color: #ec5c07; }
+.cg-pan { margin-top: 26px; padding: 26px 0 6px; border-top: 1px solid var(--line); scroll-margin-top: 90px; animation: cgpan .35s ease; }
+.cg-pan[hidden] { display: none; }
+@keyframes cgpan { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.cg-panh { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.cg-panh > div { display: flex; flex-direction: column; gap: 4px; }
+.cg-pann { font-size: clamp(30px, 4vw, 42px); font-weight: 700; letter-spacing: -0.025em; color: #ec5c07; line-height: 1.05; }
+.cg-panx { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 0; background: var(--soft); color: var(--fg); font-size: 15px; cursor: pointer; }
+:root[data-theme="dark"] .cg-ac { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.1); box-shadow: none; }
+:root[data-theme="dark"] .cg-ac.on { background: rgba(255,255,255,.1); box-shadow: 0 0 0 2px #ec5c07; }
+#app.wrap:has(.cg-wrap) { max-width: 1400px; }
+@media (max-width: 760px) { .cg-board { grid-template-columns: 1fr; gap: 22px; } .cg-acx { opacity: 1; } }
 .cg-sens .cg-seg { margin: 4px 0 16px; }
 .cg-sensp { padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
 .cg-sensp[hidden] { display: none; }
@@ -2261,25 +2286,38 @@ a.rail-box:hover .t { color: var(--accent); }
     let curQ = null, qSel = 0;
     try { qSel = Math.min(qs.length - 1, Math.max(0, +(sessionStorage.getItem("cgq:" + e.id) || 0))); } catch (er) {}
     if (qs.length > 1) h += '<div class="cg-seg" role="tablist" aria-label="Débats">' + qs.map((q, i) => '<button type="button" role="tab" class="cg-segb" data-q="' + i + '" aria-selected="' + (i === qSel) + '">' + F(q) + '</button>').join("") + '</div>';
-    debs.forEach(b => {
-      if (qs.length > 1 && b.ti !== curQ) { if (curQ !== null) h += '</div>'; curQ = b.ti; const qi = qs.indexOf(b.ti); h += '<div class="cg-dset" data-q="' + qi + '"' + (qi === qSel ? '' : ' hidden') + '>'; }
-      const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
-      h += '<details class="cg-deb"><summary><span class="cg-sum"><span class="cg-who">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || b.ti || "") + '</span></span><span class="cg-chev" aria-hidden="true"></span></summary>';
-      if (b.ti && qs.length < 2) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
-      h += '<div class="cg-rail" aria-label="Arguments : fais glisser">' + b.sp.map(sp => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
-        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (sp.lab ? esc(sp.lab) : lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
+    const pillOf = sp => { const lim = sp.sens === "limite"; return '<span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (sp.lab ? esc(sp.lab) : lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span>'; };
+    const railOf = b => '<div class="cg-rail" aria-label="Arguments : fais glisser">' + b.sp.map(sp => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
+        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '">' + pillOf(sp) + '<h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
           arg(sp.p, sp.clair) +
           (sp.cit ? '<blockquote class="cg-q2">' + F(sp.cit.t) + '<cite>' + esc(sp.cit.src) + '</cite></blockquote>' : '') +
           (sp.ex || []).map(x => '<p class="cg-ex2">' + F(x) + '</p>').join("") + '</div></article>'; }).join("") + '</div>';
-      h += '<p class="cg-hint label muted">Fais glisser →</p></details>';
+    const groups = qs.length ? qs.map(q => debs.filter(b => b.ti === q)) : [debs];
+    let bk = 0;
+    groups.forEach((gb, qi) => {
+      h += '<div class="cg-dset" data-q="' + qi + '"' + (qs.length > 1 && qi !== qSel ? ' hidden' : '') + '>';
+      if (qs.length < 2 && gb[0] && gb[0].ti) h += '<p class="cg-dq">' + F(gb[0].ti) + '</p>';
+      const cols = [];
+      gb.forEach(b => { const s0 = b.sp.find(x => x.sens !== "limite") || b.sp[0]; const key = s0.lab || s0.sens; let c = cols.find(x => x.key === key); if (!c) { c = { key: key, sp: s0, items: [] }; cols.push(c); } c.items.push(b); });
+      h += '<div class="cg-board" style="--cols:' + Math.min(cols.length, 3) + '">' + cols.map(c => '<div class="cg-col"><div class="cg-colh">' + pillOf(c.sp) + '<span class="label muted">' + c.items.length + (c.items.length > 1 ? ' positions' : ' position') + '</span></div>' + c.items.map(b => { b._k = "b" + (bk++);
+          const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
+          let rep = (b.reponse || "").replace(/^[^:]{1,48}\s:\s*/, ""); rep = rep.charAt(0).toUpperCase() + rep.slice(1);
+          return '<button type="button" class="cg-ac" data-k="' + b._k + '" aria-expanded="false"><span class="cg-acn">' + esc(aut) + '</span><span class="cg-acr">' + F(rep) + '</span><span class="cg-acx" aria-hidden="true">' + b.sp.length + ' carte' + (b.sp.length > 1 ? 's' : '') + ' →</span></button>'; }).join("") + '</div>').join("") + '</div>';
+      h += gb.map(b => { const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
+        return '<section class="cg-pan" data-k="' + b._k + '" hidden><div class="cg-panh"><div><span class="cg-pann">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || "") + '</span></div><button type="button" class="cg-panx" aria-label="Fermer">✕</button></div>' + railOf(b) + '<p class="cg-hint label muted">Fais glisser →</p></section>'; }).join("");
+      h += '</div>';
     });
-    if (curQ !== null && qs.length > 1) h += '</div>';
     const suj = e.dossier.sujets || [];
     const sujD = x => qs.length > 1 && x.d != null ? x.d : null;
     if (suj.length) h += '<section class="cg-suj"><h2 class="art-h"><span class="label">Sujets possibles</span></h2><p class="label muted cg-sjh">Touche un sujet pour voir quoi mobiliser</p><div class="cg-sgrid">' + suj.map(x => { const dq = sujD(x); return '<details class="cg-sj"' + (dq != null ? ' data-d="' + dq + '"' + (dq === qSel ? '' : ' hidden') : '') + '><summary>' + esc(x.s) + '<span class="cg-sjp" aria-hidden="true"></span></summary>' + (x.u ? '<div class="cg-sju">' + F(x.u) + '</div>' : '') + '</details>'; }).join("") + '</div></section>';
     h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom) + '</div></div>';
     app.innerHTML = h; window.scrollTo(0, 0);
     const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
+    const closeAll = root => { root.querySelectorAll(".cg-pan").forEach(x => { x.hidden = true; }); root.querySelectorAll(".cg-ac").forEach(x => { x.classList.remove("on"); x.setAttribute("aria-expanded", "false"); }); };
+    card.querySelectorAll(".cg-ac").forEach(bt => bt.addEventListener("click", () => { const set = bt.closest(".cg-dset"), pan = set.querySelector('.cg-pan[data-k="' + bt.dataset.k + '"]'), was = !pan.hidden;
+      closeAll(set); if (was) return; pan.hidden = false; bt.classList.add("on"); bt.setAttribute("aria-expanded", "true");
+      const y = pan.getBoundingClientRect().top + window.scrollY - 90; window.scrollTo({ top: y, behavior: "smooth" }); }));
+    card.querySelectorAll(".cg-panx").forEach(bt => bt.addEventListener("click", () => { const set = bt.closest(".cg-dset"), k = bt.closest(".cg-pan").dataset.k; closeAll(set); const ac = set.querySelector('.cg-ac[data-k="' + k + '"]'); if (ac) ac.scrollIntoView({ block: "center", behavior: "smooth" }); }));
     card.querySelectorAll(".cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.q;
       card.querySelectorAll(".cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
       card.querySelectorAll(".cg-dset").forEach(x => { x.hidden = x.dataset.q !== i; });
