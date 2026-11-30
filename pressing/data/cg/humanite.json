@@ -808,7 +808,352 @@
    "id": "t2",
    "code": "T2",
    "nom": "Homme et animal",
-   "question": "Différence de degré ou de nature ?"
+   "question": "Différence de degré ou de nature ?",
+   "dossier": {
+    "chapo": "La frontière entre l'homme et l'animal décide de ce qu'est l'homme et de ce qu'on doit aux bêtes. Elle se joue entre une **différence de nature** (une rupture) et une **différence de degré** (une continuité), et elle commande la question des devoirs envers les animaux.",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Aristote : l'homme, modèle du vivant",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Aristote",
+      "reponse": "Différence de nature : seul l'homme a une âme intellective, et l'animal se comprend à partir de lui.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme a une âme de plus que l'animal : l'âme intellective",
+        "p": [
+         "[a:Aristote], [w:Histoire des animaux], I, 7 et VIII, 1\nChaque vivant a une forme, qui est son âme, et les âmes s'emboîtent.\nL'**âme végétative** (les plantes) assure la nutrition et la reproduction ; l'animal y ajoute l'**âme sensitive** (sentir, désirer) ; l'homme possède les deux et l'**âme intellective**. L'âme organise une matière : c'est le modèle **hylémorphique**."
+        ],
+        "lab": "Nature",
+        "ex": [
+         "Comme on évalue une monnaie à partir d'une monnaie familière, on comprend les animaux à partir de l'homme : ils sont « des imitations de l'homme »."
+        ],
+        "clair": "L'animal est un homme en moins : on le mesure à partir de l'homme, jamais l'inverse."
+       },
+       {
+        "sens": "limite",
+        "t": "Faire de l'homme le modèle du vivant, c'est le mettre au centre",
+        "p": [
+         "[a:Aristote]\n__Limite__ : ce modèle est **anthropocentré**.\nL'homme ne découvre pas sa supériorité : il la pose au départ, en jugeant tous les vivants à son image. C'est exactement ce que Montaigne appelle la « suffisance »."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Montaigne : rabaisser l'homme, élever l'animal",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Montaigne",
+      "reponse": "Différence de degré : il y a plus d'écart entre deux hommes qu'entre un homme et un animal.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La supériorité humaine n'est qu'un préjugé d'orgueil",
+        "p": [
+         "[a:Montaigne], [w:Apologie de Raymond Sebond], Essais, II, 12 (1580)\nMontaigne humilie la raison et rapproche l'homme de l'animal : il y a « plus de différence de tel homme à tel homme que de tel animal à tel homme ».\nLes animaux font preuve de connaissance, et même de science. À l'objection de l'instinct, il répond que la raison peut se tromper, alors que la nature ne peut pas déraisonner. La supériorité humaine n'est que **suffisance** (présomption)."
+        ],
+        "lab": "Degré",
+        "ex": [
+         "La tortue qui a mangé une vipère sait se soigner ; les éléphants sont capables d'entraide et de réflexion.",
+         "L'Allemagne et l'Autriche des années 1930 montrent jusqu'où une raison collective peut déraisonner."
+        ],
+        "clair": "L'homme se croit au-dessus des bêtes parce qu'il se juge lui-même : c'est de l'orgueil, pas une preuve."
+       },
+       {
+        "sens": "limite",
+        "t": "Sa formule introduit une hiérarchie entre les hommes",
+        "p": [
+         "[a:Montaigne]\n__Limite__ : dire qu'il y a plus d'écart entre deux hommes qu'entre un homme et un animal, c'est **classer les hommes entre eux**.\n**Fontenay** refuse justement cette comparaison, qui finit par exclure les plus faibles."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Bossuet : la connaissance de Dieu",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Bossuet",
+      "reponse": "Différence de nature : l'homme connaît Dieu et invente, l'animal non.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Seul l'homme invente, parce que seul il connaît des vérités éternelles",
+        "p": [
+         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même], V, 6\nL'homme connaît Dieu, et cette connaissance place les animaux au-dessous de lui « jusqu'à l'infini ».\nLa preuve est l'**invention** : les animaux n'ont rien inventé depuis l'origine du monde. Bossuet « a pitié » de la formule de Montaigne : la perfection de l'âme se mesure à l'**espèce**, pas à l'individu."
+        ],
+        "lab": "Nature",
+        "ex": [
+         "Les sourds-muets inventent un langage avec leurs doigts ; les animaux n'ont jamais inventé un signal pour s'entendre contre l'homme."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Pascal : l'homme a une histoire",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Pascal",
+      "reponse": "Différence de nature : la raison progresse et se transmet, l'instinct reste le même.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'homme a une histoire, l'animal n'en a pas",
+        "p": [
+         "[a:Pascal], [w:Préface sur le Traité du vide] (1651)\nLa raison n'est pas sur le même plan que l'**instinct** : elle progresse.\nDans les sciences de l'expérience, chaque génération s'appuie sur la précédente pour corriger et étendre ses connaissances. Le propre de l'homme est de **transmettre, conserver et augmenter** son savoir : l'humanité devient un processus historique."
+        ],
+        "lab": "Nature",
+        "ex": [
+         "L'image de Bernard de Chartres : « Nous sommes des nains juchés sur des épaules de géants »."
+        ],
+        "clair": "L'animal refait toujours la même chose ; l'humanité, elle, apprend d'une génération à l'autre.",
+        "cit": {
+         "t": "« Toute la suite des hommes, pendant le cours de tant de siècles, doit être considérée comme un même homme qui subsiste toujours et qui apprend continuellement. »",
+         "src": "Pascal, Préface sur le Traité du vide (1651)"
+        }
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Ferry : le désintéressement",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Ferry",
+      "reponse": "Différence de nature : l'homme peut se mettre à distance de lui-même, d'où la parole désintéressée.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "La communication humaine est déclarative, celle du bonobo impérative",
+        "p": [
+         "[a:Ferry], [w:Qu'est-ce que l'homme ?] (2010)\nContre Comte-Sponville, pour qui le monde humain prolonge le monde animal, Ferry fixe un critère : la **liberté**, comme distance à la nature.\nLes travaux sur les **bonobos** montrent que leur communication a une fonction **impérative** (obtenir quelque chose) ; celle de l'homme a aussi une fonction **déclarative** (commenter le monde, partager). L'homme a donc une dimension propre, le **désintéressement**, qui vient du décentrement : se mettre à distance de soi permet d'avoir le sens de la réciprocité et d'accéder à l'universel."
+        ],
+        "lab": "Nature",
+        "clair": "Le bonobo parle pour obtenir ; l'homme parle aussi pour rien, pour partager, et c'est là qu'est la différence."
+       },
+       {
+        "sens": "limite",
+        "t": "Le critère est fixé, mais son application reste ouverte",
+        "p": [
+         "[a:Ferry]\n__Limite__ assumée : savoir qui remplit le critère est une **question empirique**.\nSi un animal se révélait capable de cette distance, il faudrait cesser de lui faire du mal. La frontière n'est donc pas dogmatique : seul le critère est fixé."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Le naturalisme : un animal parmi les autres",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Le naturalisme contemporain",
+      "reponse": "Différence de degré : ce qu'on croyait propre à l'homme se retrouve chez d'autres animaux.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Les sciences de la nature effacent la barrière entre l'homme et l'animal",
+        "p": [
+         "[a:Le naturalisme contemporain]\nPour les neurosciences, les phénomènes mentaux ne diffèrent pas des autres phénomènes naturels : l'homme est **un animal parmi les autres**.\nLa vision **moniste** écarte le dualisme corps-esprit. Ce que l'on pensait spécifique à l'homme vaut pour d'autres animaux, et même la diversité des langues s'explique comme un avantage adaptatif : la culture devient « le bras armé de la nature »."
+        ],
+        "lab": "Degré",
+        "ex": [
+         "Les céphalopodes ont trois cœurs, certains jouent, communiquent, et on peut leur apprendre un trajet.",
+         "L'ancêtre commun aux humains et aux singes était déjà bipède : ce n'est pas l'homme qui descend du singe, c'est le singe qui s'est différencié."
+        ],
+        "clair": "Plus on étudie les animaux, plus les « propres de l'homme » se révèlent partagés."
+       },
+       {
+        "sens": "limite",
+        "t": "Réduire l'homme à la biologie, c'est biologiser les sciences humaines",
+        "p": [
+         "[a:Le naturalisme contemporain]\n__Limite__ : ce programme conduit à une **biologisation** des sciences humaines, dont les objets sont réduits à la physique-chimie.\nIl ne dit plus rien de ce qui fait le sens d'une vie humaine : la morale, l'histoire, la culture."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Plutarque : Gryllos refuse de redevenir homme",
+      "ti": "Y a-t-il un propre de l'homme ?",
+      "auteur": "Plutarque",
+      "reponse": "Renversement : l'animal peut valoir mieux que l'homme.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'homme n'est pas meilleur que les bêtes",
+        "p": [
+         "[a:Plutarque], [w:Gryllos]\nDans un dialogue avec Ulysse, Gryllos, un compagnon changé en porc par Circé, **refuse de redevenir homme**.\nIl soutient que l'animal peut être plus vertueux que l'homme. La supériorité humaine n'a donc rien d'évident : l'homme peut valoir **moins** que l'animal."
+        ],
+        "lab": "Degré",
+        "clair": "Même transformé en bête, on peut préférer rester bête : être homme n'est pas forcément un progrès."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Bentham : « Peuvent-ils souffrir ? »",
+      "ti": "Avons-nous des devoirs envers les animaux ?",
+      "auteur": "Bentham",
+      "reponse": "Oui : la seule question morale est la souffrance, que les animaux partagent.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Ce qui compte moralement, c'est la capacité de souffrir",
+        "p": [
+         "[a:Bentham], [w:Introduction aux principes de la morale et de la législation], chap. XVII (1789)\nFondateur de l'**utilitarisme**, Bentham remplace la question de la raison par une autre : « **Peuvent-ils souffrir ?** »\nIl distingue la **sensibilité physique** (éprouver douleur et plaisir), partagée avec les animaux, et la **sensibilité morale** (discerner le bien du mal, percevoir la souffrance de l'autre). Dire que l'homme est sensible ne le distingue donc pas vraiment de l'animal."
+        ],
+        "clair": "Peu importe que l'animal parle ou raisonne : s'il souffre, sa souffrance compte."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Rousseau : la pitié s'étend à l'animal",
+      "ti": "Avons-nous des devoirs envers les animaux ?",
+      "auteur": "Rousseau",
+      "reponse": "Oui : la pitié, répugnance à voir souffrir tout être sensible, nous oblige envers les bêtes.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La pitié nous oblige envers tout être sensible",
+        "p": [
+         "[a:Rousseau], [w:Discours sur l'origine et les fondements de l'inégalité parmi les hommes] (1755)\nDeux sentiments innés précèdent la raison : l'**amour de soi** et la **pitié**, répugnance à voir souffrir un être semblable.\nLa pitié tempère l'instinct de conservation et rend possible la vie en société. Comme nous avons conscience de notre sensibilité et de celle de l'animal, il est de notre **devoir** de faire en sorte qu'il ne souffre pas."
+        ],
+        "clair": "On n'a pas besoin de raisonner pour ne pas vouloir faire souffrir : ce sentiment vaut aussi pour les bêtes."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Montaigne : la cruauté s'apprend sur les bêtes",
+      "ti": "Avons-nous des devoirs envers les animaux ?",
+      "auteur": "Montaigne",
+      "reponse": "Oui : la cruauté envers les animaux prépare celle envers les hommes.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La cruauté envers les animaux prépare la cruauté envers les hommes",
+        "p": [
+         "[a:Montaigne], [w:De la cruauté], Essais, II, 11\nMontaigne « invente » l'**inhumanité** au sens moral, tournée vers les bêtes.\nRespecter l'animal n'est pas seulement une affaire de bonté : c'est une protection contre la cruauté humaine elle-même."
+        ],
+        "ex": [
+         "À Rome, on est passé des combats de bêtes aux gladiateurs."
+        ],
+        "cit": {
+         "t": "« Nature a, ce crains-je, elle-même attaché à l'homme quelque instinct à l'inhumanité. »",
+         "src": "Montaigne, Essais, II, 11"
+        }
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Singer : contre le privilège de l'espèce",
+      "ti": "Avons-nous des devoirs envers les animaux ?",
+      "auteur": "Singer",
+      "reponse": "Oui, et des droits : l'égalité des intérêts vaut pour tout être capable de souffrir.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Refuser des droits aux animaux, c'est du spécisme",
+        "p": [
+         "[a:Singer], [w:La Libération animale] (1975)\nDans la lignée de Bentham, Singer fonde l'**antispécisme** : privilégier son espèce est aussi injuste que privilégier sa race.\nCe qui compte n'est pas l'appartenance à l'espèce, mais la **capacité de souffrir** : les intérêts de tous les êtres sensibles doivent être pris en compte de manière égale."
+        ],
+        "clair": "Pour Singer, préférer un homme à un animal simplement parce qu'il est homme, c'est une discrimination."
+       },
+       {
+        "sens": "limite",
+        "t": "L'égalité des êtres sensibles peut se retourner contre les plus faibles des hommes",
+        "p": [
+         "[a:Guillebaud], [w:Le Principe d'humanité] (2001)\n__Limite__ : le raisonnement est **réversible**. Élever l'animal peut aussi rabaisser l'humain.\nSinger en vient à sacrifier le handicapé mental plutôt que le chien : la gradation ouvre la voie à l'idée de **sous-humanité**."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Ferry : des devoirs, pas des droits",
+      "ti": "Avons-nous des devoirs envers les animaux ?",
+      "auteur": "Ferry",
+      "reponse": "Oui, des devoirs, mais pas de droits : seul l'homme peut avoir des droits, parce que seul il a des devoirs.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "Nous avons des devoirs envers les animaux, mais ils n'ont pas de droits",
+        "p": [
+         "[a:Ferry], [w:Qu'est-ce que l'homme ?] (2010)\nDes **droits subjectifs** supposent des devoirs : parler de « droits » des animaux est donc, pour Ferry, une absurdité.\nLes droits de l'homme incluent des **devoirs d'assistance** : l'homme peut venir en aide aux animaux, la réciproque n'existe pas. Il faut parler de **devoirs** envers eux, à commencer par celui de ne pas les faire souffrir inutilement. Leurs droits ne sont qu'« **objectifs** », comme ceux des monuments qu'on protège."
+        ],
+        "lab": "Nuance",
+        "clair": "On doit protéger les animaux, comme on protège un monument ; mais ce n'est pas eux qui réclament leurs droits."
+       },
+       {
+        "sens": "limite",
+        "t": "L'humanisme abstrait ne règle pas les cas limites",
+        "p": [
+         "[a:Ferry]\n__Limite__ : si les droits supposent des devoirs, le nourrisson ou le handicapé sévère n'en ont pas non plus.\nFerry répond par la **trajectoire** (le nourrisson deviendra actif), mais l'argument ne vaut pas pour celui qui ne le deviendra jamais : c'est là que Singer attaque."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Descola : le dualisme homme/animal n'a rien d'universel",
+      "ti": "Avons-nous des devoirs envers les animaux ?",
+      "auteur": "Descola",
+      "reponse": "Au-delà des devoirs : il faut sortir de l'opposition entre l'homme et le reste du vivant.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "Opposer l'homme à l'animal est une idéologie occidentale",
+        "p": [
+         "[a:Descola], [w:Par-delà nature et culture] (2005)\nL'opposition nature/culture et homme/animal n'est pas un fait mais une **idéologie** propre à l'Occident moderne.\nElle fait croire que l'esprit n'existe que chez l'homme, fonde une supériorité et une relation de **domination** sur le vivant. Pour Descola, la nature n'est pas l'autre de l'homme, mais un milieu qui nous traverse."
+        ],
+        "lab": "Dépassement",
+        "ex": [
+         "Pour les Achuar d'Amazonie, la forêt est un espace humanisé et les animaux sont des presque-humains, dotés d'un esprit et respectés comme des hommes."
+        ],
+        "clair": "Le problème n'est pas de savoir quels droits donner aux animaux, mais d'avoir séparé l'homme du vivant."
+       },
+       {
+        "sens": "limite",
+        "t": "Même l'extension des droits reste prise dans le naturalisme",
+        "p": [
+         "[a:Descola]\n__Limite__ pour Singer : étendre les droits aux animaux sensibles, c'est garder l'idée que certains êtres ont **intrinsèquement** des propriétés qui leur donnent des droits, avec un « club » simplement élargi.\nCe n'est pas une sortie du naturalisme. On peut rapprocher Descola de **Canguilhem** : le dualisme homme/animal mène à un rapport destructeur à l'environnement."
+        ]
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "Y a-t-il un propre de l'homme ?",
+      "u": "**Nature** : [a:Aristote], [a:Bossuet], [a:Pascal] (l'histoire), [a:Ferry] (le désintéressement). **Degré** : [a:Montaigne], le naturalisme (céphalopodes, bipédie). **Renversement** : [a:Plutarque].",
+      "d": 0
+     },
+     {
+      "s": "L'homme est-il un animal comme les autres ?",
+      "u": "[a:Montaigne] contre [a:Bossuet] ; [a:Aristote] fait de l'homme le modèle du vivant.",
+      "d": 0
+     },
+     {
+      "s": "La raison nous rend-elle supérieurs ?",
+      "u": "[a:Montaigne] : la raison peut déraisonner (années 1930) ; [a:Pascal] : elle seule progresse et se transmet.",
+      "d": 0
+     },
+     {
+      "s": "Avons-nous des devoirs envers les animaux ?",
+      "u": "**Oui** : [a:Bentham], [a:Rousseau], [a:Montaigne] (la cruauté). **Des droits** : [a:Singer]. **Des devoirs, pas des droits** : [a:Ferry]. **Dépassement** : [a:Descola].",
+      "d": 1
+     },
+     {
+      "s": "Les animaux ont-ils des droits ?",
+      "u": "[a:Singer] contre [a:Ferry] (droits objectifs) ; [a:Descola] : l'extension des droits reste naturaliste.",
+      "d": 1
+     },
+     {
+      "s": "La cruauté envers les animaux est-elle inhumaine ?",
+      "u": "[a:Montaigne] : des combats de bêtes aux gladiateurs ; [a:Rousseau] : la pitié vaut pour tout être sensible.",
+      "d": 1
+     }
+    ]
+   }
   },
   {
    "id": "t3",
@@ -820,7 +1165,211 @@
    "id": "t4",
    "code": "T4",
    "nom": "Devenir humain",
-   "question": "Naît-on homme ou le devient-on ?"
+   "question": "Naît-on homme ou le devient-on ?",
+   "dossier": {
+    "chapo": "Le mot « humanité » désigne à la fois l'espèce, qu'on reçoit à la naissance, et une qualité, qu'il faut conquérir. Toute la question est de savoir ce qui fait passer de l'un à l'autre : la nature, la culture, ou les autres.",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Wolff : être un humain, être humain",
+      "ti": "Naît-on homme ou le devient-on ?",
+      "auteur": "Wolff",
+      "reponse": "On naît un humain, on devient humain : la première humanité est reçue, la seconde à conquérir.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Appartenir à l'espèce ne suffit pas à être humain",
+        "p": [
+         "[a:Wolff], [w:Notre humanité, d'Aristote aux neurosciences] (2010)\nLe mot « humanité » est **équivoque** : il désigne l'ensemble des hommes (un fait biologique) et la qualité morale attachée au fait d'être homme (une valeur).\nD'où la distinction entre « **être un humain** » (appartenir à l'espèce) et « **être humain** » (avoir de l'humanité) : « nous naissons humains mais être humain, c'est différent ». L'appartenance biologique ne confère aucune vertu innée."
+        ],
+        "lab": "On le devient",
+        "clair": "On reçoit l'espèce à la naissance ; la bonté, on doit la conquérir."
+       },
+       {
+        "sens": "non",
+        "t": "L'hominisation n'est pas l'humanisation",
+        "p": [
+         "[a:Leroi-Gourhan], [w:Le Geste et la Parole] (1964-1965)\nL'**hominisation** est l'apparition de l'espèce humaine, rendue possible par la technique ; l'**humanisation**, le fait de devenir humain, n'est jamais acquise.\nL'hominisation repose sur trois critères : la **station verticale**, la **libération de la main** (l'outil), la **face courte** (la vue remplace l'odorat). Le cerveau vient après. Mais un progrès technique n'est pas un progrès moral."
+        ],
+        "lab": "On le devient",
+        "ex": [
+         "Le téléphone ou l'intelligence artificielle sont des avancées technologiques, pas des améliorations morales."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Mill : un être perfectible",
+      "ti": "Naît-on homme ou le devient-on ?",
+      "auteur": "Mill",
+      "reponse": "On le devient : l'homme ne se satisfait pas d'être un animal, il doit se développer.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Être homme, c'est s'accomplir et échapper à l'animalité",
+        "p": [
+         "[a:Mill], [w:L'utilitarisme] (1863)\nL'animalité se contente de ce qu'elle est, sans progrès ; l'homme ne se satisfait pas d'être simplement animal.\nL'homme est **perfectible** : il est conscient d'être **inachevé** et d'avoir à se développer, individuellement et à travers les siècles. Être homme, c'est **s'accomplir**."
+        ],
+        "lab": "On le devient",
+        "clair": "L'animal est déjà tout ce qu'il peut être ; l'homme, jamais."
+       },
+       {
+        "sens": "limite",
+        "t": "La perfectibilité peut nourrir le rêve d'un homme augmenté",
+        "p": [
+         "[a:Mill]\n__Limite__ : le **transhumanisme** prolonge l'idée de perfectibilité (Rousseau, Mill) : l'homme serait en marche constante vers un mieux.\nMais il importe dans le corps la logique de croissance du capitalisme : devenir humain risque de devenir dépasser l'humain."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Cicéron : les lettres me rendent humain",
+      "ti": "Naît-on homme ou le devient-on ?",
+      "auteur": "Cicéron",
+      "reponse": "On le devient par la culture : les lettres font grandir ce qu'il y a d'humain en moi.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "La culture des lettres fait grandir l'humanité en l'homme",
+        "p": [
+         "[a:Cicéron], [w:Pro Archia]\nÉloge des lettres, qui développe l'idée d'un **progrès moral** de l'individu.\nLes lettres me mettent en contact avec des **exemples** d'hommes dont la vie est exemplaire : l'homme a besoin de modèles moraux. Elles rendent éloquent, consolent et embellissent la vie à tout âge. Elles **me rendent humain**."
+        ],
+        "lab": "On le devient",
+        "ex": [
+         "C'est l'origine des *studia humanitatis* : à la Renaissance, « faire ses humanités », c'est étudier le latin, le grec et l'Antiquité pour accomplir l'homme ([w:Gargantua])."
+        ],
+        "clair": "Lire les grands auteurs, ce n'est pas un loisir : c'est une manière de devenir plus humain."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Nisand : naître deux fois",
+      "ti": "Naît-on homme ou le devient-on ?",
+      "auteur": "Nisand",
+      "reponse": "On naît homme, mais incomplet : il faut naître une seconde fois dans la culture.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'homme naît inachevé et doit se donner une seconde nature",
+        "p": [
+         "[a:Nisand], [w:Où va l'humanité ?] (2013)\nL'homme est le seul vivant qui naît **incomplet** (**néoténie**). Il naît donc deux fois : dans la **première nature** (biologique), puis dans la **seconde** (culturelle).\nLa seconde nature a trois suppléments : les **récits**, les **grammaires** et les **prothèses**."
+        ],
+        "lab": "On naît homme",
+        "ex": [
+         "Naître sourd profond empêche de rencontrer correctement cette seconde nature, ce qui n'est pas le cas de la cécité."
+        ],
+        "clair": "Il y a bien une nature humaine, mais elle ne suffit pas : sans culture, l'homme reste inachevé."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Truffaut : l'enfant sauvage",
+      "ti": "Peut-on devenir humain sans les autres ?",
+      "auteur": "Truffaut",
+      "reponse": "Non : Victor a les dispositions, mais rien ne lui a été transmis ; c'est la relation qui l'humanise.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Sans transmission, les dispositions humaines restent lettre morte",
+        "p": [
+         "[a:Truffaut], [w:L'Enfant sauvage] (1970)\nLe docteur **Itard** recueille un enfant sauvage, nu, muet, marchant à quatre pattes, et l'éduque.\nDeux regards s'opposent : **Pinel** le déclare « idiot » et l'abandonne ; **Itard** le nomme **Victor** et décide qu'il est éducable : il est idiot parce qu'il n'a pas été éduqué. Victor a les dispositions **naturelles**, mais rien ne lui a été **transmis**."
+        ],
+        "ex": [
+         "Itard punit Victor à tort ; Victor fugue, mais revient. Même la contrainte affirme son humanité, puisqu'elle suppose un autre qui exige."
+        ],
+        "clair": "On ne devient pas humain tout seul : il faut quelqu'un qui vous parle et vous attend."
+       },
+       {
+        "sens": "limite",
+        "t": "L'éducation n'humanise pas tout l'homme",
+        "p": [
+         "[a:Truffaut]\n__Limite__ : Victor ne parlera jamais. L'éducation n'humanise pas tout : c'est la **relation** entre Victor et Itard qui le fait avancer.\nLe film ruine aussi le mythe du **bon sauvage** : l'état de nature ne rend pas Victor heureux. Et la frontière passe ici **à l'intérieur** de l'espèce : on peut être humain par la biologie sans l'être encore par la culture."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Arendt : parler ensemble",
+      "ti": "Peut-on devenir humain sans les autres ?",
+      "auteur": "Arendt",
+      "reponse": "Non : c'est le discours partagé qui humanise le monde.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Le langage partagé fait du monde notre monde",
+        "p": [
+         "[a:Arendt], [w:Vies politiques] (1974)\nArendt revient au sens premier de l'**amitié** : le discours est l'outil commun qui permet de parler du monde et de nous-mêmes.\nIl fonde une relation pacifique, celle d'un « **parler ensemble** ». Le langage est au principe de l'**humanisation du monde** : la capacité à faire **du** monde **notre** monde. Nommer, c'est pouvoir maîtriser."
+        ],
+        "ex": [
+         "Ne pas nommer revient à circonscrire, comme Voldemort, « celui dont on ne doit pas prononcer le nom »."
+        ],
+        "clair": "Le monde ne devient humain que quand on en parle à plusieurs."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Elias : le processus de civilisation",
+      "ti": "Peut-on devenir humain sans les autres ?",
+      "auteur": "Elias",
+      "reponse": "Non : la civilisation est une construction collective, lente et fragile.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "La civilisation est un apprentissage collectif de la maîtrise de soi",
+        "p": [
+         "[a:Elias], [w:Le Processus de civilisation] (1939)\nLa civilisation n'est pas naturelle : elle résulte d'un long processus où les **contraintes extérieures** sur la violence deviennent des **contraintes intériorisées** (autocontrôle).\nOn devient civilisé par la société, au fil des générations."
+        ],
+        "clair": "Ne pas frapper, se tenir, se contrôler : tout cela s'apprend en société, sur des siècles."
+       },
+       {
+        "sens": "limite",
+        "t": "Ce qui a été construit peut se défaire",
+        "p": [
+         "[a:Elias]\n__Limite__ : si la civilisation est construite, elle peut se défaire : **l'humanité est fragile**.\nLe XXe siècle montre que l'on peut organiser la barbarie au cœur d'une société très civilisée (Horkheimer et Adorno)."
+        ]
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "Naît-on homme ou le devient-on ?",
+      "u": "**On le devient** : [a:Wolff] (être un humain / être humain), [a:Mill] (perfectibilité), [a:Cicéron] (les lettres), [a:Leroi-Gourhan] (hominisation n'est pas humanisation). **On naît homme, mais incomplet** : [a:Nisand].",
+      "d": 0
+     },
+     {
+      "s": "L'humanité est-elle une conquête ?",
+      "u": "[a:Mill] : l'homme est inachevé ; limite : le transhumanisme prolonge cette idée.",
+      "d": 0
+     },
+     {
+      "s": "La culture rend-elle humain ?",
+      "u": "[a:Cicéron] et les *studia humanitatis* ; [a:Nisand] : la seconde nature.",
+      "d": 0
+     },
+     {
+      "s": "Peut-on devenir humain sans les autres ?",
+      "u": "[a:Truffaut] (Victor, Pinel contre Itard), [a:Arendt] (parler ensemble), [a:Elias] (l'autocontrôle intériorisé).",
+      "d": 1
+     },
+     {
+      "s": "Le langage fait-il l'homme ?",
+      "u": "[a:Arendt] : humaniser le monde en le nommant ; mais Victor ne parlera jamais et reste humain ([a:Truffaut]).",
+      "d": 1
+     },
+     {
+      "s": "La civilisation rend-elle l'homme meilleur ?",
+      "u": "[a:Elias] : elle pacifie, mais reste fragile.",
+      "d": 1
+     }
+    ]
+   }
   },
   {
    "id": "t5",
@@ -832,7 +1381,311 @@
    "id": "t6",
    "code": "T6",
    "nom": "Humanité et inhumanité",
-   "question": "Faire preuve d'humanité, et ce que révèle l'inhumain"
+   "question": "Faire preuve d'humanité, et ce que révèle l'inhumain",
+   "dossier": {
+    "chapo": "L'inhumanité n'est pas l'absence d'humanité : seul un homme peut être inhumain. Les catastrophes du XXe siècle obligent à se demander si l'humanité peut se perdre, et sur quoi fonder une dignité qui résiste.",
+    "blocs": [
+     {
+      "type": "debat",
+      "titre": "Levi : la démolition d'un homme",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Levi",
+      "reponse": "Oui, on peut perdre son humanité sans cesser d'être un homme, mais elle peut se refaire à plusieurs.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "On peut défaire l'humanité d'un homme sans le tuer",
+        "p": [
+         "[a:Levi], [w:Si c'est un homme] (1947)\nLe camp sépare ce que le mot « humanité » réunit : l'**appartenance à l'espèce** et la **qualité d'être humain**.\nÀ l'entrée, on retire le nom (remplacé par le matricule 174 517), les vêtements, les cheveux, les objets : chacun porte une part de l'identité. Levi parle de « **la démolition d'un homme** » : l'humanité est un édifice qu'on défait pièce par pièce. Si elle était une essence donnée avec l'espèce, on ne pourrait pas la retirer."
+        ],
+        "ex": [
+         "Les « musulmans » (chap. 9) marchent et travaillent encore, mais toute volonté s'est éteinte en eux."
+        ],
+        "clair": "On peut rester vivant et biologiquement humain, tout en ayant été vidé de tout ce qui fait une personne."
+       },
+       {
+        "sens": "oui",
+        "t": "L'humanité dépend du regard des autres",
+        "p": [
+         "[a:Levi], [w:Si c'est un homme] (1947), chap. 17\nL'expérience est « non humaine » quand « l'homme a été un **objet** aux yeux de l'homme ».\nCe n'est pas la souffrance qui rend inhumain, c'est d'être regardé comme une chose : l'inhumain est un **rapport**, pas un état du corps."
+        ],
+        "ex": [
+         "À l'examen de chimie, le Doktor Pannwitz regarde Levi comme à travers la vitre d'un aquarium ; le Kapo s'essuie la main sur son épaule comme sur un chiffon."
+        ]
+       },
+       {
+        "sens": "nuance",
+        "t": "L'humanité se refait par le geste gratuit",
+        "p": [
+         "[a:Levi], [w:Si c'est un homme] (1947), chap. 12 et 17\nSi l'humanité peut être détruite, elle peut être **rendue**, par un geste qui sort de la logique de survie.\n**Lorenzo**, ouvrier civil, apporte à Levi de la soupe pendant six mois sans rien demander : « C'est à Lorenzo que je dois de n'avoir pas oublié que moi aussi j'étais un homme. » Après le départ des SS, des malades partagent leur pain : les détenus commencent à « **apprendre à redevenir des hommes** »."
+        ],
+        "lab": "Nuance",
+        "clair": "L'humanité ne se possède pas : elle se transmet, d'un homme à un autre, par un don."
+       },
+       {
+        "sens": "limite",
+        "t": "Une dignité résiste encore",
+        "p": [
+         "[a:Levi]\n__Limite__ : Levi dit que l'existence dépend « **pour une bonne part** » du regard des autres, pas entièrement.\n**Steinlauf** se lave dans l'eau sale pour refuser son consentement à sa propre dégradation : la dignité reste possible, mais héroïque et rare. **Antelme** ([w:L'Espèce humaine], 1947) soutient que les SS ne peuvent pas faire sortir les déportés de l'espèce."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Glazer : les bourreaux restent des hommes",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Glazer",
+      "reponse": "Oui, du côté des bourreaux : on perd son humanité morale en cessant de voir l'autre comme un semblable.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "L'inhumanité des bourreaux vient d'un refus de voir",
+        "p": [
+         "[a:Glazer], [w:La Zone d'intérêt] (2023)\nLa famille Höss vit dans une villa collée au mur d'Auschwitz : fleurs, piscine, enfants, et de l'autre côté des cris que personne ne relève.\nLes Höss sont pleinement humains au sens biologique et social ; c'est l'humanité au sens moral, **voir l'autre comme un semblable**, qui a disparu. On peut retirer à des hommes leur humanité sans les toucher, en cessant de les voir."
+        ],
+        "ex": [
+         "Les ingénieurs de Topf & Söhne présentent un four crématoire « continu » comme dans une réunion d'affaires."
+        ],
+        "clair": "On peut être un bon père de famille et gérer un camp d'extermination."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Horkheimer et Adorno : inhumains par excès de culture",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Horkheimer et Adorno",
+      "reponse": "Oui, et le XXe siècle découvre qu'on peut la perdre par excès de raison.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La raison peut organiser la barbarie",
+        "p": [
+         "[a:Horkheimer et Adorno], [w:La Dialectique de la raison] (1944)\nLe progrès devait conduire à un monde libre, pacifique et sans famine ; le XXe siècle a produit une nouvelle barbarie.\nLe progrès des pouvoirs de la raison renforce un pouvoir qui tend à **anéantir la raison** : la raison devient **instrumentale**, elle calcule les moyens sans juger les fins. Les principes humanistes (vérité, justice, dignité) deviennent des mots vides parce qu'ils échappent au calcul."
+        ],
+        "ex": [
+         "Les camps d'extermination et l'univers concentrationnaire soviétique : la rationalité, avec toute sa rigueur, mise au service de la destruction."
+        ],
+        "clair": "La barbarie moderne n'est pas un retour à la sauvagerie : elle est organisée, calculée, efficace.",
+        "cit": {
+         "t": "L'homme se savait inhumain par défaut de culture, il ne se savait pas inhumain par excès de culture.",
+         "src": "Cours de philo, d'après Horkheimer et Adorno"
+        }
+       },
+       {
+        "sens": "limite",
+        "t": "Il ne s'agit pas de renoncer à la raison, mais de la critiquer",
+        "p": [
+         "[a:Horkheimer et Adorno]\n__Limite__ : la **théorie critique** veut défendre la raison comme idéal émancipateur.\nMoins je pense, moins je résiste à la tyrannie : la « mystérieuse disposition des masses à se laisser fasciner par n'importe quel despotisme » vient d'un recul de la pensée. La solution est une raison qui se critique elle-même."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Wolff : la barbarie, une idée de l'humanité",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Wolff",
+      "reponse": "Non, au sens où l'inhumain reste humain : seul un homme peut être inhumain.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'espèce humaine est la seule qui s'efforce de s'autodétruire",
+        "p": [
+         "[a:Wolff], [w:Notre humanité, d'Aristote aux neurosciences] (2010)\nL'homme n'est pas un loup pour l'homme : le loup ne l'est pas pour le loup. **La violence entre hommes est propre à l'homme**.\nCe n'est jamais l'espèce que l'on veut massacrer, mais d'autres hommes, et au nom d'un idéal humain. **La barbarie est une manière de définir l'humanité, pas son absence.**"
+        ],
+        "clair": "Un animal n'est jamais inhumain ; seul un homme peut l'être, et toujours au nom d'une certaine idée de l'homme."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Freud : la pulsion d'agression",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Freud",
+      "reponse": "Oui, la menace est permanente : la culture doit sans cesse maîtriser la pulsion d'auto-anéantissement.",
+      "sp": [
+       {
+        "sens": "nuance",
+        "t": "La culture ne garantit pas que l'homme maîtrise sa violence",
+        "p": [
+         "[a:Freud], [w:Malaise dans la culture] (1929)\nLa question décisive est de savoir si le développement culturel réussira à maîtriser « l'humaine pulsion d'agression et d'auto-anéantissement ».\nLes hommes dominent si bien la nature qu'ils peuvent s'exterminer jusqu'au dernier. **Éros** doit lutter contre son adversaire tout aussi immortel, sans que l'issue soit certaine."
+        ],
+        "lab": "Nuance",
+        "clair": "La civilisation est un combat jamais gagné contre notre propre violence."
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Pascal : le roseau pensant",
+      "ti": "Qu'est-ce qui fonde la dignité humaine ?",
+      "auteur": "Pascal",
+      "reponse": "La pensée : l'homme est digne parce qu'il se sait misérable et mortel.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Notre dignité consiste dans la pensée de notre misère",
+        "p": [
+         "[a:Pascal], [w:Pensées] (1670), pensée 347\n« L'homme n'est qu'un **roseau**, le plus faible de la nature ; mais c'est un **roseau pensant**. »\nPerdu dans l'infini (pensée 72, « Disproportion de l'homme »), l'homme est une poussière. Mais « quand l'univers l'écraserait, l'homme serait encore plus noble que ce qui le tue, puisqu'il **sait qu'il meurt** ». Savoir qu'on va mourir oblige à réfléchir au sens de sa vie : c'est ce qui fait naître les **valeurs**."
+        ],
+        "lab": "La pensée",
+        "ex": [
+         "Le roseau de la fable d'Ésope, reprise par La Fontaine : il « plie, et ne rompt pas », quand l'arbre est déraciné."
+        ],
+        "clair": "L'homme est fragile, mais il le sait : c'est cette conscience qui le rend digne.",
+        "cit": {
+         "t": "« Toute notre dignité consiste donc en la pensée. Travaillons donc à bien penser : voilà le principe de la morale. »",
+         "src": "Pascal, Pensées"
+        }
+       },
+       {
+        "sens": "oui",
+        "t": "La grandeur de l'homme est de se connaître misérable",
+        "p": [
+         "[a:Pascal], [w:Pensées], pensée 397\n« La grandeur de l'homme est grande en ce qu'il se connaît misérable. Un arbre ne se connaît pas misérable. »\nL'homme est un **paradoxe** : misérable par sa vulnérabilité et sa mortalité, grand par la conscience qu'il en a. Le **divertissement** est la fuite de cette pensée."
+        ],
+        "lab": "La pensée",
+        "def": [
+         {
+          "m": "Divertissement",
+          "d": "(du latin divertere, se détourner) Le fait de détourner son regard de sa condition, de ne pas voir le sens que l'on a à donner à sa propre vie."
+         }
+        ]
+       },
+       {
+        "sens": "limite",
+        "t": "Fonder la dignité sur la pensée, c'est la refuser à ceux qui ne pensent pas",
+        "p": [
+         "[a:Pascal]\n__Limite__ : chez Pascal, l'animal ne pense pas, et la dignité est réservée à l'homme.\nMais si la dignité tient à la pensée, que dire de l'homme qui ne pense plus ou ne pensera jamais ? C'est l'objection de **Fontenay** à toute définition par une capacité."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Kant : une fin, jamais seulement un moyen",
+      "ti": "Qu'est-ce qui fonde la dignité humaine ?",
+      "auteur": "Kant",
+      "reponse": "La moralité : la personne a une dignité, pas un prix, parce qu'elle est capable d'agir moralement.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La personne doit toujours être traitée comme une fin",
+        "p": [
+         "[a:Kant], [w:Fondements de la métaphysique des mœurs] (1785)\nLa personne humaine doit toujours être traitée **comme une fin, et jamais simplement comme un moyen**.\nTraiter quelqu'un comme une fin, c'est le respecter comme un **sujet** capable de se donner ses propres buts ; le traiter seulement comme un moyen, c'est en faire une chose. C'est ce qui garantit que l'homme est libre : personne ne peut disposer de lui."
+        ],
+        "lab": "La moralité",
+        "clair": "On peut se servir d'un outil ; on n'a pas le droit de se servir d'un homme comme d'un outil."
+       },
+       {
+        "sens": "oui",
+        "t": "La fin de l'homme n'est pas le bonheur mais la moralité",
+        "p": [
+         "[a:Kant], [w:Critique de la raison pratique] (1788)\nLa raison donne un **impératif catégorique** (le devoir, sans condition) ; sur le bonheur, elle ne donne que des conseils hypothétiques.\nAgir moralement ne rend pas toujours heureux, mais **rend digne d'être heureux**. La dignité ne dépend donc ni des talents ni de la réussite : elle tient à la capacité d'agir moralement, que **tout homme** possède."
+        ],
+        "lab": "La moralité",
+        "ex": [
+         "La raison recommande d'être économe, mais rien ne garantit que cela rende heureux : la banque peut faire faillite."
+        ]
+       },
+       {
+        "sens": "limite",
+        "t": "Levi met cette dignité inconditionnelle à l'épreuve",
+        "p": [
+         "[a:Kant]\n__Limite__ : au camp, quand la survie est en jeu à chaque instant, « bien » et « mal » perdent leur prise (Levi, chap. 8-9).\nLa capacité morale a des **conditions matérielles**. Steinlauf, qui refuse son consentement, est la défense de Kant, mais elle est héroïque et rare."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "La dignité devient une notion juridique",
+      "ti": "Qu'est-ce qui fonde la dignité humaine ?",
+      "auteur": "La dignité en droit",
+      "reponse": "Le droit : après 1945, la dignité devient une valeur juridique qu'on oppose même au consentement.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La dignité s'impose même contre le consentement de la personne",
+        "p": [
+         "[a:La dignité en droit]\nAprès 1945, la dignité désigne la **valeur intrinsèque** de l'homme : quel qu'il soit, il doit être traité comme une fin. Elle devient en droit français une valeur **juridique opérante**.\nOn assiste à une **judiciarisation** de l'humanité : crime contre l'humanité défini pour **Nuremberg** (1945), génocide crime international (ONU, 1948), imprescriptibilité (France 1964, ONU 1968), **CPI** (statut de Rome 1998, en fonction en 2002)."
+        ],
+        "lab": "Le droit",
+        "ex": [
+         "Morsang-sur-Orge : en 1991, le maire interdit un spectacle de lancer de nain ; en 1995, le Conseil d'État lui donne raison et fait de la dignité une composante de l'ordre public."
+        ],
+        "clair": "La dignité n'est pas seulement un droit qu'on a : c'est une limite que personne, pas même soi, ne peut franchir."
+       },
+       {
+        "sens": "limite",
+        "t": "Ces textes mêlent l'universel et le singulier",
+        "p": [
+         "[a:La dignité en droit]\n__Limite__ : ils définissent l'humanité par **ce qui lui porte atteinte**.\nIl faut protéger universellement l'humanité tout en préservant la dignité de chaque être particulier, et la dignité peut entrer en conflit avec la **liberté** (le nain voulait se produire)."
+        ]
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Humaniser la guerre",
+      "ti": "Qu'est-ce qui fonde la dignité humaine ?",
+      "auteur": "Humaniser la guerre",
+      "reponse": "L'unité de l'humanité : même l'ennemi reste un être humain.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Même au cœur du conflit, l'ennemi reste un homme",
+        "p": [
+         "[a:Sun Tzu], [w:L'Art de la guerre] (vers 500 av. J.-C.)\nIl faut vaincre de manière morale : éviter l'affrontement par la ruse, épargner les civils et leurs biens, éviter toute violence superflue, **car l'ennemi reste un être humain**.\nLe droit de la guerre prolonge cette idée : même entre ennemis, il y a des règles. L'**humanitaire** repose sur l'idée d'une unité de l'humanité, fondée sur la dignité de toute personne."
+        ],
+        "lab": "L'unité humaine",
+        "clair": "Même quand on se bat, on ne cesse pas d'avoir affaire à un homme."
+       },
+       {
+        "sens": "limite",
+        "t": "L'humanitaire vit dans l'urgence, l'humanisme dans le temps long",
+        "p": [
+         "[a:Humaniser la guerre]\n__Limite__ : l'**humanitaire** prend le pas sur l'**humanisme**. L'humanisme créait des conditions durables pour que les générations progressent ; l'humanitaire vit dans le temps court de l'urgence.\nIl préserve la dignité sans se demander ce qui s'est passé avant ni ce qui se passera après."
+        ]
+       }
+      ]
+     }
+    ],
+    "sujets": [
+     {
+      "s": "Peut-on perdre son humanité ?",
+      "u": "**Oui** : [a:Levi] (la démolition, l'homme devenu objet), [a:Glazer] (côté bourreaux), [a:Horkheimer et Adorno] (par excès de culture). **Mais** l'inhumain reste humain ([a:Wolff]) et l'humanité se refait par le don (Lorenzo).",
+      "d": 0
+     },
+     {
+      "s": "L'inhumain est-il le contraire de l'humain ?",
+      "u": "[a:Wolff] : la barbarie est une idée de l'humanité ; [a:Glazer] : des hommes ordinaires.",
+      "d": 0
+     },
+     {
+      "s": "Le progrès rend-il l'homme plus humain ?",
+      "u": "[a:Horkheimer et Adorno] : la raison instrumentale ; [a:Freud] : la pulsion d'agression.",
+      "d": 0
+     },
+     {
+      "s": "Qu'est-ce qui fonde la dignité humaine ?",
+      "u": "**La pensée** ([a:Pascal]), **la moralité** ([a:Kant]), **le droit** (Nuremberg, Morsang-sur-Orge), **l'unité humaine** ([a:Sun Tzu]). Limite : [a:Levi] et les conditions matérielles.",
+      "d": 1
+     },
+     {
+      "s": "La dignité peut-elle se perdre ?",
+      "u": "[a:Kant] : non, elle est inconditionnelle ; [a:Levi] : sa capacité morale peut être détruite ; Steinlauf résiste.",
+      "d": 1
+     },
+     {
+      "s": "Peut-on traiter l'homme comme une chose ?",
+      "u": "[a:Kant] (fin et moyen), le pillage dans [a:Glazer], le Kapo dans [a:Levi].",
+      "d": 1
+     }
+    ]
+   }
   },
   {
    "id": "t7",
