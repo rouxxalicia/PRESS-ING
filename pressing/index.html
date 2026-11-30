@@ -812,6 +812,20 @@ body.fs-lock { overflow: hidden; }
 .cg-swipe { margin: 4px 0 0; }
 @media (max-width: 599px) { .cg-card2 { padding: 18px 18px 20px; border-radius: 22px; } .cg-clair2 p { font-size: 16.5px; } }
 .cg-card > .idee { font-size: 17px; line-height: 1.6; max-width: none; padding: 14px 18px; border-radius: 16px; background: var(--soft); }
+.narrow.cg-wide { max-width: 1320px; }
+@media (min-width: 900px) {
+  #app.wrap:has(.cg-wide) { max-width: 1400px; }
+  .cg-wide .cg-card { padding-inline: 0; }
+  .cg-wide .cg-card h1 { font-size: clamp(40px, 5vw, 64px); line-height: 1; }
+  .cg-wide .cg-card > .idee { font-size: 20px; line-height: 1.55; padding: 22px 26px; }
+  .cg-wide .steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+  .cg-wide .steps li { padding: 16px 18px; border-radius: 16px; background: var(--soft); line-height: 1.55; }
+  .cg-wide .prose:has(p + p) { column-count: 2; column-gap: 56px; }
+  .cg-wide .prose p { max-width: 80ch; }
+  .cg-wide .prose p { break-inside: avoid; }
+  .cg-wide .apps { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .cg-wide .lien { font-size: 15.5px; }
+}
 @media (max-width: 599px) { .cg-q { padding: 20px; border-radius: 18px; } .cg-these { font-size: 16.5px; } }
 /* Sections plus lisibles */
 article.card { counter-reset: sec; }
@@ -2410,12 +2424,12 @@ a.rail-box:hover .t { color: var(--accent); }
       const r = cg.refs.find(x => x.id === parts[1]);
       if (!r) { app.innerHTML = '<div class="empty narrow"><p>Référence introuvable.</p><a class="btn label" href="#' + base + '">Retour</a></div>'; return; }
       const f = (cg.fiches || {})[r.id];
-      let h = '<div class="narrow">' + back("#" + base + "/" + r.rub, rubNom(r.rub)) + '<article class="card cg-card">';
+      let h = '<div class="narrow cg-wide">' + back("#" + base + "/" + r.rub, rubNom(r.rub)) + '<article class="card cg-card">';
       if (r.image && /^https:\/\//.test(r.image.url)) h += '<figure class="oeuvre"><img src="' + esc(r.image.url) + '" alt="' + esc(r.titre) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()"><figcaption class="credit"><a href="' + esc(r.image.source) + '" target="_blank" rel="noopener">' + esc(r.image.credit) + '</a></figcaption></figure>';
       h += '<span class="label muted">' + esc(rubNom(r.rub)) + '</span><h1>' + esc(r.titre) + '</h1>';
       if (r.voir) h += '<a class="label more" href="' + esc(r.voir) + '" target="_blank" rel="noopener" style="align-self:flex-start">Voir l\'œuvre ↗</a>';
       if (r.sous) h += '<p class="lieu">' + esc(r.sous) + (f && f.lieu ? '<br>' + esc(f.lieu) : '') + '</p>';
-      if (f) { h += '<p class="idee">' + fmt(f.idee) + '</p>' + f.blocs.map(bloc).join(""); }
+      if (f) { h += '<p class="idee">' + fmt(f.idee) + '</p>' + f.blocs.map(b => bloc(b)).join(""); }
       else h += editOn() ? squelette(r) : '<div class="empty" style="padding-block:24px"><p>Fiche à venir.</p>' + (EDIT() ? '<p class="muted">Appuie sur « Modifier » en haut pour l\'écrire.</p>' : '') + '</div>';
       const en = (r.enjeux || []).map(id => (cg.enjeux.find(e => e.id === id) || {}).nom).filter(Boolean);
       if (en.length) h += '<section class="sec"><h2 class="label">' + (isPeak ? 'Enjeux' : 'Thèmes') + '</h2><ol class="sujets">' + en.map((e, i) => '<li><b>' + pad2(i + 1) + '</b><span>' + esc(e) + '</span></li>').join("") + '</ol></section>';

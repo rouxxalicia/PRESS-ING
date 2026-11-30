@@ -847,8 +847,124 @@
    "question": "Survivre, transmettre, répondre de ceux qui viennent"
   }
  ],
- "refs": [],
- "fiches": {},
+ "refs": [
+  {
+   "id": "zone-interet",
+   "rub": "films",
+   "titre": "La Zone d'intérêt",
+   "sous": "Jonathan Glazer · 2023",
+   "enjeux": [
+    "t6",
+    "t5",
+    "t8"
+   ],
+   "cours": true
+  }
+ ],
+ "fiches": {
+  "zone-interet": {
+   "lieu": "Film britannique, polonais et américain, tourné en allemand · Grand Prix du festival de Cannes 2023",
+   "idee": "Glazer retourne la question habituelle : au lieu de se demander si les victimes restent des hommes, il montre des **bourreaux qui restent parfaitement des hommes**, avec une maison, des enfants et des soucis de carrière. L'humanité biologique et sociale est intacte ; c'est l'humanité morale, voir l'autre comme un semblable, qui a disparu.",
+   "blocs": [
+    {
+     "titre": "Le film",
+     "type": "texte",
+     "paras": [
+      "**Jonathan Glazer**, *La Zone d'intérêt* (*The Zone of Interest*, 2023), adaptation très libre du roman de Martin Amis (2014). Le film suit **Rudolf Höss**, commandant d'Auschwitz, et sa femme **Hedwig** dans leur villa collée au mur du camp. **L'intérieur du camp n'est jamais montré**.",
+      "Le titre traduit un mot SS, *Interessengebiet*, la zone d'environ 40 km² autour du camp : **nommer un lieu de mort avec un mot de gestionnaire**. « Intérêt » prend aussi le sens d'intérêt privé : la famille vit de ce qui se passe de l'autre côté du mur."
+     ]
+    },
+    {
+     "titre": "Les scènes à savoir décrire",
+     "type": "etapes",
+     "items": [
+      "**Le mur** : d'un côté les fleurs, la piscine et les enfants ; de l'autre un camp qu'on ne voit pas mais qu'on **entend** en permanence (cris, ordres, tirs). Personne dans la maison ne les relève.",
+      "**Les ingénieurs de Topf & Söhne** présentent à Höss un four crématoire à fonctionnement continu, filmé comme une réunion d'affaires : « charger, brûler, refroidir, décharger ».",
+      "**Le pillage** : Hedwig essaie un manteau de fourrure pris à une déportée et trouve un **rouge à lèvres** dans la poche ; sa mère l'appelle « la reine d'Auschwitz ».",
+      "**Les enfants** : le fils aîné manipule des dents en or dans sa chambre, son frère imite les ordres entendus par la fenêtre.",
+      "**La nuit**, en caméra thermique, une jeune Polonaise cache des **pommes** pour les prisonniers, pendant que Höss lit *Hansel et Gretel* à ses filles.",
+      "**La rivière** : Höss découvre des cendres et un fragment d'os dans l'eau ; il fait sortir et récurer ses enfants. **Linna**, la mère d'Hedwig, part à l'aube sans un mot après une nuit face aux lueurs des fours.",
+      "**La fin** : à Berlin, après avoir pensé à gazer une salle de bal, Höss est pris de **hauts-le-cœur** dans un escalier ; le film bascule dans le **musée d'Auschwitz** d'aujourd'hui (chaussures, valises, fours éteints)."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**L'inhumain n'est pas monstrueux, il est administré.** Höss traite l'extermination comme un problème technique, puis lit un conte à ses filles. Il faut distinguer la **cruauté passionnelle** et l'**inhumanité froide**, qui passe par la **raison instrumentale** : non un déficit de raison, mais une raison coupée du jugement moral. On ne peut donc pas définir l'humanité par la seule rationalité.",
+      "**Le refus de voir nie l'humanité de l'autre.** Le mur met les détenus **hors champ**, au sens propre (hors du cadre) et au sens moral (hors de la communauté de ceux qui comptent). L'indifférence n'est pas une absence de rapport, c'est un **rapport de négation**. Le spectateur, placé du côté de la famille, entend tout et doit décider de ce qu'il en fait.",
+      "**Les personnes sont réduites à des choses.** Le pillage convertit des personnes en biens, puis en confort : c'est la négation exacte de la distinction de Kant entre ce qui a un **prix** et ce qui a une **dignité**.",
+      "**L'humanité est découpée.** Le nazisme ne nie pas l'humanité en général, il la réserve à une communauté : Hedwig refuse de quitter son jardin, son « espace vital ». Le découpage est inscrit dans un mur et des habitudes, et les enfants l'apprennent sans qu'on le leur enseigne.",
+      "**L'humanité revient par le corps et par la mémoire.** Les hauts-le-cœur de Höss, le départ de Linna : la conscience refoulée revient comme **symptôme**. La jeune fille aux pommes fait un **geste gratuit**, hors de la logique de l'intérêt ; le musée rend aux objets volés leur sens de **traces humaines**."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "L'inhumain est-il le contraire de l'humain ?",
+       "d": "Non : l'inhumanité est une conduite d'hommes ordinaires, bons pères de famille, qui traitent le mal comme un problème de gestion."
+      },
+      {
+       "t": "Peut-on être inhumain par indifférence ?",
+       "d": "Oui : le mur et le son montrent qu'on peut retirer à des hommes leur humanité sans les toucher, en cessant de les voir."
+      },
+      {
+       "t": "Peut-on traiter l'homme comme une chose ?",
+       "d": "Le manteau et le rouge à lèvres : la personne est remplacée par ce qu'on lui a pris, et devient une ressource."
+      },
+      {
+       "t": "L'humanité est-elle universelle ?",
+       "d": "L'idéologie réserve l'humanité à une communauté de sang ; mais la frontière tient mal quand on la voit de près (Linna)."
+      },
+      {
+       "t": "Le devoir de mémoire est-il un devoir d'humanité ?",
+       "d": "Le musée final fait des objets volés des traces de personnes : la mémoire oppose le témoignage à l'appropriation."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "Faire de Höss un simple rouage risquerait de l'**excuser** : il défend ses mérites et parle fièrement du « camarade Höss ». L'administration n'efface pas la responsabilité, elle la rend confortable. Et ses hauts-le-cœur **ne sont ni un remords ni une rédemption** : il continue (l'opération hongroise). Enfin, le film montre ceux qui vivent **à côté** du camp, pas l'horreur à l'intérieur : ne pas dire qu'il « montre l'horreur des camps »."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Arendt, Eichmann à Jérusalem (1963)",
+       "idee": "la banalité du mal, commis par un homme qui ne pense pas plutôt que par un homme méchant"
+      },
+      {
+       "sens": "=",
+       "nom": "Primo Levi, Si c'est un homme (1947)",
+       "idee": "le même regard vu de l'intérieur du camp ; Lorenzo, comme la jeune fille aux pommes, fait un geste gratuit"
+      },
+      {
+       "sens": "=",
+       "nom": "Horkheimer et Adorno, La Dialectique de la raison (1944)",
+       "idee": "la raison instrumentale peut servir la barbarie"
+      },
+      {
+       "sens": "=",
+       "nom": "Kant, Fondements de la métaphysique des mœurs (1785)",
+       "idee": "la personne a une dignité, pas un prix ; le pillage fait l'inverse"
+      },
+      {
+       "sens": "≠",
+       "nom": "Rousseau, Discours sur l'origine de l'inégalité (1755)",
+       "idee": "la pitié naturelle devrait retenir le bourreau ; ici elle ne survit que comme nausée"
+      }
+     ]
+    }
+   ]
+  }
+ },
  "sens": [
   {
    "s": "L'essence de l'homme",
