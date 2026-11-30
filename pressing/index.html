@@ -660,6 +660,8 @@ body.fs-lock { overflow: hidden; }
 .cg-vc .d { font-size: 14px; line-height: 1.45; color: var(--muted); }
 .cg-vc .d strong { background: none; color: var(--fg); }
 .cg-deb { margin-top: 46px; }
+.cg-dh { margin: 72px 0 -14px; font-size: clamp(26px, 3.6vw, 34px); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+.cg-dh .label { display: block; margin-bottom: 8px; color: var(--muted); }
 .cg-deb > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .cg-deb > summary::-webkit-details-marker { display: none; }
 .cg-sum { display: flex; flex-direction: column; gap: 2px; }
@@ -2212,10 +2214,13 @@ a.rail-box:hover .t { color: var(--accent); }
     h += '<p class="cg-intro">' + fmt(e.dossier.chapo) + '</p>';
     h += '<div class="dbf-tools"><button type="button" class="cm-btn" id="dbf-hide" aria-pressed="false">Mode révision</button><span class="muted">Tout est flouté sauf les titres : récite, puis touche pour vérifier.</span></div>';
     if (defs.length) h += '<section class="cg-voc"><h2 class="cg-h2">Vocabulaire</h2><div class="cg-voc-grid">' + defs.map(d => '<div class="cg-glass cg-vc"><span class="t">' + esc(d.m) + '</span><span class="d">' + F(d.d) + '</span></div>').join("") + '</div></section>';
+    const qs = []; debs.forEach(b => { if (b.ti && !qs.includes(b.ti)) qs.push(b.ti); });
+    let curQ = null;
     debs.forEach(b => {
+      if (qs.length > 1 && b.ti !== curQ) { curQ = b.ti; h += '<h2 class="cg-dh"><span class="label">Débat ' + (qs.indexOf(b.ti) + 1) + '</span>' + F(b.ti) + '</h2>'; }
       const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
       h += '<details class="cg-deb"><summary><span class="cg-sum"><span class="cg-who">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || b.ti || "") + '</span></span><span class="cg-chev" aria-hidden="true"></span></summary>';
-      if (b.ti) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
+      if (b.ti && qs.length < 2) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
       h += '<div class="cg-rail" aria-label="Arguments : fais glisser">' + b.sp.map(sp => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
         return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
           arg(sp.p, sp.clair) +
