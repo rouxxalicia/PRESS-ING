@@ -10301,6 +10301,615 @@
           ]
         }
       ]
+    },
+    {
+      "id": "couts-transport-mondialisation",
+      "nom": "Coûts de transport et mondialisation",
+      "categorie": "commerce",
+      "type": "Notion",
+      "annee": "1999-2002",
+      "auteur": "Kevin O'Rourke, Jeffrey Williamson et David Dollar",
+      "accroche": "L'essor du commerce mondial repose autant sur la chute historique des coûts de transport et de communication que sur l'abaissement des droits de douane.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Kevin O'Rourke** et **Jeffrey Williamson**, *Globalization and History* (1999), prolongés par **David Dollar**, *Globalization, Growth, and Poverty* (2002).",
+            "Longtemps, les économistes ont expliqué la mondialisation par les traités de libre-échange. Ces historiens et économistes montrent que les **révolutions techniques des transports** (vapeur, canal de Suez, conteneurisation) et des communications ont été un moteur tout aussi décisif de l'intégration des marchés."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Au XIXe siècle, la navigation à vapeur et le rail divisent les **coûts de transport** par près de **10** (O'Rourke et Williamson) : les prix des denrées convergent entre continents.",
+            "Entre 1930 et 1990, la **conteneurisation** et le transport aérien divisent encore le fret maritime par **3,3**, le fret aérien par **6** et les communications par **80** (Dollar).",
+            "Quand ce coût logistique s'effondre, la fragmentation internationale des chaînes de valeur devient rentable et chaque étape de production est localisée là où le coût unitaire est minimal.",
+            "À l'inverse, tout choc géopolitique (fermeture d'un détroit, primes d'assurance de guerre) agit comme un **droit de douane implicite** qui renchérit les échanges."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La mondialisation n'est pas irréversible ni uniquement politique : elle dépend de la **sécurité et du coût des infrastructures logistiques**. Quand les routes maritimes (Ormuz, mer Rouge, mer Noire) se ferment ou que les primes d'assurance explosent, les échanges se contractent ou renchérissent l'inflation mondiale même sans hausse des tarifs douaniers."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Frances Cairncross (1997)",
+              "d": "*The Death of Distance* : la chute des coûts de télécommunication abolit la contrainte géographique pour les services et la coordination des firmes."
+            },
+            {
+              "t": "Suzanne Berger (2003)",
+              "d": "*Notre première mondialisation* : montre dès 1870-1914 que le progrès technique réduit l'effet protecteur des droits de douane."
+            },
+            {
+              "t": "Sébastien Jean (2016)",
+              "d": "Plus les coûts matériels de transport baissent, plus les **coûts de transaction** immatériels (normes, frontières réglementaires) pèsent sur le commerce."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La baisse des coûts de transport ne bénéficie pas uniformément à tous les territoires : les pays enclavés ou dépendants d'importations maritimes essentielles subissent de plein fouet les hausses de fret en cas de crise, tandis que les pays exportateurs de matières premières voient leurs termes de l'échange fragilisés."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les crises d'Ormuz et de mer Rouge (2024-2026)",
+              "d": "Le détour par le cap de Bonne-Espérance et la flambée des assurances réintroduisent une « distance économique »."
+            },
+            {
+              "t": "L'essor de la conteneurisation (1956)",
+              "d": "Standardisation du fret permettant l'émergence des chaînes de valeur mondiales avec l'Asie."
+            },
+            {
+              "t": "Le Brexit et les frictions frontalières",
+              "d": "Même sans droits de douane, les contrôles et délais aux ports freinent les échanges."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Frances Cairncross (1997)",
+              "idee": "la révolution des transports et télécoms réduit l'effet de la distance"
+            },
+            {
+              "sens": "=",
+              "nom": "Andrew Rose (2004)",
+              "idee": "la croissance du commerce vient plus des transports et de la technologie que de l'OMC"
+            },
+            {
+              "sens": "≠",
+              "nom": "Jan Tinbergen (1962)",
+              "idee": "le modèle de gravité rappelle que la distance géographique et culturelle continue de freiner les échanges"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arbitrage-proximite-concentration-brainard",
+      "nom": "Arbitrage proximité-concentration",
+      "categorie": "commerce",
+      "type": "Modèle",
+      "annee": "1997",
+      "auteur": "S. Lael Brainard",
+      "accroche": "Une firme multinationale choisit entre exporter depuis un site unique ou implanter des usines à l'étranger en arbitrant entre économies d'échelle et coûts de transport.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**S. Lael Brainard**, « An Empirical Assessment of the Proximity-Concentration Trade-off between Multinational Sales and Trade », *American Economic Review* (1997).",
+            "Alors que les modèles classiques opposaient commerce et investissement direct à l'étranger (IDE) selon les écarts de coûts salariaux, Brainard explique les **IDE horizontaux** entre pays développés par la géométrie des coûts de production et d'acheminement."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Option concentration** : la firme produit dans une seule grande usine et exporte, ce qui maximise les **économies d'échelle** au niveau de l'usine mais impose des **coûts de transport** et des barrières douanières.",
+            "**Option proximité** : la firme multiplie les filiales près des consommateurs via des **IDE horizontaux**, ce qui supprime le fret et les droits de douane mais duplique les coûts fixes d'usine.",
+            "La firme privilégie l'implantation locale dès que les coûts de transport et les obstacles aux frontières dépassent les gains d'échelle liés à la concentration."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Toute hausse durable des **droits de douane**, des coûts logistiques maritimes ou de l'insécurité des routes commerciales pousse les multinationales à **régionaliser** leurs chaînes de production (*nearshoring* ou *friend-shoring*) plutôt qu'à exporter depuis un pôle central lointain."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Elhanan Helpman, Marc Melitz et Stephen Yeaple (2004)",
+              "d": "Seules les firmes les **plus productives** supportent le coût fixe d'une filiale à l'étranger ; les moyennes exportent, les moins productives restent domestiques."
+            },
+            {
+              "t": "Paradigme OLI de John Dunning (1981)",
+              "d": "L'avantage de localisation (L) intègre la taille du marché, les infrastructures et la stabilité politique du pays d'accueil."
+            },
+            {
+              "t": "Paul Krugman (1979)",
+              "d": "Les **rendements croissants** expliquent pourquoi les firmes cherchent d'abord à concentrer la production tant que les coûts de transport restent bas."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle explique bien les IDE horizontaux visant à servir un marché local, mais il néglige les **IDE verticaux** motivés par l'écart de coût du travail ou l'accès aux matières premières, ainsi que les risques géopolitiques ou les goulets d'étranglement énergétiques dans le pays d'accueil."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'essor du nearshoring au Mexique",
+              "d": "Les industriels s'implantent près du marché américain pour éviter les surcoûts maritimes et douaniers avec l'Asie."
+            },
+            {
+              "t": "Les usines BYD en Europe ou au Brésil",
+              "d": "Contourner les droits de douane tout en produisant au plus près des consommateurs locaux."
+            },
+            {
+              "t": "La désorganisation du fret maritime (2024-2026)",
+              "d": "La flambée des primes d'assurance et des délais pousse à raccourcir les chaînes d'approvisionnement."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Robert Mundell (1957)",
+              "idee": "les barrières commerciales incitent l'IDE à se substituer aux exportations"
+            },
+            {
+              "sens": "=",
+              "nom": "John Dunning (1981)",
+              "idee": "le paradigme OLI précise les conditions d'internalisation et de localisation de la firme"
+            },
+            {
+              "sens": "≠",
+              "nom": "David Dollar (2002)",
+              "idee": "lorsque les coûts de transport chutent, l'arbitrage bascule vers la concentration et les échanges lointains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instabilite-financiere-minsky",
+      "nom": "Hypothèse d'instabilité financière",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1986",
+      "auteur": "Hyman Minsky",
+      "accroche": "« La stabilité est déstabilisante » : une longue phase de prospérité engendre mécaniquement un excès d'endettement et de prise de risque qui prépare la crise financière.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Hyman Minsky**, *Stabiliser une économie instable* (*Stabilizing an Unstable Economy*, 1986), dans le sillage de la tradition **post-keynésienne**.",
+            "À contre-courant de l'hypothèse d'efficience des marchés financiers d'Eugene Fama (1970), Minsky montre que les crises ne viennent pas seulement de chocs extérieurs : elles naissent de la dynamique interne du crédit et de l'euphorie boursière."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Financement couvert (hedge)** : après une crise, les agents sont prudents ; leurs revenus couvrent à la fois les intérêts et le remboursement du capital.",
+            "**Financement spéculatif** : la confiance revient, les actifs montent ; les emprunteurs ne remboursent plus que les intérêts et doivent renouveler leur dette (*roll-over*).",
+            "**Financement Ponzi** : dans l'euphorie, le remboursement dépend uniquement de la hausse espérée du prix des actifs (immobilier, actions technologiques).",
+            "**Moment Minsky** : une hausse des taux ou un doute sur la rentabilité suffit à déclencher la chute brutale des prix et une crise de liquidité."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Les marchés financiers ne s'autorégulent pas : plus une bulle (immobilière, cryptoactifs ou valeurs d'IA) enfle dans le calme, plus le système devient fragile. C'est ce qui justifie le rôle de **stabilisateur** de l'État, des régulateurs prudentiels et du prêteur en dernier ressort pour éviter qu'un krach boursier ne contamine l'économie réelle."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Irving Fisher (1933)",
+              "d": "La **déflation par la dette** : les ventes forcées d'actifs font chuter les prix et alourdissent en valeur réelle le poids des dettes restantes."
+            },
+            {
+              "t": "Charles Kindleberger (1978)",
+              "d": "Histoire des manies, paniques et krachs montrant la récurrence cyclique de l'euphorie spéculative depuis le XVIIe siècle."
+            },
+            {
+              "t": "Patrick Artus (2019)",
+              "d": "*Discipliner la finance* : montre que depuis la libéralisation financière, les chocs financiers déclenchent directement les récessions réelles."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'hypothèse de Minsky décrit brillamment l'enchaînement vers le krach mais ne permet pas de prévoir la date exacte du retournement. Par ailleurs, une intervention systématique des pouvoirs publics ou des banques centrales pour soutenir les cours boursiers risque de créer un **aléa moral** en encourageant les investisseurs à reprendre des risques."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La crise des subprimes (2007-2008)",
+              "d": "Passage massif de crédits immobiliers couverts à des prêts spéculatifs puis Ponzi."
+            },
+            {
+              "t": "La volatilité des valeurs d'IA et tech (2025-2026)",
+              "d": "Corrections brutales sur des valorisations déconnectées des profits immédiats, poussant certains États (Corée du Sud) à activer des fonds de soutien."
+            },
+            {
+              "t": "La bulle Internet (2000)",
+              "d": "Euphorie financière alimentée par l'innovation technologique avant un retournement violent."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "le concours de beauté et l'incertitude radicale rendent les marchés mimétiques et instables"
+            },
+            {
+              "sens": "=",
+              "nom": "Robert Shiller (2000)",
+              "idee": "l'exubérance irrationnelle éloigne durablement les cours de leurs fondamentaux"
+            },
+            {
+              "sens": "≠",
+              "nom": "Eugene Fama (1970)",
+              "idee": "l'hypothèse des marchés efficients suppose que les prix reflètent à tout instant toute l'information disponible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inegalites-mondiales-milanovic",
+      "nom": "Inégalités mondiales et convergence",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "2016",
+      "auteur": "Branko Milanovic",
+      "accroche": "Le rattrapage des grands pays émergents réduit les écarts de revenus entre pays, mais la mondialisation creuse souvent les inégalités internes et laisse les pays les plus pauvres à l'écart.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Branko Milanovic**, *Inégalités mondiales : le destin des classes moyennes, les ultra-riches et l'égalité des chances* (*Global Inequality*, 2016), dans le prolongement des travaux de **François Bourguignon** (*La mondialisation de l'inégalité*, 2012).",
+            "En croisant les distributions de revenus de l'ensemble de la population mondiale depuis 1988, Milanovic dessine la célèbre **« courbe de l'éléphant »** qui révèle les véritables gagnants et perdants du rattrapage économique."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**La trompe et le dos de l'éléphant** : entre 1988 et 2008, les classes moyennes des **pays émergents** (Chine, Inde, Asie du Sud-Est) connaissent la plus forte progression de revenu réel.",
+            "**Le creux de la courbe** : les **classes moyennes et populaires des pays développés**, exposées à la désindustrialisation et à la concurrence des bas salaires, voient leur revenu stagner.",
+            "**La pointe de la trompe** : le **1 % mondial le plus riche** capte une part disproportionnée des gains du capital et de la finance.",
+            "**La base de la courbe** : les pays les moins avancés (PMA), notamment en Afrique subsaharienne, restent largement exclus de cette convergence."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Il faut distinguer les **inégalités entre pays** (qui reculent à mesure que la Chine, l'Inde et les BRICS+ rattrapent le PIB des économies avancées) et les **inégalités à l'intérieur de chaque pays** (qui augmentent dans les économies avancées comme dans les grands émergents). Ce constat nuance l'optimisme d'une convergence mondiale uniforme."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "François Bourguignon (2012)",
+              "d": "Parle d'un double mouvement depuis 1990 : baisse de l'inégalité mondiale inter-nations mais hausse des écarts intra-nationaux."
+            },
+            {
+              "t": "Kenneth Pomeranz (2000)",
+              "d": "*Une grande divergence* : la bascule actuelle des émergents referme la parenthèse ouverte par la révolution industrielle européenne au XIXe siècle."
+            },
+            {
+              "t": "Simon Kuznets (1955)",
+              "d": "La courbe en U inversé prédisait une baisse des inégalités avec le développement ; Milanovic propose des « vagues de Kuznets » cycliques."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'approche en termes de revenus globaux tend à sous-estimer les contraintes environnementales du rattrapage (le « krach écologique » évoqué par Daniel Cohen) ainsi que le poids décisif des **institutions** nationales pour transformer la croissance du PIB en développement humain durable (François Perroux)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La bascule démographique et économique des BRICS+",
+              "d": "Projections annonçant le dépassement des économies avancées par les émergents dans le PIB mondial d'ici les années 2030."
+            },
+            {
+              "t": "Le décrochage des classes moyennes occidentales",
+              "d": "Alimente les votes populistes et le retour du protectionnisme aux États-Unis et en Europe."
+            },
+            {
+              "t": "La stagnation relative des PMA",
+              "d": "Rappelle que l'aide au développement et les infrastructures restent décisives hors d'Asie."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "François Bourguignon (2012)",
+              "idee": "baisse des inégalités mondiales grâce aux émergents, mais montée des inégalités internes"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Solow (1956)",
+              "idee": "prédit une convergence spontanée des économies vers un même état stationnaire à épargne et démographie égales"
+            },
+            {
+              "sens": "≠",
+              "nom": "Daron Acemoglu et James Robinson (2012)",
+              "idee": "le rattrapage n'est ni automatique ni durable sans institutions inclusives"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "action-collective-olson",
+      "nom": "Logique de l'action collective et passager clandestin",
+      "categorie": "fondamentaux",
+      "type": "Théorie",
+      "annee": "1965",
+      "auteur": "Mancur Olson",
+      "accroche": "Dans un grand groupe, l'intérêt commun ne suffit pas à déclencher la coopération, car chaque membre rationnel est tenté de profiter des efforts des autres sans en payer le coût.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Mancur Olson**, *La Logique de l'action collective* (*The Logic of Collective Action*, 1965).",
+            "À rebours de l'idée selon laquelle des individus ayant un intérêt commun s'organisent spontanément pour le défendre (comme les syndicats, les groupes de pression ou les États dans un cartel), Olson applique la **rationalité individuelle** à l'action collective. Il montre qu'un résultat bénéfique à tous les membres d'un groupe s'apparente à un **bien collectif** dont personne ne peut être exclu."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un groupe cherche à produire un **bien collectif** (hausse des prix par un cartel, réduction des émissions de CO₂, convention collective).",
+            "Chaque membre supporte un **coût individuel** s'il coopère (réduire sa production, payer une cotisation, décarboner).",
+            "Mais une fois le bien collectif produit par les autres, chacun en profite sans pouvoir en être exclu : c'est le comportement de **passager clandestin** (*free rider*).",
+            "Plus le groupe est grand, moins la défection d'un membre paraît visible et plus la coopération tend à s'effondrer sans **incitations sélectives** (sanctions ou avantages réservés aux membres actifs)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La théorie explique pourquoi la coopération économique et politique échoue fréquemment malgré un intérêt partagé : **instabilité des cartels** (comme l'OPEP+), sous-financement des **biens publics mondiaux** (climat, défense) ou faible taux de syndicalisation. Pour qu'un groupe agisse durablement, il doit rester restreint (oligopole étroit) ou instituer des **incitations sélectives** positives ou négatives."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le dilemme du prisonnier",
+              "d": "En théorie des jeux, la stratégie dominante de chaque joueur conduit à un équilibre **sous-optimal** (trahison mutuelle) faute d'engagement crédible."
+            },
+            {
+              "t": "Les incitations sélectives",
+              "d": "Avantages privés (services juridiques, accès réservé) ou contraintes (amendes, droits de douane) qui rendent la participation individuellement rationnelle."
+            },
+            {
+              "t": "L'effet de taille du groupe",
+              "d": "Les **petits groupes** (lobbies industriels concentrés) se mobilisent plus facilement que les grands groupes diffus (consommateurs, contribuables)."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Olson surestime l'égoïsme strict : **Elinor Ostrom** (1990) montre que des communautés réelles dépassent la tragédie du passager clandestin grâce à la confiance, à la réputation et à des règles de surveillance mutuelle. Par ailleurs, la sociologie politique souligne le rôle des valeurs, de l'identité collective et des **rétributions symboliques** dans l'engagement."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les tensions sur les quotas de l'OPEP+",
+              "d": "Chaque pays producteur souhaite profiter d'un baril élevé soutenu par les réductions des autres tout en augmentant sa propre capacité d'extraction."
+            },
+            {
+              "t": "Les négociations climatiques (COP)",
+              "d": "Chaque État est tenté de laisser les autres supporter le coût de la transition tout en bénéficiant de la stabilisation du climat."
+            },
+            {
+              "t": "La défense européenne et l'OTAN",
+              "d": "Les petits États peuvent être tentés de sous-investir dans leur défense en comptant sur le parapluie des grands alliés."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Garrett Hardin (1968)",
+              "idee": "la tragédie des communs conduit à la surexploitation sans règle contraignante"
+            },
+            {
+              "sens": "=",
+              "nom": "Charles Kindleberger (1973)",
+              "idee": "sans puissance hégémonique, les biens publics mondiaux sont sous-produits"
+            },
+            {
+              "sens": "≠",
+              "nom": "Elinor Ostrom (1990)",
+              "idee": "l'auto-organisation et les normes sociales permettent de gérer durablement des communs"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joan Robinson (1933)",
+              "idee": "met l'accent sur le pouvoir de marché des oligopoles plutôt que sur leur fragilité interne"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couts-transport-orourke-williamson",
+      "nom": "Coûts de transport et intégration des marchés",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "1999",
+      "auteur": "Kevin O'Rourke et Jeffrey Williamson",
+      "accroche": "La mondialisation s'explique d'abord par la chute des coûts de transport, qui déclenche la convergence des prix des biens et des facteurs de production entre continents.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Kevin H. O'Rourke** et **Jeffrey G. Williamson**, *Globalization and History: The Evolution of a Nineteenth-Century Atlantic Economy* (1999).",
+            "Pour mesurer la mondialisation, les auteurs ne se contentent pas d'observer les volumes échangés : ils définissent l'intégration réelle des marchés par la **convergence des prix** entre pays (par exemple le blé entre Chicago et Liverpool). Ils montrent que cette intégration démarre véritablement au XIXe siècle grâce à une révolution technologique des transports."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les innovations (navigation à vapeur, chemins de fer, canal de Suez, réfrigération, puis conteneurisation au XXe siècle) font chuter les **coûts de transport** (divisés par 10 au XIXe siècle).",
+            "La baisse du fret réduit l'écart de prix entre zones productrices et zones consommatrices : les marchés nationaux fusionnent en un **marché mondial**.",
+            "Cette intégration provoque une **convergence des prix** des marchandises, mais aussi des rémunérations du travail et de la rente foncière (théorème HOS).",
+            "Inversement, toute hausse brutale des coûts logistiques ou d'assurance maritime réintroduit une « protection naturelle » qui segmente à nouveau les échanges et nourrit l'**inflation importée**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'approche permet d'expliquer à la fois l'accélération historique des échanges et leur **vulnérabilité géopolitique** : la mondialisation ne repose pas seulement sur la baisse des droits de douane, mais sur la sécurité et le faible coût des routes maritimes. Lorsque les détroits stratégiques (Ormuz, mer Rouge) sont bloqués, la flambée du fret et des assurances agit comme une **taxe mondiale sur le commerce**."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "David Dollar (2002)",
+              "d": "Chiffre la poursuite de cette dynamique entre 1930 et 1990 : fret maritime divisé par 3,3, transport aérien par 6 et communications par 80."
+            },
+            {
+              "t": "La conteneurisation (1956)",
+              "d": "Le conteneur standardisé inventé par Malcom McLean réduit drastiquement les coûts de manutention portuaire et rend possibles les **chaînes de valeur mondiales**."
+            },
+            {
+              "t": "Sébastien Jean (2016)",
+              "d": "Montre que lorsque le transport coûte peu, les **coûts de transaction** non tarifaires (normes, frontières, délais) deviennent le principal frein au commerce."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La convergence des prix par le transport crée de forts **effets redistributifs** internes : au XIXe siècle, l'afflux de blé américain à bas coût ruine les propriétaires fonciers européens et déclenche une réaction protectionniste (tarifs Méline en France, Bismarck en Allemagne). L'histoire montre ainsi que la mondialisation peut susciter son propre **retour de balancier politique**."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les crises du détroit d'Ormuz et de mer Rouge",
+              "d": "Le contournement par le Cap de Bonne-Espérance et la hausse des primes d'assurance renchérissent le commerce mondial et pèsent davantage sur les pays pauvres."
+            },
+            {
+              "t": "La première mondialisation (1870-1914)",
+              "d": "Illustre le rôle moteur du progrès technique dans les transports par rapport aux politiques douanières."
+            },
+            {
+              "t": "La régionalisation des chaînes de valeur",
+              "d": "La montée du risque maritime incite les firmes à raccourcir leurs chaînes d'approvisionnement (*nearshoring*)."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Suzanne Berger (2003)",
+              "idee": "le progrès technique dans les transports compte davantage que les traités dans l'essor des échanges"
+            },
+            {
+              "sens": "=",
+              "nom": "Frances Cairncross (1997)",
+              "idee": "la chute des coûts de transport et de communication abolit la distance"
+            },
+            {
+              "sens": "≠",
+              "nom": "Paul Bairoch (1993)",
+              "idee": "rappelle le poids des politiques tarifaires et du protectionnisme dans les performances de croissance"
+            },
+            {
+              "sens": "≠",
+              "nom": "Sébastien Jean (2016)",
+              "idee": "insiste sur le poids résiduel des normes, frontières et coûts de transaction au-delà du fret"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

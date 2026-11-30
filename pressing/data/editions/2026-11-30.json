@@ -1,0 +1,1169 @@
+{
+ "date": "2026-11-30",
+ "cards": [
+  {
+   "id": "2026-11-30-esh-1",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
+   "minutes": 3,
+   "titre": "Négociations commerciales : la hausse attendue des prix alimentaires ravive les tensions entre pouvoir d'achat et monde agricole",
+   "dossier": "negociations-commerciales-alimentation",
+   "faits": "Les négociations commerciales annuelles entre les industriels de l'agroalimentaire et les enseignes de la grande distribution s'ouvrent le 1er décembre dans un climat particulièrement tendu. Pour la première fois, le calendrier est scindé en deux en application de la loi d'urgence pour la souveraineté agricole du 18 août 2026. Les fournisseurs réalisant moins de 350 millions d'euros de chiffre d'affaires ont dû remettre leurs conditions générales de vente fin novembre en vue d'un accord d'ici au 31 janvier 2027, tandis que les grands groupes conservent l'échéance du 1er mars 2027. Ces discussions interviennent alors que les prix des produits alimentaires frais accélèrent de nouveau selon l'Insee et que les acteurs de la distribution anticipent une hausse moyenne d'environ 4 % en rayon dès mars 2027. Les syndicats agricoles exigent dans le même temps le respect strict de la répercussion des coûts de production et dénoncent l'opacité du partage des marges.",
+   "enjeux": "Cet épisode illustre le dilemme classique de la **formation des prix** dans une filière où coexistent des producteurs fragmentés et des acteurs très concentrés. La grande distribution dispose d'un fort pouvoir d'**oligopsone** face aux PME agroalimentaires, ce qui pousse historiquement le législateur à encadrer les contrats pour éviter des guerres des prix destructrices de valeur agricole. À l'inverse, l'alimentation reste une dépense peu **élastique au prix** mais très visible pour les ménages, dont la hausse pèse immédiatement sur le **pouvoir d'achat** et alimente le sentiment d'inflation perçue. La segmentation du calendrier selon la taille des fournisseurs vise à réduire l'asymétrie de négociation, mais elle expose le gouvernement à un arbitrage politique délicat entre revenu paysan et désinflation. Ces tensions éclairent aussi les conflits de répartition autour du **partage de la valeur ajoutée** tout au long de la chaîne de valeur.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/11/29/0/0/2752/1376/644/322/60/0/113ca37_upload-1-qhwokgqbaw4g-image0.jpeg",
+    "alt": "Rayon alimentaire dans un supermarché illustrant les négociations sur les prix entre industriels et distributeurs",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "demande-effective-keynes",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Keynes montre que la consommation dépend du revenu courant : quand le revenu augmente, la consommation augmente, mais moins vite selon la **loi psychologique fondamentale**. Une nouvelle hausse des prix alimentaires réduit le revenu réel des ménages les plus modestes, dont la **propension marginale à consommer** est la plus élevée. À mobiliser pour montrer comment l'inflation sur les biens essentiels freine la **demande effective** et pèse sur la croissance."
+    },
+    {
+     "nom": "Régis Bigot",
+     "ouvrage": "Les Classes moyennes sous pression",
+     "annee": "2008",
+     "ref": "depenses-contraintes-bigot",
+     "cours": "1A-transformations-sociales",
+     "texte": "Bigot montre que, malgré un niveau de vie globalement en hausse sur longue période, la progression des **dépenses contraintes** et des prix des biens incompressibles étrangle les classes moyennes inférieures. Même modérée sur le papier, une hausse de 4 % des prix alimentaires ampute le **revenu arbitrable** des ménages et nourrit la crise sociale. À mobiliser dans une dissertation sur le pouvoir d'achat ou les limites des indices moyens d'inflation."
+    }
+   ],
+   "notions": [
+    [
+     "Oligopsone",
+     "Structure de marché caractérisée par un grand nombre d'offreurs face à un petit nombre de grands acheteurs disposant d'un pouvoir de négociation sur les prix."
+    ],
+    [
+     "Élasticité-prix de la demande",
+     "Mesure de la sensibilité de la quantité demandée d'un bien à une variation de son prix ; elle est faible pour les produits alimentaires de première nécessité."
+    ],
+    [
+     "Revenu arbitrable",
+     "Part du revenu disponible d'un ménage qui reste après le paiement des dépenses pré-engagées ou contraintes."
+    ],
+    [
+     "Partage de la valeur ajoutée",
+     "Répartition de la richesse créée le long d'une filière ou au sein d'une économie entre producteurs, salaires et profits."
+    ]
+   ],
+   "sujets": [
+    "L'intervention publique peut-elle concilier rémunération des producteurs et pouvoir d'achat des consommateurs ?",
+    "La concentration de la distribution est-elle favorable aux consommateurs ?"
+   ],
+   "anki": [
+    {
+     "q": "Hausse moyenne des prix alimentaires anticipée par la distribution en mars 2027 (France)",
+     "r": "Environ C{+4 %} dès le D{1er mars 2027}, malgré une loi d'août D{2026} scindant le calendrier des négociations commerciales.\n→ Illustre la tension entre B{rémunération agricole} et B{pouvoir d'achat} (A{Régis Bigot}, O{Les Classes moyennes sous pression}, D{2008})."
+    },
+    {
+     "q": "Seuil de chiffre d'affaires créant un calendrier anticipé dans les négociations commerciales françaises de 2026-2027",
+     "r": "Les fournisseurs sous C{350 M€} de chiffre d'affaires négocient d'ici au D{31 janvier 2027} (contre le D{1er mars} pour les grands groupes).\n→ Exemple de B{régulation publique} visant à corriger l'asymétrie d'un marché en B{oligopsone}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-esh-2",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
+   "minutes": 3,
+   "titre": "Île-de-France : l'essor des data centers pour l'IA confronté au mur énergétique et environnemental",
+   "dossier": "data-centers-ia",
+   "faits": "Dans une note publiée en novembre 2026, l'Institut Paris Région alerte sur l'explosion des besoins électriques liés à l'essor des centres de données dédiés à l'intelligence artificielle en Île-de-France. La région recensait déjà 151 data centers au 1er janvier 2026, pour une puissance installée d'environ 1,01 GW en 2025. Selon ces projections, leur consommation électrique passerait de 1,7 TWh en 2022 à 4,5 TWh en 2030, puis à 8,2 TWh à l'horizon 2035, soit près de 14 % de la consommation actuelle francilienne. À l'horizon 2040, la puissance appelée pourrait atteindre 6,5 à 8 GW, l'équivalent de sept à huit réacteurs nucléaires. Cette concentration crée déjà de longs délais de raccordement au réseau et avive les inquiétudes sur l'accès au foncier, la chaleur fatale et les nuisances environnementales.",
+   "enjeux": "Ce constat met en lumière la matérialité énergétique du numérique et remet en cause le mythe d'une croissance **dématérialisée** portée par l'IA. L'accumulation rapide de capacités de calcul génère des **externalités négatives** locales : congestion des réseaux électriques, artificialisation des sols et risque d'**effet d'éviction** au détriment d'autres projets industriels ou de logements. En termes de **soutenabilité**, ces chiffres posent la question du découplage entre croissance du PIB et consommation d'énergie, alors que les gains d'efficacité des puces alimentent de nouveaux usages toujours plus gourmands. L'arbitrage public devient dès lors spatial et industriel : faut-il laisser les géants de la tech s'implanter près des métropoles grâce aux **économies d'agglomération**, ou planifier leur déploiement vers des territoires disposant de capacités électriques excédentaires ?",
+   "image": {
+    "url": "https://img.lemde.fr/2026/10/26/492/0/5906/2953/644/322/60/0/6ab6791_upload-1-nd9ppye0yvpe-camillegharbi-le-monde-data-centers-marcoussis-7732.jpg",
+    "alt": "Bâtiments techniques d'un centre de données en Île-de-France",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "William Stanley Jevons",
+     "ouvrage": "The Coal Question",
+     "annee": "1865",
+     "ref": "effet-rebond-jevons",
+     "cours": "1A-soutenabilite",
+     "texte": "Jevons formule l'**effet rebond** : les gains d'efficacité énergétique d'une technologie ne réduisent pas la consommation totale de ressources, car ils en abaissent le coût d'usage et multiplient les applications. Bien que les serveurs et les puces d'IA gagnent en rendement, l'explosion des usages fait presque quintupler la demande électrique des data centers franciliens entre 2022 et 2035. À mobiliser pour montrer que l'**innovation** seule ne garantit pas la soutenabilité écologique."
+    },
+    {
+     "nom": "Paul Romer",
+     "ouvrage": "Endogenous Technological Change",
+     "annee": "1990",
+     "ref": "croissance-endogene",
+     "cours": "1A-croissance",
+     "texte": "Romer montre que l'accumulation de connaissances issues de la R&D génère des **rendements croissants** et des **externalités positives** durables pour la croissance. Accueillir des infrastructures de calcul IA renforce l'écosystème technologique francilien et la productivité globale des facteurs, ce qui explique la tolérance des pouvoirs publics malgré la pression sur le réseau. À mobiliser pour illustrer la tension entre **croissance endogène** par l'innovation et contraintes physiques."
+    }
+   ],
+   "notions": [
+    [
+     "Paradoxe de Jevons",
+     "Phénomène par lequel l'amélioration de l'efficacité énergétique d'une technologie entraîne une hausse globale de la consommation de la ressource."
+    ],
+    [
+     "Effet d'éviction",
+     "Situation dans laquelle l'absorption d'une ressource rare (ici l'électricité ou le foncier) par un acteur limite l'accès des autres projets économiques."
+    ],
+    [
+     "Soutenabilité forte",
+     "Conception du développement durable selon laquelle le capital naturel n'est pas substituable par du capital physique ou technologique."
+    ],
+    [
+     "Économies d'agglomération",
+     "Gains de productivité et d'attractivité liés au regroupement géographique d'entreprises, de chercheurs et d'infrastructures sur un même territoire."
+    ]
+   ],
+   "sujets": [
+    "Le progrès technique est-il suffisant pour assurer la soutenabilité de la croissance ?",
+    "L'intelligence artificielle est-elle compatible avec la transition écologique ?"
+   ],
+   "anki": [
+    {
+     "q": "Projection de consommation électrique des data centers en Île-de-France entre 2022 et 2035 (Institut Paris Région)",
+     "r": "De C{1,7 TWh} en D{2022} à C{8,2 TWh} en D{2035} (près de C{14 %} de la conso actuelle régionale).\n→ Illustre l'B{effet rebond} de l'IA (A{Jevons}, O{The Coal Question}, D{1865}) → accroche pour un sujet sur croissance et environnement."
+    },
+    {
+     "q": "Puissance cumulée projetée des data centers franciliens d'ici 2040",
+     "r": "Entre C{6,5 et 8 GW} d'ici D{2040} (contre C{1,01 GW} en D{2025}), soit C{7 à 8} réacteurs nucléaires.\n→ Montre le risque d'B{effet d'éviction} énergétique et les limites d'une croissance supposée dématérialisée."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-esh-3",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/13525450190057/air-france-et-thales-sattaquent-aux-trainees-de-condensation-des-avions-langle-mort-de-la-decarbonation",
+   "minutes": 3,
+   "titre": "Aviation et climat : Air France et Thales testent la réduction des traînées de condensation",
+   "dossier": "decarbonation-transport-aerien",
+   "faits": "Le 20 novembre, lors d'une conférence sur l'aviation durable à Toulouse, Air France a présenté les résultats d'une campagne d'essais menée avec Thales entre février et avril 2026 sur l'Atlantique Nord. L'expérimentation portait sur une vingtaine de liaisons opérées en Airbus A350 et Boeing 777, avec une contrainte opérationnelle stricte : modifier l'altitude d'au plus 4 000 pieds, ne pas excéder 15 minutes de retard et limiter le surcroît de carburant à 5 %. Sur les vols ciblés, l'ajustement de trajectoire a réduit de 57 % l'effet réchauffant des traînées de condensation et de 36 % l'impact climatique total. Au total, le réacheminement de 130 vols a permis une baisse de 8 % de l'impact climatique global, soit 22 000 tonnes d'équivalent CO₂ évitées.",
+   "enjeux": "Les traînées de condensation exerceraient un pouvoir réchauffant au moins aussi important que les émissions de CO₂ de l'aviation, mais elles restent largement absentes des instruments de régulation climatique. Cet angle mort montre qu'une **taxe carbone** ou un **marché de quotas** centré uniquement sur le CO₂ ne corrige qu'une partie des **externalités négatives** d'un secteur difficile à décarboner. Sur le plan microéconomique, le recours à l'optimisation de trajectoire révèle la possibilité d'innovations opérationnelles peu coûteuses à court terme, bien avant l'arrivée de l'avion à hydrogène. Toutefois, la contrainte acceptée d'une hausse allant jusqu'à 5 % de kérosène illustre l'existence d'arbitrages techniques et l'insuffisance de démarches volontaires sans **incitations publiques** ni normes internationales.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/11/29/l-effet-rechauffant-des-trainees-de-condensation-serait-au-moins-aussi-important-que-celui-du-co2-em-1795988320_5f9191fe5b88653a191fe5b8847a19v_.jpg",
+    "alt": "Avion de ligne en vol laissant une traînée de condensation dans le ciel",
+    "credit": "La Tribune",
+    "source": "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/13525450190057/air-france-et-thales-sattaquent-aux-trainees-de-condensation-des-avions-langle-mort-de-la-decarbonation"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Arthur Cecil Pigou",
+     "ouvrage": "L'Économie du bien-être",
+     "annee": "1920",
+     "ref": "externalites-pigou",
+     "cours": "2A-03-gouvernance",
+     "texte": "Pigou montre que les **défaillances de marché** liées aux **externalités négatives** justifient l'intervention de l'État pour aligner coût privé et coût social. Tant que les effets hors-CO₂ des traînées de condensation ne sont ni tarifés ni réglementés, les compagnies aériennes sont peu incitées à accepter un léger surcoût de carburant pour les éviter. À mobiliser pour justifier l'extension de la **fiscalité écologique** aux externalités non carbonées."
+    },
+    {
+     "nom": "Elinor Ostrom",
+     "ouvrage": "Gouvernance des biens communs",
+     "annee": "1990",
+     "ref": "gouvernance-biens-communs-ostrom",
+     "cours": "2A-03-gouvernance",
+     "texte": "Ostrom démontre que des acteurs peuvent s'auto-organiser de manière **polycentrique** pour préserver un **bien commun** sans attendre une réglementation mondiale contraignante. Le partenariat entre Air France, Thales et les organismes de recherche illustre cette coopération sectorielle capable de réduire un dommage climatique hors traité. À mobiliser pour nuancer l'idée que seule une gouvernance mondiale centralisée peut agir pour le climat."
+    }
+   ],
+   "notions": [
+    [
+     "Externalité négative",
+     "Effet défavorable de l'activité d'un agent économique sur le bien-être d'autrui ou sur l'environnement, sans compensation monétaire."
+    ],
+    [
+     "Internalisation des externalités",
+     "Mécanisme (taxe, norme ou marché de permis) visant à intégrer le coût social d'une nuisance dans le calcul économique des agents privés."
+    ],
+    [
+     "Gouvernance polycentrique",
+     "Mode de régulation des biens communs reposant sur plusieurs niveaux d'acteurs autonomes (entreprises, collectivités, États) qui coopèrent."
+    ]
+   ],
+   "sujets": [
+    "L'innovation technologique suffit-elle à résoudre les défaillances environnementales du marché ?",
+    "Quel rôle pour les acteurs privés dans la préservation des biens publics mondiaux ?"
+   ],
+   "anki": [
+    {
+     "q": "Résultats de l'essai Air France-Thales de réduction des traînées de condensation (2026)",
+     "r": "Baisse de C{57 %} de l'impact des traînées et C{36 %} de l'impact climatique total sur les vols ciblés (C{22 000 tCO2e} évitées sur C{130} vols).\n→ Montre le potentiel des B{innovations opérationnelles}, mais aussi la nécessité d'internaliser les externalités hors-CO₂ (A{Pigou}, O{L'Économie du bien-être}, D{1920})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-esh-4",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/entreprises-finance/2216081350314/petrole-les-21-membres-de-lopep-decalent-la-mise-en-oeuvre-de-nouvelles-references-de-production",
+   "minutes": 3,
+   "titre": "Pétrole : minée par des dissensions sur ses quotas, l'OPEP+ reporte sa révision des capacités de production",
+   "dossier": "opep-quotas-petrole",
+   "faits": "Réunis fin novembre 2026, les 21 pays membres de l'OPEP+ ont approuvé l'audit technique de leurs capacités maximales de production, mais ont reporté au 6 juin 2027 l'application de ces références aux quotas nationaux. Le cartel cherche à éviter une crise ouverte alors que les analystes anticipent une offre excédentaire d'environ 1,5 million de barils par jour en 2027, malgré les guerres au Moyen-Orient et en Ukraine. L'Irak a ainsi contesté une évaluation inférieure à 5 millions de barils par jour en revendiquant 5,2 millions pour financer sa reconstruction. Six mois après le départ des Émirats arabes unis, qui entendent accroître librement leurs extractions, l'alliance produit déjà plus de 2 millions de barils par jour sous ses plafonds officiels. Dans le même temps, des producteurs extérieurs au cartel, comme les États-Unis, le Canada et le Brésil, profitent de prix soutenus pour accroître leurs volumes.",
+   "enjeux": "Cette situation offre un cas d'école des limites d'un **cartel** face à une concurrence extérieure dynamique et à des intérêts nationaux divergents. En maintenant des **quotas** pour soutenir le prix mondial du baril, l'OPEP+ subit un double phénomène : elle perd des parts de marché au profit des producteurs non membres et incite ses propres adhérents à adopter des stratégies de **passager clandestin**. Le rejet des évaluations de capacité par Bagdad montre comment les contraintes budgétaires nationales fragilisent toute **entente** sur les quantités. Pour l'économie mondiale, la perspective d'un surplus pétrolier en 2027 pourrait atténuer le choc d'offre énergétique, mais révèle aussi la perte d'emprise d'un **oligopole** historique sur la formation des prix.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/11/29/people-walk-past-an-installation-depicting-barrel-of-oil-with-the-logo-of-organization-of-the-petrol-1795973158_ba6813c95c0b6fe6813c95c0b03781v_.jpg",
+    "alt": "Installation représentant un baril de pétrole aux couleurs de l'OPEP",
+    "credit": "La Tribune",
+    "source": "https://www.latribune.fr/article/entreprises-finance/2216081350314/petrole-les-21-membres-de-lopep-decalent-la-mise-en-oeuvre-de-nouvelles-references-de-production"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.3 – Entreprise et organisations : les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "Joan Robinson",
+     "ouvrage": "L'Économie de la concurrence imparfaite",
+     "annee": "1933",
+     "ref": "concurrence-imparfaite-robinson",
+     "cours": "1A-entreprise",
+     "texte": "Robinson intègre les structures de **monopole** et d'**oligopole** dans l'analyse économique en rompant avec l'hypothèse d'atomicité des agents. L'OPEP+ cherche précisément à exercer un **pouvoir de marché** collectif pour maintenir le prix du baril au-dessus de son coût marginal concurrentiel. À mobiliser pour montrer comment les firmes ou États coordonnés influencent les prix, mais aussi comment l'entrée de concurrents (États-Unis, Brésil) érode ce pouvoir."
+    },
+    {
+     "nom": "Mancur Olson",
+     "ouvrage": "La Logique de l'action collective",
+     "annee": "1965",
+     "ref": "action-collective-olson",
+     "texte": "Olson démontre que dans un groupe d'acteurs partageant un intérêt commun, chacun est tenté d'agir en **passager clandestin** en profitant du bien collectif (un prix élevé) sans supporter le coût de la restriction d'offre. Les contestations de l'Irak et la sortie antérieure des Émirats arabes unis confirment l'instabilité structurelle des cartels en l'absence de sanctions crédibles. À mobiliser sur toute question traitant des **ententes**, des cartels ou des biens publics mondiaux."
+    }
+   ],
+   "notions": [
+    [
+     "Cartel",
+     "Entente explicite entre producteurs d'un même bien visant à restreindre l'offre ou à fixer les prix afin d'accroître leur rente collective."
+    ],
+    [
+     "Passager clandestin",
+     "Agent qui bénéficie d'un bien collectif ou d'une action commune sans en assumer sa part de coût, compromettant la coopération."
+    ],
+    [
+     "Pouvoir de marché",
+     "Capacité d'une entreprise ou d'un groupement de producteurs à fixer un prix supérieur au coût marginal sans perdre toute sa clientèle."
+    ],
+    [
+     "Rente pétrolière",
+     "Surplus de revenu tiré de l'exploitation d'une ressource naturelle dont le prix de vente dépasse largement le coût d'extraction."
+    ]
+   ],
+   "sujets": [
+    "Les cartels peuvent-ils contrôler durablement les marchés de matières premières ?",
+    "La concurrence imparfaite est-elle toujours synonyme de prix durablement élevés ?"
+   ],
+   "anki": [
+    {
+     "q": "Déséquilibre attendu sur le marché pétrolier mondial en 2027 et blocage interne à l'OPEP+",
+     "r": "Surplus prévu de C{1,5 million de barils/jour} en D{2027} ; l'OPEP+ reporte au D{6 juin 2027} la révision des quotas contestée par l'Irak (après le départ des EAU).\n→ Exemple d'instabilité d'un B{cartel} face aux comportements de B{passager clandestin} (A{Olson}, O{La Logique de l'action collective}, D{1965})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-esh-5",
+   "matiere": "esh",
+   "source": "Challenges",
+   "url": "https://www.challenges.fr/immobilier/trouver-un-logement-en-france-na-jamais-ete-aussi-difficile-peut-on-vraiment-relancer-le-logement-avant-la-presidentielle-2027_647279",
+   "minutes": 3,
+   "titre": "Logement en France : le projet de loi de relance et de décentralisation face à l'instabilité politique",
+   "dossier": "relance-logement-france",
+   "faits": "Le projet de loi visant à relancer le logement et à décentraliser ses politiques publiques arrive le 2 décembre en commission mixte paritaire entre députés et sénateurs. Le texte prévoit un troisième programme de rénovation urbaine (ANRU 3) pour environ 150 quartiers, de nouvelles opérations d'intérêt local aux procédures simplifiées et la suppression des interdictions de louer liées au diagnostic de performance énergétique (DPE). Parallèlement, le projet de budget 2027 discute d'une TVA à 5,5 % pour les promoteurs et d'une prorogation du prêt à taux zéro jusqu'en 2030, tout en resserrant le statut du loueur en meublé non professionnel. Mais cette action législative intervient alors que la construction neuve stagne, que le nombre d'investisseurs a chuté de moitié dans l'ancien et que la récession technique accroît l'incertitude des ménages et la prime de risque sur les taux.",
+   "enjeux": "Cette crise illustre la difficulté pour l'État de réguler un marché où se cumulent contraintes d'offre, normes environnementales et choc de taux d'intérêt. Les allers-retours législatifs — soutien d'un côté, durcissement fiscal ou normes DPE de l'autre — détruisent la **prévisibilité** indispensable à un investissement de très long terme comme l'immobilier. Sur le plan social, la pénurie de logements locatifs et l'atonie de la construction pèsent sur la **mobilité géographique** des actifs et creusent les écarts patrimoniaux entre générations. Enfin, l'éventuel abandon des interdictions de louer fondées sur le DPE montre le conflit d'objectifs entre **transition écologique** du parc bâti et accès immédiat au logement.",
+   "image": {
+    "url": "https://www.challenges.fr/_ipx/f_jpg&enlarge_true&s_1200x630/cha/static/2026-11/65515.HR_0.jpeg%3FVersionId=7iomPbbj47HwDXoLpZHzT4ottOTDem8z",
+    "alt": "Immeubles résidentiels en France illustrant les tensions sur le marché du logement",
+    "credit": "Challenges",
+    "source": "https://www.challenges.fr/immobilier/trouver-un-logement-en-france-na-jamais-ete-aussi-difficile-peut-on-vraiment-relancer-le-logement-avant-la-presidentielle-2027_647279"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Richard Musgrave",
+     "ouvrage": "Théorie des finances publiques",
+     "annee": "1959",
+     "ref": "fonctions-etat",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Musgrave distingue trois fonctions de l'État : **allocation des ressources**, **redistribution** et **stabilisation**. Le projet de loi et les dispositifs fiscaux mobilisent à la fois l'allocation (rénovation urbaine ANRU 3, simplification des normes) et la redistribution (prêt à taux zéro), mais peinent à stimuler le marché lorsque la fonction de stabilisation macroéconomique est contrainte par la récession et les taux élevés. À mobiliser pour structurer toute dissertation sur l'efficacité des politiques publiques."
+    },
+    {
+     "nom": "Louis Chauvel",
+     "ouvrage": "La Spirale du déclassement",
+     "annee": "2016",
+     "ref": "spirale-du-declassement-chauvel",
+     "cours": "1A-transformations-sociales",
+     "texte": "Chauvel montre que la hausse durable des prix immobiliers et le poids croissant du **patrimoine** empêchent les jeunes générations d'atteindre le niveau de vie de leurs parents à revenu égal. La contraction de l'offre locative et de l'investissement neuf en France aggrave ce **déclassement générationnel** et renforce le rôle de l'héritage familial dans l'accès au logement. À mobiliser pour relier crise immobilière, mobilité sociale et fractures intergénérationnelles."
+    }
+   ],
+   "notions": [
+    [
+     "Fonction d'allocation",
+     "Intervention de l'État visant à corriger les défaillances du marché, financer les infrastructures ou orienter l'offre via la réglementation."
+    ],
+    [
+     "Prime de risque",
+     "Supplément de taux d'intérêt exigé par les prêteurs pour compenser l'incertitude budgétaire, économique ou politique d'un emprunteur."
+    ],
+    [
+     "Déclassement générationnel",
+     "Situation dans laquelle les nouvelles cohortes accèdent plus difficilement à une position sociale ou patrimoniale équivalente à celle de leurs parents."
+    ]
+   ],
+   "sujets": [
+    "L'instabilité des politiques publiques est-elle un frein majeur à l'investissement ?",
+    "La crise du logement est-elle avant tout un problème d'offre ou de pouvoir d'achat ?"
+   ],
+   "anki": [
+    {
+     "q": "Évolution récente des investisseurs immobiliers dans l'ancien et mesures du projet de loi logement (novembre 2026)",
+     "r": "Investisseurs divisés par C{2} dans l'ancien ; le texte en CMP prévoit C{150} quartiers en ANRU 3 et la fin des interdictions de louer liées au DPE.\n→ Illustre les conflits d'objectifs de l'action publique (A{Musgrave}, O{Théorie des finances publiques}, D{1959}) et le B{déclassement générationnel} (A{Chauvel}, D{2016})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-esh-6",
+   "matiere": "esh",
+   "source": "France Culture",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/transport-maritime-la-guerre-fait-exploser-le-cout-du-commerce-mondial-3862708",
+   "minutes": 3,
+   "titre": "Commerce mondial : la multiplication des conflits fait exploser le coût du transport maritime",
+   "dossier": "couts-transport-maritime",
+   "faits": "Entre le détroit d'Ormuz, la mer Rouge et la mer Noire, les conflits armés désorganisent profondément les routes du commerce maritime mondial. Dans le détroit d'Ormuz, par où transitait un quart du commerce mondial de pétrole et d'engrais, le trafic est tombé de plus de 120 navires par jour avant la guerre à moins d'une vingtaine. Les armateurs doivent contourner les zones à risque par le cap de Bonne-Espérance, tandis que le canal de Panama est saturé : selon la CNUCED, les volumes maritimes restent proches de l'an dernier mais parcourent beaucoup plus de milles nautiques. Parallèlement, après 145 attaques recensées cette année, les primes d'assurance maritime ont bondi de moins de 1 % à plus de 10 % de la valeur des cargaisons, et les primes de risque pour les marins atteignent 9 000 dollars pour un salaire moyen de 1 500 dollars par mois. La CNUCED prévient que les prix à la consommation risquent d'augmenter deux fois plus vite dans les pays pauvres que dans les économies avancées.",
+   "enjeux": "Cette flambée des coûts logistiques montre que la **mondialisation commerciale** repose sur une condition géopolitique fragile : la liberté et la sécurité des détroits maritimes. L'allongement des trajets et l'explosion des primes d'assurance agissent comme une **barrière commerciale** de fait, provoquant une fragmentation des chaînes d'approvisionnement mondiales. Sur le plan macroéconomique, il s'agit d'un **choc d'offre** négatif susceptible de relancer l'**inflation importée** sur l'énergie, les engrais et les biens manufacturés. Surtout, l'effet est asymétrique : les **pays en développement**, plus dépendants des importations de denrées et d'intrants agricoles, subissent un choc inflationniste deux fois plus fort qui fragilise leur sécurité alimentaire.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Container_ship_CSCL_Mars_from_China_shipping_line_starting_port_of_Hamburg.png/1280px-Container_ship_CSCL_Mars_from_China_shipping_line_starting_port_of_Hamburg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Porte-conteneurs de commerce international en navigation",
+    "credit": "Buonasera / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Container_ship_CSCL_Mars_from_China_shipping_line_starting_port_of_Hamburg.png"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "Kevin O'Rourke et Jeffrey Williamson",
+     "ouvrage": "Globalization and History",
+     "annee": "1999",
+     "ref": "couts-transport-orourke-williamson",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "O'Rourke et Williamson montrent que la division par dix des **coûts de transport** au XIXe siècle a été le véritable moteur de l'intégration des marchés et de la convergence des prix mondiaux. La flambée actuelle des assurances maritimes (de moins de 1 % à plus de 10 % de la cargaison) inverse ce mécanisme historique et réintroduit une protection naturelle coûteuse. À mobiliser pour montrer que la mondialisation dépend autant de la logistique et de la géopolitique que des droits de douane."
+    },
+    {
+     "nom": "Nicholas Kaldor",
+     "ouvrage": "Economic Growth and the Problem of Inflation",
+     "annee": "1959",
+     "ref": "inflation-goulets-etranglement-kaldor",
+     "cours": "1A-inflation",
+     "texte": "Kaldor explique que l'inflation naît des **goulets d'étranglement** sectoriels lorsque l'offre de matières premières ou de capacités logistiques ne parvient pas à s'ajuster. La saturation des routes alternatives et le blocage d'Ormuz créent des rigidités d'offre qui se répercutent sur l'ensemble des prix mondiaux, en particulier dans les pays pauvres. À mobiliser pour analyser les ressorts d'une **inflation par les coûts** d'origine géopolitique."
+    }
+   ],
+   "notions": [
+    [
+     "Coûts de transport",
+     "Ensemble des dépenses liées à l'acheminement et à l'assurance des marchandises, déterminant majeur du degré d'intégration des marchés."
+    ],
+    [
+     "Choc d'offre négatif",
+     "Perturbation exogène qui renchérit les coûts de production ou de transport et réduit simultanément l'activité et le pouvoir d'achat."
+    ],
+    [
+     "Inflation importée",
+     "Hausse du niveau général des prix domestiques provoquée par le renchérissement des biens, de l'énergie ou du fret achetés à l'étranger."
+    ]
+   ],
+   "sujets": [
+    "La géopolitique remet-elle en cause les fondements de la mondialisation commerciale ?",
+    "La hausse des coûts logistiques peut-elle déclencher un processus de démondialisation ?"
+   ],
+   "anki": [
+    {
+     "q": "Effondrement du trafic à Ormuz et hausse des assurances maritimes (2026)",
+     "r": "Trafic passé de plus de C{120} à moins de C{20} navires/jour à Ormuz ; assurances passées de C{<1 %} à C{>10 %} de la cargaison (après C{145} attaques).\n→ Inverse le moteur historique de la mondialisation (A{O'Rourke et Williamson}, O{Globalization and History}, D{1999})."
+    },
+    {
+     "q": "Impact inflationniste du transport maritime sur les pays pauvres selon la CNUCED (2026)",
+     "r": "Les prix à la consommation augmenteraient C{2 fois plus} dans les pays pauvres que dans les pays riches si la crise perdure.\n→ Illustre l'asymétrie d'un B{choc d'offre} et des B{goulets d'étranglement} (A{Kaldor}, D{1959})."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-anglais-1",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
+   "minutes": 3,
+   "titre": "Royaume-Uni : à diplôme égal, les jeunes issus de milieux modestes gagnent 13 % de moins",
+   "dossier": "inegalites-diplomes-royaume-uni",
+   "faits": "Selon une étude de la Resolution Foundation publiée le 30 novembre et portant sur plus de 400 000 diplômés britanniques entre 2010 et 2013, les jeunes issus du cinquième le plus modeste de la population gagnent en moyenne 6 000 livres de moins par an que ceux du cinquième le plus favorisé dix ans après la fin de leurs études. Cet écart de rémunération s'élève à 6 % quatre ans après le diplôme et atteint 13 % au bout de dix ans, un niveau comparable à l'écart salarial horaire entre femmes et hommes au Royaume-Uni. Même lorsque les chercheurs comparent des diplômés travaillant dans la même entreprise et la même ville, une prime salariale de 6 % subsiste au profit des milieux favorisés. Ce « privilège de classe » est le plus marqué dans les secteurs très rémunérateurs comme la finance et le droit ainsi que parmi les anciens des universités les plus sélectives, mais nettement plus faible dans les filières scientifiques et mathématiques.",
+   "enjeux": "Ces résultats nuancent fortement l'idée que l'accès à l'enseignement supérieur garantit à lui seul la **méritocratie** et la **mobilité sociale**. Le diplôme reste rentable pour les jeunes modestes, mais le **capital social** et le **capital culturel** (réseaux professionnels, maîtrise des codes implicites de l'entreprise) continuent de structurer les trajectoires salariales une fois entré sur le marché du travail. Ce constat interroge l'efficacité des politiques britanniques d'égalité des chances uniquement centrées sur l'élargissement de l'accès à l'université. Il éclaire enfin la persistance d'une forte **reproduction sociale** au sommet de la hiérarchie économique britannique.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
+    "alt": "Étudiants et diplômés britanniques dans un quartier financier et universitaire",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo"
+   },
+   "vo": {
+    "titre": "UK: poorer graduates earn 13% less than privileged peers with identical degrees",
+    "faits": "According to Resolution Foundation research published on 30 November covering over 400,000 UK graduates who completed their degrees between 2010 and 2013, people from the least advantaged fifth of backgrounds earn roughly £6,000 a year less than those from the most advantaged fifth a decade after graduating. The class pay gap stands at 6% four years after graduation and widens to 13% after ten years, matching the scale of Britain's hourly gender pay gap. Even when comparing graduates employed by the same firm in the same location, a 6% earnings gap persists in favour of privileged peers. The disparity is sharpest in high-paying sectors such as law and finance and among graduates of the most selective universities, whereas it is significantly narrower in STEM fields.",
+    "enjeux": "These findings challenge the assumption that expanding access to higher education alone is sufficient to deliver meritocracy and social mobility. While a university degree still pays off for students from disadvantaged backgrounds, social and cultural capital—including informal networks and mastery of unwritten workplace codes—continue to shape career progression long after hiring. This raises difficult questions for British equal-opportunity policies focused primarily on university admissions rather than workplace progression. More broadly, the study highlights the persistence of entrenched class stratification at the top of the UK labour market."
+   },
+   "vocab": [
+    [
+     "social mobility",
+     "la mobilité sociale / l'ascenseur social",
+     "Higher education alone cannot guarantee social mobility without fair career progression."
+    ],
+    [
+     "a privilege premium",
+     "une prime liée au milieu d'origine / un privilège de classe",
+     "The report identifies a persistent privilege premium in law and finance."
+    ],
+    [
+     "unwritten rules",
+     "les codes implicites / les règles non écrites",
+     "Navigating unwritten workplace rules often favours candidates from affluent families."
+    ],
+    [
+     "on an equal footing",
+     "sur un pied d'égalité",
+     "Identical qualifications do not put all graduates on an equal footing."
+    ],
+    [
+     "to widen",
+     "se creuser / s'élargir",
+     "Pay disparities tend to widen steadily during the first decade of a career."
+    ],
+    [
+     "entrenched inequalities",
+     "des inégalités profondément ancrées",
+     "Entrenched inequalities remain visible even inside the same firm."
+    ]
+   ],
+   "sujets": [
+    "Is higher education still an effective engine of social mobility in the UK?",
+    "Can meritocracy overcome class barriers in Britain's labour market?"
+   ],
+   "anki": [
+    {
+     "q": "Class pay gap among UK graduates 10 years after graduation (Resolution Foundation, Nov 2026)",
+     "r": "Disadvantaged graduates earn C{13 %} less (C{~£6,000/year}) than privileged peers with identical degrees, and C{6 %} less even inside the same firm.\n→ Challenges UK B{meritocracy} and shows the weight of B{social and cultural capital} in career progression."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-anglais-2",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+   "minutes": 3,
+   "titre": "États-Unis : malgré 40 milliards de dollars dépensés, le sans-abrisme a progressé de 20 % en Californie sous Gavin Newsom",
+   "dossier": "sans-abri-californie",
+   "faits": "À la fin de son deuxième mandat de gouverneur de Californie, le démocrate Gavin Newsom laisse un bilan contrasté sur la crise du sans-abrisme, dont il avait fait sa priorité dès 2019. Selon le bureau budgétaire non partisan de l'État, la Californie a consacré environ 40 milliards de dollars depuis 2019 au logement abordable et à l'hébergement d'urgence, permettant de créer des dizaines de milliers de places. Pourtant, d'après les dernières données fédérales publiées par le ministère du Logement (HUD), le nombre de personnes sans abri a augmenté de 20,3 % entre 2019 et 2025 pour atteindre près de 182 000 personnes, soit presque un quart du total américain. Les experts soulignent que le rythme de nouvelles entrées dans la précarité dépasse la création de logements à bas coût. Ce bilan devient un angle d'attaque politique majeur pour les républicains alors que Newsom est pressenti comme candidat démocrate à l'élection présidentielle de 2028.",
+   "enjeux": "Cette situation illustre l'écart entre l'effort financier public et la résolution d'une crise structurelle liée à la pénurie de logements abordables. Dans la cinquième économie mondiale, le coût prohibitif du foncier et les freins réglementaires à la construction neutralisent en partie les politiques d'hébergement d'urgence. Le débat oppose deux visions : les démocrates défendent l'approche du *housing first* accompagnée de services sociaux, tandis que les conservateurs jugent ces subventions coûteuses et inefficaces sans obligation de soins ni contrôle strict. Pour les concours, ce dossier éclaire les fragilités du modèle californien et le poids politique croissant des crises urbaines dans la polarisation américaine.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x3213+0+536/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fe9%2Fee381fd9456c9bb1069803544621%2Fcalif-homelessness-tiny-home-03.jpg",
+    "alt": "Village de mini-maisons d'hébergement temporaire financé par la Californie à Sacramento",
+    "credit": "NPR",
+    "source": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis"
+   },
+   "vo": {
+    "titre": "US: despite $40bn in state spending, homelessness in California rose 20% under Newsom",
+    "faits": "As Democratic Governor Gavin Newsom prepares to exit office after two terms, his signature pledge to tackle California's homelessness crisis faces sharp scrutiny. According to the state's nonpartisan Legislative Analyst's Office, California has committed roughly $40bn since 2019 to homelessness and affordable housing programmes, adding tens of thousands of shelter beds and transitional units. Yet federal data from the Department of Housing and Urban Development show homelessness in the state jumped 20.3% between 2019 and 2025 to nearly 182,000 people—almost a quarter of the entire US homeless population. Specialists note that high living costs push new residents into homelessness faster than subsidised units can be built. The mixed record is fast becoming a central Republican talking point ahead of a potential 2028 presidential bid by Newsom.",
+    "enjeux": "California's experience exposes the limits of emergency public spending when structural housing supply remains constrained. In America's wealthiest state, soaring property prices, restrictive zoning and local permitting hurdles continue to outpace social safety nets. The policy clash pits advocates of the 'housing first' model—prioritising permanent shelter without preconditions—against conservative critics who argue that generous taxpayer-funded programmes fail without mandatory addiction treatment or stricter enforcement. For students of US politics, the crisis highlights a potent vulnerability for progressive urban governance."
+   },
+   "vocab": [
+    [
+     "affordable housing",
+     "le logement abordable",
+     "A shortage of affordable housing undermines state-funded shelter schemes."
+    ],
+    [
+     "homelessness",
+     "le sans-abrisme / l'errance",
+     "Homelessness has become a defining issue in California's political debate."
+    ],
+    [
+     "nonpartisan",
+     "indépendant / non partisan",
+     "Nonpartisan budget analysts put total state spending at around $40 billion."
+    ],
+    [
+     "supportive services",
+     "les services d'accompagnement social",
+     "Transitional units often combine shelter with mental health and food supportive services."
+    ],
+    [
+     "a talking point",
+     "un argument politique / un angle d'attaque",
+     "Opponents have turned the HUD figures into a major campaign talking point."
+    ],
+    [
+     "to outpace",
+     "dépasser / aller plus vite que",
+     "New evictions continue to outpace the construction of subsidised homes."
+    ]
+   ],
+   "sujets": [
+    "Why has California failed to curb homelessness despite massive public spending?",
+    "Is the 'housing first' approach an effective answer to America's urban crisis?"
+   ],
+   "anki": [
+    {
+     "q": "California homelessness spending and trend under Governor Gavin Newsom (2019–2025)",
+     "r": "About C{$40bn} spent since D{2019}, yet homelessness rose C{20.3%} to nearly C{182,000} people (nearly C{1/4} of the US total).\n→ Illustrates how structural B{affordable housing shortages} can outweigh emergency spending."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-anglais-3",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+   "minutes": 3,
+   "titre": "Royaume-Uni : près de 80 % des électeurs réclament davantage d'action travailliste contre la pauvreté infantile",
+   "dossier": "pauvrete-infantile-royaume-uni",
+   "faits": "Selon un sondage de plus de 2 000 électeurs commandé par le Child Poverty Action Group (CPAG) et publié par The Guardian le 29 novembre, près de 80 % des Britanniques souhaitent que le plan décennal du gouvernement travailliste comporte des mesures explicites contre la pauvreté infantile. Ce consensus traverse les clivages partisans, avec 87 % de soutien chez les électeurs écologistes et 74 % chez ceux de Reform UK. En outre, 59 % des personnes interrogées se disent prêtes à soutenir des dépenses supplémentaires pour les enfants les plus pauvres, même au détriment d'autres priorités publiques. Après avoir déjà supprimé le plafond des aides sociales limité à deux enfants, le gouvernement est pressé par les associations d'aller plus loin, notamment en augmentant les allocations familiales avant Noël.",
+   "enjeux": "Cette enquête révèle un basculement notable de l'opinion britannique en faveur d'un **État-providence** plus protecteur pour les familles, y compris dans l'électorat populiste de droite. Sur le plan politique, le Parti travailliste se trouve pris en étau entre cette attente sociale forte et la contrainte de ses propres **règles budgétaires** face aux marchés obligataires. L'abandon du plafonnement à deux enfants a levé un verrou symbolique de l'ère conservatrice, mais le coût d'une hausse générale des prestations familiales reste élevé. Ce débat montre que la question de la **pauvreté infantile** demeure un test de crédibilité sociale majeur pour l'exécutif britannique.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/cce2f484cc9c3efd753716a2778eb2d0a251d8ba/540_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=aeefc5b73972b6992dde3f116cf7388c",
+    "alt": "Enfants dans une rue résidentielle britannique illustrant le débat sur la pauvreté infantile",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say"
+   },
+   "vo": {
+    "titre": "UK: nearly 80% of voters urge Labour to go further on child poverty",
+    "faits": "A survey of over 2,000 people commissioned by the Child Poverty Action Group (CPAG) and reported by The Guardian on 29 November shows that almost 80% of UK voters want child poverty to feature explicitly in Labour's upcoming 10-year plan, expected before Christmas. The demand commands striking cross-party backing, including 87% of Green voters and 74% of Reform UK supporters. Moreover, 59% of respondents said they favour increased support for the poorest children even if it requires spending less on other government priorities. Following the abolition of the two-child benefit cap, campaigners are urging ministers to take bolder steps such as raising child benefit.",
+    "enjeux": "The polling points to a notable shift in British public attitudes toward a stronger social safety net for low-income families, reaching well beyond traditional left-wing voters. Politically, it leaves the Labour government squeezed between rising public expectations and tight fiscal rules designed to reassure bond markets. Scrapping the two-child limit removed a flagship austerity measure, yet funding further welfare increases poses tough budgetary trade-offs. Ultimately, tackling child poverty has become a decisive test of Labour's social credibility."
+   },
+   "vocab": [
+    [
+     "child poverty",
+     "la pauvreté infantile",
+     "Campaigners argue that tackling child poverty should anchor Labour's 10-year strategy."
+    ],
+    [
+     "cross-party backing",
+     "un soutien transpartisan",
+     "Stronger child welfare measures enjoy surprising cross-party backing among voters."
+    ],
+    [
+     "a benefit cap",
+     "un plafonnement des aides sociales",
+     "Scrapping the two-child benefit cap marked a clear break with Conservative welfare policy."
+    ],
+    [
+     "welfare state",
+     "l'État-providence",
+     "Public support for a more generous welfare state appears to be rebounding."
+    ],
+    [
+     "fiscal trade-offs",
+     "des arbitrages budgétaires",
+     "Raising child benefit involves difficult fiscal trade-offs for the Treasury."
+    ],
+    [
+     "at the expense of",
+     "au détriment de",
+     "Most respondents backed extra child support even at the expense of other priorities."
+    ]
+   ],
+   "sujets": [
+    "Is British public opinion turning away from welfare austerity?",
+    "Can Labour reconcile ambitious anti-poverty policies with strict fiscal discipline?"
+   ],
+   "anki": [
+    {
+     "q": "UK voter support for stronger action against child poverty (CPAG / Guardian poll, Nov 2026)",
+     "r": "Nearly C{80%} of voters back explicit child poverty targets in Labour's 10-year plan (including C{74%} of Reform UK voters), and C{59%} back spending more even at the cost of other priorities.\n→ Shows rare B{cross-party consensus} pushing Labour beyond its fiscal caution."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-anglais-4",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
+   "minutes": 3,
+   "titre": "États-Unis : face à une inflation supérieure à 3 %, le président de la Fed Kevin Warsh sous pression",
+   "dossier": "politique-monetaire-fed-warsh",
+   "faits": "À l'approche de la dernière réunion de politique monétaire de l'année de la Réserve fédérale, une analyse publiée le 30 novembre par le Financial Times appelle le président de la Fed, Kevin Warsh, à rompre avec le soutien implicite aux marchés financiers. Alors que l'inflation américaine demeure persistante au-dessus de 3 % et que la volatilité boursière s'accentue autour des valorisations de l'intelligence artificielle, le débat s'intensifie au sein même de la banque centrale. Certains gouverneurs s'inquiètent notamment de l'effet inflationniste des besoins massifs d'énergie et d'infrastructures liés au boom de l'IA. L'article exhorte Warsh à faire preuve de fermeté monétaire plutôt que de maintenir l'approche prudente observée durant ses six premiers mois de mandat et de céder aux appels à un assouplissement en faveur de Wall Street.",
+   "enjeux": "Cette controverse met en lumière la tension classique entre **stabilité des prix** et **stabilité financière** au cœur du mandat des banques centrales. En critiquant le « *Fed put* » — la conviction des investisseurs que la banque centrale baissera ses taux ou injectera des liquidités dès que les actions chutent — l'analyse dénonce un mécanisme d'**aléa moral** qui favorise Wall Street au détriment de l'économie réelle. Le dilemme de Kevin Warsh illustre aussi l'épreuve de crédibilité d'un banquier central confronté simultanément à des pressions politiques, à un boom d'investissement technologique et à une inflation tenace. La décision de décembre constituera un test clé de l'**indépendance** et de la rigueur de la Fed.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F023e2f9b-35d1-4b33-917b-dfc4a94aa019.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Bâtiment de la Réserve fédérale américaine à Washington",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1"
+   },
+   "vo": {
+    "titre": "US: with inflation above 3%, Fed chair Kevin Warsh faces pressure to drop the 'Fed put'",
+    "faits": "Ahead of the Federal Reserve's final policy meeting of the year, a Financial Times commentary published on 30 November urges Fed Chair Kevin Warsh to break with the central bank's habit of rescuing financial markets. With US inflation stuck above 3% and equity volatility rising amid doubts over artificial intelligence valuations, divisions are sharpening inside the Fed. Several policymakers have warned that heavy energy and infrastructure spending linked to the AI boom is keeping price pressures elevated. The piece calls on Warsh to assert his anti-bailout credentials and tighten policy decisively rather than extending the cautious stance of his first six months in office.",
+    "enjeux": "The debate crystallises the enduring tension between price stability and financial stability in modern central banking. By attacking the 'Fed put'—investors' expectation that the central bank will cut rates whenever markets wobble—the commentary highlights a classic moral hazard favouring Wall Street over Main Street. For Kevin Warsh, the coming policy decision is a decisive credibility test against both political pressure and entrenched inflation expectations. How the Fed responds will also reveal whether central banks are willing to tolerate market corrections to restore monetary discipline."
+   },
+   "vocab": [
+    [
+     "monetary tightening",
+     "le resserrement monétaire",
+     "Hawks at the Fed argue that stubborn inflation warrants further monetary tightening."
+    ],
+    [
+     "moral hazard",
+     "l'aléa moral",
+     "Implicit central bank bailouts create moral hazard across financial markets."
+    ],
+    [
+     "sticky inflation",
+     "une inflation persistante / rigide",
+     "Sticky inflation above 3% limits the Fed's room to cut interest rates."
+    ],
+    [
+     "a dovish pivot",
+     "un virage accommodant",
+     "Investors have repeatedly priced in a dovish pivot whenever stocks fell."
+    ],
+    [
+     "Wall Street vs Main Street",
+     "la sphère financière face à l'économie réelle",
+     "Critics accuse central banks of prioritising Wall Street over Main Street."
+    ],
+    [
+     "policy credibility",
+     "la crédibilité monétaire",
+     "Maintaining policy credibility requires resisting short-term market pressure."
+    ]
+   ],
+   "sujets": [
+    "Should central banks stop rescuing financial markets when inflation remains high?",
+    "How does the AI investment boom complicate the Federal Reserve's mandate?"
+   ],
+   "anki": [
+    {
+     "q": "The 'Fed put' dilemma facing Fed Chair Kevin Warsh (FT, Nov 2026)",
+     "r": "With US inflation sticky above C{3%}, the FT urges Warsh to end implicit market bailouts (favouring B{Wall Street over Main Street}) ahead of December's FOMC meeting.\n→ Textbook illustration of B{moral hazard} vs B{central bank credibility}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-anglais-5",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
+   "minutes": 3,
+   "titre": "Royaume-Uni : les faux justificatifs générés par IA fragilisent les petits commerçants et les assureurs",
+   "dossier": "fraude-ia-consommation-uk",
+   "faits": "Une enquête de la BBC révèle la montée d'une nouvelle forme de fraude touchant les petits commerçants en ligne et les compagnies d'assurance au Royaume-Uni grâce aux images générées par intelligence artificielle. Mollie Warrington, fondatrice à Cardiff en 2022 de l'atelier de céramique artisanale Naetive Studio, raconte avoir reçu une demande de remboursement accompagnée d'une photo de tasse cassée dont les fragments ne correspondaient pas à l'objet réel. Pour des artisans travaillant déjà avec des marges très serrées, ces demandes frauduleuses représentent une menace financière directe et exigent un double contrôle coûteux en temps. De son côté, l'assureur britannique Admiral confirme recevoir régulièrement des clichés retouchés ou fabriqués par IA pour exagérer des sinistres domestiques, parfois détectés uniquement grâce à l'analyse des métadonnées.",
+   "enjeux": "Ce phénomène illustre comment l'IA générative abaisse brutalement le coût de la fraude et crée une nouvelle **asymétrie d'information** défavorable aux vendeurs et aux assureurs. Pour les très petites entreprises, qui ne disposent pas des outils de détection automatisée des grandes plateformes, la vérification des litiges devient un coût fixe supplémentaire qui fragilise leur **modèle économique**. Dans le secteur de l'assurance, la multiplication de faux sinistres alimente l'**aléa moral** et risque de se répercuter sur les primes payées par l'ensemble des assurés. À l'échelle sociétale, l'érosion de la **confiance numérique** impose de nouveaux standards d'authentification des preuves visuelles.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbb6/live/95109980-ec83-11f1-b797-d5150bd7b577.jpg",
+    "alt": "Photographie illustrant les fausses réclamations générées par IA contre de petits commerçants britanniques",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o"
+   },
+   "vo": {
+    "titre": "UK: AI-generated fake damage photos hit small businesses and insurers",
+    "faits": "A BBC report published at the end of November highlights a growing wave of refund and insurance fraud powered by generative AI across the UK. Mollie Warrington, who founded handmade ceramics firm Naetive Studio in Cardiff in 2022, received a refund claim featuring an image of a shattered mug whose pieces did not match a real cup. With production margins already thin, small independent traders say verifying suspicious claims drains time and threatens viability. Major insurer Admiral also confirmed receiving AI-altered photos on a regular basis to exaggerate household damage claims, often uncovered only through metadata checks.",
+    "enjeux": "The trend shows how generative AI drastically lowers the cost of deception, widening information asymmetries against small sellers and insurers. Unlike giant e-commerce platforms, micro-businesses lack automated fraud-detection systems and must absorb verification costs out of tight margins. In the insurance market, fabricated claims heighten moral hazard and threaten to push up premiums for honest policyholders. More broadly, the erosion of digital trust underscores the growing need for reliable image authentication."
+   },
+   "vocab": [
+    [
+     "a refund claim",
+     "une demande de remboursement",
+     "Small online retailers face a surge in bogus refund claims."
+    ],
+    [
+     "tight margins",
+     "des marges serrées",
+     "Craft businesses operating on tight margins are especially vulnerable to fraud."
+    ],
+    [
+     "bogus / fabricated",
+     "frauduleux / fabriqué de toutes pièces",
+     "Insurers are training staff to spot fabricated damage photographs."
+    ],
+    [
+     "information asymmetry",
+     "l'asymétrie d'information",
+     "AI-doctored evidence deepens information asymmetry in online commerce."
+    ],
+    [
+     "to pass costs on to",
+     "répercuter les coûts sur",
+     "Rising fraud losses risk forcing insurers to pass higher costs on to customers."
+    ],
+    [
+     "metadata",
+     "les métadonnées",
+     "Investigators inspected file metadata to confirm the photo had been altered."
+    ]
+   ],
+   "sujets": [
+    "How is generative AI reshaping trust and fraud in the UK digital economy?",
+    "Are small businesses equipped to cope with AI-enabled consumer fraud?"
+   ],
+   "anki": [
+    {
+     "q": "Impact of AI-generated damage photos on UK commerce and insurance (BBC, Nov 2026)",
+     "r": "Small firms like Cardiff's Naetive Studio and insurer Admiral report regular AI-faked refund and damage claims.\n→ Shows how generative AI lowers fraud costs and widens B{information asymmetry} and B{moral hazard}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-espagnol-1",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno",
+   "minutes": 3,
+   "titre": "Espagne : la droite du PP remporte les législatives et devra gouverner avec l'extrême droite de Vox",
+   "dossier": "elections-espagne-29n",
+   "suite": "Le Parti populaire (32,5 % et 132 sièges) et Vox (16,1 % et 52 sièges) obtiennent ensemble la majorité absolue au Congrès des députés le 29 novembre, mettant fin à huit ans de pouvoir de Pedro Sánchez (PSOE, 28,9 % et 116 sièges).",
+   "faits": "À l'issue des élections générales anticipées du dimanche 29 novembre en Espagne, avec 100 % des bulletins dépouillés hors vote de l'étranger, le Parti populaire (PP) d'Alberto Núñez Feijóo arrive en tête avec 32,5 % des voix et 132 sièges. Pour atteindre la majorité absolue de 176 députés sur 350, il dispose de l'appui de Vox, le parti d'extrême droite dirigé par Santiago Abascal, qui progresse à 16,1 % et 52 sièges (plus deux députés de la coalition navarraise UPN-PP). Le PSOE du Premier ministre sortant Pedro Sánchez termine deuxième avec 28,9 % des suffrages et 116 sièges, mettant un terme à huit années de gouvernements socialistes. À gauche, ERC obtient 11 sièges et Frente Amplio 10, tandis que Podemos perd toute représentation au Congrès. Depuis le balcon du siège du PP à Madrid, Feijóo a salué une victoire claire tout en félicitant ouvertement Santiago Abascal, ouvrant la voie à une coalition historique avec l'extrême droite.",
+   "enjeux": "Ce scrutin marque un **tournant politique majeur** en Espagne : pour la première fois depuis le retour de la démocratie après le franquisme, l'extrême droite est en position d'entrer au gouvernement central. Pour Feijóo, qui a bâti sa carrière sur une image de gestionnaire modéré en Galice, l'enjeu consiste désormais à négocier avec un partenaire renforcé sur des thèmes sensibles comme l'immigration, les droits sociaux, le logement et la mémoire historique. Au-delà de l'Espagne, la chute de Pedro Sánchez prive la gauche européenne de l'un de ses chefs de file et conforte la poussée des forces conservatrices et nationalistes au sein de l'Union européenne. Ce basculement pose aussi la question de l'équilibre territorial face aux partis indépendantistes catalans et basques (ERC, Junts, EH Bildu, PNV).",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/9220/live/b46bbfe0-ec82-11f1-99a1-253766e7ad8b.jpg",
+    "alt": "Alberto Núñez Feijóo saluant ses partisans après la victoire du Parti populaire le 29 novembre 2026",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/cwgklzygd5gno"
+   },
+   "vo": {
+    "titre": "España: el PP gana las elecciones generales y podrá gobernar con el apoyo de Vox",
+    "faits": "En las elecciones generales anticipadas celebradas el domingo 29 de noviembre en España, con el 100 % del escrutinio completado a falta del voto exterior, el conservador Partido Popular (PP) de Alberto Núñez Feijóo obtuvo el 32,5 % de los sufragios y 132 escaños. Junto con Vox, el partido de extrema derecha liderado por Santiago Abascal que alcanzó el 16,1 % y 52 diputados —además de dos escaños de UPN-PP—, el bloque de derechas supera con holgura la mayoría absoluta fijada en 176 de los 350 asientos del Congreso. El PSOE del presidente saliente Pedro Sánchez quedó en segundo lugar con el 28,9 % y 116 escaños, poniendo fin a ocho años de gobierno socialista. En el resto del hemiciclo, ERC suma 11 diputados y Frente Amplio 10, mientras que Podemos desaparece del Congreso. Desde la sede nacional del PP, Feijóo celebró el cambio de ciclo y felicitó expresamente a Abascal, allanando el camino para un pacto de gobierno inédito.",
+    "enjeux": "El resultado del 29 de noviembre supone un giro político histórico en España, al situar por primera vez desde la Transición a la extrema derecha en el umbral del Ejecutivo central. Para Feijóo, cuya trayectoria en Galicia se asoció a la moderación gestora, el principal desafío será pactar el programa de gobierno con un socio fortalecido en cuestiones clave como la inmigración, la vivienda y la política territorial. A escala europea, la derrota de Sánchez debilita al bloque progresista y refuerza la ola conservadora y nacional-populista en la Unión Europea. Asimismo, la nueva aritmética parlamentaria reabre las tensiones institucionales con los partidos nacionalistas e independentistas en Cataluña y el País Vasco."
+   },
+   "vocab": [
+    [
+     "la mayoría absoluta",
+     "la majorité absolue",
+     "El PP y Vox superan juntos la mayoría absoluta de 176 escaños en el Congreso."
+    ],
+    [
+     "el cambio de ciclo",
+     "l'alternance / le changement de cycle politique",
+     "Los resultados del 29N abren un profundo cambio de ciclo tras ocho años de gobierno socialista."
+    ],
+    [
+     "el escrutinio",
+     "le dépouillement",
+     "Con el cien por cien del escrutinio provisional, la victoria de la derecha es indiscutible."
+    ],
+    [
+     "el pacto de gobierno",
+     "l'accord de gouvernement / la coalition",
+     "Las negociaciones para un pacto de gobierno determinarán el peso real de Vox."
+    ],
+    [
+     "el voto exterior",
+     "le vote des résidents à l'étranger",
+     "El reparto definitivo de escaños espera todavía la suma del voto exterior."
+    ],
+    [
+     "la aritmética parlamentaria",
+     "les équilibres parlementaires",
+     "La nueva aritmética parlamentaria margina a los partidos de la izquierda radical."
+    ]
+   ],
+   "sujets": [
+    "¿Qué consecuencias puede tener la entrada de Vox en un gobierno del PP para la democracia española y europea?",
+    "¿Cómo explicar el fin del ciclo político de Pedro Sánchez tras ocho años en La Moncloa?"
+   ],
+   "anki": [
+    {
+     "q": "Resultados de las elecciones generales en España del 29 de noviembre de 2026 (sin voto exterior)",
+     "r": "PP C{32,5 %} (C{132} escaños) y Vox C{16,1 %} (C{52} escaños) superan la mayoría absoluta (C{176/350}), frente al PSOE con C{28,9 %} (C{116} escaños).\n→ Fin de C{8 años} de Pedro Sánchez y posible entrada inédita de la extrema derecha en el Gobierno desde la Transición."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-espagnol-2",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261130/11696329/innovacion-espanola-estanca-pesar-ayudas-next-generation.html",
+   "minutes": 3,
+   "titre": "Espagne : la dépense en R&D stagne à 1,5 % du PIB malgré les fonds européens Next Generation",
+   "dossier": "innovation-rd-espagne",
+   "faits": "Selon les données analysées par La Vanguardia le 30 novembre à partir de la fondation Cotec, l'investissement de l'Espagne en recherche et développement stagne à 1,5 % du PIB pour la troisième année consécutive, malgré les aides européennes Next Generation. Ce niveau reste très éloigné de l'objectif recommandé par l'Union européenne de 3 % du PIB et compromet la cible nationale de 2,12 % fixée pour 2027. En valeur absolue, la dépense progresse pourtant de 5,8 % sur un an pour dépasser 25,32 milliards d'euros. Mais la forte croissance du PIB espagnol repose avant tout sur des secteurs peu intensifs en innovation, ce qui dilue l'effort de R&D rapporté à la richesse nationale. Les acteurs du secteur pointent également la persistance de difficultés de financement pour les entreprises innovantes.",
+   "enjeux": "Ce paradoxe résume la fragilité structurelle du **modèle de croissance espagnol** : si l'Espagne affiche un dynamisme supérieur à la moyenne européenne, celui-ci reste tiré par les services et le tourisme à plus faible **productivité**. Faute de dépasser le plafond de 1,5 % du PIB en R&D, le pays risque de rester éloigné de la **frontière technologique** une fois les subventions européennes épuisées. L'écart entre hausse en euros et stagnation en part de PIB illustre aussi les limites des plans publics lorsque le tissu productif compte trop peu de grandes entreprises industrielles. Ce dossier permet de nuancer en dissertation les louanges actuelles sur les performances macroéconomiques espagnoles.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/image_1920_1080/uploads/2026/11/29/6b0c5b82876bc.jpeg",
+    "alt": "Laboratoire de recherche technologique en Espagne",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261130/11696329/innovacion-espanola-estanca-pesar-ayudas-next-generation.html"
+   },
+   "vo": {
+    "titre": "España: el gasto en I+D se estanca en el 1,5 % del PIB pese a los fondos Next Generation",
+    "faits": "Según recoge La Vanguardia el 30 de noviembre con datos de la fundación Cotec, el esfuerzo inversor de España en investigación y desarrollo permanece estancado en el 1,5 % del PIB por tercer año consecutivo, pese al impulso de la inteligencia artificial y los fondos europeos Next Generation. Esta tasa queda a mitad de camino del 3 % recomendado por la Unión Europea y aleja el objetivo nacional del 2,12 % fijado para 2027. En términos absolutos, la inversión sí creció un 5,8 % anual hasta superar los 25.320 millones de euros. Sin embargo, el dinamismo reciente de la economía española ha estado impulsado por sectores menos intensivos en tecnología, lo que frena el peso relativo de la I+D sobre el PIB, junto a las persistentes trabas de financiación.",
+    "enjeux": "Este estancamiento pone de manifiesto una debilidad estructural del modelo de crecimiento español, muy apoyado en el turismo y los servicios de menor contenido tecnológico. Aunque las cifras de PIB y empleo superan a las de sus socios europeos, la brecha en innovación amenaza las ganancias futuras de productividad y competitividad cuando concluyan las transferencias europeas. Asimismo, evidencia las dificultades del tejido empresarial español, dominado por pymes, para escalar proyectos tecnológicos complejos. En última instancia, plantea el reto de transformar el crecimiento coyuntural en un desarrollo basado en el conocimiento."
+   },
+   "vocab": [
+    [
+     "la inversión en I+D",
+     "l'investissement en R&D",
+     "La inversión en I+D sigue siendo insuficiente para converger con los líderes europeos."
+    ],
+    [
+     "el tejido productivo",
+     "le tissu productif",
+     "Un tejido productivo dominado por pequeñas empresas dificulta la innovación a gran escala."
+    ],
+    [
+     "quedarse estancado",
+     "stagner / rester bloqué",
+     "El peso de la ciencia sobre el PIB se ha quedado estancado en el 1,5 %."
+    ],
+    [
+     "la brecha tecnológica",
+     "le retard / le fossé technologique",
+     "Sin más financiación privada, la brecha tecnológica con el norte de Europa persistirá."
+    ],
+    [
+     "el crecimiento coyuntural",
+     "la croissance conjoncturelle",
+     "Los expertos piden pasar de un crecimiento coyuntural a otro basado en la productividad."
+    ],
+    [
+     "las trabas de financiación",
+     "les obstacles de financement",
+     "Las empresas innovadoras siguen denunciando trabas de financiación para sus proyectos."
+    ]
+   ],
+   "sujets": [
+    "¿Es sostenible el modelo de crecimiento económico español sin un salto en innovación?",
+    "¿Han bastado los fondos europeos Next Generation para transformar la economía española?"
+   ],
+   "anki": [
+    {
+     "q": "Gasto de España en I+D sobre el PIB y en valor absoluto (Cotec / La Vanguardia, nov 2026)",
+     "r": "Estancado en el C{1,5 %} del PIB por 3.º año (objetivo UE: C{3 %}), pese a subir un C{5,8 %} hasta superar los C{25.320 millones €}.\n→ Muestra que el crecimiento español sigue tirado por sectores poco intensivos en B{innovación} y B{productividad}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-espagnol-3",
+   "matiere": "espagnol",
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/economia/macroeconomia/2026/11/30/6b09aca2e9cf4a66718b457c.html",
+   "minutes": 3,
+   "titre": "Espagne : 54,8 % de la population utilise l'IA générative, dessinant une nouvelle fracture liée à l'âge et à l'emploi",
+   "dossier": "ia-generative-espagne",
+   "faits": "D'après l'enquête TIC 2026 de l'INE analysée par El Mundo le 30 novembre, 54,8 % des Espagnols âgés de 16 à 74 ans ont utilisé une intelligence artificielle générative au cours des trois derniers mois, soit un bond de 16,9 points en un an. Alors qu'en 2008 les écarts d'accès à internet étaient fortement marqués par le revenu et le genre, l'IA générative présente une diffusion beaucoup plus homogène entre hommes (55,3 %) et femmes (54,2 %) et entre quintiles de revenus (50,3 % chez les plus modestes contre 63,1 % chez les plus aisés), notamment grâce aux versions gratuites, seuls 8,6 % des usagers payant un abonnement selon la CNMC. En revanche, une fracture nette persiste selon l'âge (83,3 % des 16-24 ans contre 19,5 % des 65-74 ans) et le niveau d'études (68,9 % des diplômés du supérieur contre 16,5 % de niveau primaire). Surtout, une nouvelle fracture professionnelle émerge : 62,4 % des actifs occupés l'utilisent contre 41,7 % des chômeurs, et 48 % des travailleurs non manuels l'emploient au travail contre 16,5 % des travailleurs manuels.",
+   "enjeux": "Cette étude démontre que l'IA générative ne reproduit pas à l'identique l'ancienne **fracture numérique** des années 2000 : parce qu'elle circule sur un réseau internet déjà quasi universel (97,6 % de la population) et à coût nul, la barrière financière recule. Mais la fracture se déplace vers les **compétences** et l'insertion sur le **marché du travail**, où l'IA devient rapidement un outil professionnel discriminant. Les chômeurs et les travailleurs âgés ou peu qualifiés risquent d'être distancés dans leur employabilité, créant un risque de **polarisation des emplois**. Cela plaide pour une réorientation des politiques publiques vers la formation continue et la requalification plutôt que vers le seul équipement matériel.",
+   "image": {
+    "url": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/graficos/1795696313_990x0.jpg",
+    "alt": "Graphique comparant la diffusion de l'intelligence artificielle générative et d'internet en Espagne",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/economia/macroeconomia/2026/11/30/6b09aca2e9cf4a66718b457c.html"
+   },
+   "vo": {
+    "titre": "España: el 54,8 % de la población ya usa la IA generativa y reconfigura la brecha digital",
+    "faits": "Según la encuesta TIC de 2026 del INE analizada por El Mundo el 30 de noviembre, el 54,8 % de los españoles de entre 16 y 74 años ha utilizado herramientas de inteligencia artificial generativa en los últimos tres meses, 16,9 puntos más que en 2025. A diferencia de la expansión de internet en 2008, las brechas de género (55,3 % en hombres frente a 54,2 % en mujeres) y de renta (50,3 % en el quintil más pobre frente al 63,1 % en el más rico) resultan mucho menores, favorecidas por la gratuidad de acceso: según la CNMC, solo el 8,6 % de los usuarios paga por ella. En cambio, persisten profundas diferencias por edad (83,3 % entre 16 y 24 años frente al 19,5 % entre 65 y 74) y por nivel educativo (68,9 % con estudios superiores frente al 16,5 % con estudios primarios). Además, emerge una marcada brecha laboral: la usan el 62,4 % de los ocupados frente al 41,7 % de los parados, y en el ámbito profesional alcanza al 48 % de los empleos no manuales frente al 16,5 % de los manuales.",
+    "enjeux": "Estos datos revelan que la IA generativa no replica exactamente la vieja brecha digital de hace dos décadas, ya que se apoya en una conectividad casi universal y en modelos gratuitos. Sin embargo, la desigualdad se traslada al capital humano y a la posición en el mercado de trabajo, donde la IA se consolida como una herramienta productiva clave. Quienes están en paro, tienen menor cualificación o mayor edad corren el riesgo de acumular desventajas en su empleabilidad. Por ello, el reto público pasa de financiar infraestructuras de acceso a impulsar políticas activas de formación y recualificación."
+   },
+   "vocab": [
+    [
+     "la brecha digital",
+     "la fracture numérique",
+     "La inteligencia artificial transforma la naturaleza de la brecha digital en España."
+    ],
+    [
+     "la recualificación",
+     "la reconversion / la montée en compétences",
+     "Los trabajadores mayores necesitan programas de recualificación para adaptarse a la IA."
+    ],
+    [
+     "la empleabilidad",
+     "l'employabilité",
+     "El dominio de herramientas digitales condiciona cada vez más la empleabilidad."
+    ],
+    [
+     "los activos ocupados",
+     "les actifs en emploi",
+     "Los activos ocupados utilizan la IA en mucha mayor medida que los desempleados."
+    ],
+    [
+     "el capital humano",
+     "le capital humain",
+     "Las desigualdades actuales reflejan sobre todo diferencias en capital humano."
+    ],
+    [
+     "las políticas activas de empleo",
+     "les politiques actives de l'emploi",
+     "La formación en IA debería integrarse en las políticas activas de empleo."
+    ]
+   ],
+   "sujets": [
+    "¿Reduce o transforma la inteligencia artificial generativa las desigualdades sociales y laborales?",
+    "¿Cómo deben adaptarse las políticas de empleo españolas ante la rápida difusión de la IA?"
+   ],
+   "anki": [
+    {
+     "q": "Uso de la IA generativa en España en 2026 y nueva brecha laboral (INE / El Mundo)",
+     "r": "El C{54,8 %} de la población (16-74 años) ya la usa (+C{16,9} puntos en un año), pero solo el C{41,7 %} de los parados frente al C{62,4 %} de los ocupados.\n→ La B{brecha digital} pasa del acceso económico (solo C{8,6 %} paga) a la formación y el B{empleo}."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/mundo/latinoamerica/cuba-preve-cuatro-nuevos-impuestos-en-2027-para-liberalizar-la-economia-iva-y-uno-en-dolares-a-las-importaciones-son-algunas-opciones-3605238",
+   "minutes": 3,
+   "titre": "Cuba : le gouvernement prépare quatre nouveaux impôts en 2027, dont une TVA, pour tenter de libéraliser l'économie",
+   "dossier": "reforme-fiscale-cuba",
+   "faits": "Selon les informations relayées le 28 novembre par El Tiempo, le ministère cubain des Finances et des Prix a présenté un projet de réforme fiscale appelé à être voté en décembre par l'Assemblée nationale pour entrer en vigueur le 1er janvier 2027. Le texte prévoit quatre nouveaux prélèvements : l'introduction progressive d'une taxe sur la valeur ajoutée (TVA) destinée à remplacer à terme les impôts actuels sur les ventes et les services, une taxe sur la génération de déchets solides ciblant notamment des produits importés (pneus, batteries, emballages) et payable initialement en dollars pour les importations, une contribution spéciale pour financer la promotion touristique de l'île, ainsi que la transformation en impôt d'une redevance géologique. Ce paquet s'inscrit dans la stratégie des autorités pour adapter la fiscalité à l'ouverture progressive au secteur privé et capter des recettes en devises.",
+   "enjeux": "Cette réforme fiscale reflète la **crise économique et budgétaire** profonde de Cuba, confrontée à l'effondrement de son offre productive, au recul du tourisme et à une pénurie aiguë de devises. Le fait de vouloir percevoir une nouvelle taxe sur les importations directement en **dollars** illustre la **dollarisation** de fait d'une économie pourtant officiellement socialiste. En instaurant une TVA et en modernisant sa fiscalité, La Havane cherche à accroître les recettes publiques tout en accompagnant la montée du secteur privé (*mipymes*), mais au risque de renchérir les prix intérieurs pour une population déjà frappée par l'inflation. Ce dossier éclaire les contradictions d'une transition économique partielle sous contrainte politique et financière.",
+   "image": {
+    "url": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/23/6a8b898e4807e.r_d.657-482-0.png",
+    "alt": "Billets de banque et drapeau cubain illustrant la réforme fiscale prévue pour 2027",
+    "credit": "El Tiempo",
+    "source": "https://www.eltiempo.com/mundo/latinoamerica/cuba-preve-cuatro-nuevos-impuestos-en-2027-para-liberalizar-la-economia-iva-y-uno-en-dolares-a-las-importaciones-son-algunas-opciones-3605238"
+   },
+   "vo": {
+    "titre": "Cuba prepara cuatro nuevos impuestos en 2027, incluido un IVA, para reordenar su economía",
+    "faits": "Según informó El Tiempo el 28 de noviembre, el Ministerio de Finanzas y Precios de Cuba ha propuesto una modificación de la Ley del Sistema Tributario que se someterá a votación en diciembre en la Asamblea Nacional para entrar en vigor el 1 de enero de 2027. El proyecto contempla cuatro nuevos tributos: la implantación gradual de un Impuesto sobre el Valor Agregado (IVA) que sustituirá a los actuales gravámenes sobre ventas y servicios; un impuesto sobre residuos sólidos que gravará bienes importados como neumáticos, baterías o envases y que se cobrará inicialmente en dólares en las importaciones; una contribución especial para la promoción turística; y la conversión en impuesto de la tasa de investigación geológica. El Ejecutivo pretende así adaptar el marco fiscal a la expansión de actores económicos privados y asegurar ingresos públicos.",
+    "enjeux": "La iniciativa refleja la aguda crisis fiscal y la escasez de divisas que atraviesa la isla, lastrada por la caída productiva y la debilidad del turismo. Exigir en dólares un tributo a las importaciones confirma la dolarización parcial de una economía que intenta captar moneda extranjera para financiar el gasto estatal. Al introducir el IVA y ampliar las bases imponibles, el Gobierno busca estabilizar sus cuentas ante el auge de las mipymes privadas, aunque corre el riesgo de trasladar nuevos costes a los precios de consumo. El paquete ilustra los dilemas de una apertura económica gradual sin reformas políticas de fondo."
+   },
+   "vocab": [
+    [
+     "el sistema tributario",
+     "le système fiscal",
+     "La reforma del sistema tributario entrará en vigor en enero de 2027."
+    ],
+    [
+     "la escasez de divisas",
+     "la pénurie de devises",
+     "La escasez de divisas limita la capacidad de Cuba para importar bienes básicos."
+    ],
+    [
+     "el gravamen",
+     "la taxe / l'imposition",
+     "El nuevo gravamen sobre los residuos busca también recaudar moneda extranjera."
+    ],
+    [
+     "la dolarización",
+     "la dollarisation",
+     "Cobrar impuestos en dólares consolida la dolarización parcial de la economía cubana."
+    ],
+    [
+     "las arcas públicas",
+     "les caisses de l'État",
+     "El Ejecutivo necesita sanear las arcas públicas ante la caída de la actividad."
+    ],
+    [
+     "las mipymes",
+     "les TPME / micro, petites et moyennes entreprises",
+     "El auge de las mipymes obliga al Estado a modernizar su recaudación fiscal."
+    ]
+   ],
+   "sujets": [
+    "¿Puede una reforma fiscal sacar a Cuba de su crisis económica estructural?",
+    "¿Qué revela el cobro de impuestos en dólares sobre los límites del modelo económico cubano?"
+   ],
+   "anki": [
+    {
+     "q": "Medidas fiscales previstas en Cuba para el 1 de enero de 2027 (El Tiempo, nov 2026)",
+     "r": "Cuatro nuevos tributos: un C{IVA} gradual, un impuesto a residuos pagadero inicialmente en C{dólares} sobre importaciones, una tasa turística y otra geológica.\n→ Refleja la B{escasez de divisas} y la B{dolarización} parcial de la economía cubana."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/economia/finanzas-personales/pensionarse-a-los-65-lo-que-pasaria-si-colombia-sube-la-edad-de-jubilacion-como-recomienda-la-ocde-y-respalda-asofondos-3605361",
+   "minutes": 3,
+   "titre": "Colombie : la recommandation de l'OCDE de relever l'âge de la retraite à 65 ans relance le débat sur la soutenabilité du système",
+   "dossier": "reforme-retraites-colombie",
+   "faits": "Dans son rapport économique sur la Colombie publié fin novembre 2026, l'OCDE recommande au pays d'unifier et de relever progressivement l'âge légal de départ à la retraite à 65 ans pour les femmes comme pour les hommes à l'horizon 2040, contre respectivement 57 et 62 ans aujourd'hui. L'organisation souligne que ces seuils comptent parmi les plus bas au plan international alors que l'espérance de vie progresse et que le vieillissement démographique s'accélère. Cette préconisation a reçu le soutien public d'Andrés Velasco, président de l'association des fonds de pension privés Asofondos, qui juge le système actuel financièrement insoutenable à long terme et plaide pour des ajustements paramétriques graduels. Face à la vive controverse suscitée dans le pays, le ministère colombien du Travail a toutefois précisé qu'aucune modification de l'âge légal n'était à l'ordre du jour.",
+   "enjeux": "Ce débat reflète un défi commun à toute l'Amérique latine : la transition démographique rapide confrontée à un marché du travail très **informel**. En Colombie, comme dans de nombreux pays de la région, une part importante des actifs ne cotise pas suffisamment pour valider une pension complète, rendant l'augmentation de l'âge légal socialement impopulaire. L'appui d'Asofondos et de l'OCDE illustre la priorité accordée à la **soutenabilité financière** et aux équilibres actuariels, là où les gouvernements craignent le coût politique d'un allongement de la vie active. Ce dossier permet ainsi d'analyser l'impossible équation des retraites entre démographie, **informalité** et acceptabilité sociale.",
+   "image": {
+    "url": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c75f1d965a.r_d.617-258-0.jpeg",
+    "alt": "Retraités colombiens illustrant le débat sur le relèvement de l'âge de la pension à 65 ans",
+    "credit": "El Tiempo",
+    "source": "https://www.eltiempo.com/economia/finanzas-personales/pensionarse-a-los-65-lo-que-pasaria-si-colombia-sube-la-edad-de-jubilacion-como-recomienda-la-ocde-y-respalda-asofondos-3605361"
+   },
+   "vo": {
+    "titre": "Colombia: la recomendación de la OCDE de subir la jubilación a los 65 años aviva el debate pensional",
+    "faits": "En su informe económico sobre Colombia publicado a finales de noviembre de 2026, la OCDE recomendó elevar y unificar de manera gradual la edad de jubilación en los 65 años tanto para hombres como para mujeres hacia 2040, frente a los 62 y 57 años actuales. El organismo argumenta que las edades vigentes son bajas en comparación internacional y advierte de que el rápido envejecimiento demográfico amenaza la sostenibilidad financiera del sistema. La propuesta recibió el respaldo de Andrés Velasco, presidente de la asociación de fondos de pensiones Asofondos, quien instó a acometer ajustes graduales en la edad y las semanas cotizadas. Ante el rechazo social que generó la noticia, el Ministerio de Trabajo aclaró que el Gobierno no tiene previsto modificar los requisitos legales de pensión.",
+    "enjeux": "El debate ilustra el dilema estructural de los sistemas de pensiones en América Latina, donde el acelerado envejecimiento de la población choca con tasas elevadas de informalidad laboral. Cuando millones de trabajadores no logran cotizar de forma continua, retrasar la edad de retiro aparece ante la opinión pública como un recorte de derechos difícil de aceptar. La sintonía entre la OCDE y Asofondos refleja la prioridad técnica otorgada al equilibrio actuarial, frente a la prudencia política de los ejecutivos. Esta tensión muestra por qué las reformas paramétricas siguen siendo altamente sensibles en la región."
+   },
+   "vocab": [
+    [
+     "la edad de jubilación",
+     "l'âge de départ à la retraite",
+     "La OCDE aconseja unificar la edad de jubilación en los 65 años hacia 2040."
+    ],
+    [
+     "la sostenibilidad financiera",
+     "la soutenabilité financière",
+     "El envejecimiento demográfico pone en riesgo la sostenibilidad financiera de las pensiones."
+    ],
+    [
+     "la informalidad laboral",
+     "le travail informel",
+     "La alta informalidad laboral impide que muchos trabajadores completen sus cotizaciones."
+    ],
+    [
+     "las semanas cotizadas",
+     "les trimestres / semaines cotisées",
+     "El acceso a la pensión depende tanto de la edad como de las semanas cotizadas."
+    ],
+    [
+     "el envejecimiento demográfico",
+     "le vieillissement démographique",
+     "América Latina afronta un envejecimiento demográfico más rápido que Europa."
+    ],
+    [
+     "el equilibrio actuarial",
+     "l'équilibre actuariel",
+     "Los fondos privados defienden medidas para garantizar el equilibrio actuarial del sistema."
+    ]
+   ],
+   "sujets": [
+    "¿Es viable retrasar la edad de jubilación en países con alta informalidad laboral como Colombia?",
+    "¿Cómo conciliar la sostenibilidad de las pensiones con la justicia social en América Latina?"
+   ],
+   "anki": [
+    {
+     "q": "Edad actual de jubilación en Colombia y recomendación de la OCDE (nov 2026)",
+     "r": "Actualmente C{57 años} (mujeres) y C{62 años} (hombres) ; la OCDE y Asofondos proponen unificarla en C{65 años} hacia D{2040}.\n→ Ilustra el choque entre B{envejecimiento demográfico} e B{informalidad laboral} en América Latina."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "ABC",
+   "url": "https://www.abc.es/cultura/arte/prado-xxxxx-mariana-austria-poder-femenino-20261129142812-nt.html",
+   "minutes": 3,
+   "titre": "Patrimoine : le musée du Prado consacre une grande exposition à Mariana de Austria et au pouvoir féminin dans l'Espagne des Habsbourg",
+   "dossier": "prado-mariana-de-austria",
+   "faits": "Le musée du Prado à Madrid clôt son « année des trois reines » (après Isabel de Farnesio et Christine de Suède) avec une grande exposition consacrée à Mariana de Austria (1634-1696), présentée du 26 novembre 2026 au 28 mars 2027 et inaugurée par les souverains espagnols et le président autrichien Alexander Van der Bellen. Réunissant une centaine d'œuvres — dont 57 issues des collections du Prado et 54 prêts d'institutions européennes comme les Offices de Florence —, l'exposition retrace la vie et le rôle politique de l'épouse de Philippe IV puis régente durant la minorité de Charles II. Commissariée par la professeure d'histoire de l'art Noelia García Pérez, elle montre comment Velázquez, Juan Bautista Martínez del Mazo, Juan Carreño de Miranda et Claudio Coello ont construit l'iconographie d'une femme qui fut la dirigeante la plus puissante d'Espagne entre Isabelle la Catholique et Isabelle II. Le parcours associe également peinture et haute couture grâce à deux reconstitutions textiles signées par le couturier espagnol Lorenzo Caprile : le somptueux costume de cour à *guardainfante* et l'habit de veuve (*monjil*).",
+   "enjeux": "Cette exposition illustre un mouvement historiographique profond en Espagne : la réévaluation du **pouvoir féminin** dans une monarchie longtemps racontée au masculin. Pendant près d'un siècle et demi, une historiographie du XIXe siècle a présenté Mariana de Austria comme une reine frivole ou mauvaise mère, occultant qu'elle gouverna la Monarchie hispanique entre 1665 et 1675 dans un contexte critique (menaces de Louis XIV, crise successorale, indépendance portugaise et difficultés financières). En montrant que le portrait de cour et la **mode vestimentaire** fonctionnaient comme de véritables instruments de **propagande politique**, le Prado met en lumière l'articulation entre art, pouvoir et genre au Siècle d'or. Ce choix muséal inscrit l'institution madrilène dans les débats contemporains sur la visibilité des femmes dans l'histoire nationale et européenne.",
+   "image": {
+    "url": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/11/29/retratos-Mariana-U66571366465IJk-1200x630@diario_abc.jpg",
+    "alt": "Portraits royaux de Mariana de Austria exposés au musée du Prado à Madrid",
+    "credit": "Diario ABC",
+    "source": "https://www.abc.es/cultura/arte/prado-xxxxx-mariana-austria-poder-femenino-20261129142812-nt.html"
+   },
+   "vo": {
+    "titre": "El Prado dedica una gran exposición a Mariana de Austria y el poder femenino en la Monarquía Hispánica",
+    "faits": "El Museo del Prado cierra su «año de las tres reinas» con una ambiciosa muestra sobre Mariana de Austria (1634-1696), abierta en Madrid del 26 de noviembre de 2026 al 28 de marzo de 2027 e inaugurada por los Reyes de España y el presidente de Austria. Comisariada por la catedrática Noelia García Pérez, la exposición reúne alrededor de un centenar de piezas —57 del propio Prado y 54 préstamos internacionales, entre ellos de la Galería de los Uffizi— que recorren todas las etapas de la reina consorte, regente durante la minoría de Carlos II y reina madre. A través de retratos icónicos de Velázquez, Martínez del Mazo, Carreño de Miranda y Claudio Coello, la muestra analiza cómo se forjó la imagen oficial de la mujer con más poder político en España entre Isabel la Católica e Isabel II. El diálogo entre arte y moda se completa con dos recreaciones históricas del diseñador Lorenzo Caprile: el vestido cortesano con guardainfante y el austero pero suntuoso monjil de viuda.",
+    "enjeux": "La iniciativa consolida el proyecto «El Prado en femenino», destinado a revisar el relato histórico tradicional y visibilizar el ejercicio real del poder por parte de las mujeres en la España de los Austrias. Frente a la visión decimonónica que caricaturizaba a Mariana de Austria como una gobernante incapaz, la historiografía actual subraya su liderazgo entre 1665 y 1675 ante la quiebra hacendística, las guerras con Luis XIV y el drama sucesorio. Al exhibir los retratos de Estado junto a la indumentaria de corte reconstruida por Caprile, el museo demuestra que la pintura y el vestuario actuaban como una armadura simbólica y una herramienta de propaganda política. Para la España actual, supone proyectar su patrimonio del Siglo de Oro desde una mirada contemporánea sobre el poder y el género."
+   },
+   "vocab": [
+    [
+     "el poder femenino",
+     "le pouvoir féminin",
+     "La exposición analiza cómo se representó el poder femenino en la corte de los Austrias."
+    ],
+    [
+     "el mecenazgo",
+     "le mécénat",
+     "Las reinas de la Monarquía Hispánica desempeñaron un papel clave en el mecenazgo artístico."
+    ],
+    [
+     "la propaganda iconográfica",
+     "la propagande par l'image",
+     "Los retratos de Velázquez formaban parte de una cuidada propaganda iconográfica."
+    ],
+    [
+     "el guardainfante",
+     "le vertugadin / panier de robe du XVIIe siècle",
+     "Lorenzo Caprile reconstruyó el guardainfante para mostrar la arquitectura de la moda cortesana."
+    ],
+    [
+     "la visión decimonónica",
+     "la vision historiographique du XIXe siècle",
+     "Los historiadores actuales desmontan la visión decimonónica que desacreditó a las regentes."
+    ],
+    [
+     "la crisis sucesoria",
+     "la crise de succession",
+     "La regencia estuvo marcada por el temor constante a una crisis sucesoria."
+    ]
+   ],
+   "reperes": [
+    [
+     "Le projet « El Prado en femenino »",
+     "Programme lancé par le musée du Prado pour sortir de l'ombre les femmes — reines, mécènes ou régentes — qui ont façonné ses collections et l'histoire politique espagnole (après Isabel de Farnesio et Christine de Suède en 2026)."
+    ],
+    [
+     "Velázquez et le Siècle d'or à la cour des Habsbourg",
+     "Diego Velázquez (1599-1660), peintre de chambre de Philippe IV puis auteur des *Ménines* (1656), a fixé dès 1652-1653 le modèle du portrait officiel de Mariana de Austria ; ses successeurs Carreño de Miranda et Claudio Coello ont ensuite orchestré son image de régente."
+    ],
+    [
+     "La mode comme armure politique (Lorenzo Caprile)",
+     "Le grand couturier madrilène Lorenzo Caprile reconstruit le *guardainfante* (ample jupe structurée interdite aux femmes ordinaires) et le *monjil* noir de veuve, illustrant l'idée du directeur Miguel Falomir selon laquelle « la robe d'une reine est comme l'armure d'un roi »."
+    ],
+    [
+     "La fin des Habsbourg d'Espagne (1665-1700)",
+     "Mariana de Austria assure la régence pour son fils Charles II, souverain maladif sans héritier dont la mort en 1700 ouvre la guerre de Succession d'Espagne et l'arrivée des Bourbons avec Philippe V."
+    ]
+   ],
+   "entretien": "Je peux amener cette exposition très naturellement si le jury m'interroge sur mon goût pour l'Espagne, l'art ou la mode, en expliquant que je suis l'actualité du musée du Prado et en particulier son cycle 2026 consacré à Mariana de Austria. Ce qui m'a frappée, c'est que cette exposition réhabilite une femme de pouvoir longtemps caricaturée par les historiens du XIXe siècle, alors qu'elle a gouverné l'empire espagnol pendant dix ans dans une crise financière et diplomatique majeure face à Louis XIV. Surtout, elle fait dialoguer les grands maîtres comme Velázquez avec le couturier contemporain Lorenzo Caprile, qui a reconstitué ses robes de cour et de deuil pour montrer comment le vêtement servait littéralement d'armure politique. Comme je m'intéresse à la mode et que j'aime voyager en Espagne, j'y vois une manière passionnante de montrer que la mode n'est jamais superficielle : c'est un langage du pouvoir et une mémoire matérielle. Si le jury me demande : « Faut-il relire l'histoire artistique avec des lunettes contemporaines, au risque de l'anachronisme ? », je répondrai que ce travail ne consiste pas à projeter nos concepts modernes sur le XVIIe siècle, mais au contraire à corriger les biais du XIXe siècle en revenant aux archives et aux œuvres elles-mêmes.",
+   "sujets": [
+    "¿Cómo utilizaron el arte y la moda las monarquías europeas como instrumentos de legitimidad política?",
+    "¿Por qué resulta necesario revisar hoy el lugar de las mujeres en los grandes museos nacionales?"
+   ],
+   "anki": [
+    {
+     "q": "Exposición de cierre del «año de las tres reinas» en el Museo del Prado (nov 2026 - mar 2027)",
+     "r": "Dedicada a B{Mariana de Austria} (regente C{1665-1675}), con un centenar de obras de B{Velázquez} o Carreño de Miranda y trajes reconstruidos por B{Lorenzo Caprile}.\n→ Ilustra la revisión historiográfica del B{poder femenino} y la moda como «armadura política»."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Réindustrialisation : les dessous d'un rêve brisé",
+   "url": "https://www.lesechos.fr/idees-debats/editos-analyses/reindustrialisation-les-dessous-dun-reve-brise-2265203",
+   "pourquoi": "Analyse les obstacles structurels — coût de l'énergie, manque d'ETI industrielles et concurrence mondiale — qui freinent la **réindustrialisation** en France et en Europe."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Qui seront les gagnants et les perdants de l'intelligence artificielle ?",
+   "url": "https://www.lesechos.fr/idees-debats/editos-analyses/qui-seront-les-gagnants-et-les-perdants-de-lintelligence-artificielle-2265162",
+   "pourquoi": "Éclaire la **polarisation économique** et sectorielle induite par l'**intelligence artificielle** entre firmes capables d'en capter les gains de productivité et acteurs menacés de déclassement."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Les Etats de la zone euro vont exploser leur record d'emprunt en 2027, la France et l'Allemagne au coude-à-coude",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/les-etats-de-la-zone-euro-vont-exploser-leur-record-demprunt-en-2027-la-france-et-lallemagne-au-coude-a-coude-2265199",
+   "pourquoi": "Chiffre le mur de refinancement des **dettes souveraines** européennes en 2027 — dont **340 milliards d'euros** prévus par la France — sous l'effet de taux obligataires durablement plus élevés."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Marie Duru-Bellat, sociologue : « Si les diplômes servent avant tout à classer les personnes, en avoir davantage n’entraînera que des coûts et des déceptions »",
+   "url": "https://www.lemonde.fr/idees/article/2026/11/29/marie-duru-bellat-sociologue-si-les-diplomes-servent-avant-tout-a-classer-les-personnes-en-avoir-davantage-n-entrainera-que-des-couts-et-des-deceptions_6816359_3232.html",
+   "pourquoi": "Remet en perspective l'**inflation scolaire** et la **théorie du filtre** en sociologie de l'éducation face aux limites de la démocratisation des diplômes sur la **mobilité sociale**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Soumis à des risques inédits, les grands groupes miniers privilégient la rentabilité aux nouveaux projets",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/soumis-a-des-risques-inedits-les-grands-groupes-miniers-privilegient-la-rentabilite-aux-nouveaux-projets_6816604_3234.html",
+   "pourquoi": "Montre, à partir du rapport annuel d'EY, comment la montée des risques géopolitiques et financiers freine les **investissements miniers** indispensables à la **transition énergétique**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "A New Delhi, « capitale la plus polluée au monde », le coût exorbitant de l’inaction",
+   "url": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
+   "pourquoi": "Illustre l'arbitrage entre croissance rapide et **externalités environnementales** et sanitaires dans un grand pays émergent, utile pour critiquer la **courbe environnementale de Kuznets**."
+  }
+ ]
+}
