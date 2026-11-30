@@ -660,8 +660,15 @@ body.fs-lock { overflow: hidden; }
 .cg-vc .d { font-size: 14px; line-height: 1.45; color: var(--muted); }
 .cg-vc .d strong { background: none; color: var(--fg); }
 .cg-deb { margin-top: 46px; }
-.cg-dh { margin: 72px 0 -14px; font-size: clamp(26px, 3.6vw, 34px); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
-.cg-dh .label { display: block; margin-bottom: 8px; color: var(--muted); }
+.cg-seg { display: flex; gap: 4px; margin: 56px 0 -10px; padding: 5px; border-radius: 999px; background: rgba(17,17,16,.06); width: fit-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.cg-seg::-webkit-scrollbar { display: none; }
+.cg-segb { flex: none; font: inherit; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; padding: 11px 20px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; transition: background .2s, color .2s, box-shadow .2s; }
+.cg-segb:hover { color: var(--fg); }
+.cg-segb[aria-selected="true"] { background: #fff; color: #111; box-shadow: 0 6px 18px -10px rgba(20,20,18,.35); }
+:root[data-theme="dark"] .cg-seg { background: rgba(255,255,255,.08); }
+:root[data-theme="dark"] .cg-segb[aria-selected="true"] { background: rgba(255,255,255,.16); color: #fff; }
+.cg-dset[hidden] { display: none; }
+@media (max-width: 760px) { .cg-seg { display: grid; width: auto; border-radius: 22px; } .cg-segb { font-size: 14px; padding: 11px 16px; text-align: left; white-space: normal; } }
 .cg-deb > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .cg-deb > summary::-webkit-details-marker { display: none; }
 .cg-sum { display: flex; flex-direction: column; gap: 2px; }
@@ -2215,9 +2222,11 @@ a.rail-box:hover .t { color: var(--accent); }
     h += '<div class="dbf-tools"><button type="button" class="cm-btn" id="dbf-hide" aria-pressed="false">Mode révision</button><span class="muted">Tout est flouté sauf les titres : récite, puis touche pour vérifier.</span></div>';
     if (defs.length) h += '<section class="cg-voc"><h2 class="cg-h2">Vocabulaire</h2><div class="cg-voc-grid">' + defs.map(d => '<div class="cg-glass cg-vc"><span class="t">' + esc(d.m) + '</span><span class="d">' + F(d.d) + '</span></div>').join("") + '</div></section>';
     const qs = []; debs.forEach(b => { if (b.ti && !qs.includes(b.ti)) qs.push(b.ti); });
-    let curQ = null;
+    let curQ = null, qSel = 0;
+    try { qSel = Math.min(qs.length - 1, Math.max(0, +(sessionStorage.getItem("cgq:" + e.id) || 0))); } catch (er) {}
+    if (qs.length > 1) h += '<div class="cg-seg" role="tablist" aria-label="Débats">' + qs.map((q, i) => '<button type="button" role="tab" class="cg-segb" data-q="' + i + '" aria-selected="' + (i === qSel) + '">' + F(q) + '</button>').join("") + '</div>';
     debs.forEach(b => {
-      if (qs.length > 1 && b.ti !== curQ) { curQ = b.ti; h += '<h2 class="cg-dh"><span class="label">Débat ' + (qs.indexOf(b.ti) + 1) + '</span>' + F(b.ti) + '</h2>'; }
+      if (qs.length > 1 && b.ti !== curQ) { if (curQ !== null) h += '</div>'; curQ = b.ti; const qi = qs.indexOf(b.ti); h += '<div class="cg-dset" data-q="' + qi + '"' + (qi === qSel ? '' : ' hidden') + '>'; }
       const aut = b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
       h += '<details class="cg-deb"><summary><span class="cg-sum"><span class="cg-who">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || b.ti || "") + '</span></span><span class="cg-chev" aria-hidden="true"></span></summary>';
       if (b.ti && qs.length < 2) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
@@ -2228,11 +2237,16 @@ a.rail-box:hover .t { color: var(--accent); }
           (sp.ex || []).map(x => '<p class="cg-ex2">' + F(x) + '</p>').join("") + '</div></article>'; }).join("") + '</div>';
       h += '<p class="cg-hint label muted">Fais glisser →</p></details>';
     });
+    if (curQ !== null && qs.length > 1) h += '</div>';
     const suj = e.dossier.sujets || [];
     if (suj.length) h += '<section class="cg-suj"><h2 class="art-h"><span class="label">Sujets possibles</span></h2><ol class="art-suj">' + suj.map((x, i) => '<li><b>' + pad2(i + 1) + '</b><span>' + esc(x.s) + (x.u ? '<span class="cg-use">' + F(x.u) + '</span>' : '') + '</span></li>').join("") + '</ol></section>';
     h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom) + '</div></div>';
     app.innerHTML = h; window.scrollTo(0, 0);
     const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
+    card.querySelectorAll(".cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.q;
+      card.querySelectorAll(".cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
+      card.querySelectorAll(".cg-dset").forEach(x => { x.hidden = x.dataset.q !== i; });
+      try { sessionStorage.setItem("cgq:" + e.id, i); } catch (er) {} }));
     hb.addEventListener("click", () => { const on = card.classList.toggle("dbf-hide"); hb.setAttribute("aria-pressed", on); card.querySelectorAll(".dbf-body.open").forEach(x => x.classList.remove("open")); });
     card.querySelectorAll(".dbf-body").forEach(el => { el.tabIndex = 0; el.addEventListener("click", ev => { if (ev.target.closest(".cg-tip") && !card.classList.contains("dbf-hide")) return; if (card.classList.contains("dbf-hide")) el.classList.toggle("open"); }); });
     card.querySelectorAll(".cg-tip").forEach(bt => { const tg = ev => { ev.stopPropagation(); if (card.classList.contains("dbf-hide")) return; const bub = document.getElementById(bt.getAttribute("aria-controls")); const on = bub.hidden; bub.hidden = !on; bt.setAttribute("aria-expanded", on); }; bt.addEventListener("click", tg); bt.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); tg(ev); } }); });
