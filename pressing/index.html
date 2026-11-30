@@ -668,6 +668,13 @@ body.fs-lock { overflow: hidden; }
 :root[data-theme="dark"] .cg-seg { background: rgba(255,255,255,.08); }
 :root[data-theme="dark"] .cg-segb[aria-selected="true"] { background: rgba(255,255,255,.16); color: #fff; }
 .cg-dset[hidden] { display: none; }
+.cg-sens .cg-seg { margin: 4px 0 16px; }
+.cg-sensp { padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; }
+.cg-sensp[hidden] { display: none; }
+.cg-sensp h3 { margin: 0; font-size: clamp(20px, 2.6vw, 24px); font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
+.cg-sensp p { margin: 0; font-size: 16px; line-height: 1.65; }
+.cg-sensp .w { color: #ec5c07; font-style: italic; }
+.cg-sensp .a { color: #ec5c07; font-weight: 700; }
 @media (max-width: 760px) { .cg-seg { display: grid; width: auto; border-radius: 22px; } .cg-segb { font-size: 14px; padding: 11px 16px; text-align: left; white-space: normal; } }
 .cg-deb > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .cg-deb > summary::-webkit-details-marker { display: none; }
@@ -2263,13 +2270,20 @@ a.rail-box:hover .t { color: var(--accent); }
     if (!parts.length) {
       let h = '<div class="narrow">' + back("#referentiel", "Référentiel") + '<div class="cg-head"><span class="label muted">Culture générale · ' + esc(cg.annee) + '</span><h1>' + esc(cg.theme) + '</h1><p>' + esc(cg.desc || "Le thème de l'année, référence par référence : ce qu'il faut savoir décrire, ce que ça montre, et où le placer dans une copie.") + '</p></div>' + cgTabs(base);
       const themes = cg.enjeux.filter(e => e.code);
-      if (themes.length) h += '<section class="sec"><h2 class="label">Les thèmes</h2><div class="cg-grid">' + themes.map(e => { const n = cg.refs.filter(x => (x.enjeux || []).includes(e.id)).length; return '<a class="cg-tile" href="#' + base + '/e/' + e.id + '"><span class="n"></span><span class="t">' + esc(e.nom) + '<span class="d">' + esc(e.question || '') + '</span></span><span class="label muted">' + n + '</span></a>'; }).join("") + '</div></section><section class="sec"><h2 class="label">Les références</h2>';
+      if ((cg.sens || []).length) { const SF = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+        h += '<section class="sec cg-sens"><h2 class="label">Les ' + cg.sens.length + ' sens du mot « humanité »</h2><div class="cg-seg" role="tablist" aria-label="Les sens du mot humanité">' + cg.sens.map((x, i) => '<button type="button" role="tab" class="cg-segb" data-s="' + i + '" aria-selected="' + (i === 0) + '">' + (i + 1) + ' · ' + esc(x.s) + '</button>').join("") + '</div>' +
+          cg.sens.map((x, i) => '<div class="cg-glass cg-sensp" data-s="' + i + '"' + (i ? ' hidden' : '') + '><span class="label muted">Sens ' + (i + 1) + '</span><h3>' + SF(x.t) + '</h3><p>' + SF(x.d) + '</p>' + (x.ex ? '<p class="cg-ex2">' + SF(x.ex) + '</p>' : '') + '</div>').join("") + '</section>'; }
+      if (themes.length) h += '<section class="sec"><h2 class="label">Les thèmes</h2><div class="cg-grid">' + themes.map(e => { const qd = []; ((e.dossier || {}).blocs || []).forEach(b => { if (b.type === "debat" && !qd.includes(b.ti || "")) qd.push(b.ti || ""); }); const n = qd.length ? qd.length + ' débat' + (qd.length > 1 ? 's' : '') : ''; return '<a class="cg-tile" href="#' + base + '/e/' + e.id + '"><span class="n">' + esc(e.code) + '</span><span class="t">' + esc(e.nom) + '<span class="d">' + esc(e.question || '') + '</span></span><span class="label muted">' + n + '</span></a>'; }).join("") + '</div></section><section class="sec"><h2 class="label">Les références</h2>';
       h += '<div class="cg-grid">' + cg.rubriques.map((r, i) => { const n = cg.refs.filter(x => x.rub === r.id).length; return '<a class="cg-tile" href="#' + base + '/' + r.id + '"><span class="n">' + ["I","II","III","IV","V","VI"][i] + '</span><span class="t">' + esc(r.nom) + '<span class="d">' + esc(r.desc) + '</span></span><span class="label muted">' + n + '</span></a>'; }).join("") + '</div>' + (themes.length ? '</section>' : '');
       h += '<a class="cg-enjeux" href="#' + base + '/enjeux"><span><span class="label muted">Partir d\'un sujet</span><strong>' + (isPeak ? 'Les références par enjeu' : 'Les références par thème') + '</strong><span class="muted" style="font-size:14px">' + cg.enjeux.length + (isPeak ? ' enjeux' : ' thèmes') + '</span></span><span class="label">→</span></a>' +
         (isPeak ? '' : '<a class="cg-enjeux cg-dossier" href="#cg/definitions"><span><span class="label muted">Le vocabulaire</span><strong>Les définitions</strong><span class="muted" style="font-size:14px">Les définitions marquées dans tes cours</span></span><span class="label">→</span></a>') +
         (isPeak ? '' : '<a class="cg-enjeux cg-dossier" href="#cg/cartes"><span><span class="label muted">Réviser</span><strong>Cartes mentales</strong><span class="muted" style="font-size:14px">Les cartes du thème</span></span><span class="label">→</span></a>') +
         cg.enjeux.filter(e => e.dossier && !e.code).map(e => '<a class="cg-enjeux cg-dossier" href="#' + base + '/e/' + e.id + '"><span><span class="label muted">Dossier</span><strong>' + esc(e.nom) + '</strong><span class="muted" style="font-size:14px">Les notions, les auteurs, les objections</span></span><span class="label">→</span></a>').join("") + (nCache && EDIT() ? '<p class="label muted" style="margin-top:28px">' + nCache + ' référence' + (nCache > 1 ? 's' : '') + ' supprimée' + (nCache > 1 ? 's' : '') + ' · <button type="button" class="more" data-retablir="' + (isPeak ? 'cgp' : 'cg') + '">Tout rétablir</button></p>' : '') + '</div>';
-      app.innerHTML = h; return;
+      app.innerHTML = h;
+      app.querySelectorAll(".cg-sens .cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.s;
+        app.querySelectorAll(".cg-sens .cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
+        app.querySelectorAll(".cg-sensp").forEach(x => { x.hidden = x.dataset.s !== i; }); }));
+      return;
     }
     if (parts[0] === "enjeux") {
       const rubs = cg.rubriques.filter(r => r.id !== "dissertations");
