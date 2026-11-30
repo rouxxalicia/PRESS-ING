@@ -2924,6 +2924,27 @@
         ],
         "lab": "Une",
         "clair": "Ce qui unit les hommes n'est pas ce qu'ils ont en commun de visible, mais leur liberté, que personne ne peut leur retirer."
+       },
+       {
+        "sens": "oui",
+        "t": "Contre le relativisme, l'universalisme laisse à chacun la liberté de sortir de sa tradition",
+        "p": [
+         "[a:Finkielkraut], [w:La Défaite de la pensée] (1987)\nL'ethnologie a eu raison de respecter la diversité des cultures, mais poussé à l'extrême, le **relativisme culturel** devient un piège.\n« Aimer dans l'autre homme la culture où il se tient », c'est l'enfermer dans ses coutumes et dissoudre son nom propre dans son groupe. L'universalisme des Lumières maintenait un **« jeu »** entre l'individu et sa communauté : la liberté de critiquer sa tradition et d'en sortir. Sans lui, on détruit l'idée d'humanité commune qui fonde l'antiracisme."
+        ],
+        "ex": [
+         "Finkielkraut compare cette générosité maladroite à l'ours de la fable, qui écrase la tête du jardinier endormi pour chasser une mouche."
+        ]
+       },
+       {
+        "sens": "limite",
+        "t": "L'homme abstrait n'existe pas : on ne rencontre que des Français, des Italiens, des Russes",
+        "p": [
+         "[a:Maistre], [w:Considérations sur la France] (1796)\n__Limite__ : le contre-révolutionnaire Joseph de Maistre reproche aux Lumières d'inventer un homme coupé de toute appartenance.\nÀ la **nation-contrat** de Sieyès (« un corps d'associés vivant sous une loi commune »), il oppose une **nation-génie**, héritée et organique, déposée dans sa langue, son histoire et ses morts : elle forme l'individu plutôt qu'elle n'est choisie par lui. L'humanité ne se dit qu'au pluriel."
+        ],
+        "cit": {
+         "t": "« Il n'y a point d'homme dans le monde. J'ai vu dans ma vie des Français, des Italiens, des Russes […] ; mais quant à l'homme je déclare ne l'avoir rencontré de ma vie. »",
+         "src": "Maistre, Considérations sur la France (1796)"
+        }
        }
       ],
       "diss": {
@@ -2945,6 +2966,11 @@
         "sens": "≠",
         "nom": "Fontenay",
         "idee": "une définition par la capacité exclut"
+       },
+       {
+        "sens": "≠",
+        "nom": "Les frontières de l'humanité",
+        "idee": "Maistre : l'humanité ne se dit qu'au pluriel"
        }
       ]
      },
@@ -3190,7 +3216,7 @@
      },
      {
       "s": "Y a-t-il une seule humanité ou des humanités ?",
-      "u": "[a:Térence] et l'Encyclopédie contre les partages de l'histoire ; biologiquement, plusieurs espèces humaines ont coexisté (naturalisme).",
+      "u": "[a:Térence] et l'Encyclopédie contre les partages de l'histoire ; biologiquement, plusieurs espèces humaines ont coexisté (naturalisme). [a:Ferry] : Finkielkraut contre le relativisme, Maistre contre l'homme abstrait.",
       "d": 0
      },
      {
@@ -3341,7 +3367,8 @@
          "[a:Horkheimer et Adorno], [w:La Dialectique de la raison] (1944)\nLe progrès devait conduire à un monde libre, pacifique et sans famine ; le XXe siècle a produit une nouvelle barbarie.\nLe progrès des pouvoirs de la raison renforce un pouvoir qui tend à **anéantir la raison** : la raison devient **instrumentale**, elle calcule les moyens sans juger les fins. Les principes humanistes (vérité, justice, dignité) deviennent des mots vides parce qu'ils échappent au calcul."
         ],
         "ex": [
-         "Les camps d'extermination et l'univers concentrationnaire soviétique : la rationalité, avec toute sa rigueur, mise au service de la destruction."
+         "Les camps d'extermination et l'univers concentrationnaire soviétique : la rationalité, avec toute sa rigueur, mise au service de la destruction.",
+         "George Steiner ([w:Dans le château de Barbe-Bleue], 1971) : des officiers nazis parfaitement cultivés écoutaient Bach ou Schubert le soir, lisaient Goethe ou Rilke, et organisaient l'extermination à Auschwitz le lendemain matin. Privée de boussole morale, l'instruction ne protège pas de la barbarie : elle peut même la rationaliser."
         ],
         "clair": "La barbarie moderne n'est pas un retour à la sauvagerie : elle est organisée, calculée, efficace.",
         "cit": {
@@ -3432,6 +3459,23 @@
         ],
         "lab": "Nuance",
         "clair": "La civilisation est un combat jamais gagné contre notre propre violence."
+       },
+       {
+        "sens": "nuance",
+        "t": "Les sociétés canalisent leur violence en la tournant contre une victime",
+        "p": [
+         "[a:Girard], [w:La Violence et le Sacré] (1972) et [w:Le Bouc émissaire] (1982)\nGirard prolonge Freud : la violence interne d'un groupe ne disparaît pas, elle se **déplace**.\nLes sociétés la projettent unanimement sur une victime arbitraire, le **bouc émissaire**, dont l'exclusion ou le meurtre rétablit provisoirement la paix. L'unité du groupe se paie d'un sacrifice."
+        ],
+        "lab": "Nuance",
+        "ex": [
+         "Freud montre de même qu'on n'unit une masse d'hommes qu'en laissant d'autres dehors pour recevoir les coups."
+        ],
+        "def": [
+         {
+          "m": "Bouc émissaire",
+          "d": "Victime arbitraire sur laquelle une société projette unanimement sa violence interne pour rétablir provisoirement la paix du groupe (René Girard)."
+         }
+        ]
        }
       ],
       "diss": {
@@ -3764,7 +3808,8 @@
          "[a:Stiegler], [w:Philosopher par accident] (2004)\nDans le mythe de Prométhée, Épiméthée a donné aux animaux toutes les qualités (force, vitesse, ailes) et n'a rien laissé à l'homme.\nProméthée vole alors le feu et les **techniques** : l'homme est un être **prothétique**, sans qualités propres, qui ne vit que par ses outils. Il n'y a pas d'abord un homme, puis des techniques : l'homme naît avec elles."
         ],
         "ex": [
-         "Le feu est « l'outil à faire des outils » : c'est l'intelligence même."
+         "Le feu est « l'outil à faire des outils » : c'est l'intelligence même.",
+         "Mary Shelley sous-titre [w:Frankenstein] « ou le Prométhée moderne » (1818) : l'homme qui fabrique peut créer un monstre qu'il ne maîtrise plus. L'*homo faber* est une figure ambivalente."
         ],
         "clair": "Sans technique, il n'y aurait tout simplement pas d'homme : elle est sa manière d'exister."
        }
@@ -3813,7 +3858,8 @@
          "[a:Leroi-Gourhan]\n__Limite__ : devenir une espèce technique ne suffit pas à devenir humain.\nL'**humanisation**, le fait de devenir humain au sens moral, n'est jamais acquise : la technique progresse, la morale pas forcément."
         ],
         "ex": [
-         "Le téléphone ou l'intelligence artificielle sont des avancées techniques, pas des améliorations morales."
+         "Le téléphone ou l'intelligence artificielle sont des avancées techniques, pas des améliorations morales.",
+         "Rabelais le dit dès [w:Pantagruel] (1532) : « Science sans conscience n'est que ruine de l'âme ». Dans le mythe de Protagoras, Zeus doit d'ailleurs ajouter au feu de Prométhée la pudeur et la justice, apportées par Hermès, pour que les hommes cessent de s'entretuer."
         ]
        }
       ],
@@ -4264,10 +4310,19 @@
         "p": [
          "[a:Nietzsche], [w:Ainsi parlait Zarathoustra] (1883-1885)\nLe **Surhomme** désigne le dépassement de l'homme, trop marqué par l'insuffisance.\nS'il faut un surhomme, c'est qu'on veut abandonner l'homme et l'humanisme : l'homme doit être repensé de fond en comble. La fin de l'humanité n'est plus une catastrophe subie, mais un **dépassement voulu**."
         ]
+       },
+       {
+        "sens": "oui",
+        "t": "L'homme se vide de lui-même : conformisme, objets et clichés",
+        "p": [
+         "[a:Ionesco], [w:La Cantatrice chauve] (1950) et [w:Notes et contre-notes] (1962)\nLes Smith et les Martin échangent des clichés absurdes, s'appellent tous Bobby Watson et s'extasient devant un monsieur qui noue ses lacets.\nIonesco explique que ses personnages « ne savent plus parler, parce qu'ils ne savent plus penser » : « n'étant pas, ils ne sont que les autres ». L'inhumain n'est plus la cruauté mais le **vide** et le **conformisme** ; dans [w:Rhinocéros] (1959), il finit par changer les hommes en bêtes.",
+         "[a:Perec], [w:Les Choses] (1965)\nJérôme et Sylvie rêvent, au conditionnel, d'un intérieur parfait : leur vie se résume à un désir d'objets.\nC'est le **kitsch**, « l'art de la bonne conscience, vide et heureuse dans son vide », ce que Lipovetsky appelle [w:L'Ère du vide] (1983). Tout tient dans la scène finale du wagon-restaurant : une vaisselle luxueuse pour un repas « franchement insipide »."
+        ],
+        "clair": "L'humanité peut aussi disparaître sans catastrophe : quand les hommes ne font plus que répéter et consommer."
        }
       ],
       "diss": {
-       "montre": "L'humanité peut finir comme **idéal** : quand plus rien ne fonde la valeur de l'homme, on peut vouloir le dépasser plutôt que l'accomplir.",
+       "montre": "L'humanité peut finir comme **idéal** : quand plus rien ne fonde la valeur de l'homme, on peut vouloir le dépasser plutôt que l'accomplir. Le XXe siècle vit ce nihilisme au quotidien, comme un **vide** : clichés (Ionesco), objets (Perec).",
        "phrase": "Pour Nietzsche, la mort de Dieu annonce « l'avènement du nihilisme » ; le Surhomme, dépassement de l'homme, suppose d'abandonner l'humanisme."
       },
       "liens": [
@@ -4324,7 +4379,8 @@
          "[a:Le transhumanisme]\n__Limite__ : c'est le scénario des [w:Particules élémentaires] de **Houellebecq** (1998).\nUne espèce nouvelle, clonée, asexuée et immortelle, remplace l'homme, qui consent à s'éteindre. Là où Ulysse refusait l'immortalité offerte par Calypso pour rester lui-même, l'humanité accepte le marché : pour supprimer la souffrance, elle supprime l'homme."
         ],
         "ex": [
-         "Le livre se termine sur un hommage du narrateur post-humain : « Ce livre est dédié à l'homme. »"
+         "Le livre se termine sur un hommage du narrateur post-humain : « Ce livre est dédié à l'homme. »",
+         "Bruno, dans [w:Les Particules élémentaires], affirme que [w:Le Meilleur des mondes] d'Huxley (1932) n'est plus un cauchemar mais le paradis que veut l'Occident : contrôle génétique, reproduction séparée de la sexualité, tristesse supprimée par le **soma**, analogue au lotos des Lotophages."
         ]
        }
       ],
@@ -4471,6 +4527,44 @@
     "t8"
    ],
    "cours": true
+  },
+  {
+   "id": "odyssee",
+   "rub": "litterature",
+   "titre": "L'Odyssée",
+   "sous": "Homère · VIIIe s. av. J.-C.",
+   "enjeux": [
+    "t1",
+    "t2",
+    "t4",
+    "t5",
+    "t7",
+    "t8"
+   ],
+   "cours": true
+  },
+  {
+   "id": "gargantua",
+   "rub": "litterature",
+   "titre": "Gargantua",
+   "sous": "François Rabelais · 1534",
+   "enjeux": [
+    "t4",
+    "t6",
+    "t7"
+   ],
+   "cours": true
+  },
+  {
+   "id": "bacchantes",
+   "rub": "litterature",
+   "titre": "Les Bacchantes",
+   "sous": "Euripide · 405 av. J.-C.",
+   "enjeux": [
+    "t6",
+    "t5"
+   ],
+   "cours": true
   }
  ],
  "fiches": {
@@ -4571,6 +4665,280 @@
        "sens": "≠",
        "nom": "Rousseau, Discours sur l'origine de l'inégalité (1755)",
        "idee": "la pitié naturelle devrait retenir le bourreau ; ici elle ne survit que comme nausée"
+      }
+     ]
+    }
+   ]
+  },
+  "odyssee": {
+   "lieu": "Épopée grecque en 24 chants · le retour d'Ulysse à Ithaque après la guerre de Troie",
+   "idee": "Le voyage d'Ulysse est un **parcours initiatique du chaos au cosmos** : chaque épreuve menace de lui faire perdre son identité d'homme, par le bas (devenir bête), par le haut (devenir dieu) ou par l'oubli. L'humanité y apparaît comme un **entre-deux** qu'il faut tenir : ni bête ni dieu, un mortel qui se souvient de qui il est.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Homère**, *L'Odyssée* (VIIIe s. av. J.-C.). Après la prise de Troie, **Ulysse** met dix ans à rentrer chez lui, à **Ithaque**, où des prétendants pillent son palais et veulent épouser sa femme Pénélope.",
+      "Le récit est construit sur des **frontières** : entre l'homme et la bête, l'homme et le dieu, la mémoire et l'oubli. Pour les Grecs, le monde humain n'existe qu'à condition de maintenir ces séparations : le **cosmos** est un ordre arraché au chaos."
+     ]
+    },
+    {
+     "titre": "Les scènes à savoir raconter",
+     "type": "etapes",
+     "items": [
+      "**Les Lotophages** (chant IX) : manger le lotos efface toute mémoire (origines, parents, destination). Leur société est paisible et accueillante, mais sans singularité. Ulysse doit ramener ses compagnons de force, en pleurs, attachés sous les bancs du navire.",
+      "**Circé** (chant X) : la magicienne change les compagnons d'Ulysse en **porcs**. Le plus terrible est qu'ils gardent intact leur esprit (*noos*) et pleurent leur déchéance dans leur soue. Protégé par la plante *môly* donnée par Hermès, Ulysse obtient qu'ils redeviennent des hommes.",
+      "**La Nekyia** (chant XI) : aux Enfers, Ulysse félicite **Achille** de régner sur les morts. Achille le coupe net : il préférerait être un simple ouvrier agricole, au service d'un paysan pauvre, parmi les vivants.",
+      "**Les Sirènes** (chant XII) : elles promettent qu'on repart « plus savant », mais leurs rivages sont couverts d'ossements. Ulysse ne les écoute qu'**attaché au mât** : la limite qui l'entrave est ce qui le sauve.",
+      "**Calypso** (chant V) : retenu sept ans par la nymphe (de *kaluptein*, « cacher »), Ulysse se voit offrir l'**immortalité** et la jeunesse éternelle. Il refuse et choisit de rentrer.",
+      "**Le retour** : à Ithaque, Ulysse chasse les prétendants et rétablit l'ordre dans son **oikos**, image du cosmos. Son lit conjugal est taillé dans un **olivier enraciné**."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**On peut perdre son humanité en restant vivant.** Les compagnons changés en porcs ne meurent pas : ils deviennent des bêtes qui se savent bêtes. Retomber dans l'animalité, c'est perdre son humanité sans perdre la vie. Ulysse **refuse que la frontière s'efface**, ce qui arme la critique de l'animalisme chez Wolff.",
+      "**L'homme est le mortel, et c'est ce qui donne du sens à sa vie.** Pour les Grecs, l'homme est le *thnêtos*, le mortel, par opposition aux dieux. Refuser Calypso, c'est refuser d'être « caché », effacé de l'histoire et de soi-même : une vie sans mort serait une vie sans enjeu. Achille aux Enfers confirme que rien ne vaut la **vie mortelle ordinaire**, pas même la gloire.",
+      "**La démesure guette celui qui refuse ses limites.** Les Sirènes figurent la ***libido sciendi***, le désir déréglé de tout savoir. Ulysse ne s'en protège qu'en acceptant d'être attaché : l'**hybris** consiste à oublier qu'on est un homme.",
+      "**Sans mémoire, il n'y a plus de sujet.** Les Lotophages ne sont pas des loups mais « des choux pour l'homme ». Ulysse, au contraire, est le héros du ***nostos***, le retour (d'où « nostalgie »). Jankélévitch ([w:L'Irréversible et la Nostalgie], 1974) : « qu'on lui rende seulement son île, et la faim de départs sera rassasiée ». Ulysse n'est pas un *anywhere*, quelqu'un de partout, mais un *somewhere*, attaché à un lieu (Goodhart, [w:The Road to Somewhere], 2017).",
+      "**L'identité se conquiert.** Ulysse frôle les bêtes et les dieux pour savoir ce qu'est un homme, et perd même son nom pour savoir qui il est. En grec, la vérité (*a-léthéia*) est le contraire de l'oubli (*léthè*) : être dans le vrai, c'est se souvenir de ce que l'on est. Du Bellay le reprend dans [w:Les Regrets] (1558) : « Heureux qui, comme Ulysse, a fait un beau voyage, / […] Et puis est retourné, plein d'usage et raison, / Vivre entre ses parents le reste de son âge ! »"
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "L'homme est-il un animal comme les autres ?",
+       "d": "Circé : les compagnons gardent leur esprit dans un corps de porc et pleurent. Devenir bête est une déchéance, ce qui suppose une différence."
+      },
+      {
+       "t": "Vouloir dépasser sa condition, est-ce encore être humain ?",
+       "d": "Ulysse refuse l'immortalité de Calypso : rester homme, c'est accepter d'être mortel. À opposer au transhumanisme qui veut « tuer la mort »."
+      },
+      {
+       "t": "L'humanité peut-elle disparaître ?",
+       "d": "Les Lotophages : une humanité paisible mais sans mémoire n'est plus une humanité. Chez Houellebecq, l'humanité accepte le marché que refusait Ulysse."
+      },
+      {
+       "t": "Y a-t-il une seule humanité ou des humanités ?",
+       "d": "Les Lotophages (l'oubli de toute appartenance) contre Ulysse (le *nostos*, l'olivier enraciné) : être ouvert au monde sans renoncer à sa mémoire."
+      },
+      {
+       "t": "Naît-on homme ou le devient-on ?",
+       "d": "Ulysse perd son nom pour savoir qui il est : l'identité est une conquête, pas un donné."
+      },
+      {
+       "t": "Faut-il tout savoir ?",
+       "d": "Les Sirènes : la *libido sciendi*. La limite qui attache Ulysse au mât est ce qui le sauve."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "L'épopée ne pense l'humanité qu'à partir d'**un seul homme**, un roi grec, et d'un ordre où chacun garde sa place : l'humanité y est aussi un privilège. Plutarque retourne d'ailleurs l'épisode de Circé : dans [w:Gryllos], un compagnon changé en porc **refuse de redevenir homme**. Et la nostalgie du retour peut se figer en refus de l'autre : le *nostos* ne vaut que s'il n'enferme pas."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Wolff, Trois utopies contemporaines (2017)",
+       "idee": "l'animalisme, le post-humanisme et le cosmopolitisme radical effacent les frontières de l'homme"
+      },
+      {
+       "sens": "≠",
+       "nom": "Plutarque, Gryllos",
+       "idee": "le compagnon changé en porc préfère rester bête"
+      },
+      {
+       "sens": "≠",
+       "nom": "Houellebecq, Les Particules élémentaires (1998)",
+       "idee": "l'humanité accepte l'immortalité que refusait Ulysse"
+      },
+      {
+       "sens": "=",
+       "nom": "Anders, L'Obsolescence de l'homme (1956)",
+       "idee": "le mépris moderne du corps mortel"
+      }
+     ]
+    }
+   ]
+  },
+  "gargantua": {
+   "lieu": "Roman de la Renaissance · la vie du géant Gargantua, de sa naissance à l'abbaye de Thélème",
+   "idee": "*Gargantua* raconte un **devenir humain** : un enfant gouverné par ses besoins devient, par une bonne éducation, un roi capable de parole, de jugement et de clémence. Le roman montre que **toute éducation n'humanise pas**, que l'inhumain naît de la démesure, et que la liberté accomplie est une **règle devenue intérieure**.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**François Rabelais**, *Gargantua* (1534), roman humaniste qui fait suite à [w:Pantagruel] (1532). Sous la farce et la verve scatologique, c'est un **programme d'éducation** : former l'homme tout entier, corps et esprit, par le retour aux textes (*ad fontes*).",
+      "Au fil du livre, le récit **abandonne sa verve scatologique** à mesure que Gargantua grandit : la forme elle-même suit l'humanisation du héros."
+     ]
+    },
+    {
+     "titre": "Les scènes à savoir raconter",
+     "type": "etapes",
+     "items": [
+      "**La naissance** : le géant crie « À boire ! » et vit gouverné par ses besoins corporels.",
+      "**Face à Eudémon** : mis en présence d'un jeune page qui s'exprime avec élégance, Gargantua ne peut articuler un mot et « **pleure comme une vache** ». Il est encore *infans*, « celui qui ne parle pas ».",
+      "**Thubal Holoferne contre Ponocrates** : le précepteur scolastique fait réciter des commentaires par cœur, à l'endroit et à l'envers, et rend Gargantua « fou, niais, tout rêveux et rassoté ». Ponocrates (« le travailleur ») forme au contraire le corps, l'esprit et la vie intérieure.",
+      "**Picrochole** (« bile amère ») : pour une querelle de **fouaces**, il se lance dans une guerre de conquête ; ses conseillers lui font conquérir en paroles l'Italie, la Sicile, Malte, Chypre et Rhodes.",
+      "**La clémence de Grandgousier** : le bon roi n'entre en guerre qu'après avoir tout tenté pour l'éviter. Vainqueur, il libère les prisonniers avec **trois mois de solde**, fait soigner les blessés, indemnise les victimes et laisse le royaume vaincu au fils de son ennemi, sous la régence de gens savants. Au chapitre 50, Gargantua adulte prononce devant les vaincus une harangue pleine de sagesse.",
+      "**L'abbaye de Thélème** : ni horloges ni règlement, une seule devise, « **Fais ce que voudras** », parce que ses habitants sont « gens libres, bien nés, bien instruits »."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**La parole est le signe de l'humanité conquise.** L'enfant qui ne sait que crier et pleurer devient l'adulte qui harangue les vaincus. On ne naît pas homme, on le devient, comme le dit Érasme ([w:De pueris instituendis], 1529).",
+      "**Toute éducation n'humanise pas.** Remplir une mémoire abrutit ; former un jugement libère. Montaigne prolonge l'idée dans les [w:Essais] (I, 26, 1580) en réclamant un précepteur qui ait « plutôt la **tête bien faite** que bien pleine ».",
+      "**L'inhumain naît de la démesure.** Picrochole n'est qu'un tempérament (son nom est une humeur) : sans éducation ni maîtrise de soi, il ramène le chaos. L'**hybris** du tyran s'oppose à la mesure du roi humaniste.",
+      "**L'éducation doit aboutir à l'humanité-vertu.** Le but n'est pas le savoir mais la **clémence** : épargner, pardonner, réparer. Grandgousier réalise l'idéal de Platon (La République, V) : les cités seront heureuses « quand les rois philosopheront ».",
+      "**La liberté accomplie est une règle intériorisée.** « Fais ce que voudras » n'a rien d'un slogan libertaire : on peut se passer de règlement quand on est porté de soi-même vers le bien. Toute la trajectoire de Gargantua va de l'enfance quasi animale à la discipline, puis à l'**autonomie**."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "Naît-on homme ou le devient-on ?",
+       "d": "Gargantua *infans* qui « pleure comme une vache » devant Eudémon, puis l'adulte qui harangue les vaincus."
+      },
+      {
+       "t": "La culture et l'éducation suffisent-elles à humaniser l'homme ?",
+       "d": "Thubal Holoferne contre Ponocrates : une éducation par cœur rend « fou, niais » ; seule celle qui forme le jugement humanise."
+      },
+      {
+       "t": "Qu'est-ce que faire preuve d'humanité ?",
+       "d": "La clémence de Grandgousier : libérer, soigner, indemniser, rendre le royaume au fils du vaincu."
+      },
+      {
+       "t": "L'inhumain est-il le contraire de l'humain ?",
+       "d": "Picrochole : la barbarie vient d'un homme livré à ses humeurs, sans éducation ni mesure."
+      },
+      {
+       "t": "Être libre, est-ce faire ce que l'on veut ?",
+       "d": "Thélème : « Fais ce que voudras » vaut pour des gens « bien instruits », chez qui la règle est devenue intérieure."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "Thélème est réservée à des gens « **bien nés** » : la liberté y suppose une éducation que tous n'ont pas, et l'idéal humaniste reste celui d'une élite. Surtout, le XXe siècle a montré que la culture ne garantit rien : des officiers nazis très cultivés ont organisé Auschwitz (Steiner)."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Cicéron, Pro Archia",
+       "idee": "les lettres font grandir l'humanité en chacun"
+      },
+      {
+       "sens": "=",
+       "nom": "Kant, Réflexions sur l'éducation (1803)",
+       "idee": "la discipline arrache à la liberté sauvage"
+      },
+      {
+       "sens": "=",
+       "nom": "Truffaut, L'Enfant sauvage (1970)",
+       "idee": "Victor, autre infans à éduquer"
+      },
+      {
+       "sens": "≠",
+       "nom": "Horkheimer et Adorno, La Dialectique de la raison (1944)",
+       "idee": "l'inhumanité par excès de culture"
+      }
+     ]
+    }
+   ]
+  },
+  "bacchantes": {
+   "lieu": "Tragédie grecque, jouée après la mort d'Euripide · Thèbes, le retour du dieu Dionysos",
+   "idee": "Penthée, roi de Thèbes, veut chasser Dionysos, le dieu étranger qui brouille toutes les limites. Ce refus orgueilleux de l'autre se retourne contre la cité : c'est elle qui bascule dans le monstrueux. **La barbarie n'est pas le contraire de la civilisation, elle peut naître en son sein.**",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Euripide**, *Les Bacchantes* (405 av. J.-C.). **Dionysos**, dieu de l'ivresse et du théâtre, revient dans sa ville natale de Thèbes, où on refuse de le reconnaître. Il incarne le **brouillage de toutes les limites** : masculin et féminin, humain et divin, Grec et barbare, homme et animal. C'est pourquoi ses fêtes basculent dans le chaos.",
+      "Face à lui, le jeune roi **Penthée** se veut le gardien de l'ordre et de la raison."
+     ]
+    },
+    {
+     "titre": "Les scènes à savoir raconter",
+     "type": "etapes",
+     "items": [
+      "**Le refus** : Penthée veut chasser de Thèbes ce dieu étranger et « anormal », et fait enfermer ses fidèles.",
+      "**La folie des Thébaines** : rendues folles par le dieu, les femmes de Thèbes partent dans la montagne célébrer ses rites.",
+      "**Le démembrement** : Penthée, venu les espionner, est mis en pièces par les Thébaines, **sa propre mère Agavé** en tête, qui croit tuer un lion et revient en ville avec la tête de son fils."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**Une raison qui exclut l'autre devient monstrueuse.** Penthée croit défendre la cité contre la barbarie ; c'est son refus de l'altérité qui la fait basculer. Comme l'analyse l'helléniste **Jean-Pierre Vernant**, ce sont « les citoyens grecs sûrs de leur supériorité » qui « basculent dans l'altérité absolue, dans l'horreur, et le monstrueux ».",
+      "**La civilisation suppose d'accueillir sa part d'autre.** L'équilibre grec tient entre **Apollon** (l'ordre, la mesure) et **Dionysos** (l'élan, l'altérité). Une cité qui ne veut plus que l'ordre perd la mesure même qu'elle prétend défendre : c'est une forme d'**hybris**.",
+      "**L'inhumain naît au cœur du plus proche.** Une mère tue son fils sans le reconnaître : la violence ne vient pas de l'étranger, mais de la cité elle-même."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "L'inhumain est-il le contraire de l'humain ?",
+       "d": "Non : ce sont les Thébaines, et la mère de Penthée, qui deviennent monstrueuses. La barbarie naît au sein de la cité."
+      },
+      {
+       "t": "La raison peut-elle être inhumaine ?",
+       "d": "Penthée, raison fermée qui refuse l'autre, provoque l'horreur. À relier à la raison instrumentale de Horkheimer et Adorno."
+      },
+      {
+       "t": "Faut-il craindre l'étranger ?",
+       "d": "Rejeter Dionysos, l'étranger, détruit la cité qui voulait s'en protéger."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "La pièce ne tranche pas pour Dionysos : le dieu se venge avec une cruauté terrible. Elle ne dit pas qu'il faut tout accueillir, mais que **l'ordre et l'élan doivent tenir ensemble** : ni Penthée seul, ni les Bacchantes seules."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Foucault, Histoire de la folie à l'âge classique (1961)",
+       "idee": "la raison se définit en excluant son autre"
+      },
+      {
+       "sens": "=",
+       "nom": "Freud, Le Malaise dans la culture (1930)",
+       "idee": "la violence se tourne contre le plus proche"
+      },
+      {
+       "sens": "=",
+       "nom": "Horkheimer et Adorno, La Dialectique de la raison (1944)",
+       "idee": "la raison qui se retourne en barbarie"
       }
      ]
     }
