@@ -684,6 +684,9 @@ body.fs-lock { overflow: hidden; }
 .cg-src .nom { font-weight: 700; color: #ec5c07; }
 .cg-src .ref, .cg-src .ref .w { color: var(--muted); }
 .cg-src .ref .w { font-style: italic; }
+.cg-app .w { color: #ec5c07; font-style: italic; }
+.cg-src .ref .w { color: #ec5c07; font-weight: 600; }
+.cg-src .ref .dt { color: #1f8a4c; font-weight: 600; }
 .cg-these { margin: 0 0 6px; font-size: 16px; font-weight: 650; line-height: 1.45; }
 .cg-these strong { background: none; }
 .cg-p { margin: 0 0 8px; font-size: 15px; line-height: 1.65; }
@@ -705,7 +708,9 @@ body.fs-lock { overflow: hidden; }
 .cg-card3.lim { background: #1c1c1b; border-color: rgba(255,255,255,.1); color: #fff; box-shadow: 0 24px 50px -30px rgba(0,0,0,.55); }
 .cg-card3.lim .cg-pill.lim { background: #fff; color: #1c1c1b; }
 .cg-card3.lim .cg-src .nom { color: #ffc29e; }
-.cg-card3.lim .cg-src .ref, .cg-card3.lim .cg-src .ref .w { color: rgba(255,255,255,.7); }
+.cg-card3.lim .cg-src .ref { color: rgba(255,255,255,.7); }
+.cg-card3.lim .w, .cg-card3.lim .cg-src .ref .w { color: #ffc29e; }
+.cg-card3.lim .cg-src .ref .dt { color: #8fd6a8; }
 .cg-card3.lim strong, .cg-card3.lim .cg-u { color: #fff; background: linear-gradient(transparent 58%, rgba(255,255,255,.22) 58%); }
 .cg-card3.lim .cg-these strong { background: none; }
 .cg-card3.lim .cg-ex2 { background: rgba(255,255,255,.12); color: #fff; }
@@ -2200,7 +2205,7 @@ a.rail-box:hover .t { color: var(--accent); }
       return cards.map(c => { const [hd, these, ...expl] = c[0].split("\n"); const m = hd.match(/^\[a:([^\]]+)\],?\s*(.*)$/); const plus = c.slice(1);
         if (!m) return c.map(x => '<p class="cg-p">' + F(x) + '</p>').join("");
         const b1 = first && clair ? bulb(clair) : ""; first = false;
-        return '<div class="cg-a"><p class="cg-src"><span class="nom">' + esc(m[1]) + '</span>' + (m[2] ? ' <span class="ref">' + F(m[2]) + '</span>' : '') + '</p>' +
+        return '<div class="cg-a"><p class="cg-src"><span class="nom">' + esc(m[1]) + '</span>' + (m[2] ? ' <span class="ref">' + F(m[2]).replace(/\((\d{3,4}[^()]*)\)/g, '(<span class="dt">$1</span>)') + '</span>' : '') + '</p>' +
           (these ? (b1 ? '<p class="cg-these">' + F(these) + bulbBtn() + '</p>' + b1 : '<p class="cg-these">' + F(these) + '</p>') : '') + expl.concat(plus).map(x => '<p class="cg-p">' + F(x) + '</p>').join("") + '</div>'; }).join(""); };
     let h = '<div class="cg-app dbf" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base, cg.theme);
     h += '<p class="label cg-kick">Culture G.' + (e.code ? ' · ' + esc(e.code) : '') + ' · ' + esc(e.nom) + '</p><h1 class="cg-title">' + esc(e.question || e.nom) + '</h1>';
