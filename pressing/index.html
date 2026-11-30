@@ -660,7 +660,7 @@ body.fs-lock { overflow: hidden; }
 .cg-vc .d { font-size: 14px; line-height: 1.45; color: var(--muted); }
 .cg-vc .d strong { background: none; color: var(--fg); }
 .cg-deb { margin-top: 46px; }
-.cg-seg { display: flex; gap: 4px; margin: 56px 0 -10px; padding: 5px; border-radius: 999px; background: rgba(17,17,16,.06); width: fit-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.cg-seg { display: flex; flex-wrap: wrap; gap: 4px; margin: 56px 0 -10px; padding: 5px; border-radius: 26px; background: rgba(17,17,16,.06); width: fit-content; max-width: 100%; scrollbar-width: none; }
 .cg-seg::-webkit-scrollbar { display: none; }
 .cg-segb { flex: none; font: inherit; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; padding: 11px 20px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; transition: background .2s, color .2s, box-shadow .2s; }
 .cg-segb:hover { color: var(--fg); }
@@ -2231,7 +2231,7 @@ a.rail-box:hover .t { color: var(--accent); }
       h += '<details class="cg-deb"><summary><span class="cg-sum"><span class="cg-who">' + esc(aut) + '</span><span class="cg-rep">' + F(b.reponse || b.ti || "") + '</span></span><span class="cg-chev" aria-hidden="true"></span></summary>';
       if (b.ti && qs.length < 2) h += '<p class="cg-dq">' + F(b.ti) + '</p>';
       h += '<div class="cg-rail" aria-label="Arguments : fais glisser">' + b.sp.map(sp => { const lim = sp.sens === "limite", t = (sp.t || "").replace(/^je veux montrer que\s*/i, "");
-        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
+        return '<article class="cg-glass cg-card3' + (lim ? ' lim' : '') + '"><span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (sp.lab ? esc(sp.lab) : lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span><h3 class="cg-t3">' + F(t.charAt(0).toUpperCase() + t.slice(1)) + '</h3><div class="dbf-body">' +
           arg(sp.p, sp.clair) +
           (sp.cit ? '<blockquote class="cg-q2">' + F(sp.cit.t) + '<cite>' + esc(sp.cit.src) + '</cite></blockquote>' : '') +
           (sp.ex || []).map(x => '<p class="cg-ex2">' + F(x) + '</p>').join("") + '</div></article>'; }).join("") + '</div>';
