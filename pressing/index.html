@@ -739,6 +739,10 @@ a.cg-lli:hover .cg-lln { text-decoration: underline; }
 .cg-lnav a:hover { border-color: var(--fg); background: #fff; }
 .cg-lnav a.nx { text-align: right; }
 .cg-lnav b { font-size: 20px; letter-spacing: -0.015em; color: #ec5c07; }
+.cg-cite { quotes: none; font-style: italic; font-weight: 500; color: var(--fg); background: linear-gradient(transparent 62%, var(--hl) 62%); }
+.cg-cite .qm { font-style: normal; font-weight: 700; color: var(--accent); padding: 0 2px; }
+.cg-card3.lim .cg-cite, .cg-pblk.lim .cg-cite { color: inherit; }
+.cg-pq .cg-cite { background: none; font-weight: inherit; }
 .cg-lesson .na, .cg-lesson .a.na, .cg-lln.na, .cg-lnav b.na { color: var(--fg) !important; }
 .cg-ln.na { color: var(--fg); }
 .cg-app .a.na { color: inherit; font-weight: 700; }
@@ -2317,7 +2321,7 @@ a.rail-box:hover .t { color: var(--accent); }
   const BULB = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>';
   function cgArticle(cg, e, base, isPeak, back, rs) {
     const NA = /^(Naturalisme|Le |La |Les |L'|L’)/;
-    const F = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, '<u class="cg-u">$1</u>').replace(/<span class="a">((?:Naturalisme|Le |La |Les |L'|L’)[^<]*)<\/span>/g, '<span class="a na">$1</span>');
+    const F = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, '<u class="cg-u">$1</u>').replace(/<span class="a">((?:Naturalisme|Le |La |Les |L'|L’)[^<]*)<\/span>/g, '<span class="a na">$1</span>').replace(/«\s?((?:(?!«|»|<\/?(?:p|div)).){18,}?)\s?»/g, '<q class="cg-cite"><span class="qm">«</span>$1<span class="qm">»</span></q>');
     const debs = e.dossier.blocs.filter(b => b.type === "debat");
     const defs = []; debs.forEach(b => b.sp.forEach(sp => (sp.def || []).forEach(d => { if (!defs.some(x => x.m === d.m)) defs.push(d); })));
     let bulbN = 0;
