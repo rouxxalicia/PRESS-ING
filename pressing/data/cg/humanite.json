@@ -50,20 +50,6 @@
        {
         "sens": "oui",
         "t": "L'homme a une essence : on le définit par son genre (le vivant) et par ce qui le distingue des autres vivants",
-        "def": [
-         {
-          "m": "Essence",
-          "d": "ce qu'est une chose, ce qui la distingue de toutes les autres."
-         },
-         {
-          "m": "Genre",
-          "d": "la classe plus large à laquelle appartient la chose. Pour l'homme : le *zôon*, « le vivant »."
-         },
-         {
-          "m": "Différence spécifique",
-          "d": "le trait qui distingue une espèce des autres espèces du même genre."
-         }
-        ],
         "p": [
          "[a:Aristote]\nDéfinir l'homme, c'est le situer dans un genre, puis chercher ce qui le sépare des autres espèces de ce genre.\nLe genre de l'homme est le **vivant** plutôt que « l'animal » : comme tout vivant, il se nourrit, se reproduit (**fonctions nutritives**), sent et désire (**fonctions sensitives**). Mais tous les vivants ne sont pas des hommes : la vraie question est la ***quidditas***, ce que c'est, pour l'homme, qu'être ce qu'il est.",
          "Citer des propres de l'homme est facile ; le difficile est de dégager **le trait le plus fondamental**. Aristote en retient deux, sans jamais dire lequel est le plus essentiel : être **rationnel** et être **politique**."
@@ -71,17 +57,21 @@
         "ex": [
          "L'homme rit, mais la hyène aussi : le rire est un propre de l'homme, pas sa différence spécifique."
         ],
-        "clair": "On ne définit pas l'homme par une liste de traits, mais par le trait qui le sépare de tous les autres vivants."
+        "clair": "On ne définit pas l'homme par une liste de traits, mais par le trait qui le sépare de tous les autres vivants.",
+        "def": [
+         {
+          "m": "Intension",
+          "d": "L'intension d'un concept est sa définition, sa signification."
+         },
+         {
+          "m": "Extension",
+          "d": "L'extension est l'ensemble des choses auxquelles la définition en intension s'applique."
+         }
+        ]
        },
        {
         "sens": "oui",
         "t": "L'homme est politique par nature : il ne s'accomplit que dans une cité qui se donne ses lois",
-        "def": [
-         {
-          "m": "Autarcie",
-          "d": "capacité de la cité, comme ensemble de citoyens, à se suffire à elle-même."
-         }
-        ],
         "p": [
          "[a:Aristote], [w:Politique], I, 2, 1253a\nVivre en cité n'est pas un choix : c'est l'achèvement d'une tendance naturelle.\nSeuls, l'homme et la femme sont incomplets : ils fondent une **famille**, les familles un **village**, les villages une **cité**. La cité ne vise pas seulement la survie, mais la **vie bonne** et l'**autarcie**. Celui qui vit hors de la cité est une **bête** (sans loi ni foyer, il doit se défendre seul et devient dangereux) ou un **dieu** (il n'a besoin de personne) : dans les deux cas, ce n'est pas un homme.",
          "[a:Aristote], [w:Histoire des animaux], I, 1, 488a\nLes abeilles sont politiques en un sens, mais les hommes le sont en un sens plus complet : ils se donnent leurs propres lois.\nL'abeille collabore à une œuvre commune, mais elle obéit à l'**instinct**, qu'elle ne peut ni choisir ni changer. Les hommes produisent des **lois**, des conventions qui changent selon les époques et les cultures. La différence entre l'homme et l'animal est donc **de nature, et pas seulement de degré**."
@@ -94,20 +84,6 @@
        {
         "sens": "oui",
         "t": "Le propre de l'homme est le logos : il juge le juste et l'injuste, et sa fin est la raison",
-        "def": [
-         {
-          "m": "Phônè",
-          "d": "la voix : un son qui exprime un affect (plaisir, douleur)."
-         },
-         {
-          "m": "Logos",
-          "d": "le langage et la raison : une parole qui produit du sens et permet de juger."
-         },
-         {
-          "m": "Telos",
-          "d": "la fin, le but vers lequel tend un être."
-         }
-        ],
         "p": [
          "[a:Aristote], [w:Politique], I, 2\nLa nature ne fait rien en vain : si elle a donné le langage à l'homme, c'est pour dire le juste et l'injuste, le bien et le mal, l'avantageux et le nuisible.\nLa voix animale est **expressive** : elle fait entendre ce qui affecte l'animal. Le *logos* articule des sons pour produire du **sens** : on ne fait pas qu'exprimer une émotion, on dit quelque chose à propos de quelque chose. Il permet l'**abstraction** : on dépasse ses sensations pour débattre ensemble et fixer des **valeurs communes**, que les lois expriment. C'est là qu'on entre dans le politique.",
          "[a:Aristote], [w:Éthique à Nicomaque]\nEntre le politique et le logos, Aristote penche vers le logos : la meilleure vie est la vie selon le logos.\nElle peut se réaliser dans la vie **politique** ou dans la vie **contemplative** (scientifique). Le *logos* est donc la **cause finale** de l'homme : c'est de là qu'on tire la définition de l'homme comme **animal rationnel**, même si la formule n'est pas d'Aristote lui-même."
@@ -120,12 +96,6 @@
        {
         "sens": "limite",
         "t": "Définir l'homme par une essence le place au sommet du vivant et met la nature à son service",
-        "def": [
-         {
-          "m": "Âmes végétative, sensitive, intellective",
-          "d": "la plante se nourrit et se reproduit ; l'animal sent et désire en plus ; seul l'homme pense en plus."
-         }
-        ],
         "p": [
          "[a:Aristote], [w:Politique], I, 8 et [w:Histoire des animaux], I, 7\n__Limite__ : placé au centre du monde, l'homme devient la fin de la nature et le modèle du vivant.\nL'homme est entre le monde **sublunaire** (les mortels) et le monde **supralunaire** (les dieux et les astres, immortels). Il possède les **trois âmes** : il est donc le **modèle** à partir duquel on comprend les autres vivants, qui sont pour Aristote « des imitations de l'homme ». Toutes les autres espèces ont l'homme pour **finalité**."
         ],
@@ -152,41 +122,23 @@
        {
         "sens": "oui",
         "t": "L'essence de l'homme se découvre de l'intérieur : je suis une chose qui pense",
-        "def": [
-         {
-          "m": "Cogito",
-          "d": "« Je suis, j'existe » : la seule certitude qui résiste au doute."
-         },
-         {
-          "m": "Res cogitans",
-          "d": "une chose qui pense."
-         },
-         {
-          "m": "Introspection",
-          "d": "se connaître de l'intérieur, en s'observant soi-même."
-         }
-        ],
         "p": [
          "[a:Descartes], [w:Méditations métaphysiques] (1641)\nDescartes refuse la méthode d'Aristote mais garde l'idée d'une essence : il la trouve par l'introspection.\nDéfinir l'homme par son genre et son espèce renverrait à l'infini : il faudrait définir « animal », puis chacun des termes de cette définition. Par le **doute hyperbolique**, Descartes cherche une certitude absolue : c'est le **cogito**. Ce qu'il découvre d'abord, c'est qu'il est une **chose qui pense** (*res cogitans*). Aristote définissait l'homme **de l'extérieur**, par spécification ; Descartes le définit **de l'intérieur**, puis étend ce qu'il sait de lui-même à tout homme."
         ],
         "ex": [
          "Les Méditations sont écrites à la première personne : c'est une expérience de pensée, pas une classification des vivants."
         ],
-        "clair": "On ne trouve plus l'essence de l'homme en le comparant aux animaux, mais en se regardant penser."
+        "clair": "On ne trouve plus l'essence de l'homme en le comparant aux animaux, mais en se regardant penser.",
+        "def": [
+         {
+          "m": "Épistémologie",
+          "d": "(du grec épistémè, science, connaissance) Réflexion sur la manière dont s'établissent nos connaissances et nos lois scientifiques."
+         }
+        ]
        },
        {
         "sens": "oui",
         "t": "L'homme est une âme étroitement unie à un corps : un dualisme",
-        "def": [
-         {
-          "m": "Dualisme",
-          "d": "l'homme est l'union de deux substances radicalement distinctes : la pensée (res cogitans) et la matière (res extensa)."
-         },
-         {
-          "m": "Mécanisme",
-          "d": "la nature est une grande machine sans finalité, faite de corps qui obéissent à des lois mathématiques."
-         }
-        ],
         "p": [
          "[a:Descartes], [w:Méditations métaphysiques], VI\nL'âme n'est pas dans le corps comme un pilote dans son navire : elle forme un tout avec lui.\nMais en théorie, l'âme et le corps sont deux **substances** distinctes. Le reste de la nature n'est que matière, une grande **machine** dont Dieu est le grand horloger. Ce qui distingue l'homme de l'animal, c'est donc la **pensée** : être homme, c'est être un **sujet connaissant**, capable de science."
         ],
@@ -235,16 +187,6 @@
        {
         "sens": "non",
         "t": "Chercher l'essence de l'homme dans la raison, c'est supposer ce qu'on veut prouver",
-        "def": [
-         {
-          "m": "Suffisance",
-          "d": "la présomption, l'orgueil."
-         },
-         {
-          "m": "Différence de degré / de nature",
-          "d": "de degré : une continuité entre l'homme et l'animal ; de nature : une rupture."
-         }
-        ],
         "p": [
          "[a:Montaigne], [w:Apologie de Raymond Sebond], Essais, II, 12 (1580)\nMontaigne humilie la raison, rabaisse l'homme et élève l'animal, si bien qu'il finit par les rapprocher.\nLes animaux font preuve de connaissances, et même de science. On objecte que ce n'est qu'instinct ; Montaigne retourne l'objection : la raison peut se tromper, alors que la nature ne peut pas déraisonner. La prétendue supériorité humaine n'est que **suffisance**. Il refuse toute **hiérarchie** entre l'homme et l'animal : la différence est **de degré**, pas de nature."
         ],
@@ -272,7 +214,13 @@
         "p": [
          "[a:Le naturalisme contemporain]\nLe programme naturaliste se heurte à l'impossibilité de fixer une définition stricte de l'espèce humaine.\nL'espèce n'est que la **photographie**, à un instant donné, d'une lignée en transformation. Il a existé plusieurs espèces humaines (*sapiens*, Néandertal, *floresiensis*) : il n'y a pas une humanité, mais **des humanités**."
         ],
-        "clair": "Même la science ne donne pas d'essence de l'homme : l'espèce change, et elle n'a jamais été seule."
+        "clair": "Même la science ne donne pas d'essence de l'homme : l'espèce change, et elle n'a jamais été seule.",
+        "def": [
+         {
+          "m": "Réductionnisme",
+          "d": "Le réductionnisme est le courant qui réduit l'ensemble des phénomènes humains à des phénomènes physico-chimiques."
+         }
+        ]
        }
       ]
      },
@@ -286,16 +234,16 @@
        {
         "sens": "non",
         "t": "L'homme est admirable parce qu'il n'a pas de nature fixée",
-        "def": [
-         {
-          "m": "Plasticité",
-          "d": "la capacité d'être modelé sans se briser."
-         }
-        ],
         "p": [
          "[a:Pic de la Mirandole], [w:De la dignité de l'homme] (1486)\nDieu crée l'homme en dernier, sans qualités propres : ce manque devient sa force.\nLes raisons habituelles d'admirer l'homme (intermédiaire entre les êtres, interprète de la nature) ne le distinguent pas des anges. Sa dignité tient à sa **plasticité**, qui vient de son **libre arbitre** : il peut se placer où il veut dans la hiérarchie des êtres, **dégénérer en bête** ou **se régénérer en être divin**, selon ce qu'il cultive en lui."
         ],
-        "clair": "L'homme n'est pas défini d'avance : il se fait lui-même, en bien ou en mal."
+        "clair": "L'homme n'est pas défini d'avance : il se fait lui-même, en bien ou en mal.",
+        "def": [
+         {
+          "m": "Humanisme",
+          "d": "Courant de pensée né à la Renaissance, qui accorde une valeur irréductible à l'homme et défend pour l'humanité tout entière un idéal de liberté (autonomie) et de développement civilisationnel conduit par la raison."
+         }
+        ]
        },
        {
         "sens": "limite",
@@ -360,12 +308,6 @@
        {
         "sens": "nuance",
         "t": "L'homme naît incomplet et se donne une seconde nature",
-        "def": [
-         {
-          "m": "Néoténie",
-          "d": "le fait d'atteindre la maturité en conservant des caractères juvéniles : l'homme naît incomplet."
-         }
-        ],
         "p": [
          "[a:Nisand], [w:Où va l'humanité ?] (2013)\nL'homme est le seul être vivant qui naît incomplet : faute de nature, il est obligé de se donner la culture.\nIl naît deux fois : dans une **première nature**, biologique, puis dans une **seconde nature**, culturelle, faite de **récits**, de **grammaires** et de **prothèses**."
         ],
