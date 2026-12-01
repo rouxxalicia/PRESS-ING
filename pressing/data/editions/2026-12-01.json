@@ -1,0 +1,1176 @@
+{
+ "date": "2026-12-01",
+ "cards": [
+  {
+   "id": "2026-12-01-esh-1",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/les-start-up-europeennes-de-la-tech-ont-leve-7-fois-moins-d-argent-que-leurs-homologues-americaines-en-2026-un-ecart-record-20261130",
+   "minutes": 3,
+   "titre": "Tech : les start-up européennes lèvent 7,4 fois moins de capitaux que leurs rivales américaines",
+   "dossier": "financement-tech-europe",
+   "faits": "Selon l'étude State of European Tech publiée par le fonds britannique Atomico, les start-up technologiques européennes ont attiré 7,4 fois moins de financements que leurs concurrentes américaines sur les neuf premiers mois de 2026, un écart record depuis 2017 où le ratio n'était que de 3,4. Pourtant, les levées de fonds en Europe ont bondi de 62 % sur un an, passant de 50 milliards à 81 milliards, mais elles restent loin des 450 milliards investis aux États-Unis sur la même période, soit un triplement depuis 2024. L'Europe souffre d'une dépendance croissante aux capitaux américains, qui assurent désormais 52 % des tours de table avancés de série C, contre 26 % entre 2017 et 2019. Cet écart s'explique notamment par la frilosité des fonds de pension européens, qui ne consacrent que 0,12 % de leurs actifs au capital-risque contre 1 à 3 % outre-Atlantique. Face à ce retard, la Commission européenne a proposé le 25 novembre la création d'un fonds souverain technologique (STEF) doté de 50 milliards d'euros, un montant encore dix fois inférieur aux 500 milliards jugés nécessaires pour développer l'intelligence artificielle sur le continent.",
+   "enjeux": "Cet écart historique illustre le **décrochage technologique européen** et la faiblesse d'une véritable **union des marchés de capitaux** capable de financer la croissance des jeunes entreprises innovantes. Alors que l'Europe dispose d'une épargne abondante, celle-ci reste orientée vers des placements prudents et obligataires plutôt que vers le **capital-risque**, privant les pépites du continent de l'effet d'échelle nécessaire pour devenir des géants mondiaux. La dépendance à 52 % aux investisseurs américains dès les levées de série C expose en outre l'Europe à une perte de **souveraineté technologique**, les créateurs de valeur finissant souvent sous contrôle ou cotation outre-Atlantique. L'initiative bruxelloise d'un fonds souverain de 50 milliards d'euros témoigne du retour d'une **politique industrielle** européenne, mais son calibrage interroge face à la mobilisation massive du capital privé américain.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/11/30/8f3a41751fdaab0266453d77ba390e81c0a7d863e23e35e51489187d3f6e52d8.jpg",
+    "alt": "Illustration du financement des start-up technologiques en Europe face aux États-Unis",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/secteur/high-tech/les-start-up-europeennes-de-la-tech-ont-leve-7-fois-moins-d-argent-que-leurs-homologues-americaines-en-2026-un-ecart-record-20261130"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Paul Romer",
+     "ouvrage": "Endogenous Technological Change",
+     "annee": "1990",
+     "ref": "croissance-endogene",
+     "cours": "1A-croissance",
+     "texte": "Romer montre que les idées issues de la recherche et développement sont des biens **non rivaux** qui s'accumulent sans s'épuiser et génèrent des **rendements croissants**, mais dont le marché tend à sous-financer la production. Sur cette actualité, son analyse éclaire l'insuffisance du seul capital privé européen dans l'IA et le quantique et justifie l'intervention publique via un fonds souverain comme le STEF. À mobiliser dans tout sujet sur l'innovation, la croissance endogène ou le rôle de l'État dans le rattrapage technologique."
+    },
+    {
+     "nom": "Joseph Schumpeter",
+     "ouvrage": "Capitalisme, socialisme et démocratie",
+     "annee": "1942",
+     "ref": "destruction-creatrice",
+     "cours": "1A-entreprise",
+     "texte": "Schumpeter explique que l'innovation s'institutionnalise dans les grandes firmes dotées de puissants moyens financiers, tandis que l'entrepreneur disruptif a besoin d'un accès massif au crédit et au capital pour lancer de nouvelles combinaisons productives. Ici, le sous-financement en série C contraint les start-up européennes à passer sous pavillon américain ou à être rachetées par de grands groupes étrangers avant d'atteindre la taille critique. À mobiliser sur le lien entre structure financière, entrepreneuriat et renouvellement du tissu productif."
+    }
+   ],
+   "notions": [
+    [
+     "Capital-risque",
+     "Financement en fonds propres d'entreprises innovantes jeunes à fort potentiel de croissance mais au risque élevé."
+    ],
+    [
+     "Union des marchés de capitaux",
+     "Projet européen visant à intégrer les marchés financiers des États membres pour mieux orienter l'épargne vers l'investissement productif."
+    ],
+    [
+     "Souveraineté technologique",
+     "Capacité d'un État ou d'une zone économique à maîtriser ses technologies critiques sans dépendre d'acteurs étrangers."
+    ],
+    [
+     "Externalités de connaissance",
+     "Effets positifs diffusés à l'ensemble de l'économie par l'accumulation de recherche et d'innovations."
+    ]
+   ],
+   "sujets": [
+    "L'Europe souffre-t-elle d'un manque d'épargne ou d'une mauvaise allocation de son financement vers l'innovation ?",
+    "Quel rôle l'État et l'Union européenne peuvent-ils jouer pour combler le décrochage technologique face aux États-Unis ?"
+   ],
+   "anki": [
+    {
+     "q": "Écart d'investissement dans la tech entre États-Unis et Europe (Atomico, 2026)",
+     "r": "Les start-up européennes ont levé C{7,4 fois moins} que leurs rivales américaines sur les neuf premiers mois de D{2026} (C{81 Md} contre C{450 Md} aux États-Unis).\n→ Illustre le B{décrochage technologique} et l'absence d'une véritable union des marchés de capitaux en Europe ; A{Paul Romer}, O{Endogenous Technological Change} (D{1990}) : les externalités de R&D exigent un financement public et privé massif pour soutenir la croissance endogène."
+    },
+    {
+     "q": "Part des fonds de pension européens allouée au capital-risque (2026)",
+     "r": "Seulement C{0,12 %} des actifs des fonds de pension européens contre C{1 à 3 %} aux États-Unis (et C{52 %} des séries C européennes financées par des capitaux américains).\n→ Explique pourquoi l'épargne européenne ne finance pas la B{destruction créatrice} locale (A{Joseph Schumpeter}, O{Capitalisme, socialisme et démocratie}, D{1942}) → accroche pour un sujet sur le financement de l'innovation."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-esh-2",
+   "matiere": "esh",
+   "source": "France Culture",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-livret-a-a-t-il-perdu-la-preference-des-epargnants-francais-2925810",
+   "minutes": 3,
+   "titre": "Livret A : une décollecte inédite de 10 milliards d'euros depuis janvier 2026",
+   "dossier": "epargne-livret-a-france",
+   "faits": "Entre janvier et octobre 2026, le Livret A a enregistré une décollecte nette de 10 milliards d'euros, les retraits dépassant les dépôts à un niveau inédit depuis la crise financière de 2008. Ce mouvement de repli s'explique par la baisse de sa rémunération, tombée sous le niveau de l'inflation, ce qui rend son rendement réel négatif pour les ménages. Selon l'économiste Luc Arrondel (CNRS, École d'économie de Paris), ce recul ne représente toutefois que 2 % des encours totaux placés sur les 57 millions de Livrets A ouverts en France, dans un pays qui totalise 6 600 milliards d'euros d'épargne en 2025. Une partie des flux s'oriente vers des placements de long terme plus rémunérateurs comme l'assurance-vie ou le plan d'épargne retraite (PER), tandis que les ménages contraints par le pouvoir d'achat peinent à alimenter leur épargne de précaution. Cette érosion constitue un signal délicat pour les pouvoirs publics, alors que le projet de loi de finances pour 2027 prévoit de réorienter une partie de l'épargne réglementée vers d'autres investissements publics que le logement social.",
+   "enjeux": "Cette décollecte met en lumière l'**arbitrage rendement-risque** des épargnants dès que le **taux d'intérêt réel** d'un actif liquide garanti devient négatif. En période d'inflation persistante, les ménages aisés redéploient leur patrimoine vers des produits capitalisés de long terme mieux rémunérés, tandis que les ménages modestes puisent dans leurs livrets pour maintenir leur consommation courante. Ce glissement pose un défi de **financement de l'économie** en France : centralisé en partie à la Caisse des dépôts, le Livret A sert historiquement à financer à taux modéré le logement social et les collectivités locales. S'il s'érode durablement, l'État devra trouver des ressources alternatives plus coûteuses sur les marchés obligataires, au risque d'alourdir la charge de financement des investissements publics.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2012-09-14_14-30-23-bat-caisse-d-epargne.jpg/1280px-2012-09-14_14-30-23-bat-caisse-d-epargne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Bas-reliefs sur la façade d'un bâtiment historique de la Caisse d'épargne en France",
+    "credit": "Thomas Bresson / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-09-14_14-30-23-bat-caisse-d-epargne.jpg"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Irving Fisher",
+     "ouvrage": "La Théorie de l'intérêt",
+     "annee": "1930",
+     "ref": "relation-de-fisher",
+     "cours": "1A-inflation",
+     "texte": "La **relation de Fisher** établit que le **taux d'intérêt réel** correspond au taux nominal diminué de l'inflation anticipée (r = i − πe). Lorsque l'inflation dépasse la rémunération nominale du Livret A, le rendement réel devient négatif et érode le pouvoir d'achat de l'épargne liquide, ce qui incite les détenteurs à retirer leurs fonds. À mobiliser dans les sujets sur les effets redistributifs de l'inflation et le comportement des épargnants face à la politique monétaire."
+    },
+    {
+     "nom": "James Tobin",
+     "ouvrage": "Liquidity Preference as Behavior Towards Risk",
+     "annee": "1958",
+     "ref": "arbitrage-rendement-risque-tobin",
+     "cours": "1A-monnaie",
+     "texte": "Tobin montre que les ménages arbitrent entre actifs parfaitement liquides sans risque (comme les dépôts et livrets) et placements rémunérateurs mais immobilisés ou risqués selon le différentiel de rendement attendu. Ici, la perte d'attractivité du Livret A déplace l'épargne vers l'assurance-vie et le PER, modifiant la structure de financement de l'économie française. À mobiliser pour analyser les choix de portefeuille et le passage d'une épargne liquide à une épargne longue."
+    }
+   ],
+   "notions": [
+    [
+     "Taux d'intérêt réel",
+     "Taux d'intérêt nominal corrigé de l'inflation, qui mesure le rendement effectif en pouvoir d'achat d'un placement ou le coût réel d'un emprunt."
+    ],
+    [
+     "Décollecte",
+     "Situation dans laquelle le montant des retraits effectués sur un produit d'épargne dépasse celui des nouveaux dépôts sur une période donnée."
+    ],
+    [
+     "Épargne de précaution",
+     "Fraction du revenu conservée sous forme liquide par les ménages pour faire face aux aléas futurs (chômage, inflation, dépenses imprévues)."
+    ],
+    [
+     "Épargne réglementée",
+     "Placements dont les conditions de taux, de plafond et de fiscalité sont fixées par les pouvoirs publics pour financer des missions d'intérêt général."
+    ]
+   ],
+   "sujets": [
+    "Comment l'inflation modifie-t-elle les comportements d'épargne et le financement de l'économie ?",
+    "L'épargne abondante des ménages français finance-t-elle efficacement les priorités économiques nationales ?"
+   ],
+   "anki": [
+    {
+     "q": "Décollecte nette du Livret A entre janvier et octobre 2026 (France)",
+     "r": "C{-10 milliards d'euros} (soit C{2 %} des encours), un niveau inédit depuis D{2008} malgré C{57 millions} de livrets ouverts.\n→ Montre l'arbitrage des épargnants face à un taux réel négatif (A{Irving Fisher}, O{La Théorie de l'intérêt}, D{1930}) et le basculement vers des actifs longs (A{James Tobin}, O{Liquidity Preference as Behavior Towards Risk}, D{1958}) → accroche pour un sujet sur l'épargne ou l'inflation."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-esh-3",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261130-entreprises-industrielles-europeennes-difficultes-financieres",
+   "minutes": 3,
+   "titre": "Industrie européenne : près d'une entreprise sur deux fragilisée financièrement selon McKinsey",
+   "dossier": "industrie-europeenne-competitivite",
+   "faits": "Selon une étude du cabinet McKinsey relayée le 30 novembre, 45 % des entreprises industrielles européennes présentaient des signes de fragilité financière en 2025, contre 39 % en 2023 et 42 % en 2024, et cette proportion pourrait atteindre 50 % en 2026. Sans être toutes menacées de faillite immédiate, ces firmes subissent une baisse de leurs marges, une tension sur leur trésorerie et un alourdissement du poids de leur dette. Le rapport pointe un double handicap de compétitivité face à la Chine : les industriels chinois affichent une productivité par salarié 1,5 fois supérieure à celle des Européens, tandis que le prix de l'électricité industrielle demeure nettement plus élevé en Europe qu'en Chine ou aux États-Unis. L'écart d'accumulation du capital est tout aussi massif, avec environ 6 000 milliards de dollars d'investissements industriels réalisés en Chine en 2025 contre 3 000 milliards sur le continent européen. Au total, McKinsey estime que 3,7 millions d'emplois et plus de 500 milliards d'euros de valeur ajoutée sont exposés en Europe.",
+   "enjeux": "Ces chiffres révèlent un cercle vicieux de **désindustrialisation** : comprimées par les coûts énergétiques et la **concurrence internationale**, les entreprises européennes voient leurs profits diminuer et réduisent en retour leurs investissements de modernisation, creusant l'écart de **productivité** face à la Chine et aux États-Unis. Contrairement à l'idée reçue d'une concurrence chinoise fondée uniquement sur les bas salaires, l'avance chinoise repose désormais sur les **économies d'échelle**, l'automatisation et un effort d'investissement double de celui de l'Europe. Pour les pays européens, l'enjeu dépasse la simple balance commerciale : perdre le tissu industriel menace 500 milliards d'euros de valeur ajoutée, détruit des compétences technologiques et accroît la vulnérabilité stratégique du continent.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/5d91ec9a-15ba-11ef-b431-005056a90284/w:1280/p:16x9/industry-525119_1920.jpg",
+    "alt": "Site industriel européen illustrant les difficultés de compétitivité du secteur manufacturier",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261130-entreprises-industrielles-europeennes-difficultes-financieres"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "François Bourguignon",
+     "ouvrage": "Croissance européenne et croissance américaine : le décrochage",
+     "annee": "2025",
+     "ref": "decrochage-productivite-europe",
+     "cours": "1A-croissance",
+     "texte": "Bourguignon montre que l'écart de revenu par habitant entre les États-Unis et l'Europe atteint 25 % sous l'effet d'une érosion continue de la **productivité européenne**. Sur cette actualité, le cercle vicieux entre chute des marges, sous-investissement (moitié moindre qu'en Chine) et perte de productivité confirme ce diagnostic de décrochage structurel du continent. À mobiliser dans tout sujet sur la croissance potentielle, la compétitivité de la zone euro ou le rapport Draghi."
+    },
+    {
+     "nom": "Suzanne Berger",
+     "ouvrage": "Made in Monde",
+     "annee": "2006",
+     "ref": "cout-unitaire-fmn-berger",
+     "cours": "2A-02-ftn",
+     "texte": "Berger souligne que la compétitivité d'un territoire se mesure par le **coût unitaire du travail** — qui rapporte le coût salarial à la productivité — et par la qualité de son écosystème productif, plutôt que par le seul salaire horaire. L'étude McKinsey le confirme de manière frappante : la Chine l'emporte désormais par une productivité par salarié supérieure de 50 % et une énergie moins chère. À mobiliser pour nuancer les explications simplistes de la désindustrialisation par les seuls bas salaires des pays émergents."
+    }
+   ],
+   "notions": [
+    [
+     "Compétitivité-prix",
+     "Capacité d'une entreprise ou d'une économie à proposer des biens et services à des prix inférieurs à ceux de ses concurrents grâce à la maîtrise des coûts de production et du taux de change."
+    ],
+    [
+     "Coût unitaire du travail",
+     "Rapport entre le coût total de la main-d'œuvre et la productivité du travail, indicateur clé de la compétitivité industrielle."
+    ],
+    [
+     "Désindustrialisation",
+     "Recul durable de la part de l'industrie manufacturière dans la valeur ajoutée et l'emploi total d'une économie."
+    ],
+    [
+     "Productivité apparente du travail",
+     "Richesse produite (valeur ajoutée) rapportée au nombre de salariés ou au volume d'heures travaillées."
+    ]
+   ],
+   "sujets": [
+    "L'Europe peut-elle enrayer sa désindustrialisation face à la concurrence chinoise et américaine ?",
+    "La compétitivité industrielle européenne est-elle avant tout une question de coût du travail ou d'investissement et d'énergie ?"
+   ],
+   "anki": [
+    {
+     "q": "Part d'entreprises industrielles européennes en fragilité financière (McKinsey, 2025-2026)",
+     "r": "C{45 %} en D{2025} (contre C{39 %} en D{2023}) et jusqu'à C{50 %} en D{2026}, exposant C{3,7 millions} d'emplois et plus de C{500 Md€} de valeur ajoutée.\n→ Témoigne d'un cercle vicieux marges–investissement–productivité ; A{François Bourguignon}, O{Croissance européenne et croissance américaine : le décrochage} (D{2025}) : le décrochage européen vient d'abord de l'érosion de sa productivité."
+    },
+    {
+     "q": "Écart de productivité et d'investissement industriel entre la Chine et l'Europe (McKinsey, 2025)",
+     "r": "Productivité par salarié C{1,5 fois} plus élevée en Chine et investissements industriels doubles (C{6 000 Md$} en Chine contre C{3 000 Md$} en Europe).\n→ Montre que la concurrence chinoise ne repose plus seulement sur les bas salaires mais sur le B{coût unitaire du travail} et le capital (A{Suzanne Berger}, O{Made in Monde}, D{2006})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-esh-4",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/comment-la-revolte-de-la-gen-z-est-devenue-mondiale_01-12-2026",
+   "minutes": 3,
+   "titre": "Éducation, rigueur et précarité : comment la mobilisation de la génération Z s'est mondialisée",
+   "dossier": "revolte-generation-z",
+   "faits": "Depuis 2018, une trentaine de pays du Nord comme du Sud ont connu d'importantes mobilisations de la génération Z, de la France et l'Allemagne jusqu'au Chili, au Kenya, au Maroc ou au Bangladesh. Selon l'article d'Alternatives économiques publié le 1er décembre, ces mouvements trouvent un socle commun dans la contestation des politiques de rigueur budgétaire, alors que 54 % des 159 pays étudiés ont réduit la part de leur PIB consacrée à l'éducation depuis 2015. En Europe, les jeunes dénoncent les coupes dans les écoles et universités, la hausse des frais ou les contrats précaires et la crise du logement abordable qui retardent leur autonomie. Dans les pays du Sud, où le chômage des jeunes est souvent deux fois supérieur à la moyenne nationale, la contestation vise aussi le manque d'emplois stables, la corruption et les dérives autoritaires. Organisées horizontalement via les réseaux sociaux sans leader centralisé, ces manifestations connaissent un fort effet de contagion internationale.",
+   "enjeux": "Cette vague transnationale illustre une crise profonde de la **promesse méritocratique** et de l'**ascenseur social** : dans de nombreux pays, l'allongement de la scolarisation ne protège plus contre la **précarité** ni le **déclassement**. L'affaiblissement des dépenses publiques d'éducation menace en outre l'accumulation de **capital humain**, pourtant déterminante pour la croissance à long terme et la mobilité intergénérationnelle. Sur le plan sociologique, le passage d'un malaise diffus à des **actions collectives** horizontales et connectées montre que les réseaux numériques réduisent les coûts de coordination des jeunes générations et transforment les formes du répertoire protestataire.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/AFP__20261104__D6F37ZC__v3__MidRes__TopshotDenmarkEducationCutsPoliticsProtests.jpg.webp?itok=caUTmi-u",
+    "alt": "Manifestation d'étudiants et de jeunes contre les coupes budgétaires dans l'éducation",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/comment-la-revolte-de-la-gen-z-est-devenue-mondiale_01-12-2026"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.2 – Les transformations des structures économiques, sociales et démographiques depuis le XIXe siècle : mobilité sociale et transformations des structures sociales"
+   },
+   "auteurs": [
+    {
+     "nom": "Alexis de Tocqueville",
+     "ouvrage": "De la démocratie en Amérique",
+     "annee": "1835-1840",
+     "ref": "frustration-relative-tocqueville",
+     "cours": "1A-sociologie",
+     "texte": "Tocqueville montre que plus les aspirations à l'égalité et à l'ascension sociale progressent, plus les blocages ou inégalités résiduelles deviennent intolérables et nourrissent la **frustration relative**. Ici, des jeunes générations plus instruites que leurs aînées se heurtent au recul des budgets éducatifs et à la précarité professionnelle, ce qui transforme la déception individuelle en colère collective. À mobiliser sur le lien entre démocratisation scolaire, attentes sociales et genèse des conflits."
+    },
+    {
+     "nom": "Louis Chauvel",
+     "ouvrage": "La Spirale du déclassement",
+     "annee": "2016",
+     "ref": "spirale-du-declassement-chauvel",
+     "cours": "1A-transformations-sociales",
+     "texte": "Chauvel analyse comment les jeunes générations subissent une rupture du pacte générationnel face aux baby-boomers, mais il estime que le **déclassement** favorise plutôt le repli individuel et la frustration silencieuse que la mobilisation collective. Cette actualité permet précisément de nuancer sa thèse : lorsque le déclassement s'accompagne de coupes visibles dans l'éducation et d'une coordination horizontale sur les réseaux sociaux, l'apathie peut basculer vers une protestation de masse. À mobiliser pour discuter les effets politiques et sociaux des inégalités générationnelles."
+    }
+   ],
+   "notions": [
+    [
+     "Déclassement générationnel",
+     "Situation d'une cohorte plus jeune dont le niveau de vie, la stabilité d'emploi ou le statut social stagnent ou reculent par rapport à la génération précédente à âge équivalent."
+    ],
+    [
+     "Frustration relative",
+     "Écart ressenti par un individu ou un groupe entre ses attentes légitimes (diplômes, emploi, services publics) et ce qu'il obtient effectivement."
+    ],
+    [
+     "Action collective",
+     "Mobilisation coordonnée d'un groupe d'acteurs partageant des revendications communes afin d'influencer les décisions publiques ou l'ordre social."
+    ],
+    [
+     "Précarité juvénile",
+     "Exposition accrue des jeunes actifs au chômage, aux contrats courts et aux difficultés d'accès au logement autonome."
+    ]
+   ],
+   "sujets": [
+    "Le déclassement des jeunes générations conduit-il au repli individuel ou à de nouvelles formes de conflit social ?",
+    "L'école reste-t-elle un moteur crédible de mobilité sociale dans les économies contemporaines ?"
+   ],
+   "anki": [
+    {
+     "q": "Évolution de la part du PIB consacrée à l'éducation dans le monde depuis 2015",
+     "r": "C{54 %} des C{159} pays étudiés ont réduit la part du PIB allouée à l'école depuis D{2015}, tandis qu'une trentaine de pays ont connu des révoltes de la génération Z depuis D{2018}.\n→ Illustre la B{frustration relative} (A{Alexis de Tocqueville}, O{De la démocratie en Amérique}, D{1835-1840}) et nuance l'idée d'un repli individuel face au déclassement (A{Louis Chauvel}, O{La Spirale du déclassement}, D{2016})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-esh-5",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/le-gouvernement-compromet-la-sortie-des-energies-fossiles-dans-les-territoires_30-11-2026",
+   "minutes": 3,
+   "titre": "Transition énergétique : l'arrêt de six programmes CEE et les coupes du Fonds Chaleur freinent les territoires",
+   "dossier": "transition-energetique-territoires-france",
+   "faits": "Dans une tribune publiée le 30 novembre par Alternatives économiques, des experts de la coopérative Solagro alertent sur les coups d'arrêt portés aux politiques locales de sortie des énergies fossiles en France. Le gouvernement a décidé de ne pas renouveler six programmes financés par les certificats d'économies d'énergie (CEE) — dont Slime, ACTEE ou Facilaréno — qui accompagnaient les ménages en précarité énergétique et les collectivités dans la rénovation des bâtiments. Parallèlement, le dépôt de nouvelles demandes auprès du Fonds Chaleur a été suspendu alors que les besoins exprimés atteignent 1,8 milliard d'euros ; plafonné à 800 millions d'euros en 2025 et 2026, ce fonds doit être ramené à 500 millions en 2027, bien en deçà des 1,6 milliard initialement envisagés. Enfin, le soutien au biométhane agricole et les tarifs d'achat pour le photovoltaïque décentralisé intermédiaire (100 à 500 kilowatts) sont remis en cause, gelant de nombreux projets territoriaux.",
+   "enjeux": "Ce revirement illustre le dilemme budgétaire et l'instabilité réglementaire du « stop-and-go » dans les **politiques environnementales** : pour contenir le déficit public, l'exécutif réduit des subventions vertes qui nécessitaient pourtant une visibilité pluriannuelle pour déclencher l'**investissement privé** et local. La suppression des programmes CEE ciblés sur les ménages modestes fragilise en outre l'**acceptabilité sociale** de la transition écologique, en laissant les ménages vulnérables exposés aux prix du gaz et du fioul lors des vagues de froid et de chaleur. Sur le plan macroéconomique, freiner le biométhane et les réseaux de chaleur renouvelable maintient la dépendance aux **importations d'énergies fossiles**, pesant à la fois sur la balance commerciale et sur la trajectoire climatique de la France.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/REA11103134.jpg.webp?itok=JfSq_Kz_",
+    "alt": "Installation d'énergies renouvelables et transition énergétique dans les territoires français",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/le-gouvernement-compromet-la-sortie-des-energies-fossiles-dans-les-territoires_30-11-2026"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Christian Gollier",
+     "ouvrage": "Le climat après la fin du mois",
+     "annee": "2019",
+     "ref": "double-dividende-gollier",
+     "cours": "1A-soutenabilite",
+     "texte": "Gollier explique que la transition écologique échoue politiquement si elle oppose la « fin du monde » à la « fin du mois » : pour être acceptable, elle doit compenser les ménages modestes via des aides ciblées ou un **double dividende**. Ici, la suppression de six programmes d'accompagnement contre la précarité énergétique prive précisément les ménages vulnérables des moyens de réduire leurs factures. À mobiliser dans tout sujet sur l'acceptabilité sociale et la justice climatique."
+    },
+    {
+     "nom": "Arthur Cecil Pigou",
+     "ouvrage": "L'Économie du bien-être",
+     "annee": "1920",
+     "ref": "externalites-pigou",
+     "texte": "Pigou démontre que les marchés seuls échouent en présence d'**externalités** : les émissions fossiles génèrent un coût social non payé, tandis que la rénovation thermique et la chaleur renouvelable produisent des externalités positives sous-investies sans subvention ou tarification publique. Les coupes du Fonds Chaleur et l'arrêt du soutien au biométhane privent ainsi les collectivités du signal incitatif indispensable pour corriger cette défaillance de marché. À mobiliser pour justifier l'intervention publique dans la transition écologique."
+    }
+   ],
+   "notions": [
+    [
+     "Externalité environnementale",
+     "Conséquence positive ou négative de l'activité d'un agent sur le bien-être d'autrui ou sur le climat sans compensation monétaire par le marché."
+    ],
+    [
+     "Précarité énergétique",
+     "Difficulté d'un ménage à disposer de l'énergie nécessaire à ses besoins élémentaires en raison de revenus faibles, de coûts élevés et d'un logement mal isolé."
+    ],
+    [
+     "Certificats d'économies d'énergie (CEE)",
+     "Dispositif obligeant les fournisseurs d'énergie à financer des actions d'efficacité énergétique chez les ménages, entreprises et collectivités."
+    ],
+    [
+     "Acceptabilité sociale",
+     "Adhésion des citoyens à une politique publique (fiscale, écologique ou sociale) conditionnée par sa justice perçue et ses mesures d'accompagnement."
+    ]
+   ],
+   "sujets": [
+    "La contrainte budgétaire des États est-elle compatible avec le financement de la transition écologique ?",
+    "Comment concilier efficacité climatique et justice sociale dans les politiques de décarbonation ?"
+   ],
+   "anki": [
+    {
+     "q": "Budget du Fonds Chaleur en France entre 2025-2026 et le projet 2027",
+     "r": "Plafonné à C{800 M€} en D{2025-2026}, il doit être réduit à C{500 M€} en D{2027} (contre C{1,6 Md€} prévus et C{1,8 Md€} de demandes), tandis que C{6 programmes CEE} sont supprimés.\n→ Illustre le B{stop-and-go} budgétaire qui bride les externalités positives (A{Arthur Cecil Pigou}, O{L'Économie du bien-être}, D{1920}) et menace l'acceptabilité sociale (A{Christian Gollier}, O{Le climat après la fin du mois}, D{2019})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-esh-6",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261201-luxe-europeen-chine-marques-luxe-chinoises-crise",
+   "minutes": 3,
+   "titre": "Luxe européen : la double épreuve du ralentissement chinois et de l'essor des marques locales",
+   "dossier": "luxe-europeen-chine",
+   "faits": "Au troisième trimestre 2026, les géants européens du luxe ont accusé un net repli de leurs ventes auprès de la clientèle chinoise, longtemps principal moteur de leur croissance. Les ventes de mode et maroquinerie de LVMH auprès des consommateurs chinois ont reculé d'environ 15 %, et celles de Kering de 15 à 20 %, tandis qu'Hermès lui-même reconnaît un net durcissement du marché. Ce freinage tient d'abord à la crise immobilière et à la fragilité boursière qui pèsent sur le patrimoine des ménages chinois, même les plus aisés. Mais une mutation structurelle s'y ajoute : la montée de la tendance « Guochao », qui valorise le savoir-faire et les références culturelles nationales. Des acteurs locaux comme le joaillier Laopu Gold, dont les ventes ont plus que triplé l'an dernier puis progressé de 61 % au premier semestre, gagnent des parts de marché sur le très haut de gamme sans recourir au prestige d'un logo occidental.",
+   "enjeux": "Cette évolution remet en cause un pilier historique de l'insertion européenne dans la **mondialisation commerciale** : le quasi-monopole des maisons européennes sur la **compétitivité hors-prix** du très haut de gamme. D'une part, le choc immobilier chinois montre comment un **effet de richesse négatif** dans une grande économie émergente se transmet directement aux exportations européennes. D'autre part, le succès de marques chinoises comme Laopu Gold illustre la **montée en gamme** rapide de l'appareil productif chinois, qui ne se limite plus aux biens industriels ou technologiques mais conquiert désormais les rentes symboliques et culturelles du luxe.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/db2819c6-49af-11ef-a71c-005056a97e36/w:1280/p:16x9/000_323N9BV.jpg",
+    "alt": "Artisan maroquinier travaillant sur un sac de luxe dans un atelier français",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261201-luxe-europeen-chine-marques-luxe-chinoises-crise"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "Thorstein Veblen",
+     "ouvrage": "Théorie de la classe de loisir",
+     "annee": "1899",
+     "ref": "consommation-ostentatoire-veblen",
+     "cours": "1A-modes-de-vie",
+     "texte": "Veblen explique que la **consommation ostentatoire** vise à afficher un statut social élevé : plus le prix et le prestige symbolique d'un bien augmentent, plus sa demande peut croître (**effet Veblen**). Sur cette actualité, le mécanisme demeure valable en Chine mais change d'objet : l'essor du « Guochao » montre que le statut social s'exprime désormais aussi par des créations chinoises patrimoniales plutôt que par les seules marques européennes. À mobiliser dans les sujets sur la consommation, le luxe ou la mondialisation culturelle."
+    },
+    {
+     "nom": "Gene M. Grossman et Elhanan Helpman",
+     "ouvrage": "Endogenous Innovation in the Theory of Growth",
+     "annee": "1994",
+     "ref": "croissance-qualitative-grossman-helpman",
+     "cours": "1A-croissance",
+     "texte": "Grossman et Helpman montrent que la croissance repose sur l'innovation qualitative et l'escalade des échelons de qualité (*quality ladder*), permettant aux firmes innovantes de capter des rentes de différenciation. Ici, les marques chinoises grimpent sur l'échelle de la qualité et du savoir-faire jusqu'à menacer les positions historiques de LVMH ou Kering sur leur segment le plus rentable. À mobiliser pour analyser la concurrence par la montée en gamme entre pays avancés et émergents."
+    }
+   ],
+   "notions": [
+    [
+     "Compétitivité hors-prix",
+     "Capacité à gagner des parts de marché par la qualité, l'innovation, le design, l'image de marque ou le prestige plutôt que par des prix plus bas."
+    ],
+    [
+     "Consommation ostentatoire",
+     "Achat de biens de prestige destinés principalement à signaler son statut social et sa richesse aux yeux d'autrui."
+    ],
+    [
+     "Montée en gamme",
+     "Stratégie d'une entreprise ou d'un pays consistant à se positionner sur des produits à plus forte valeur ajoutée, qualité ou contenu symbolique."
+    ],
+    [
+     "Effet de richesse",
+     "Variation de la consommation des ménages provoquée par une hausse ou une baisse de la valeur de leur patrimoine immobilier ou financier."
+    ]
+   ],
+   "sujets": [
+    "La spécialisation dans la compétitivité hors-prix suffit-elle à protéger l'Europe de la concurrence des pays émergents ?",
+    "La mondialisation uniformise-t-elle les modes de consommation ou favorise-t-elle des réappropriations culturelles locales ?"
+   ],
+   "anki": [
+    {
+     "q": "Recul des ventes de LVMH et Kering auprès de la clientèle chinoise (T3 2026)",
+     "r": "Baisse d'environ C{15 %} chez LVMH (mode et maroquinerie) et de C{15 à 20 %} chez Kering, alors que le joaillier chinois Laopu Gold progresse de C{+61 %} au S1.\n→ Montre le recul du monopole européen du luxe par la B{montée en gamme} locale (A{Gene M. Grossman et Elhanan Helpman}, O{Endogenous Innovation in the Theory of Growth}, D{1994}) et la réorientation du prestige ostentatoire (A{Thorstein Veblen}, O{Théorie de la classe de loisir}, D{1899})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-anglais-1",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+   "minutes": 3,
+   "titre": "Royaume-Uni : le plafond salarial de 2,4 % dans le secteur public braque les syndicats contre le Labour",
+   "dossier": "salaires-secteur-public-royaume-uni",
+   "faits": "Le 30 novembre, il a été révélé que le chancelier de l'Échiquier britannique John Healey souhaite limiter à 2,4 % les hausses salariales du secteur public pour l'exercice 2027-2028, concernant notamment les infirmières, les surveillants pénitentiaires et les agents municipaux. Dans sa soumission annuelle aux organismes indépendants de révision des salaires, le Trésor recommande des revalorisations nettement inférieures à l'inflation, actuellement à 3,6 % et attendue en hausse l'an prochain, ce qui impliquerait une baisse des salaires en termes réels. Les autorités excluent désormais tout recours aux réserves d'urgence ou aux transferts de budgets d'investissement pour financer les dépenses courantes de personnel. Tout dépassement recommandé obligerait donc les ministères à tailler dans leurs propres services ou effectifs. Les syndicats de la fonction publique, dont Unison, ont jugé cette orientation inacceptable en pleine crise du coût de la vie, tout en évitant pour l'instant d'appeler à la grève.",
+   "enjeux": "Ce bras de fer illustre le dilemme politique et budgétaire du gouvernement travailliste britannique, pris en étau entre la **discipline fiscale** exigée par les marchés obligataires et les attentes sociales de son électorat. En refusant d'augmenter les impôts courants sur les ménages ou de puiser dans les budgets d'investissement, le Trésor fait de la maîtrise de la masse salariale publique la principale variable d'ajustement des comptes publics. Mais une compression des **salaires réels** dans les services essentiels risque de raviver l'agitation syndicale et d'aggraver les pénuries de recrutement dans le **NHS** et les collectivités locales.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/4_of_the_earliest_Junior_Doctors_outside_Norfolk_and_Norwich_University_Hospital_NNUH_A3_%2826649205806%29.jpg/1280px-4_of_the_earliest_Junior_Doctors_outside_Norfolk_and_Norwich_University_Hospital_NNUH_A3_%2826649205806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rassemblement de personnels de santé britanniques du NHS lors d'une mobilisation salariale",
+    "credit": "Roger Blackwell / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:4_of_the_earliest_Junior_Doctors_outside_Norfolk_and_Norwich_University_Hospital_NNUH_A3_(26649205806).jpg"
+   },
+   "vo": {
+    "titre": "UK: Labour's 2.4% public sector pay cap sets up a clash with unions",
+    "faits": "On 30 November, it emerged that Chancellor John Healey wants to cap public sector pay rises at 2.4% for 2027–28, affecting nurses, prison officers and local council staff. In its annual submission to independent pay review bodies, the Treasury argued that awards should remain well below inflation—currently 3.6% and forecast to climb next year—implying a real-terms wage cut. Whitehall officials also ruled out tapping emergency reserves or diverting capital budgets to cover day-to-day staffing costs. Any higher pay recommendation would therefore force departments to find offsetting savings through service reductions or job cuts. Public sector unions condemned the proposal as disgraceful amid persistent cost-of-living pressures, though they have stopped short of threatening industrial action so far.",
+    "enjeux": "This standoff highlights the tight fiscal bind facing Britain's Labour government, caught between bond-market credibility and pressure from its own core constituency. With major tax hikes ruled out and capital budgets ringfenced, holding down the public payroll has become the Treasury's main lever to contain current spending. Yet imposing another real-terms pay squeeze on frontline workers threatens to reignite industrial unrest and worsen chronic recruitment and retention crises across the NHS and local government."
+   },
+   "vocab": [
+    [
+     "real-terms wage cut",
+     "une baisse de salaire en termes réels (après inflation)",
+     "With inflation at 3.6%, a 2.4% raise amounts to a real-terms wage cut."
+    ],
+    [
+     "pay review body",
+     "un organisme indépendant de révision salariale",
+     "The government submits its affordability evidence to the pay review bodies each autumn."
+    ],
+    [
+     "to be on a collision course",
+     "être sur une trajectoire de confrontation directe",
+     "Ministers and trade unions are on a collision course over next year's pay settlement."
+    ],
+    [
+     "offsetting savings",
+     "des économies compensatoires",
+     "Departments have been told to fund any above-budget pay award through offsetting savings."
+    ],
+    [
+     "ringfenced budget",
+     "un budget sanctuarisé / protégé",
+     "Capital investment was ringfenced to stop ministries using it for routine salaries."
+    ],
+    [
+     "industrial action",
+     "un mouvement social / une grève",
+     "Union leaders warned of potential industrial action if the Treasury refuses to negotiate."
+    ]
+   ],
+   "sujets": [
+    "Can a UK Labour government reconcile strict fiscal rules with the rebuilding of public services?",
+    "To what extent do public sector pay disputes reflect a broader crisis of the British welfare state?"
+   ],
+   "anki": [
+    {
+     "q": "Public sector pay rise limit proposed by UK Treasury for 2027–28 vs inflation",
+     "r": "C{2.4%} pay rise limit proposed by Chancellor John Healey, below C{3.6%} current inflation.\n→ Shows Labour prioritizing B{fiscal discipline} over public-sector wage recovery, risking renewed conflict with trade unions → useful for UK politics or welfare-state essays."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-anglais-2",
+   "matiere": "anglais",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o",
+   "minutes": 3,
+   "titre": "États-Unis : Washington adresse un rare avertissement sur les risques économiques en Chine",
+   "dossier": "risques-entreprises-americaines-chine",
+   "faits": "Le 30 novembre, l'administration américaine a publié une note d'alerte conjointe des départements d'État, de la Sécurité intérieure et du représentant au Commerce (USTR) mettant en garde les entreprises américaines contre les risques liés à leurs activités en Chine. Washington vise six nouveaux décrets du Conseil des affaires d'État chinois, jugés responsables d'une dégradation marquée de l'environnement des affaires. Selon l'avis officiel, ces textes renforcent le pouvoir de Pékin de sanctionner des sociétés se conformant au droit américain, d'entraver la diversification des chaînes d'approvisionnement et de restreindre les transferts de capitaux et de technologies. Les autorités américaines pointent également l'utilisation par la Chine de sa position dominante sur les terres rares comme levier de pression économique. Le même jour, Pékin a annoncé qu'à compter du 29 décembre, certains robots humanoïdes avancés à double usage civil et militaire seront soumis à des licences d'exportation, quelques semaines avant la rencontre prévue entre Donald Trump et Xi Jinping au sommet du G20 à Miami.",
+   "enjeux": "Cette escalade réglementaire montre que la rivalité sino-américaine ne se limite plus aux droits de douane : elle s'étend désormais à la **sécurité juridique** des investissements, à l'extraterritorialité des normes et au contrôle des **technologies duales**. En imposant des règles contradictoires aux firmes multinationales, Washington et Pékin accentuent le coût de conformité et accélèrent le **découplage économique** (*de-risking*) des chaînes de valeur mondiales. La mise en place de licences chinoises sur les robots avancés confirme par ailleurs que la Chine réplique aux restrictions technologiques américaines par des contre-mesures ciblées sur ses propres points forts industriels.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+    "alt": "Illustration des tensions commerciales et technologiques entre les États-Unis et la Chine",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+   },
+   "vo": {
+    "titre": "US issues rare warning over risks of doing business in China",
+    "faits": "On 30 November, the Trump administration issued a rare joint advisory from the State Department, the Department of Homeland Security and the US Trade Representative warning American firms about heightened risks in China. The notice targets six recent Chinese State Council decrees that US officials say significantly worsen the business climate. According to the advisory, Beijing has widened its authority to penalize companies for complying with US laws, obstruct supply-chain diversification and curb capital and technology transfers. Washington also criticized China's use of its dominance in rare earth processing as an instrument of economic leverage. That same day, Beijing announced export licences starting 29 December for advanced dual-use humanoid robots, ahead of the planned Trump-Xi meeting at the Miami G20 summit.",
+    "enjeux": "This regulatory clash demonstrates that US-China strategic rivalry has moved far beyond tariffs into legal compliance, extraterritorial jurisdiction and dual-use technology controls. Caught between conflicting American and Chinese legal mandates, multinational corporations face rising compliance costs and mounting pressure to accelerate supply-chain de-risking. Beijing's new export controls on advanced robotics also signal its readiness to weaponize its industrial and critical-mineral chokepoints in response to US pressure."
+   },
+   "vocab": [
+    [
+     "business advisory",
+     "une note d'alerte aux entreprises",
+     "The State Department issued a formal business advisory highlighting regulatory hazards abroad."
+    ],
+    [
+     "economic leverage",
+     "un levier de pression économique",
+     "Control over critical minerals provides substantial economic leverage in trade disputes."
+    ],
+    [
+     "dual-use technology",
+     "une technologie à double usage (civil et militaire)",
+     "Governments tightly scrutinize exports of dual-use technology such as advanced robotics."
+    ],
+    [
+     "supply-chain diversification",
+     "la diversification des chaînes d'approvisionnement",
+     "Many Western manufacturers are pursuing supply-chain diversification to reduce single-country exposure."
+    ],
+    [
+     "export licence",
+     "une licence d'exportation",
+     "Exporters of sensitive hardware must apply for an export licence before shipping overseas."
+    ],
+    [
+     "extraterritorial reach",
+     "la portée extraterritoriale (d'une loi)",
+     "Multinationals struggle when competing superpowers assert the extraterritorial reach of their laws."
+    ]
+   ],
+   "sujets": [
+    "Is full economic decoupling between the United States and China realistic for multinational corporations?",
+    "How are export controls and critical supply chains reshaping global trade geopolitics?"
+   ],
+   "anki": [
+    {
+     "q": "Measures targeted by the US business advisory on China (30 Nov 2026)",
+     "r": "C{6 new Chinese State Council decrees} expanding penalties on firms complying with US law, plus new Chinese export licences on dual-use humanoid robots from D{29 December}.\n→ Shows US-China rivalry shifting from tariffs to B{extraterritorial regulation} and B{dual-use technology controls}, accelerating corporate de-risking."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-anglais-3",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "minutes": 3,
+   "titre": "Canada : le gouvernement détecte une cyberattaque fédérale impliquant des outils d'IA",
+   "dossier": "cyberattaque-ia-canada",
+   "faits": "Le 30 novembre, le gouvernement canadien a annoncé avoir détecté au cours des dernières semaines une activité non autorisée dans ses réseaux informatiques, impliquant vraisemblablement des outils d'intelligence artificielle. Le Bureau du dirigeant principal de l'information a prévenu que certains sites et services publics pourraient être mis hors ligne par mesure de précaution afin de déployer des correctifs de sécurité. La ministre des Affaires étrangères, Anita Anand, a précisé que son ministère avait repéré dès le 25 novembre une intrusion visant un portail en ligne utilisé pour délivrer les permis d'exportation. Ce système a été temporairement suspendu avant d'être rétabli le 28 novembre, tandis que les autorités enquêtent sur l'origine de l'attaque et sur d'éventuels vols de données. Cette alerte intervient au moment où d'autres institutions nord-américaines, comme le College Board aux États-Unis, signalent également des intrusions attribuées à des hackers recourant à l'IA.",
+   "enjeux": "Cet incident illustre la transformation rapide de la **cybersécurité publique** à l'ère de l'intelligence artificielle générative : les acteurs malveillants utilisent désormais des modèles automatisés pour repérer les failles et accélérer les intrusions à moindre coût. La cible touchée au Canada — le système de délivrance des **permis d'exportation** — montre combien les infrastructures administratives liées au commerce stratégique et à la souveraineté nationale deviennent vulnérables. Pour Ottawa et ses alliés occidentaux, l'enjeu consiste à investir massivement dans la **cyberdéfense** défensive assistée par IA tout en maintenant la continuité des services publics numériques.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg",
+    "alt": "La ministre canadienne des Affaires étrangères Anita Anand s'exprimant devant la presse",
+    "credit": "NPR",
+    "source": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+   },
+   "vo": {
+    "titre": "Canadian government detects suspected AI-assisted cyberattack",
+    "faits": "On 30 November, the Canadian government announced it had detected unauthorized activity across its networks over recent weeks, apparently involving artificial intelligence tools. The Office of the Chief Information Officer warned that some public websites and online services could go offline temporarily while security patches are installed. Foreign Affairs Minister Anita Anand disclosed that her department had uncovered a breach on 25 November affecting an online portal used to issue export permits. The system was shut down as a precaution and restored on Saturday, while officials investigate whether sensitive data was compromised. Ottawa's warning comes amid a wider wave of AI-enabled cyber incidents in North America, including a reported breach at the US College Board.",
+    "enjeux": "The episode underscores how generative AI is lowering barriers for malicious hackers, allowing attackers to scan vulnerabilities and automate intrusions at unprecedented speed. Targeting Canada's export-permit infrastructure highlights the strategic exposure of digital government services tied to trade controls and national security. For Canada and fellow Western democracies, upgrading public-sector cyber resilience requires deploying AI-driven defensive monitoring without eroding citizens' trust in e-government."
+   },
+   "vocab": [
+    [
+     "security breach",
+     "une faille / intrusion de sécurité",
+     "Officials acted swiftly to contain the security breach before sensitive files were leaked."
+    ],
+    [
+     "security patch",
+     "un correctif de sécurité",
+     "Engineers took the portal offline overnight to apply an urgent security patch."
+    ],
+    [
+     "precautionary shutdown",
+     "une mise hors ligne préventive",
+     "A precautionary shutdown prevented the malware from spreading to other federal agencies."
+    ],
+    [
+     "export permit",
+     "un permis d'exportation",
+     "Manufacturers rely on federal export permits to ship regulated goods abroad."
+    ],
+    [
+     "AI-enabled threat",
+     "une menace assistée par l'intelligence artificielle",
+     "Defence analysts warn that AI-enabled threats are outpacing legacy cyber defences."
+    ],
+    [
+     "data compromise",
+     "la compromission de données",
+     "Departments must notify affected citizens promptly in the event of a data compromise."
+    ]
+   ],
+   "sujets": [
+    "Are democratic states adequately prepared for the rise of AI-assisted cyberwarfare?",
+    "Does the digitalization of public services create unacceptable vulnerabilities for national security?"
+   ],
+   "anki": [
+    {
+     "q": "Target of the Nov 2026 AI-assisted cyber breach in Canada",
+     "r": "Government networks including Foreign Affairs' online portal for C{export permits} (breach detected D{25 Nov 2026}).\n→ Highlights the dual-use risk of generative AI in automating cyber intrusions against critical state infrastructure."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-anglais-4",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/money/2026/dec/01/uk-flooding-worcester-residents-weather-risk-home-insurance",
+   "minutes": 3,
+   "titre": "Royaume-Uni : face aux inondations à répétition, la menace des logements inassurables",
+   "dossier": "inondations-assurance-royaume-uni",
+   "faits": "À Worcester, le long de la rivière Severn, les habitants de Diglis Avenue multiplient les travaux d'adaptation privés — carrelage, rehaussement des prises électriques et de l'électroménager, fenêtres étanches et pompes — après avoir subi quatre inondations majeures au cours des quatre dernières années. Cet hiver s'annonce particulièrement pluvieux au Royaume-Uni sous l'effet d'un phénomène El Niño renforcé et du dérèglement climatique. Selon l'Agence britannique de l'environnement, un tiers des 6 millions de foyers anglais exposés au risque d'inondation ignorent leur vulnérabilité. Avec l'érosion côtière et les mouvements de terrain liés aux canicules, le nombre de biens menacés pourrait atteindre 8 millions d'ici à 2050, soit environ un logement anglais sur quatre. Pour ces propriétaires, la crainte principale devient le refus de renouvellement des polices d'assurance habitation ou l'envolée des primes.",
+   "enjeux": "Cette enquête met en lumière un basculement économique majeur du **changement climatique** dans les pays développés : le transfert du risque des assureurs privés vers les ménages et la puissance publique. Lorsque les sinistres deviennent récurrents plutôt qu'aléatoires, le modèle même de la **mutualisation assurantielle** se grippe et menace la valeur immobilière de quartiers entiers. Au Royaume-Uni, la perspective de voir un quart des logements exposés d'ici à 2050 pose avec acuité la question du financement public des digues, de la solidarité nationale face à l'**inassurabilité** et des règles d'urbanisme en zones inondables.",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/River_Severn_flooding_at_dusk%2C_Worcester_-_geograph.org.uk_-_4781629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Crue de la rivière Severn à Worcester au crépuscule",
+    "credit": "P L Chadwick / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:River_Severn_flooding_at_dusk,_Worcester_-_geograph.org.uk_-_4781629.jpg"
+   },
+   "vo": {
+    "titre": "UK: repeated flooding leaves homeowners fearing uninsurable properties",
+    "faits": "In Worcester, along the River Severn, residents of Diglis Avenue have spent heavily to flood-proof their homes—replacing carpets with tiles, raising electrical sockets and kitchen appliances, and fitting flood-resistant doors and pumps—after enduring four floods in four years. Britain faces a wetter, stormier winter driven by a supercharged El Niño and accelerating climate change. According to the Environment Agency, one third of the 6 million households in England at risk of flooding are unaware of the danger. Combined with coastal erosion and heatwave-induced subsidence, the agency projects that up to 8 million properties—roughly one in four—could be at risk by 2050. For affected homeowners, the overriding fear is that escalating premiums will leave their houses uninsurable.",
+    "enjeux": "This report exposes a looming financial tipping point of climate change in advanced economies: the breakdown of private insurance pooling. As extreme weather turns rare disasters into predictable, recurring losses, insurers retreat or hike premiums, threatening household wealth and mortgageability across entire towns. With a quarter of English homes potentially exposed by 2050, Britain faces tough political choices over flood-defence spending, stricter planning bans on flood plains, and state-backed insurance guarantees."
+   },
+   "vocab": [
+    [
+     "uninsurable property",
+     "un bien immobilier inassurable",
+     "Rising flood frequency threatens to turn thousands of riverside homes into uninsurable properties."
+    ],
+    [
+     "flood-resilient",
+     "résilient face aux inondations",
+     "Households are installing pumps and tiled floors to make their interiors more flood-resilient."
+    ],
+    [
+     "surface water flooding",
+     "les inondations par ruissellement",
+     "Intense downpours increasingly trigger surface water flooding far from major rivers."
+    ],
+    [
+     "coastal erosion",
+     "l'érosion côtière",
+     "Coastal erosion and subsidence compound the risks faced by British homeowners."
+    ],
+    [
+     "flood plain",
+     "une zone inondable / plaine alluviale",
+     "Campaigners argue that building new estates on a flood plain is short-sighted."
+    ],
+    [
+     "subsidence damage",
+     "les dégâts liés aux mouvements de terrain (retrait-gonflement)",
+     "Prolonged summer droughts have caused widespread subsidence damage to clay-soil foundations."
+    ]
+   ],
+   "sujets": [
+    "Who should bear the financial cost of climate adaptation in the UK: homeowners, insurers or the state?",
+    "How is climate change reshaping the British housing and insurance markets?"
+   ],
+   "anki": [
+    {
+     "q": "Number of English properties at flood risk today vs 2050 (Environment Agency)",
+     "r": "C{6 million} households today (a third unaware of the risk), projected to rise to C{8 million} — roughly C{1 in 4} — by D{2050}.\n→ Illustre the economic threat of B{uninsurability} as climate change turns rare shocks into recurring losses → useful for UK climate or insurance essays."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-anglais-5",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+   "minutes": 3,
+   "titre": "États-Unis : la Cour suprême examine la constitutionnalité des lois d'États sur les armes semi-automatiques",
+   "dossier": "armes-cour-supreme-etats-unis",
+   "faits": "La Cour suprême des États-Unis entend cette semaine les plaidoiries d'une affaire décisive portant sur le droit des États fédérés à interdire les armes semi-automatiques de type fusil d'assaut. En 1994, le Congrès fédéral avait adopté une interdiction nationale de ces armes, mais celle-ci a expiré dix ans plus tard faute de majorité politique pour la renouveler, laissant aujourd'hui au moins 16 millions de ces armes en circulation dans le pays. Face à l'inaction fédérale, plusieurs États fortement urbanisés ont adopté leurs propres interdictions locales, généralement confirmées par les tribunaux inférieurs. Ces dernières années, la supermajorité conservatrice de la Cour suprême a toutefois élargi l'interprétation du Deuxième Amendement en protégeant le port d'arme au domicile puis dans l'espace public. Les juges doivent désormais trancher pour savoir si les interdictions étatiques d'armes semi-automatiques violent le droit constitutionnel de porter des armes.",
+   "enjeux": "Cette audience met aux prises deux piliers du système politique américain : la portée du **Deuxième Amendement** et le principe du **fédéralisme** qui laisse aux États la compétence de réguler la sécurité publique. Si la Cour suprême invalide ces lois locales, elle privera les États démocrates de leur principal outil législatif contre les tueries de masse tout en uniformisant par le haut une jurisprudence très favorable aux détenteurs d'armes. L'affaire illustre également le rôle central pris par la haute juridiction conservatrice dans la définition des politiques de société américaines, là où le Congrès reste paralysé par la **polarisation partisane**.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff4%2Fd6%2Ffd23e8944363a64e7186eb4a3b24%2F7.jpg",
+    "alt": "Façade de la Cour suprême des États-Unis à Washington",
+    "credit": "NPR",
+    "source": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
+   },
+   "vo": {
+    "titre": "US: Supreme Court weighs state bans on semi-automatic weapons",
+    "faits": "This week the US Supreme Court is hearing oral arguments in a landmark case testing whether individual states may still ban semi-automatic assault weapons. In 1994, Congress passed a federal ban on such firearms, but it expired ten years later amid fierce opposition from gun-rights advocates, and at least 16 million semi-automatic rifles are now in circulation nationwide. Several densely populated states subsequently enacted their own state-level bans, which lower federal courts have largely upheld. In recent years, however, the Supreme Court's conservative supermajority has significantly broadened Second Amendment protections for possessing firearms both at home and in public. The justices must now decide whether state prohibitions on assault-style weapons violate the constitutional right to bear arms.",
+    "enjeux": "The case pits an expansive reading of the Second Amendment against the core principles of American federalism and state police powers. Should the Court strike down state bans, Democratic-led states would lose their main legislative lever to curb mass shootings while Washington remains deadlocked. More broadly, the dispute highlights how an assertive conservative judiciary continues to reshape US social policy from the bench in the absence of federal consensus."
+   },
+   "vocab": [
+    [
+     "to bear arms",
+     "porter des armes",
+     "The Supreme Court is reassessing the scope of the constitutional right to bear arms."
+    ],
+    [
+     "to uphold a ban",
+     "confirmer / maintenir une interdiction",
+     "Lower federal courts had repeatedly chosen to uphold state-level assault weapon bans."
+    ],
+    [
+     "gun-rights advocates",
+     "les défenseurs du droit aux armes",
+     "Gun-rights advocates argue that semi-automatic rifles are in common use for self-defence."
+    ],
+    [
+     "conservative supermajority",
+     "la supermajorité conservatrice",
+     "The Court's 6–3 conservative supermajority has transformed US constitutional jurisprudence."
+    ],
+    [
+     "to expire",
+     "arriver à expiration / devenir caduc",
+     "Congress allowed the 1994 federal assault weapons ban to expire after ten years."
+    ],
+    [
+     "lower courts",
+     "les juridictions inférieures",
+     "Legal scholars are watching whether the justices will overturn rulings made by lower courts."
+    ]
+   ],
+   "sujets": [
+    "Does the Supreme Court's interpretation of the Second Amendment undermine American federalism?",
+    "Why has federal gun control legislation remained deadlocked in the United States despite mass shootings?"
+   ],
+   "anki": [
+    {
+     "q": "Semi-automatic assault weapons estimated in US circulation after the 1994 ban expired in 2004",
+     "r": "At least C{16 million} weapons in circulation as the Supreme Court reviews state-level bans.\n→ Illustrates both federal legislative gridlock and the expanding reach of the conservative Court's B{Second Amendment} jurisprudence over state powers."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-espagnol-1",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/bruselas-da-luz-verde-ultimo-pago-fondos-europeos-espana-recibira-25-800-millones_1_13706305.html",
+   "minutes": 3,
+   "titre": "Espagne : Bruxelles valide l'ultime versement des fonds européens Next Generation",
+   "dossier": "fondos-europeos-espana",
+   "faits": "Le 30 novembre, la Commission européenne a donné son feu vert au septième et dernier versement du plan de relance Next Generation EU destiné à l'Espagne, portant sur une demande initiale de 25 861 millions d'euros. Bruxelles a constaté la réalisation de 141 jalons et objectifs — dont 136 correspondent à des investissements concrets justifiés par 3,3 millions de documents — tout en relevant que sept jalons ne sont que partiellement remplis, ce qui laisse deux mois aux autorités espagnoles pour compléter les justificatifs avant le transfert effectif. Notifiée au lendemain des élections générales du 29 novembre pour ne pas interférer avec le scrutin, cette validation clôt la phase d'exécution d'un mécanisme lancé après la pandémie de Covid-19, dont l'échéance réglementaire est fixée au 31 décembre. Grâce notamment à ces transferts, l'économie espagnole a progressé de plus de 10 % depuis la fin de 2019, devançant nettement l'Allemagne, la France et l'Italie. Les projets financés couvrent la transition énergétique, la numérisation des services publics, le logement abordable et l'égalité femmes-hommes.",
+   "enjeux": "Cette étape marque la fin d'un cycle exceptionnel de **solidarité budgétaire européenne** qui a servi de moteur décisif au rattrapage post-pandémique de l'Espagne. Toutefois, la clôture du programme Next Generation EU au 31 décembre pose la question cruciale de « l'après-fonds européens » : le pays devra désormais maintenir son rythme d'investissement dans la **transition verte** et le logement en s'appuyant sur ses seules ressources fiscales et budgétaires. L'évaluation finale sur les sept jalons partiels rappellera aussi la conditionnalité stricte liée aux **réformes structurelles** exigées par Bruxelles en échange de l'endettement commun.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/54a12542-ff08-44c3-9965-2a07a2a3535d_facebook-aspect-ratio-1200-675_default_0.jpg",
+    "alt": "Pedro Sánchez et Ursula von der Leyen lors d'un événement consacré au plan de relance européen en Espagne",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/economia/bruselas-da-luz-verde-ultimo-pago-fondos-europeos-espana-recibira-25-800-millones_1_13706305.html"
+   },
+   "vo": {
+    "titre": "Bruselas da luz verde al último desembolso de los fondos europeos para España",
+    "faits": "El 30 de noviembre, la Comisión Europea aprobó el séptimo y último desembolso de los fondos Next Generation EU para España, vinculado a una solicitud de 25.861 millones de euros. Bruselas acreditó el cumplimiento de 141 hitos y objetivos —de los que 136 corresponden a inversiones reales respaldadas por 3,3 millones de documentos—, aunque señaló siete hitos parcialmente cumplidos, por lo que Madrid dispone de dos meses para aportar documentación adicional antes de la transferencia definitiva. Comunicada un día después de las elecciones generales para evitar interferencias, esta decisión cierra la etapa central del Plan de Recuperación lanzado tras la pandemia, cuyo plazo reglamentario concluye el 31 de diciembre. Impulsada en gran medida por este programa, la economía española ha crecido más de un 10 % desde finales de 2019, muy por encima de Alemania, Francia o Italia. Los proyectos ejecutados abarcan la transición energética, la modernización de los servicios públicos y la vivienda asequible.",
+    "enjeux": "Esta validación culmina un ciclo inédito de solidaridad fiscal europea que ha impulsado la convergencia y el dinamismo económico de España tras la crisis sanitaria. Sin embargo, el cierre definitivo del mecanismo el 31 de diciembre abre el reto de sostener el esfuerzo inversor en descarbonización y modernización productiva sin el colchón de las transferencias comunitarias. Además, el examen pendiente sobre siete hitos recuerda que la financiación europea ha estado estrechamente condicionada al cumplimiento verificable de reformas e inversiones."
+   },
+   "vocab": [
+    [
+     "el desembolso",
+     "le versement / décaissement",
+     "La Comisión Europea autorizó el séptimo desembolso del plan de recuperación."
+    ],
+    [
+     "el hito",
+     "le jalon / l'étape clé",
+     "Cada tramo de ayudas exigía acreditar el cumplimiento de decenas de hitos."
+    ],
+    [
+     "el Plan de Recuperación",
+     "le plan de relance",
+     "El Plan de Recuperación ha financiado proyectos de transición ecológica y digitalización."
+    ],
+    [
+     "dar luz verde",
+     "donner son feu vert",
+     "Bruselas dio luz verde al pago tras revisar millones de expedientes."
+    ],
+    [
+     "la vivienda asequible",
+     "le logement abordable",
+     "Una parte de las inversiones europeas se destinó a ampliar el parque de vivienda asequible."
+    ],
+    [
+     "las alegaciones",
+     "les observations / justificatifs complémentaires",
+     "El Ejecutivo cuenta con dos meses para presentar alegaciones sobre los objetivos pendientes."
+    ]
+   ],
+   "sujets": [
+    "¿Ha logrado el programa Next Generation EU transformar estructuralmente la economía española?",
+    "¿Cómo podrá España mantener su dinamismo económico tras el fin de los fondos europeos de recuperación?"
+   ],
+   "anki": [
+    {
+     "q": "Último tramo de fondos Next Generation EU aprobado por Bruselas para España (noviembre 2026)",
+     "r": "Solicitud de C{25.861 millones €} vinculada a C{141 hitos}, tras un crecimiento español superior al C{10 %} desde finales de D{2019}.\n→ Ilustra el éxito de la B{solidaridad presupuestaria europea} y plantea el reto de sostener la inversión pública tras el D{31 de diciembre de 2026}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-espagnol-2",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+   "minutes": 3,
+   "titre": "Espagne : la dépense publique atteint 766 296 millions d'euros en 2025, tirée par le logement et la défense",
+   "dossier": "gasto-publico-espana",
+   "faits": "Selon les chiffres de la classification fonctionnelle des dépenses publiques (COFOG) publiés le 30 novembre par l'Intervención General de la Administración del Estado (IGAE), l'ensemble des administrations publiques espagnoles a dépensé 766 296 millions d'euros en 2025. Ce montant représente une hausse de 5,7 % sur un an, une progression de 52,3 % par rapport à 2018 et l'équivalent de 45,3 % du PIB espagnol. Les deux postes qui ont augmenté le plus rapidement entre 2024 et 2025 sont le logement et les services communautaires (+16 %, à plus de 9 000 millions d'euros) ainsi que la défense (+16 %, à 16 800 millions d'euros). En valeur absolue, la protection sociale demeure toutefois de loin le premier poste budgétaire avec 316 000 millions d'euros (+6 %), devant la santé (près de 108 500 millions, +5,5 %) et les services publics généraux (98 850 millions, +3 %).",
+   "enjeux": "Cette photographie budgétaire met en évidence le poids croissant de l'**État-providence** en Espagne et les priorités stratégiques qui s'imposent au-delà des alternances politiques : vieillissement démographique tirant la **protection sociale**, urgence de l'accès au logement et réarmement européen imposé par les engagements de l'OTAN et de l'UE. À 45,3 % du PIB, le niveau de dépense espagnol reste inférieur à celui de pays comme la France, mais sa hausse cumulée de 52,3 % depuis 2018 ravive le débat classique entre soutien public à la cohésion sociale et **soutenabilité budgétaire** exigée par les règles européennes.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Antigua_real_Casa_de_la_Aduana_%28Ministerio_de_Hacienda%29.jpg/1280px-Antigua_real_Casa_de_la_Aduana_%28Ministerio_de_Hacienda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Façade du ministère espagnol des Finances (Ministerio de Hacienda) à Madrid",
+    "credit": "Raystorm / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Antigua_real_Casa_de_la_Aduana_(Ministerio_de_Hacienda).jpg"
+   },
+   "vo": {
+    "titre": "España eleva el gasto público hasta los 766.296 millones de euros en 2025",
+    "faits": "Según los datos de la clasificación funcional del gasto público (COFOG) publicados el 30 de noviembre por la Intervención General de la Administración del Estado (IGAE), el conjunto de las Administraciones públicas españolas desembolsó 766.296 millones de euros en 2025. Esta cifra supone un alza interanual del 5,7 %, un incremento acumulado del 52,3 % desde 2018 y el 45,3 % del PIB nacional. Las dos partidas que más crecieron respecto a 2024 fueron vivienda y servicios comunitarios (+16 %, hasta superar los 9.000 millones) y defensa (+16 %, hasta los 16.800 millones). En términos absolutos, sin embargo, la protección social sigue concentrando el mayor volumen con 316.000 millones (+6 %), seguida de la sanidad (casi 108.500 millones, +5,5 %) y los servicios públicos generales (98.850 millones, +3 %).",
+    "enjeux": "Este balance refleja la consolidación de un Estado del bienestar más amplio en España y las nuevas exigencias presupuestarias que marcan la agenda europea, desde el coste del envejecimiento hasta el rearme en defensa y la crisis de la vivienda. Aunque el peso del gasto sobre el PIB (45,3 %) sigue por debajo de economías como la francesa, el aumento del 52,3 % desde 2018 reaviva el debate sobre la eficiencia de los servicios públicos y la sostenibilidad fiscal a medio plazo."
+   },
+   "vocab": [
+    [
+     "el gasto público",
+     "la dépense publique",
+     "El gasto público español superó por primera vez los 750.000 millones de euros en 2025."
+    ],
+    [
+     "el desembolso",
+     "le décaissement / la dépense engagée",
+     "Los desembolsos en sanidad y pensiones representan más de la mitad del presupuesto."
+    ],
+    [
+     "la partida presupuestaria",
+     "le poste budgétaire",
+     "Defensa y vivienda fueron las partidas que registraron el mayor repunte porcentual."
+    ],
+    [
+     "la protección social",
+     "la protection sociale",
+     "El gasto en protección social creció un 6 % debido al aumento de las pensiones."
+    ],
+    [
+     "en términos absolutos",
+     "en valeur absolue",
+     "En términos absolutos, la sanidad absorbe diez veces más recursos que la vivienda."
+    ],
+    [
+     "el Estado del bienestar",
+     "l'État-providence",
+     "El mantenimiento del Estado del bienestar exige equilibrar ingresos tributarios y control del déficit."
+    ]
+   ],
+   "sujets": [
+    "¿Es compatible el aumento del gasto en defensa y vivienda con la consolidación fiscal en España?",
+    "¿Qué revela la estructura del gasto público español sobre las prioridades sociales y estratégicas del país?"
+   ],
+   "anki": [
+    {
+     "q": "Gasto público total en España en 2025 en euros y porcentaje del PIB (IGAE)",
+     "r": "C{766.296 millones €} (el C{45,3 %} del PIB, un C{+52,3 %} desde D{2018}), con subidas del C{+16 %} en vivienda y defensa.\n→ Muestra el peso creciente del B{Estado del bienestar} y el doble reto de financiar nuevas prioridades estratégicas sin desbordar las reglas fiscales."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-espagnol-3",
+   "matiere": "espagnol",
+   "source": "LA NACION",
+   "url": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/la-argentina-despues-del-corralito-y-una-deuda-pendiente-el-credito-hipotecario-nid29112026/",
+   "minutes": 3,
+   "titre": "Argentine : 25 ans après le corralito, le crédit immobilier reste l'épreuve de la confiance",
+   "dossier": "credito-hipotecario-argentina",
+   "faits": "Vingt-cinq ans après la crise de décembre 2001 et l'instauration du « corralito » — qui avait initialement plafonné les retraits bancaires à 250 pesos par semaine pour enrayer la fuite des dépôts avant la chute du président Fernando de la Rúa —, une tribune publiée par La Nación rappelle que l'accès au crédit hypothécaire demeure un défi majeur en Argentine. L'effondrement du régime de convertibilité et la « pesificación » asymétrique de 2002 ont durablement détruit la confiance dans les contrats de long terme libellés en monnaie nationale. Entre 2003 et 2023, la succession d'épisodes inflationnistes — culminant à 211,4 % en 2023 —, de contrôles des changes et de défauts souverains a empêché l'émergence d'un marché hypothécaire stable. Si l'inflation mensuelle est revenue à 1,9 % en septembre 2026 grâce à la priorité donnée à l'équilibre budgétaire, 32,3 % des habitants des 31 agglomérations urbaines mesurées par l'INDEC vivaient encore sous le seuil de pauvreté au premier semestre.",
+   "enjeux": "Ce bilan historique montre que la stabilisation macroéconomique de court terme ne suffit pas à restaurer instantanément la **crédibilité institutionnelle** et le **financement à long terme**. Le traumatisme du *corralito* continue d'expliquer la dollarisation spontanée de l'épargne argentine et la faible profondeur du système bancaire local. Sans visibilité sur la stabilité des règles juridiques et du pouvoir d'achat sur plusieurs mandats présidentiels, les ménages peinent à s'endetter pour acheter leur logement, ce qui entretient les inégalités patrimoniales et la dépendance au loyer.",
+   "image": {
+    "url": "https://www.lanacion.com.ar/resizer/v2/la-memoria-de-lo-que-cuesta-perder-la-moneda-L6ZXZPZFEZCW3G4EECBHKO4IIU.JPG?auth=16e39291c07cd1ebb4224655fa2cafea9f23a4eac91414badf485637d7c8949a&width=1200&height=800&quality=70&smart=true",
+    "alt": "Manifestations et crise financière du corralito en Argentine en décembre 2001",
+    "credit": "LA NACION",
+    "source": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/la-argentina-despues-del-corralito-y-una-deuda-pendiente-el-credito-hipotecario-nid29112026/"
+   },
+   "vo": {
+    "titre": "Argentina, 25 años después del corralito: la deuda pendiente del crédito hipotecario",
+    "faits": "A veinticinco años de diciembre de 2001 y de la imposición del corralito —que limitó inicialmente a 250 pesos semanales la extracción de efectivo en medio de la corrida bancaria y precedió la renuncia de Fernando de la Rúa—, una tribuna de La Nación analiza por qué el crédito hipotecario sigue siendo una asignatura pendiente en Argentina. El fin de la convertibilidad y la pesificación forzosa quebraron durante décadas la confianza social en los contratos financieros de largo plazo. Durante las dos décadas siguientes, la reaparición de controles cambiarios y una inflación que alcanzó el 211,4 % en 2023 impidieron consolidar préstamos accesibles para la vivienda. Aunque la inflación mensual descendió al 1,9 % en septiembre de 2026 bajo la disciplina fiscal actual, el 32,3 % de la población de los 31 aglomerados urbanos seguía bajo la línea de pobreza en el primer semestre.",
+    "enjeux": "El aniversario del corralito demuestra que frenar la inflación no basta por sí solo para reconstruir la credibilidad institucional y el ahorro en moneda local. La memoria de las confiscaciones y cambios de reglas explica por qué los argentinos refugian sus ahorros en dólares y dudan antes de comprometerse en préstamos a veinte o treinta años. Consolidar el acceso a la propiedad requiere no solo estabilidad macroeconómica, sino también consensos políticos duraderos que protejan la seguridad jurídica a través de distintos gobiernos."
+   },
+   "vocab": [
+    [
+     "el crédito hipotecario",
+     "le crédit hypothécaire / prêt immobilier",
+     "Sin estabilidad monetaria resulta casi imposible reactivar el crédito hipotecario a largo plazo."
+    ],
+    [
+     "la corrida bancaria",
+     "la ruée bancaire",
+     "El Gobierno decretó restricciones al retiro de fondos para frenar la corrida bancaria."
+    ],
+    [
+     "el tipo de cambio",
+     "le taux de change",
+     "Las bruscas devaluaciones del tipo de cambio encarecieron los bienes importados."
+    ],
+    [
+     "el control cambiario (el cepo)",
+     "le contrôle des changes",
+     "El levantamiento del cepo cambiario busca atraer inversiones extranjeras estables."
+    ],
+    [
+     "la seguridad jurídica",
+     "la sécurité juridique",
+     "Los inversores reclaman seguridad jurídica para respetar los contratos firmados."
+    ],
+    [
+     "la línea de pobreza",
+     "le seuil de pauvreté",
+     "Casi un tercio de la población urbana permanece por debajo de la línea de pobreza."
+    ]
+   ],
+   "sujets": [
+    "¿Por qué la falta de confianza institucional sigue frenando el desarrollo financiero en América Latina?",
+    "El legado de la crisis de 2001: ¿puede Argentina recuperar una moneda y un crédito duraderos?"
+   ],
+   "anki": [
+    {
+     "q": "Inflación anual argentina de 2023 frente a la inflación mensual de septiembre de 2026",
+     "r": "Del C{211,4 %} anual en D{2023} al C{1,9 %} mensual en D{septiembre de 2026}, mientras el C{32,3 %} urbano seguía bajo el umbral de pobreza en el S1.\n→ Muestra que la desinflación aún debe superar la desconfianza heredada del B{corralito de 2001} para reactivar el crédito a largo plazo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/estados/reclutamiento-criminal-acecha-en-jalisco-a-los-adolescentes-2026-apunta-a-ser-el-ano-con-mas-desapariciones/",
+   "minutes": 3,
+   "titre": "Mexique : au Jalisco, les cartels recrutent des adolescents dès 13 ans sur fond de disparitions record",
+   "dossier": "reclutamiento-criminal-mexico",
+   "faits": "Selon les autorités de l'État mexicain du Jalisco et les chiffres relayés par El Universal, l'année 2026 s'annonce comme la plus critique depuis 2017 pour les disparitions de jeunes âgés de 10 à 19 ans. Les enquêtes relient une grande part de ces disparitions au recrutement forcé orchestré par le crime organisé, en particulier le Cartel de Jalisco Nouvelle Génération (CJNG), depuis la découverte de camps d'entraînement à Tala. Entre le 15 et le 23 novembre seulement, plusieurs adolescents de 14 et 16 ans ont disparu à Zapopan et Guadalajara après être montés seuls dans des véhicules, avec des indices de transfert vers d'autres États comme le Zacatecas ou le Sinaloa. Le secrétaire à la Sécurité du Jalisco, Juan Pablo Hernández, alerte sur un rajeunissement inquiétant des cibles : alors que les cartels visaient auparavant des jeunes de 18 ou 19 ans, ils attirent désormais des mineurs dès 13 ans, souvent par l'intermédiaire de connaissances ou de proches.",
+   "enjeux": "Ce phénomène met à nu l'une des dimensions les plus graves de la **violence criminelle au Mexique** : la captation de la jeunesse par les réseaux narcos, qui transforme la crise sécuritaire en crise démographique et sociale. L'exploitation d'adolescents parfois âgés de 13 ou 14 ans profite à la fois de la **vulnérabilité socio-économique** des quartiers périphériques et des failles des dispositifs locaux de prévention et de recherche. Au-delà de l'action policière ou militaire, l'enjeu pour l'État fédéral mexicain consiste à offrir des perspectives éducatives et économiques crédibles afin d'éviter que le crime organisé ne se substitue à l'insertion sociale.",
+   "image": {
+    "url": "https://www.eluniversal.com.mx/resizer/v2/HPBEBAEB7ZHBHF3X3WQQ3PFVAQ.jpg?auth=d80ea6c4dcb2710bd83053cf95bcaafdfa7158bf02c27e2264dfbc6c2f86d681",
+    "alt": "Dispositif de recherche et mobilisation contre les disparitions d'adolescents au Jalisco, au Mexique",
+    "credit": "El Universal",
+    "source": "https://www.eluniversal.com.mx/estados/reclutamiento-criminal-acecha-en-jalisco-a-los-adolescentes-2026-apunta-a-ser-el-ano-con-mas-desapariciones/"
+   },
+   "vo": {
+    "titre": "México: el reclutamiento criminal en Jalisco apunta a un récord de desapariciones de adolescentes en 2026",
+    "faits": "Según las autoridades estatales de Jalisco citadas por El Universal, 2026 se perfila como el año con más desapariciones de menores y jóvenes de entre 10 y 19 años desde 2017. Las investigaciones vinculan buena parte de estos casos con el reclutamiento forzado por parte del crimen organizado, en particular del Cártel de Jalisco Nueva Generación, tras el hallazgo de campos de adiestramiento en el municipio de Tala. Solo entre el 15 y el 23 de noviembre desaparecieron varios adolescentes de 14 y 16 años en Zapopan y Guadalajara, con indicios de traslados hacia estados vecinos como Zacatecas o Sinaloa. El secretario de Seguridad de Jalisco, Juan Pablo Hernández, advirtió que los grupos armados captan a jóvenes cada vez más pequeños, desde los 13 años, valiéndose a menudo de personas de su entorno cercano.",
+    "enjeux": "Esta realidad expone una de las aristas más dramáticas de la inseguridad en México: la captación sistemática de adolescentes por los cárteles, que convierte la violencia en una fractura social generacional. Al captar a menores de 13 o 14 años mediante engaños o redes próximas, el crimen organizado explota la precariedad de las periferias urbanas y las debilidades institucionales en materia de prevención. El desafío para las autoridades mexicanas no es solo policial, sino también educativo y social para arrebatar a la juventud del control criminal."
+   },
+   "vocab": [
+    [
+     "el reclutamiento forzado",
+     "le recrutement forcé",
+     "Las familias denuncian el reclutamiento forzado de menores por parte de los cárteles."
+    ],
+    [
+     "el crimen organizado",
+     "le crime organisé",
+     "La expansión del crimen organizado amenaza la estabilidad de varias regiones mexicanas."
+    ],
+    [
+     "los menores de edad",
+     "les mineurs",
+     "La ley exige medidas específicas para proteger a los menores de edad frente a las redes delictivas."
+    ],
+    [
+     "las desapariciones",
+     "les disparitions",
+     "Los colectivos de búsqueda reclaman respuestas ante el aumento de las desapariciones."
+    ],
+    [
+     "engañar",
+     "tromper / duper",
+     "Muchos jóvenes son engañados mediante falsas ofertas de empleo antes de ser retenidos."
+    ],
+    [
+     "el tejido social",
+     "le tissu social",
+     "La violencia persistente destruye el tejido social y frena el desarrollo local."
+    ]
+   ],
+   "sujets": [
+    "¿Por qué las estrategias exclusivamente policiales resultan insuficientes frente al crimen organizado en México?",
+    "Juventud y violencia en América Latina: ¿cómo frenar la captación de menores por las redes criminales?"
+   ],
+   "anki": [
+    {
+     "q": "Franja de edad con récord proyectado de desapariciones en Jalisco desde 2017 (2026)",
+     "r": "Menores y jóvenes de C{10 a 19 años}, con redes criminales que reclutan desde los C{13 años} (frente a 18-19 años anteriormente).\n→ Ilustra la vulnerabilidad de la juventud mexicana y la incapacidad de la respuesta meramente represiva para contener a los cárteles."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-espagnol-5",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/vida/20261201/11697370/1-junio-2028-plazo-maximo-dejar-vender-vapeadores-sabores.html",
+   "minutes": 3,
+   "titre": "Espagne : interdiction des arômes dans les cigarettes électroniques d'ici au 1er juin 2028",
+   "dossier": "regulacion-vapeadores-espana",
+   "faits": "Le décret espagnol interdisant les arômes autres que le tabac dans les cigarettes électroniques entre en vigueur le 1er décembre après sa publication au Journal officiel de l'État (BOE). Approuvé lors du dernier Conseil des ministres, le texte proscrit le menthol, les parfums de fruits et les saveurs sucrées — jugés particulièrement attractifs pour les mineurs — tant pour les vapoteuses avec nicotine que sans nicotine, ainsi que pour les sachets de nicotine et les produits à base de plantes chauffées. Le décret accorde un délai transitoire de dix mois pour la fabrication et l'importation, et jusqu'au 1er juin 2028 pour l'écoulement des stocks commerciaux. Il impose également un avertissement sanitaire occupant 30 % des deux faces principales des emballages et plafonne à 4 milligrammes la teneur en nicotine des sachets oraux. Tandis que les sociétés médicales saluent la mesure, le patronat du vapotage s'y oppose.",
+   "enjeux": "Cette réglementation illustre l'extension de la **politique de santé publique** espagnole aux nouveaux usages addictifs qui contournent la législation classique sur le tabac. En visant explicitement les arômes fruités ou sucrés et les sachets de nicotine populaires chez les adolescents, l'Espagne choisit d'anticiper l'harmonisation européenne afin de protéger les jeunes générations. Le bras de fer avec la filière économique du vapotage reflète un arbitrage récurrent entre **liberté commerciale** d'un secteur en croissance et prévention des coûts sanitaires futurs.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2023/02/12/63e8b4fb1dd67.r_d.101-374.jpeg",
+    "alt": "Personne utilisant une cigarette électronique",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/vida/20261201/11697370/1-junio-2028-plazo-maximo-dejar-vender-vapeadores-sabores.html"
+   },
+   "vo": {
+    "titre": "España fija el 1 de junio de 2028 como fecha límite para prohibir los vapeadores de sabores",
+    "faits": "El real decreto que prohíbe los aromas distintos del tabaco en los cigarrillos electrónicos entra en vigor el 1 de diciembre tras su publicación en el Boletín Oficial del Estado (BOE). La norma, aprobada en el último Consejo de Ministros, veta el mentol y los sabores de frutas o golosinas —especialmente atractivos para los menores— tanto en vapeadores con o sin nicotina como en bolsas de nicotina y productos de hierbas calentadas. El texto fija un periodo transitorio de diez meses para la fabricación e importación y permite la venta hasta el 1 de junio de 2028. Además, obliga a incluir una advertencia sanitaria que cubra el 30 % de las dos caras mayores del envase y limita a cuatro miligramos la nicotina en las bolsas orales. Mientras las sociedades médicas respaldan el decreto, la patronal del sector ha mostrado su rechazo.",
+    "enjeux": "Esta medida refleja la voluntad de las autoridades sanitarias españolas de frenar nuevas formas de adicción entre los jóvenes antes incluso de que exista una regulación plenamente armonizada en la Unión Europea. Al eliminar los sabores dulces y restringir la concentración de nicotina, el Estado busca desincentivar la iniciación temprana al consumo. El choque entre médicos y fabricantes ilustra la tensión clásica entre los intereses económicos de una industria emergente y la prevención en salud pública."
+   },
+   "vocab": [
+    [
+     "el Boletín Oficial del Estado (BOE)",
+     "le Journal officiel de l'État espagnol",
+     "La nueva normativa entró en vigor tras su publicación en el BOE."
+    ],
+    [
+     "el periodo transitorio",
+     "la période transitoire",
+     "Las empresas dispondrán de un periodo transitorio de dieciocho meses para agotar existencias."
+    ],
+    [
+     "la advertencia sanitaria",
+     "l'avertissement sanitaire",
+     "Los envases deberán mostrar una advertencia sanitaria visible sobre los riesgos del consumo."
+    ],
+    [
+     "la salud pública",
+     "la santé publique",
+     "Los expertos consideran prioritaria la protección de la salud pública frente al lucro sectorial."
+    ],
+    [
+     "el patrón de consumo",
+     "le mode / profil de consumo",
+     "El rápido cambio en los patrones de consumo juveniles obligó a actualizar la legislación."
+    ],
+    [
+     "armonizar",
+     "harmoniser",
+     "Varios Estados piden armonizar las reglas sanitarias en todo el mercado único europeo."
+    ]
+   ],
+   "sujets": [
+    "¿Debe el Estado prohibir ciertos productos para proteger la salud de los jóvenes o primar la libertad individual?",
+    "¿Hasta qué punto la regulación sanitaria española se adelanta a las normas de la Unión Europea?"
+   ],
+   "anki": [
+    {
+     "q": "Fecha límite para vender vapeadores de sabores en España según el decreto publicado en el BOE",
+     "r": "El D{1 de junio de 2028} (tras C{18 meses} de transición), con advertencias en el C{30 %} del envase y límite de C{4 mg} de nicotina en bolsas orales.\n→ Ejemplifica la ampliación de la B{política de salud pública} española frente a nuevas adicciones juveniles."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html",
+   "minutes": 3,
+   "titre": "Culture : la maison d'édition barcelonaise Ekaré récompensée à la Foire internationale du livre de Guadalajara",
+   "dossier": "editorial-ekare-fil-guadalajara",
+   "faits": "La maison d'édition indépendante Ekaré, spécialisée dans la littérature jeunesse et installée dans le quartier de Gràcia à Barcelone, vient de recevoir l'Homenaje al Mérito Editorial, l'une des plus hautes distinctions de la Foire internationale du livre (FIL) de Guadalajara, au Mexique. Son directeur, Pablo Larraguibel, a reçu le prix des mains de la directrice de la FIL, Marisol Schulz, faisant d'Ekaré le premier éditeur jeunesse espagnol à figurer à ce palmarès prestigieux aux côtés de Jorge Herralde, Beatriz de Moura, Jaume Vallcorba ou Antoine Gallimard. Fondée en 1978 à Caracas par une exilée chilienne, Verónica Uribe, et par Carmen Diana Dearden au sein de l'association Banco del Libro, la maison voulait combler le manque de livres pour enfants ancrés dans la réalité latino-américaine. Développée au Chili puis implantée à Barcelone en 1998, Ekaré compte parmi ses classiques « La composición » d'Antonio Skármeta et Alfonso Ruano, consacré à un enfant sous la dictature de Pinochet.",
+   "enjeux": "Cette récompense met en lumière le rôle essentiel de l'**édition indépendante hispanophone** comme pont culturel vivant entre l'Espagne et l'Amérique latine. Née de l'exil chilien au Venezuela avant de rayonner depuis Barcelone, l'histoire d'Ekaré rappelle combien les circulations transatlantiques ont fécondé la langue espagnole et la littérature engagée, loin de la surproduction standardisée des grands groupes éditoriaux dénoncée par son directeur. Elle souligne aussi l'importance culturelle de la **FIL de Guadalajara**, devenue le principal carrefour mondial du livre en langue espagnole et un lieu de défense des médiateurs du livre : enseignants, bibliothécaires et libraires.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/image_1920_1080/files/fp/uploads/2026/12/01/6b0e13975d1c8.r_d.3264-1139-4800.jpeg",
+    "alt": "L'équipe des éditions Ekaré brandissant son prix à la Foire internationale du livre de Guadalajara",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/cultura/20261201/11697453/catalana-ekare-gana-homenaje-merito-editorial-maxima-distincion-fil.html"
+   },
+   "vo": {
+    "titre": "La editorial barcelonesa Ekaré recibe el Homenaje al Mérito Editorial en la FIL de Guadalajara",
+    "faits": "La editorial independiente Ekaré, especializada en literatura infantil y juvenil y con sede en el barrio barcelonés de Gràcia, ha obtenido el Homenaje al Mérito Editorial, una de las máximas distinciones de la Feria Internacional del Libro (FIL) de Guadalajara. Su director, Pablo Larraguibel, recogió el galardón de manos de Marisol Schulz, convirtiendo a Ekaré en la primera editorial infantil española incluida en un palmarés compartido con figuras como Jorge Herralde, Beatriz de Moura, Jaume Vallcorba o Antoine Gallimard. El sello nació en Caracas en 1978, impulsado por la exiliada chilena Verónica Uribe y Carmen Diana Dearden desde el Banco del Libro, con el objetivo de ofrecer historias cercanas a la realidad latinoamericana. Tras abrir sede en Chile y trasladar su centro a Barcelona en 1998, Ekaré ha publicado obras emblemáticas como «La composición», de Antonio Skármeta y Alfonso Ruano, sobre la infancia bajo la dictadura de Pinochet.",
+    "enjeux": "Este premio reivindica el papel de la edición independiente como puente cultural permanente entre América Latina y España. La trayectoria de Ekaré —del exilio chileno en Venezuela a su consolidación en Barcelona— simboliza el intercambio fecundo entre ambas orillas del mundo hispanohablante y una apuesta por la calidad literaria frente a la sobreproducción efímera de los grandes conglomerados. Asimismo, confirma a la FIL de Guadalajara como el gran epicentro cultural del idioma español y un espacio clave para visibilizar la labor de maestros, bibliotecarios y libreros."
+   },
+   "vocab": [
+    [
+     "el sello editorial",
+     "la maison d'édition / le label éditorial",
+     "Este sello editorial independiente apuesta por libros ilustrados de gran calidad."
+    ],
+    [
+     "el galardón",
+     "la distinction / le prix",
+     "El premio de la FIL es uno de los galardones más prestigiosos del mundo hispano."
+    ],
+    [
+     "la sobreproducción",
+     "la surproduction",
+     "Las librerías independientes sufren ante la sobreproducción de novedades efímeras."
+    ],
+    [
+     "el exilio",
+     "l'exil",
+     "Numerosos intelectuales latinoamericanos impulsaron proyectos editoriales desde el exilio."
+    ],
+    [
+     "el palmarés",
+     "le palmarès",
+     "La editorial entra en un palmarés histórico de grandes editores literarios."
+    ],
+    [
+     "la feria del libro",
+     "la foire / le salon du livre",
+     "La Feria del Libro de Guadalajara reúne cada otoño a autores y editores de todo el continente."
+    ]
+   ],
+   "reperes": [
+    [
+     "La FIL de Guadalajara",
+     "Créée en 1987 par l'Université de Guadalajara (Mexique), elle est devenue la plus grande foire du livre du monde hispanophone et un rendez-vous diplomatique et littéraire majeur entre l'Espagne et l'Amérique latine."
+    ],
+    [
+     "Barcelone, capitale historique de l'édition hispanique",
+     "Depuis les années 1960 et le « boom » latino-américain porté par des éditeurs catalans comme Seix Barral ou Tusquets (Beatriz de Moura) et Anagrama (Jorge Herralde), Barcelone a servi de tremplin mondial aux auteurs hispano-américains."
+    ],
+    [
+     "« La composición » d'Antonio Skármeta",
+     "Récit emblématique d'Ekaré (primé en 2000) où un garçon sous la dictature chilienne doit rédiger à l'école une rédaction sur ce que font ses parents le soir, illustrant l'usage de la littérature jeunesse pour transmettre la mémoire politique."
+    ],
+    [
+     "L'exil latino-américain des années 1970",
+     "Les coups d'État au Chili (1973) et en Argentine (1976) ont provoqué d'importants déplacements d'intellectuels vers le Venezuela, le Mexique ou l'Espagne, créant des réseaux culturels durables des deux côtés de l'Atlantique."
+    ]
+   ],
+   "entretien": "En entretien de personnalité, tu peux l'amener naturellement si le jury évoque tes voyages en Espagne, ta lecture de la presse ou ton goût pour la culture et la création : « J'ai suivi la Foire du livre de Guadalajara qui vient de distinguer Ekaré, une petite maison d'édition jeunesse basée à Barcelone mais fondée à Caracas par une exilée chilienne. » Défends un avis personnel clair : à une époque de surproduction culturelle et de géants de l'édition, la vitalité de l'Espagne repose sur ces maisons indépendantes qui considèrent les lecteurs — même enfants — comme des esprits intelligents et assument une vraie dimension politique et mémorielle, comme dans le conte « La composición » sur la dictature de Pinochet. Relie-le à ton propre goût pour les voyages en Espagne et pour la découverte de lieux créatifs indépendants (librairies de quartier à Barcelone ou Madrid, création artisanale) loin des circuits standardisés. Si le jury te relance : « Pensez-vous que les petits éditeurs peuvent survivre face à Amazon ou aux grands groupes ? », réponds que leur survie passe justement par la prescription humaine — libraires, bibliothécaires, enseignants — et par un catalogue exigeant qui garde de la valeur dans le temps.",
+   "sujets": [
+    "¿Qué papel desempeñan las editoriales independientes en la diversidad cultural del mundo hispanohablante?",
+    "La literatura infantil y juvenil: ¿puede ser un instrumento eficaz de memoria histórica y compromiso cívico?"
+   ],
+   "anki": [
+    {
+     "q": "Editorial española premiada con el Homenaje al Mérito Editorial de la FIL (2026) y su origen",
+     "r": "La barcelonesa O{Ekaré}, fundada en Caracas en D{1978} por la exiliada chilena Verónica Uribe y Carmen Diana Dearden; primera editorial infantil española en lograrlo.\n→ Simboliza los lazos culturales entre América Latina y España y el valor de la edición independiente frente a la sobreproducción."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "« La Sécurité sociale arrive à la fin d'un cycle historique. L'équilibre des comptes sociaux est devenu introuvable »",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/la-securite-sociale-arrive-a-la-fin-dun-cycle-historique-lequilibre-des-comptes-sociaux-est-devenu-introuvable-2265234",
+   "pourquoi": "Analyse les raisons structurelles pour lesquelles aucune version du budget social 2027 ne parvient à résorber le déficit de la **protection sociale** face au vieillissement démographique."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Peu de salariés du privé échappent au chômage dans leur carrière",
+   "url": "https://www.lesechos.fr/economie-france/social/peu-de-salaries-du-prive-echappent-au-chomage-dans-leur-carriere-2265365",
+   "pourquoi": "Apporte des données inédites de l'Assurance chômage sur la fréquence du passage par le **chômage** au cours d'une carrière privée, utiles pour nuancer l'opposition entre salariés protégés et précaires."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "« Ce sujet consensuel s'est mis à sentir le soufre sous l'assaut des droites radicales » : l'aide au développement en plein séisme planétaire",
+   "url": "https://www.lesechos.fr/monde/enjeux-internationaux/ce-sujet-consensuel-sest-mis-a-sentir-le-soufre-sous-lassaut-des-droites-radicales-laide-au-developpement-en-plein-seisme-planetaire-2265385",
+   "pourquoi": "Éclaire la remise en cause politique et budgétaire de l'**aide publique au développement** et ses conséquences sur la solidarité Nord-Sud et les **biens publics mondiaux**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "La vie au smic, entre calculs permanents et peur de l’imprévu : « Avant, on arrivait à s’en sortir »",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/01/la-vie-au-smic-entre-calculs-permanents-et-peur-de-l-imprevu-avant-on-arrivait-a-s-en-sortir_6816983_3234.html",
+   "pourquoi": "Illustre concrètement le poids des **dépenses pré-engagées** et de l'érosion du **pouvoir d'achat** chez les travailleurs rémunérés au salaire minimum malgré les revalorisations."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Un rapport remis à la Commission européenne prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html",
+   "pourquoi": "Détaille les recommandations du rapport Snabe sur l'adoption de l'**intelligence artificielle** dans l'économie réelle comme levier de **productivité** européenne."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/au-royaume-uni-les-abonnes-aux-plateformes-de-streaming-pourraient-devoir-payer-la-redevance-pour-financer-la-bbc_6816684_3234.html",
+   "pourquoi": "Pose le débat économique du financement d'un **bien public** audiovisuel à l'heure de la concurrence des plateformes numériques mondiales."
+  }
+ ]
+}

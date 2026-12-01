@@ -10910,6 +10910,424 @@
           ]
         }
       ]
+    },
+    {
+      "id": "arbitrage-rendement-risque-tobin",
+      "nom": "Arbitrage rendement-risque et préférence pour la liquidité",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1958",
+      "auteur": "James Tobin",
+      "accroche": "Les agents répartissent leur épargne entre actifs liquides sûrs et placements rémunérateurs mais risqués en arbitrant selon le rendement attendu.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**James Tobin**, *Liquidity Preference as Behavior Towards Risk* (1958), *Review of Economic Studies*.",
+            "Chez **John Maynard Keynes** (*Théorie générale*, 1936), un agent détenait soit de la monnaie, soit des obligations selon son anticipation du taux d'intérêt. Tobin perfectionne cette approche en montrant qu'un ménage diversifie son **portefeuille** pour concilier sécurité et rendement."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La **monnaie** ou les livrets garantis offrent une **liquidité immédiate** et zéro risque en capital, mais un rendement faible voire négatif en termes réels lorsque l'inflation dépasse leur taux.",
+            "Les actifs longs (**obligations**, **actions**, assurance-vie, épargne retraite) promettent une **prime de rendement** mais exposent à un risque de perte ou d'immobilisation.",
+            "Chaque épargnant choisit une combinaison optimale selon son **aversion au risque** et le **taux d'intérêt réel** servi sur les placements sûrs."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La détention de liquidités n'est pas irrationnelle : elle répond à une gestion du **risque**. Inversement, lorsque le rendement réel d'un placement liquide garanti devient inférieur à l'inflation, l'arbitrage bascule vers des placements plus longs ou vers la désépargne, ce qui modifie les **canaux de financement** de l'économie (moins de ressources pour les caisses publiques, davantage vers les marchés financiers)."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Théorème de séparation de Tobin",
+              "d": "Tous les investisseurs combinent le même portefeuille d'actifs risqués avec une part variable d'actif sans risque selon leur prudence."
+            },
+            {
+              "t": "Harry Markowitz (1952)",
+              "d": "La **théorie moderne du portefeuille** formalise la diversification : combiner des actifs peu corrélés réduit le risque global."
+            },
+            {
+              "t": "Effet de portefeuille des politiques monétaires",
+              "d": "En abaissant les taux sûrs, la banque centrale pousse les épargnants vers des actifs plus risqués (actions, immobilier)."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose des agents capables d'évaluer rationnellement des probabilités de rendement et de risque. En période de crise majeure ou d'**incertitude radicale** (Frank Knight), la diversification cède la place à une **fuite vers la liquidité** généralisée ; à l'inverse, l'épargne des ménages modestes reste souvent contrainte par la faiblesse du revenu disponible plus que par un calcul financier sophistiqué."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La décollecte du Livret A (2025-2026)",
+              "d": "Avec un taux réel inférieur à l'inflation, les épargnants arbitrent vers l'assurance-vie ou le plan épargne retraite."
+            },
+            {
+              "t": "Le Quantitative Easing (2010-2021)",
+              "d": "Les taux bas sur les obligations publiques ont poussé les capitaux vers les marchés d'actions et l'immobilier."
+            },
+            {
+              "t": "La crise bancaire de 2008",
+              "d": "La montée brutale du risque perçu provoque un repli massif vers les liquidités et les titres souverains sûrs."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "la préférence pour la liquidité fait du taux d'intérêt le prix de la renonciation à la liquidité"
+            },
+            {
+              "sens": "=",
+              "nom": "Irving Fisher (1930)",
+              "idee": "les épargnants arbitrent en fonction du taux d'intérêt réel (nominal moins inflation anticipée)"
+            },
+            {
+              "sens": "≠",
+              "nom": "Frank Knight (1921)",
+              "idee": "l'incertitude radicale rend impossible le calcul probabiliste du risque de portefeuille"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Shiller (2000)",
+              "idee": "les comportements financiers sont biaisés par l'exubérance irrationnelle et le mimétisme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frustration-relative-tocqueville",
+      "nom": "Frustration relative et dynamique des contestations",
+      "categorie": "societe",
+      "type": "Notion",
+      "annee": "1835-1840",
+      "auteur": "Alexis de Tocqueville",
+      "accroche": "Plus l'égalisation des conditions progresse ou plus les promesses d'ascension sociale s'élèvent, plus les blocages ou inégalités résiduelles deviennent insupportables.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Alexis de Tocqueville**, *De la démocratie en Amérique* (1835-1840), puis *L'Ancien Régime et la Révolution* (1856).",
+            "En observant la démocratie américaine et les révolutions européennes, Tocqueville formule un paradoxe majeur : les révoltes n'éclatent pas toujours là où la misère est la plus immobile, mais souvent lorsque les **attentes** augmentent plus vite que les satisfactions réelles."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'ouverture de l'éducation, la diffusion de l'information et les idéaux démocratiques nourrissent une **aspiration à l'égalité** et à la mobilité ascendante.",
+            "Lorsque la croissance ralentit, que les budgets éducatifs reculent ou que le marché du travail se ferme aux jeunes diplômés, un **écart** se creuse entre attentes légitimes et réalité vécue.",
+            "Cette **frustration relative** transforme le mécontentement diffus en **mobilisation collective**, surtout chez les générations les plus instruites."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'évolution d'une contestation sociale ne se résume pas au niveau absolu de pauvreté : elle dépend du **décalage** entre les promesses d'un modèle social (méritocratie scolaire, services publics, emploi stable) et les perspectives offertes aux individus. En dissertation de sociologie ou d'ESH, la notion explique pourquoi une hausse globale de la scolarisation peut coexister avec une forte colère politique et générationnelle."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Ted Gurr (1970)",
+              "d": "Dans *Why Men Rebel*, il formalise la **privation relative** (effet J-curve de James Davies) : la révolte naît d'un brutal retournement après une phase de progrès."
+            },
+            {
+              "t": "Paradoxe d'Anderson (1961)",
+              "d": "L'élévation du niveau de diplôme ne garantit plus une position sociale supérieure à celle des parents."
+            },
+            {
+              "t": "Raymond Boudon (1973)",
+              "d": "La démocratisation scolaire engendre des effets pervers de déclassement lorsque l'offre de postes qualifiés suit moins vite."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La frustration relative n'explique pas à elle seule le passage à l'action collective : comme le souligne **Mancur Olson** (1965), il faut aussi des ressources d'organisation, des réseaux (aujourd'hui les réseaux sociaux) et des incitations pour surmonter le comportement de **passager clandestin**. De plus, certains groupes déclassés basculent vers le repli individuel ou le vote protestataire plutôt que vers la manifestation."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les mobilisations mondiales de la génération Z",
+              "d": "De la France à l'Asie du Sud et à l'Amérique latine, des jeunes plus éduqués protestent contre la rigueur budgétaire et l'absence de débouchés."
+            },
+            {
+              "t": "Mai 1968 en France",
+              "d": "Explosion universitaire au cœur des Trente Glorieuses alors que l'emploi ouvrier et les débouchés des étudiants se tendent."
+            },
+            {
+              "t": "Le mouvement des Gilets jaunes (2018)",
+              "d": "Sentiment d'injustice fiscale et de déclassement des classes populaires et moyennes travaillant dans les zones périurbaines."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Raymond Boudon (1973)",
+              "idee": "l'allongement des études crée des attentes de statut déçues par la rareté des postes"
+            },
+            {
+              "sens": "=",
+              "nom": "Pierre Bourdieu (1979)",
+              "idee": "la dévaluation des titres scolaires alimente une désillusion collective des nouvelles générations"
+            },
+            {
+              "sens": "≠",
+              "nom": "Louis Chauvel (2016)",
+              "idee": "la spirale du déclassement conduit plutôt au repli individuel qu'à la mobilisation collective"
+            },
+            {
+              "sens": "≠",
+              "nom": "Mancur Olson (1965)",
+              "idee": "le mécontentement ne suffit pas à déclencher l'action collective sans organisation ni incitations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preference-liquidite-keynes",
+      "nom": "Préférence pour la liquidité",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1936",
+      "auteur": "John Maynard Keynes",
+      "accroche": "Les agents économiques peuvent demander la monnaie pour elle-même ; le taux d'intérêt rémunère donc la renonciation à la liquidité, et non l'abstinence de consommation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**John Maynard Keynes**, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936), chapitres 13 et 15.",
+            "Dans la théorie **néoclassique**, la monnaie est un simple voile servant uniquement aux échanges (loi de Say) et le **taux d'intérêt** égalise l'épargne et l'investissement. Keynes renverse cette approche : dans un monde d'incertitude, la monnaie est aussi un actif désiré pour lui-même, car c'est l'actif le plus liquide."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Trois motifs de détention de monnaie** : le motif de **transaction** (régler les dépenses courantes), le motif de **précaution** (faire face aux imprévus) et le motif de **spéculation** (attendre une hausse des taux ou éviter une perte en capital sur les obligations).",
+            "**Le rôle du taux d'intérêt** : l'épargne est d'abord déterminée par le revenu ; le taux d'intérêt fixe ensuite la répartition de cette épargne entre monnaie liquide et titres financiers. Il est le « prix de la renonciation à la liquidité ».",
+            "**De la monnaie à l'économie réelle** : si le taux d'intérêt reste supérieur à l'efficacité marginale du capital, les entreprises investissent moins et la demande globale ralentit : la monnaie n'est pas neutre.",
+            "**La trappe à liquidité** : lorsque les taux d'intérêt sont très bas, les agents anticipent qu'ils ne peuvent plus baisser et préfèrent thésauriser toute monnaie supplémentaire injectée par la banque centrale."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La **préférence pour la liquidité** explique pourquoi une hausse de l'épargne ou une baisse des taux directeurs ne se traduit pas automatiquement par plus d'investissement productif : en période d'incertitude, les ménages et les entreprises conservent des encaisses liquides (dépôts à vue, livrets) ou les déplacent selon le rendement offert. Elle fonde également la possibilité d'une **trappe à liquidité**, situation où la politique monétaire devient impuissante et où seule la **politique budgétaire** peut relancer l'activité."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Modèle IS-LM (Hicks-Hansen, 1937)",
+              "d": "Formalise la courbe **LM** (équilibre sur le marché de la monnaie issu de la préférence pour la liquidité) face à la courbe **IS** (marché des biens)."
+            },
+            {
+              "t": "L'effet de patrimoine / Tobin (1958)",
+              "d": "James Tobin montre que la demande de monnaie de spéculation résulte aussi d'un arbitrage **rendement-risque** dans la gestion de portefeuille."
+            },
+            {
+              "t": "Le modèle Baumol-Tobin (1952-1956)",
+              "d": "Applique un arbitrage coût de transaction / taux d'intérêt à la demande de monnaie de **transaction**."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les **monétaristes** autour de **Milton Friedman** (1956) contestent l'instabilité de la demande de monnaie : selon eux, elle dépend de façon stable du revenu permanent et du rendement relatif des différents actifs, ce qui redonne son efficacité à la politique monétaire et limite le risque de trappe à liquidité hors crises extrêmes."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'épargne de précaution en France (2020-2026)",
+              "d": "Taux d'épargne élevé autour de 17 % et arbitrages entre Livret A liquide et placements longs (assurance-vie, PER)."
+            },
+            {
+              "t": "Les taux zéro et le Quantitative Easing (années 2010)",
+              "d": "Au Japon et en zone euro, les injections de liquidités peinent à relancer seules l'investissement privé."
+            },
+            {
+              "t": "Les crises bancaires et de confiance",
+              "d": "En phase de panique, la ruée vers la liquidité assèche le crédit et impose l'intervention de la banque centrale."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Hicks (1937)",
+              "idee": "intègre la préférence pour la liquidité dans la synthèse IS-LM"
+            },
+            {
+              "sens": "=",
+              "nom": "Hyman Minsky (1975)",
+              "idee": "l'incertitude radicale et le besoin de liquidité nourrissent l'instabilité financière"
+            },
+            {
+              "sens": "≠",
+              "nom": "Irving Fisher (1911)",
+              "idee": "théorie quantitative où la monnaie est neutre et ne sert qu'aux transactions"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1956)",
+              "idee": "demande de monnaie stable en fonction du revenu permanent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desindustrialisation-rowthorn-ramaswamy",
+      "nom": "Désindustrialisation interne et déversement",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1997",
+      "auteur": "Robert Rowthorn et Ramana Ramaswamy",
+      "accroche": "Dans les économies avancées, la baisse de la part de l'emploi industriel s'explique d'abord par les gains de productivité manufacturiers et la demande croissante de services, plus que par la mondialisation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert Rowthorn et Ramana Ramaswamy**, *Deindustrialisation: Causes and Consequences* (FMI, 1997), prolongeant la théorie du **déversement** d'Alfred Sauvy et les travaux de Jean Fourastié.",
+            "Alors que le débat public impute souvent le recul de l'emploi ouvrier aux seules délocalisations et à la concurrence des pays émergents, les deux économistes montrent que la **désindustrialisation** est d'abord un processus interne et normal des économies développées à partir d'un certain niveau de revenu par habitant."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Écart de gains de productivité** : la productivité du travail augmente structurellement plus vite dans l'industrie (mécanisation, automatisation) que dans les services.",
+            "**Baisse des prix relatifs et déversement de l'emploi** : il faut donc de moins en moins de main-d'œuvre pour produire un même volume de biens industriels ; la main-d'œuvre libérée se déverse vers le secteur tertiaire.",
+            "**Loi d'Engel et tertiarisation de la demande** : à mesure que le revenu par tête augmente, la part des dépenses consacrée aux biens manufacturés de base plafonne au profit des services (santé, éducation, loisirs, numérique).",
+            "**Part dans le PIB et dans l'emploi** : la part de l'industrie dans l'emploi recule nettement plus vite que sa part en volume dans la production."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette analyse permet de **relativiser le rôle du commerce international et des délocalisations** dans le recul de l'emploi manufacturier : dans leur étude, les facteurs internes expliquent l'essentiel de la baisse de la part de l'industrie dans les pays de l'OCDE, le commerce Nord-Sud n'en expliquant qu'une fraction minoritaire (environ un cinquième selon leurs estimations). En dissertation, elle évite l'écueil qui réduit toute transformation productive au seul « choc chinois » et oblige à distinguer une désindustrialisation « naturelle » (par gains de productivité) d'une désindustrialisation subie (perte de compétitivité et baisse de la production)."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Alfred Sauvy et le déversement (1980)",
+              "d": "Le progrès technique détruit des emplois dans les secteurs à forts gains de productivité mais en crée dans de nouveaux secteurs via la baisse des prix et la hausse des revenus."
+            },
+            {
+              "t": "Maladie des coûts de Baumol (1966)",
+              "d": "Dans les services à faible productivité, les salaires suivent ceux de l'industrie, ce qui accroît le coût relatif et le poids en valeur du tertiaire."
+            },
+            {
+              "t": "Externalisation statistique (Fontagné, 2013)",
+              "d": "Une part du recul industriel vient de l'externalisation de services (nettoyage, logistique, informatique) auparavant comptés dans l'industrie."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle explique mal les **écarts entre pays développés** : pourquoi l'Allemagne ou le Japon ont-ils conservé une base industrielle nettement plus élevée que la France ou le Royaume-Uni ? Des facteurs d'offre (coût de l'énergie, **coût unitaire du travail**, politique industrielle, spécialisation haut de gamme) et le « choc chinois » mesuré par Autor, Dorn et Hanson (2013) expliquent qu'un pays puisse perdre des capacités productives et pas seulement des emplois."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Fragilité financière de l'industrie européenne (2025-2026)",
+              "d": "Distinguer la baisse tendancielle de l'emploi ouvrier du décrochage d'investissement et de compétitivité face à la Chine."
+            },
+            {
+              "t": "Politiques de réindustrialisation (France 2030)",
+              "d": "Monter que réindustrialiser en valeur ajoutée ne signifie pas retrouver les effectifs ouvriers des Trente Glorieuses."
+            },
+            {
+              "t": "Débats sur le libre-échange et les délocalisations",
+              "d": "Nuancer l'argument selon lequel l'ouverture commerciale serait la cause unique de la désindustrialisation."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Lionel Fontagné (2013)",
+              "idee": "souligne l'externalisation statistique des services aux entreprises hors de l'industrie"
+            },
+            {
+              "sens": "=",
+              "nom": "William Baumol (1966)",
+              "idee": "le différentiel de productivité entre industrie et services explique la montée en valeur du tertiaire"
+            },
+            {
+              "sens": "≠",
+              "nom": "Autor, Dorn et Hanson (2013)",
+              "idee": "le choc des importations chinoises a provoqué des pertes d'emplois industriels durables et localisées"
+            },
+            {
+              "sens": "≠",
+              "nom": "Suzanne Berger (2006)",
+              "idee": "met l'accent sur le coût unitaire du travail et l'écosystème productif dans la compétitivité des sites"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
