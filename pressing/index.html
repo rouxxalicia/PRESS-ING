@@ -1499,7 +1499,7 @@ a.rail-box:hover .t { color: var(--accent); }
   f.addEventListener("submit", function (e) {
     e.preventDefault();
     sha(i.value.trim().toLowerCase()).then(function (h) {
-      if (h === HASH) { try { localStorage.setItem(KEY, HASH); } catch (e) {} ok(); }
+      if (h === HASH) { try { localStorage.setItem(KEY, HASH); localStorage.setItem("pressing:code", i.value.trim().toLowerCase()); } catch (e) {} ok(); }
       else { err.textContent = "Code incorrect."; i.select(); }
     });
   });
@@ -3318,4 +3318,97 @@ a.rail-box:hover .t { color: var(--accent); }
 })();
 </script>
 
+
+<!-- IA : sélectionner un passage → « Demander » → panneau à droite -->
+<style>
+#ia-ask { position: absolute; display: none; z-index: 90; background: var(--fg); color: var(--bg); border: 0; border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 13px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+#ia-ask::before { content: "✦ "; opacity: .75; }
+#ia-side { position: fixed; top: 0; right: 0; height: 100vh; height: 100dvh; width: min(400px, 100vw); background: var(--bg); color: var(--fg); border-left: 1px solid var(--line); border-radius: 20px 0 0 20px; box-shadow: -10px 0 40px rgba(0,0,0,.08); transform: translateX(105%); transition: transform .3s ease; z-index: 95; display: flex; flex-direction: column; font-family: var(--font); }
+#ia-side.open { transform: none; }
+#ia-side .ia-head { display: flex; justify-content: space-between; align-items: center; padding: 18px 18px 6px; }
+#ia-side .ia-head b { font-size: 15px; }
+#ia-side .ia-x { border: 0; background: var(--soft); color: var(--fg); border-radius: 999px; width: 32px; height: 32px; cursor: pointer; font-size: 14px; }
+#ia-side .ia-pane { flex: 1; overflow: auto; padding: 10px 18px; }
+#ia-side .ia-quote { border-left: 3px solid #6b1424; padding: 2px 0 2px 10px; color: var(--muted); font-size: 13.5px; margin: 0 0 12px; }
+[data-theme="dark"] #ia-side .ia-quote { border-left-color: #a33a4f; }
+#ia-side .ia-chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 14px; }
+#ia-side .ia-chips button { font: inherit; font-size: 12.5px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+#ia-side .ia-chips button:hover { border-color: var(--fg); }
+#ia-side .ia-msg { background: var(--soft); border-radius: 14px; padding: 10px 13px; font-size: 14px; line-height: 1.55; margin: 0 0 10px; white-space: pre-wrap; }
+#ia-side .ia-me { background: var(--fg); color: var(--bg); margin-left: 34px; }
+#ia-side .ia-wait { color: var(--muted); }
+#ia-side form { display: flex; gap: 8px; padding: 12px 18px 18px; border-top: 1px solid var(--line); }
+#ia-side input { flex: 1; min-width: 0; font: inherit; font-size: 16px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 999px; padding: 9px 15px; outline: none; }
+#ia-side input:focus { border-color: var(--fg); }
+#ia-side form button { border: 0; background: var(--fg); color: var(--bg); border-radius: 999px; width: 40px; cursor: pointer; font-size: 16px; }
+</style>
+<button type="button" id="ia-ask">Demander</button>
+<aside id="ia-side" aria-label="Demander à l'IA">
+  <div class="ia-head"><b>Demander</b><button type="button" class="ia-x" aria-label="Fermer">✕</button></div>
+  <div class="ia-pane"><p class="ia-quote"></p><div class="ia-chips"></div><div class="ia-log"></div></div>
+  <form><input placeholder="Ta question…" autocomplete="off"><button type="submit" aria-label="Envoyer">↑</button></form>
+</aside>
+<script>
+(function () {
+  var IA_URL = "https://index-ia.rouxx-alicia.workers.dev"; /* relais Cloudflare (Worker index-ia) */
+  var ask = document.getElementById("ia-ask"), side = document.getElementById("ia-side");
+  var quote = side.querySelector(".ia-quote"), chips = side.querySelector(".ia-chips"), log = side.querySelector(".ia-log");
+  var form = side.querySelector("form"), input = form.querySelector("input");
+  var passage = "", page = "", titre = "", histo = [], range = null;
+  var CH = ["Explique plus simplement", "Donne un autre exemple", "Dans quel sujet l'utiliser ?", "Quel auteur va contre ?"];
+  function esc(t) { return t.replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+  function fmt(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); }
+  function contexte(node) {
+    var el = node.nodeType === 1 ? node : node.parentElement, best = el;
+    while (el && el !== document.body) { if ((el.innerText || "").length > 1500) { best = el; break; } best = el; el = el.parentElement; }
+    var h = document.querySelector("main h1, article h1, h1");
+    titre = h ? h.innerText.trim() : document.title;
+    return (best.innerText || "").slice(0, 20000);
+  }
+  document.addEventListener("mouseup", montrer); document.addEventListener("touchend", function () { setTimeout(montrer, 250); });
+  function montrer(e) {
+    if (e && e.target && e.target.closest && e.target.closest("#ia-side, #ia-ask, #gate, input, textarea, [contenteditable='true']")) return;
+    setTimeout(function () {
+      var s = getSelection(), t = s ? s.toString().trim() : "";
+      if (t.length < 3 || !s.rangeCount) { ask.style.display = "none"; return; }
+      range = s.getRangeAt(0); passage = t;
+      var r = range.getBoundingClientRect();
+      ask.style.display = "block";
+      ask.style.left = Math.max(8, Math.min(r.left + scrollX + r.width / 2 - ask.offsetWidth / 2, scrollX + innerWidth - ask.offsetWidth - 8)) + "px";
+      ask.style.top = Math.max(scrollY + 8, r.top + scrollY - 44) + "px";
+    }, 10);
+  }
+  document.addEventListener("scroll", function () { if (!getSelection().toString().trim()) ask.style.display = "none"; }, { passive: true });
+  ask.addEventListener("mousedown", function (e) { e.preventDefault(); });
+  ask.addEventListener("click", function () {
+    ask.style.display = "none";
+    page = contexte(range.commonAncestorContainer); histo = [];
+    quote.textContent = "« " + (passage.length > 220 ? passage.slice(0, 220) + "…" : passage) + " »";
+    log.innerHTML = ""; chips.innerHTML = "";
+    CH.forEach(function (c) { var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.onclick = function () { poser(c); }; chips.appendChild(b); });
+    side.classList.add("open");
+    if (matchMedia("(hover: hover)").matches) input.focus();
+  });
+  side.querySelector(".ia-x").onclick = function () { side.classList.remove("open"); };
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") side.classList.remove("open"); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); var q = input.value.trim(); if (q) { input.value = ""; poser(q); } });
+  function bulle(t, cls) { var d = document.createElement("div"); d.className = "ia-msg " + (cls || ""); d.innerHTML = fmt(t); log.appendChild(d); d.scrollIntoView({ block: "nearest" }); return d; }
+  function poser(q) {
+    bulle(q, "ia-me"); histo.push({ role: "moi", texte: q });
+    if (!IA_URL) { bulle("L'IA n'est pas encore branchée : il manque l'adresse du relais (IA_URL)."); return; }
+    var code = ""; try { code = localStorage.getItem("pressing:code") || ""; } catch (e) {}
+    if (!code) { code = (prompt("Retape le code d'accès du site (une seule fois) :") || "").trim().toLowerCase(); try { localStorage.setItem("pressing:code", code); } catch (e) {} }
+    var w = bulle("…", "ia-wait");
+    fetch(IA_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: code, titre: titre, page: page, passage: passage, historique: histo }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        w.remove();
+        if (x.j.erreur === "code") { try { localStorage.removeItem("pressing:code"); } catch (e) {} bulle("Code d'accès incorrect : repose ta question pour le retaper."); histo.pop(); return; }
+        if (!x.ok) { bulle(x.j.erreur || "Erreur, réessaie."); histo.pop(); return; }
+        bulle(x.j.reponse); histo.push({ role: "ia", texte: x.j.reponse });
+      })
+      .catch(function () { w.remove(); bulle("Impossible de joindre l'IA (connexion ?)."); histo.pop(); });
+  }
+})();
+</script>
 </body></html>
