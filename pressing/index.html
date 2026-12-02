@@ -2479,6 +2479,41 @@ a.rail-box:hover .t { color: var(--accent); }
   function cgTabs(cur) { return '<nav class="subtabs label" aria-label="Culture générale"><a href="#cg"' + (cur === "cg" ? ' aria-current="page"' : '') + '>Mon cours</a><a href="#cg-peaknews"' + (cur === "cg-peaknews" ? ' aria-current="page"' : '') + '>PeakNews</a></nav>'; }
   // fiche de thème en philo : style appli, cartes de verre qu'on fait glisser, un bloc dépliable par auteur
   const BULB = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>';
+  // ---- PDF d'un thème CG : fabriqué à la demande depuis les données, puis « Enregistrer en PDF » ----
+  function cgThemePdf(e, themeNom) {
+    const NA = /^(Naturalisme|Le |La |Les |L'|L’)/;
+    const F = s => esc(String(s || "")).replace(/\[a:([^\]]+)\]/g, (m, a) => '<span class="a' + (NA.test(a) ? ' na' : '') + '">' + a + '</span>').replace(/\[w:([^\]]+)\]/g, '<span class="w">$1</span>').replace(/\[(?:d|n):([^\]]+)\]/g, "$1")
+      .replace(/\*\*\*(.+?)\*\*\*/g, "<strong><em>$1</em></strong>").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/__(.+?)__/g, "<u>$1</u>");
+    const dates = s => s.replace(/\((\d{3,4}[^()]*)\)/g, '(<span class="dt">$1</span>)');
+    const pill = sp => { const lim = sp.sens === "limite"; return '<span class="pill ' + (lim ? 'lim' : sp.sens) + '">' + esc(sp.lab || (lim ? "Limite" : sp.sens === "non" ? "Non" : sp.sens === "nuance" ? "Nuance" : "Oui")) + '</span>'; };
+    const prose = sp => { const lim = sp.sens === "limite"; let t = (sp.t || "").replace(/^je veux montrer que\s*/i, ""); t = (t.charAt(0).toUpperCase() + t.slice(1)).replace(/\.$/, "") + ".";
+      let o = '<div class="sp' + (lim ? ' lim' : '') + '"><h4>' + pill(sp) + ' ' + F(t) + '</h4>';
+      (sp.p || []).forEach(p => { const L = String(p).split("\n"), m = L[0].match(/^\[a:([^\]]+)\],?\s*(.*)$/); let rest = L;
+        if (m) { o += '<p class="src">' + F("[a:" + m[1] + "]") + (m[2] ? ", " + dates(F(m[2])) : "") + '</p>'; rest = L.slice(1); }
+        rest.forEach((x, i) => { o += '<p' + (m && !i ? ' class="these"' : '') + '>' + F(x.replace(/^__Limite__\s*:\s*/, "")) + '</p>'; }); });
+      if (sp.cit) o += '<blockquote>' + F(sp.cit.t) + '<cite>' + F(sp.cit.src) + '</cite></blockquote>';
+      (sp.ex || []).forEach(z => { const k = z.indexOf(" → "); o += '<div class="ex">' + (k > 0 ? F(z.slice(0, k)) + '<span class="arr"> → ' + F(z.slice(k + 3)) + '</span>' : F(z)) + '</div>'; });
+      if (sp.clair) o += '<p class="clair"><span class="lab">En clair</span> ' + F(sp.clair) + '</p>';
+      return o + '</div>'; };
+    const debs = e.dossier.blocs.filter(b => b.type === "debat"), qs = []; debs.forEach(b => { if (b.ti && !qs.includes(b.ti)) qs.push(b.ti); });
+    const defs = []; debs.forEach(b => b.sp.forEach(sp => (sp.def || []).forEach(x => { if (!defs.some(y => y.m === x.m)) defs.push(x); })));
+    let h = '<header class="cover"><p class="kick">Culture G · ' + esc(themeNom || "") + ' · ' + esc(e.code || "") + '</p><h1>' + esc(e.nom) + '</h1><p class="q">' + F(e.question || "") + '</p><p class="chapo">' + F(e.dossier.chapo || "") + '</p></header>';
+    if (defs.length) h += '<section class="voc"><h2>Vocabulaire</h2><div class="defs">' + defs.map(x => '<p><b>' + esc(x.m) + '</b> ' + F(x.d) + '</p>').join("") + '</div></section>';
+    qs.forEach((q, qi) => { h += '<section class="deb"><p class="kick">Débat ' + (qi + 1) + '</p><h2>' + F(q) + '</h2>';
+      debs.filter(b => b.ti === q).forEach(b => { const aut = b.auteur || b.titre; let rep = (b.reponse || "").replace(/^[^:]{1,48}\s:\s*/, ""); rep = rep.charAt(0).toUpperCase() + rep.slice(1);
+        const camp = b.sp.find(x => x.sens !== "limite") || b.sp[0];
+        h += '<article class="aut"><h3 class="' + (NA.test(aut) ? 'na' : '') + '">' + esc(aut) + '</h3>' + (rep ? '<p class="rep">' + pill(camp) + ' ' + F(rep) + '</p>' : '') + b.sp.map(prose).join("");
+        if (b.diss) h += '<div class="diss"><span class="lab">En dissertation</span>' + (b.diss.montre ? '<p>' + F(b.diss.montre) + '</p>' : '') + (b.diss.phrase ? '<p class="ph">' + F(b.diss.phrase) + '</p>' : '') + '</div>';
+        if ((b.liens || []).length) h += '<div class="liens"><span class="lab">Liens</span>' + b.liens.map(l => '<p><b class="s">' + esc(l.sens) + '</b> <b class="n' + (NA.test(l.nom) ? ' na' : '') + '">' + esc(l.nom) + '</b> ' + F(l.idee) + '</p>').join("") + '</div>';
+        h += '</article>'; }); h += '</section>'; });
+    const titre = (e.code ? e.code + " - " : "") + e.nom;
+    const doc = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>' + esc(titre) + '</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300..700;1,300..700&display=swap"><style>' + "@page{size:A4;margin:16mm} :root { --accent: #6b1424; --auth: #ec5c07; --date: #38761d; --muted: #6b6b68; --line: #e2e0dc; --ex: #efefed; }\n* { box-sizing: border-box; }\nhtml { -webkit-print-color-adjust: exact; print-color-adjust: exact; }\nbody { margin: 0; font-family: \"Archivo\", \"Helvetica Neue\", Arial, sans-serif; font-size: 10.5pt; line-height: 1.5; color: #161616; }\np { margin: 0 0 5pt; }\n.a { color: var(--auth); font-weight: 700; }\n.a.na { color: inherit; }\n.w { color: var(--auth); font-style: italic; }\n.dt { color: var(--date); font-weight: 700; }\nstrong { font-weight: 700; }\nu { text-decoration: none; font-weight: 700; color: var(--accent); }\n.kick { margin: 0 0 4pt; font-size: 7.5pt; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }\n.cover { padding-bottom: 12pt; border-bottom: 1px solid #161616; margin-bottom: 14pt; }\n.cover h1 { margin: 2pt 0 4pt; font-size: 30pt; line-height: 1; letter-spacing: -.03em; }\n.cover .q { font-size: 14pt; font-weight: 600; margin: 0 0 8pt; }\n.cover .chapo { font-size: 10.5pt; color: #333; margin: 0; }\nh2 { font-size: 17pt; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 10pt; }\n.voc h2 { font-size: 12pt; }\n.defs { columns: 2; column-gap: 16pt; }\n.defs p { break-inside: avoid; font-size: 9.5pt; margin: 0 0 6pt; }\n.defs b { display: block; }\n.deb { break-before: page; }\n.aut { margin: 0 0 16pt; padding-top: 10pt; border-top: 1px solid var(--line); }\n.deb > h2 + .aut { border-top: 0; padding-top: 0; }\n.aut h3 { margin: 0 0 4pt; font-size: 16pt; line-height: 1.1; letter-spacing: -.02em; color: var(--auth); break-after: avoid; }\n.aut h3.na { color: #161616; }\n.rep { font-size: 11pt; font-weight: 600; margin: 0 0 8pt; break-after: avoid; }\n.pill { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 1.5pt 7pt; border-radius: 99px; border: 1px solid #161616; vertical-align: 1pt; margin-right: 4pt; }\n.pill.non { background: #161616; color: #fff; }\n.pill.lim, .pill.limite { border-color: var(--accent); color: var(--accent); }\n.sp { margin: 0 0 9pt; }\n.sp h4 { margin: 0 0 4pt; font-size: 10.5pt; line-height: 1.35; break-after: avoid; }\n.src { font-size: 9pt; color: var(--muted); margin: 0 0 2pt; break-after: avoid; }\n.these { font-weight: 600; }\nblockquote { margin: 3pt 0 6pt; padding: 1pt 0 1pt 10pt; border-left: 2.5pt solid var(--accent); font-style: italic; }\nblockquote cite { display: block; font-size: 8.5pt; font-style: normal; color: var(--muted); }\n.ex { background: var(--ex); border-radius: 7pt; padding: 6pt 9pt; margin: 4pt 0 6pt; font-size: 9.5pt; break-inside: avoid; }\n.ex .arr { color: #333; }\n.clair { font-size: 9.5pt; border: 1px solid var(--line); border-radius: 7pt; padding: 5pt 9pt; break-inside: avoid; }\n.lab { font-size: 7pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-right: 4pt; }\n.diss, .liens { margin: 6pt 0 0; padding: 7pt 10pt; border: 1px solid var(--line); border-radius: 7pt; font-size: 9.5pt; break-inside: avoid; }\n.diss .lab, .liens .lab { display: block; margin-bottom: 3pt; }\n.diss .ph { font-style: italic; margin: 0; }\n.liens p { margin: 0 0 2pt; }\n.liens .s { display: inline-block; width: 12pt; color: var(--accent); }\n.liens .n { color: var(--auth); }\n.liens .n.na { color: #161616; }\n" + '</style></head><body>' + h + '</body></html>';
+    const w = window.open("", "_blank");
+    if (!w) { toast("Autorise les fenêtres pop-up pour télécharger le PDF"); return; }
+    w.document.open(); w.document.write(doc); w.document.close();
+    const go = () => setTimeout(() => { w.focus(); w.print(); }, 300);
+    if (w.document.fonts && w.document.fonts.ready) w.document.fonts.ready.then(go, go); else w.onload = go;
+  }
   // ---- Cartes mentales CG : même moteur que les cartes ESH, tout en noir sauf auteurs et œuvres ----
   async function cgCartes(cg, base, back, sub) {
     const dispo = (cg.cartes || []).map(id => cg.enjeux.find(e => e.id === id)).filter(Boolean);
@@ -2683,7 +2718,8 @@ a.rail-box:hover .t { color: var(--accent); }
     } else {
     let h = '<div class="cg-app dbf" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base, cg.theme);
     h += '<p class="label cg-kick">Culture G' + (e.code ? ' / ' + esc(e.code) : '') + ' / ' + esc(e.nom) + '</p><h1 class="cg-title">' + esc(e.question || e.nom) + '</h1>';
-    h += '<p class="cg-intro">' + fmt(e.dossier.chapo) + '</p>';
+    h += '<p class="cg-intro">' + fmt(e.dossier.chapo) + '</p>'
+    h += '<p class="cg-pdfl"><button type="button" class="cm-btn" id="cg-pdf">↓ PDF du thème</button></p>';
     if (defs.length) h += '<section class="cg-voc"><h2 class="cg-h2">Vocabulaire</h2><div class="cg-voc-grid">' + defs.map(d => '<div class="cg-glass cg-vc"><span class="t">' + esc(d.m) + '</span><span class="d">' + F(d.d) + '</span></div>').join("") + '</div></section>';
     let qSel = 0;
     try { qSel = Math.min(Math.max(qs.length - 1, 0), Math.max(0, +(sessionStorage.getItem("cgq:" + e.id) || 0))); } catch (er) {}
@@ -2703,6 +2739,7 @@ a.rail-box:hover .t { color: var(--accent); }
     h += notesBox((isPeak ? "dossierp:" : "dossier:") + e.id, e.nom) + '</div></div>';
     app.innerHTML = h; window.scrollTo(0, 0);
     }
+    { const pb = document.getElementById("cg-pdf"); if (pb) pb.addEventListener("click", () => cgThemePdf(e, cg.theme)); }
     const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
     card.querySelectorAll(".cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.q;
       card.querySelectorAll(".cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
