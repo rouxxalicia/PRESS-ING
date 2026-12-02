@@ -729,6 +729,66 @@ body.fs-lock { overflow: hidden; }
 .cg-pblk .cg-ex2.dbf-body, .cg-pq.dbf-body { display: block !important; }
 .cg-pp .dbf-body { display: inline !important; flex-direction: initial; gap: 0; }
 .cg-plead { display: inline; }
+/* ---- Accueil Culture G ---- */
+.ch-top { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 20px 0 4px; }
+.ch-top h1 { margin: 0; font-size: 28px; font-weight: 650; letter-spacing: -.02em; color: var(--fg); }
+.ch-top h1 small { font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-right: 12px; }
+.ch-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; font-size: 13px; }
+.ch-seg a { padding: 5px 13px; border-radius: 999px; color: var(--muted); text-decoration: none; }
+.ch-seg a.on { background: var(--accent); color: #fff; }
+.ch-mot { margin-left: auto; border: 0; background: none; padding: 0; font: inherit; font-size: 14px; color: var(--accent); cursor: pointer; }
+.ch-mot:hover { text-decoration: underline; }
+.ch-sens { border-bottom: 1px solid var(--line); padding: 8px 0 14px; }
+.ch-sens div { display: flex; gap: 14px; padding: 8px 0; font-size: 15px; line-height: 1.55; }
+.ch-sens b { color: var(--accent); width: 14px; flex: none; }
+.ch-sens .ch-ex { color: var(--muted); font-style: normal; display: block; font-size: 14px; }
+.ch-search { display: flex; align-items: center; gap: 10px; border-bottom: 1.5px solid var(--fg); padding: 12px 2px; margin: 18px 0 6px; color: var(--muted); }
+.ch-search input { border: 0; outline: 0; flex: 1; background: none; font: inherit; font-size: 18px; color: var(--fg); }
+.ch-line { border-top: 1px solid var(--line); padding: 18px 0 10px; }
+.ch-search + .ch-line { border-top: 0; }
+.ch-lh { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.ch-lh h2 { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.ch-lh span { font-size: 12.5px; color: var(--muted); }
+.ch-nav { margin-left: auto; display: flex; gap: 6px; }
+.ch-nav button { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg, #fff); color: var(--fg); cursor: pointer; font: inherit; font-size: 13px; }
+.ch-nav button:hover { border-color: var(--accent); color: var(--accent); }
+.ch-rail { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; padding: 4px 2px 20px; }
+.ch-rail::-webkit-scrollbar { display: none; }
+.ch-tc { flex: none; scroll-snap-align: start; width: 300px; border-radius: 20px; padding: 18px 18px 8px; background: var(--bg, #fff); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 28px -22px rgba(60,20,25,.45); position: relative; display: flex; flex-direction: column; }
+.ch-tc::before { content: ""; position: absolute; left: 18px; top: 0; width: 28px; height: 3px; border-radius: 0 0 3px 3px; background: var(--accent); }
+.ch-tc .k { font-size: 10.5px; font-weight: 700; letter-spacing: .13em; color: var(--accent); margin-top: 4px; }
+.ch-tc .nm { font-size: 19px; font-weight: 650; letter-spacing: -.015em; margin: 2px 0 10px; line-height: 1.2; color: var(--fg); text-decoration: none; }
+.ch-tc .nm:hover { color: var(--accent); }
+.ch-q { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.35; color: var(--fg); text-decoration: none; }
+.ch-q span { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; color: var(--accent); border: 1px solid var(--line); transition: background .2s, color .2s; }
+.ch-q:hover { color: var(--accent); }
+.ch-q:hover span { background: var(--accent); color: #fff; border-color: var(--accent); }
+.ch-aut { display: flex; align-items: baseline; justify-content: space-between; text-decoration: none; color: var(--fg); padding: 2px 0 6px; }
+.ch-aut b { font-size: 24px; font-weight: 650; letter-spacing: -.02em; }
+.ch-aut b span { color: var(--accent); transition: margin .2s; }
+.ch-aut:hover b { color: var(--accent); }
+.ch-aut > span { font-size: 14px; color: var(--muted); }
+.ch-shelf { display: flex; align-items: flex-end; gap: 6px; padding: 0 8px; border-bottom: 2px solid var(--fg); height: 330px; overflow-x: auto; scrollbar-width: none; }
+.ch-sp { flex: none; width: 54px; border-radius: 3px 3px 1px 1px; background: var(--bg, #fff); border: 1px solid var(--line); border-bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 14px 0 12px; text-decoration: none; transition: transform .25s, opacity .2s; box-shadow: inset -6px 0 8px -6px rgba(0,0,0,.12); overflow: hidden; }
+.ch-sp:nth-child(2n) { background: var(--soft); }
+.ch-sp:hover { transform: translateY(-10px); }
+.ch-sp.dim { opacity: .25; }
+.ch-sp .t { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 14px; font-weight: 650; color: var(--accent); white-space: nowrap; }
+.ch-sp .a { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.ch-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.ch-tools a { border: 1px solid var(--line); border-radius: 999px; padding: 9px 15px; font-size: 14.5px; text-decoration: none; color: var(--fg); }
+.ch-tools a:hover { border-color: var(--accent); color: var(--accent); }
+/* liste des auteurs, de A à Z */
+.au-rows { margin-top: 10px; }
+.au-let2 { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--accent); margin: 20px 0 2px; }
+.au-row { display: grid; grid-template-columns: 240px 170px minmax(0, 1fr) 20px; gap: 16px; align-items: baseline; padding: 13px 0; border-top: 1px solid var(--line); text-decoration: none; color: var(--fg); }
+.au-row b { font-size: 18px; font-weight: 650; transition: color .2s; }
+.au-row .d { font-size: 13px; color: var(--muted); }
+.au-row .i { font-size: 15px; color: var(--muted); line-height: 1.45; }
+.au-row .x { color: var(--accent); opacity: 0; transition: opacity .2s; }
+.au-row:hover b { color: #ec5c07; }
+.au-row:hover .x { opacity: 1; }
+@media (max-width: 760px) { .au-row { grid-template-columns: 1fr; gap: 2px; } .au-row .x { display: none; } .ch-mot { margin-left: 0; } }
 /* ---- Fiches auteurs (CG) ---- */
 .au-search { display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 13px 22px; margin: 22px 0 26px; max-width: 720px; color: var(--muted); }
 .au-search input { border: 0; outline: 0; background: none; font: inherit; font-size: 17px; flex: 1; color: var(--fg); }
@@ -2409,6 +2469,34 @@ a.rail-box:hover .t { color: var(--accent); }
   function cgTabs(cur) { return '<nav class="subtabs label" aria-label="Culture générale"><a href="#cg"' + (cur === "cg" ? ' aria-current="page"' : '') + '>Mon cours</a><a href="#cg-peaknews"' + (cur === "cg-peaknews" ? ' aria-current="page"' : '') + '>PeakNews</a></nav>'; }
   // fiche de thème en philo : style appli, cartes de verre qu'on fait glisser, un bloc dépliable par auteur
   const BULB = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>';
+  // ---- Accueil Culture G (mon cours) : recherche, débats par thème, auteurs, œuvres en tranches ----
+  function cgHome(cg, base, back) {
+    const norm = x => String(x || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    const SF = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+    const themes = cg.enjeux.filter(e => e.code).map(e => { const qs = []; ((e.dossier || {}).blocs || []).forEach(b => { if (b.type === "debat" && b.ti && !qs.includes(b.ti)) qs.push(b.ti); }); return { e, qs }; });
+    const nDeb = themes.reduce((s, t) => s + t.qs.length, 0);
+    const oeuvres = cg.refs.filter(r => r.rub !== "dissertations" && r.rub !== "auteurs");
+    let h = '<div class="narrow cg-wide ch">' + back("#referentiel", "Référentiel");
+    h += '<div class="ch-top"><h1><small>Culture G</small>' + esc(cg.theme) + '</h1><nav class="ch-seg" aria-label="Culture générale"><a href="#cg" class="on">Mon cours</a><a href="#cg-peaknews">PeakNews</a></nav>' + ((cg.sens || []).length ? '<button type="button" class="ch-mot" aria-expanded="false">Le mot « humanité » · ' + cg.sens.length + ' sens ▾</button>' : '') + '</div>';
+    if ((cg.sens || []).length) h += '<div class="ch-sens" hidden>' + cg.sens.map((x, i) => '<div><b>' + (i + 1) + '</b><span><strong>' + esc(x.s) + '</strong> · ' + SF(x.d) + (x.ex ? ' <em class="ch-ex">' + SF(x.ex) + '</em>' : '') + '</span></div>').join("") + '</div>';
+    h += '<label class="ch-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="ch-q" placeholder="Chercher un débat ou une œuvre…" autocomplete="off"></label>';
+    h += '<section class="ch-line"><div class="ch-lh"><h2>Débats</h2><span id="ch-nd">' + nDeb + ' débats · ' + themes.length + ' thèmes</span><div class="ch-nav"><button type="button" data-d="-1" aria-label="Thèmes précédents">←</button><button type="button" data-d="1" aria-label="Thèmes suivants">→</button></div></div><div class="ch-rail" id="ch-deb">';
+    h += themes.map(t => '<div class="ch-tc" data-e="' + t.e.id + '"><span class="k">' + esc(t.e.code) + '</span><a class="nm" href="#' + base + '/e/' + t.e.id + '">' + esc(t.e.nom) + '</a>' + t.qs.map((q, i) => '<a class="ch-q" data-e="' + t.e.id + '" data-i="' + i + '" data-s="' + esc(norm(q + " " + t.e.nom)) + '" href="#' + base + '/e/' + t.e.id + '">' + esc(q) + '<span aria-hidden="true">→</span></a>').join("") + '</div>').join("");
+    h += '</div><p class="muted ch-vide" hidden>Aucun débat pour cette recherche.</p></section>';
+    if ((cg.auteurs || []).length) h += '<section class="ch-line"><a class="ch-aut" href="#' + base + '/auteurs"><b>Auteurs <span aria-hidden="true">→</span></b><span>' + cg.auteurs.length + ' auteurs, de A à Z</span></a></section>';
+    if (oeuvres.length) h += '<section class="ch-line"><div class="ch-lh"><h2>Œuvres</h2><span>' + oeuvres.length + '</span></div><div class="ch-shelf">' + oeuvres.map((r, i) => { const s = String(r.sous || "").split(" · "); return '<a class="ch-sp" data-s="' + esc(norm(r.titre + " " + r.sous)) + '" style="height:' + (Math.min(300, Math.max(190, 7.4 * (r.titre.length + (s[0] || "").length) + 60)) + [0, 14, 6, 20][i % 4]) + 'px" href="#' + base + '/f/' + r.id + '" title="' + esc(r.titre + (r.sous ? " · " + r.sous : "")) + '"><span class="t">' + esc(r.titre) + '</span><span class="a">' + esc(s[0] || "") + '</span></a>'; }).join("") + '</div></section>';
+    h += '<section class="ch-line"><div class="ch-lh"><h2>Outils</h2></div><div class="ch-tools"><a href="#cg/definitions">Les définitions</a><a href="#cg/cartes">Cartes mentales</a><a href="#' + base + '/enjeux">Références par thème</a>' + cg.rubriques.filter(r => r.id !== "auteurs" && (cg.refs.some(x => x.rub === r.id)) && r.id !== "litterature" && r.id !== "films").map(r => '<a href="#' + base + '/' + r.id + '">' + esc(r.nom) + '</a>').join("") + '</div></section></div>';
+    app.innerHTML = h; window.scrollTo(0, 0);
+    const mot = app.querySelector(".ch-mot"); if (mot) mot.onclick = () => { const s = app.querySelector(".ch-sens"); s.hidden = !s.hidden; mot.setAttribute("aria-expanded", !s.hidden); mot.textContent = mot.textContent.replace(/[▾▴]/, s.hidden ? "▾" : "▴"); };
+    app.querySelectorAll(".ch-q").forEach(a => a.addEventListener("click", () => { try { sessionStorage.setItem("cgq:" + a.dataset.e, a.dataset.i); } catch (er) {} }));
+    const rail = document.getElementById("ch-deb");
+    app.querySelectorAll(".ch-nav button").forEach(b => b.onclick = () => rail.scrollBy({ left: +b.dataset.d * 560, behavior: "smooth" }));
+    const q = document.getElementById("ch-q");
+    q.addEventListener("input", () => { const v = norm(q.value.trim()); let n = 0;
+      app.querySelectorAll(".ch-tc").forEach(c => { let k = 0; c.querySelectorAll(".ch-q").forEach(a => { const ok = !v || a.dataset.s.includes(v); a.hidden = !ok; if (ok) k++; }); c.hidden = !k; n += k; });
+      document.getElementById("ch-nd").textContent = n + " débat" + (n > 1 ? "s" : ""); app.querySelector(".ch-vide").hidden = n > 0;
+      app.querySelectorAll(".ch-sp").forEach(s => { s.classList.toggle("dim", !!v && !s.dataset.s.includes(v)); }); });
+  }
   // ---- Rubrique « Les auteurs » (CG) : liste alphabétique + fiche auteur ----
   function cgAuteurs(cg, base, back, sub) {
     const L = (cg.auteurs || []).slice().sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
@@ -2420,16 +2508,16 @@ a.rail-box:hover .t { color: var(--accent); }
     const a = sub[0] ? L.find(x => x.id === sub[0]) : null;
     if (!a) {
       let h = '<div class="narrow cg-wide au-list">' + back("#" + base, cg.theme) + '<div class="page-head"><span class="label muted">' + L.length + ' auteurs</span><h1>Les auteurs</h1><p class="muted" style="margin:4px 0 0">Les grands penseurs du thème : qui ils sont, ce qu\'ils disent de l\'humanité, et où les mobiliser.</p></div>';
-      h += '<label class="au-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="au-q" placeholder="Chercher un auteur, une idée, une œuvre…" autocomplete="off" aria-label="Chercher un auteur"></label><div class="au-grid-l">';
+      h += '<label class="au-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="au-q" placeholder="Chercher un auteur, une idée, une œuvre…" autocomplete="off" aria-label="Chercher un auteur"></label><div class="au-rows">';
       let let0 = "";
-      L.forEach(x => { const l = norm(x.nom).charAt(0).toUpperCase(); if (l !== let0) { let0 = l; h += '<div class="au-let" data-let="' + l + '">' + l + '</div>'; }
-        h += '<a class="au-card" data-let="' + l + '" data-q="' + esc(norm([x.nom, x.idee, x.qui, JSON.stringify(x.sec), JSON.stringify(x.mob)].join(" "))) + '" href="#' + base + '/auteurs/' + x.id + '"><span class="n">' + esc(x.nom) + '</span><span class="d">' + esc(x.dates) + '</span><span class="i">' + AF(x.idee) + '</span></a>'; });
+      L.forEach(x => { const l = norm(x.nom).charAt(0).toUpperCase(); if (l !== let0) { let0 = l; h += '<div class="au-let2" data-let="' + l + '">' + l + '</div>'; }
+        h += '<a class="au-row" data-let="' + l + '" data-q="' + esc(norm([x.nom, x.idee, x.qui, JSON.stringify(x.sec), JSON.stringify(x.mob)].join(" "))) + '" href="#' + base + '/auteurs/' + x.id + '"><b>' + esc(x.nom) + '</b><span class="d">' + esc(x.dates) + '</span><span class="i">' + AF(x.idee) + '</span><span class="x">→</span></a>'; });
       h += '</div><p class="muted au-vide" hidden>Aucun auteur pour cette recherche.</p></div>';
       app.innerHTML = h; window.scrollTo(0, 0);
       const q = document.getElementById("au-q");
       q.addEventListener("input", () => { const v = norm(q.value.trim()); let n = 0; const vis = {};
-        app.querySelectorAll(".au-card").forEach(c => { const ok = !v || c.dataset.q.includes(v); c.hidden = !ok; if (ok) { n++; vis[c.dataset.let] = 1; } });
-        app.querySelectorAll(".au-let").forEach(l => l.hidden = !vis[l.dataset.let]); app.querySelector(".au-vide").hidden = n > 0; });
+        app.querySelectorAll(".au-row").forEach(c => { const ok = !v || c.dataset.q.includes(v); c.hidden = !ok; if (ok) { n++; vis[c.dataset.let] = 1; } });
+        app.querySelectorAll(".au-let2").forEach(l => l.hidden = !vis[l.dataset.let]); app.querySelector(".au-vide").hidden = n > 0; });
       return;
     }
     // frise : tous les auteurs dans l'ordre chronologique, à intervalles réguliers
@@ -2583,6 +2671,7 @@ a.rail-box:hover .t { color: var(--accent); }
     const nCache = cg0.refs.length - cg0.refs.filter(x => !caches[pref + x.id]).length;
     const rubNom = id => (cg.rubriques.find(r => r.id === id) || {}).nom || "";
     const back = (href, txt) => '<a class="back label" href="' + href + '">← ' + txt + '</a>';
+    if (!parts.length && !isPeak && (cg.auteurs || []).length) { cgHome(cg, base, back); return; }
     if (!parts.length) {
       let h = '<div class="narrow cg-wide">' + back("#referentiel", "Référentiel") + '<div class="cg-head"><span class="label muted">Culture générale · ' + esc(cg.annee) + '</span><h1>' + esc(cg.theme) + '</h1><p>' + esc(cg.desc || "Le thème de l'année, référence par référence : ce qu'il faut savoir décrire, ce que ça montre, et où le placer dans une copie.") + '</p></div>' + cgTabs(base);
       const themes = cg.enjeux.filter(e => e.code);
