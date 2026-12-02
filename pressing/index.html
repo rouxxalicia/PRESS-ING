@@ -365,6 +365,33 @@ body.rx-open .rx-sheet { transform: none; }
 @media (prefers-reduced-motion: reduce) { .rx-gl, .rx-sheet { transition: none; } }
 
 /* Référentiel : carrousel de cartes en verre */
+.rph { --rph-red: #d83650; position: relative; min-height: calc(100svh - 64px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px; color: #fff; background: radial-gradient(ellipse at 50% -10%, #262024 0%, #121212 42%, #0b0b0b 100%); width: 100vw; margin-left: calc(50% - 50vw); margin-bottom: -80px; overflow-x: hidden; }
+.rph-h { text-align: center; margin-bottom: 42px; }
+.rph-sub { display: block; font-size: 10px; letter-spacing: .25em; color: #929292; text-transform: uppercase; margin-bottom: 12px; font-weight: 600; }
+.rph-h h1 { margin: 0; font-size: clamp(28px, 4vw, 42px); font-weight: 400; letter-spacing: -.045em; color: #fff; }
+.rph-cards { display: flex; gap: 36px; perspective: 1200px; margin-bottom: 30px; }
+.rph-card { width: 320px; height: 500px; border: 1px solid #ffffff17; border-radius: 30px; background: linear-gradient(150deg, #ffffff0b, #ffffff03); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); box-shadow: 0 30px 65px #0007; overflow: hidden; position: relative; transition: .45s cubic-bezier(.2,.8,.2,1); display: flex; flex-direction: column; color: #fff; text-decoration: none; }
+.rph-v { height: 220px; position: relative; overflow: hidden; flex-shrink: 0; background: #181818; }
+.rph-v img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s cubic-bezier(.2,.8,.2,1); filter: saturate(.75) contrast(1.05); }
+.rph-v::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, #121212 100%); }
+.rph-i { position: absolute; z-index: 2; top: 18px; left: 18px; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; border: 1px solid #ffffff40; background: #09090980; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); padding: 6px 9px; border-radius: 6px; }
+.rph-c { padding: 6px 26px 24px; display: flex; flex-direction: column; flex: 1; position: relative; }
+.rph-dot { position: absolute; right: 24px; top: 5px; width: 5px; height: 5px; border-radius: 50%; background: var(--rph-red); box-shadow: 0 0 12px var(--rph-red); }
+.rph-cat { font-size: 9px; letter-spacing: .15em; text-transform: uppercase; color: #929292; margin-bottom: 9px; }
+.rph-card h2 { margin: 0 0 16px; font-size: 43px; line-height: 1; letter-spacing: -.055em; color: var(--rph-red); font-weight: 700; text-transform: uppercase; }
+.rph-d { margin: 0; font-size: 13px; line-height: 1.65; color: #b8b8b8; font-weight: 300; max-width: 95%; }
+.rph-f { margin-top: auto; padding-top: 18px; border-top: 1px solid #ffffff10; display: flex; justify-content: space-between; align-items: center; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: #929292; }
+.rph-ar { color: var(--rph-red); font-size: 20px; transition: .3s; }
+.rph-card:hover { transform: translateY(-10px); border-color: #ffffff38; background: #ffffff0d; }
+.rph-card:hover img { transform: scale(1.07); }
+.rph-card:hover .rph-ar { transform: translateX(5px); }
+.rph-r { transform: rotateY(-13deg) rotateZ(3deg) translateX(-18px) scale(.94); opacity: .72; }
+.rph-r:hover { transform: rotateY(0) rotateZ(0) translateX(-18px) scale(.97); opacity: 1; }
+.rph-more { display: flex; gap: 10px; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #5f5f5f; }
+.rph-more a { color: #929292; text-decoration: none; }
+.rph-more a:hover { color: #fff; }
+@media (max-width: 760px) { .rph { justify-content: flex-start; padding: 50px 20px; } .rph-cards { flex-direction: column; gap: 24px; perspective: none; } .rph-card { width: min(100%, 360px); height: 490px; } .rph-r { transform: none; opacity: 1; } .rph-r:hover { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .rph * , .rph-card { transition: none !important; } }
 .hub { position: relative; min-height: calc(100svh - 140px); display: flex; flex-direction: column; justify-content: center; gap: 26px; padding-block: 36px 28px; overflow: hidden; margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
 .hub-bg { position: absolute; inset: 0; pointer-events: none; }
 .hub-bg i { position: absolute; border-radius: 50%; filter: blur(50px); }
@@ -3162,42 +3189,20 @@ a.rail-box:hover .t { color: var(--accent); }
     card.querySelectorAll(".dbf-body").forEach(el => { el.tabIndex = 0; const tg = () => { if (card.classList.contains("dbf-hide")) el.classList.toggle("open"); }; el.addEventListener("click", tg); el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tg(); } }); });
   }
 
-  // Référentiel : choix de la matière (carrousel de cartes en verre)
+  // Référentiel : choix de la matière (deux cartes photo sur fond sombre)
   async function viewRefHub() {
-    let nE = "", nC = "", nP = "";
+    let nE = "", nC = "";
     try { nE = (await referentiel()).fiches.length + " fiches"; } catch (e) {}
     try { const cg = await cgData(); nC = cg.refs.length + " références"; } catch (e) {}
-    try { const cgp = await cgData("peaknews"); nP = cgp.refs.length + " références"; } catch (e) {}
     const cards = [
-      { href: "#referentiel/esh", k: "I", t: "ESH", s: "Économie · Sociologie · Histoire", d: "Les fiches d'auteurs et de théories, les cartes mentales de chaque leçon et les débats.", n: nE },
-      { href: "#cg", k: "II", t: "Culture G.", s: "L'Humanité", d: "Auteurs, poèmes, romans, tableaux, films, rangés par enjeu.", n: nC },
-      { href: "#cg-peaknews", k: "III", t: "PeakNews", s: "Culture G. · L'Humanité", d: "Les titres et 15 enjeux de référence extraits de PeakNews.", n: nP },
-      { href: "#notes", k: "IV", t: EDIT() ? "Mes notes" : "Notes", s: EDIT() ? "À toi d'écrire" : "Les notes d'Alicia", d: EDIT() ? "Écris, modifie, supprime : tout est publié pour ceux qui ont le code." : "Ses notes sur les fiches et ses notes libres.", n: Object.keys(notes).length + " notes" }
+      { href: "#referentiel/esh", i: "01 / ESH", img: "https://images.pexels.com/photos/799091/pexels-photo-799091.jpeg?auto=compress&w=900", alt: "Porte-conteneurs entrant au port de Hambourg au coucher du soleil", s: "Économie · Sociologie · Histoire", t: "ESH", d: "Les fiches d'auteurs et de théories, les cartes mentales de chaque leçon et les débats.", n: nE },
+      { href: "#cg", i: "02 / Culture G.", img: "img/ref-cg.jpg", alt: "Bibliothèque et rayonnages de livres", s: "L'Humanité", t: "Culture<br>G.", d: "Auteurs, poèmes, romans, tableaux, films, rangés par enjeu.", n: nC }
     ];
-    app.innerHTML = '<div class="hub"><div class="hub-bg" aria-hidden="true"><i></i><i></i><i></i></div>' +
-      '<div class="hub-head"><span class="label muted">Référentiel</span><h1>Que veux-tu réviser ?</h1></div>' +
-      '<div class="rail" id="rail">' + cards.map(c => '<a class="glass" href="' + c.href + '"><span class="g-sheen" aria-hidden="true"></span>' +
-        '<span class="label g-k">' + c.k + '</span><span class="g-s label">' + esc(c.s) + '</span><span class="g-t">' + esc(c.t) + '</span>' +
-        '<span class="g-d">' + esc(c.d) + '</span><span class="label g-n">' + esc(c.n) + ' <span>→</span></span></a>').join("") + '</div>' +
-      '<div class="rail-dots" id="rail-dots">' + cards.map((c, i) => '<button type="button" aria-label="' + esc(c.t) + '"' + (i === 0 ? ' aria-current="true"' : '') + '></button>').join("") + '</div></div>';
-    const rail = document.getElementById("rail"), items = [...rail.children], dots = [...document.getElementById("rail-dots").children];
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function paint() {
-      const mid = rail.scrollLeft + rail.clientWidth / 2; let best = 0, bd = 1e9;
-      items.forEach((el, i) => {
-        const c = el.offsetLeft + el.offsetWidth / 2, dist = (c - mid) / el.offsetWidth, a = Math.min(Math.abs(dist), 1.2);
-        if (Math.abs(c - mid) < bd) { bd = Math.abs(c - mid); best = i; }
-        if (!reduce) el.style.transform = "perspective(900px) rotateY(" + (-dist * 18).toFixed(2) + "deg) scale(" + (1 - a * 0.12).toFixed(3) + ")";
-        el.style.opacity = (1 - a * 0.35).toFixed(2);
-        el.style.setProperty("--sx", (50 - dist * 60).toFixed(1) + "%");
-      });
-      dots.forEach((d, i) => i === best ? d.setAttribute("aria-current", "true") : d.removeAttribute("aria-current"));
-    }
-    rail.addEventListener("scroll", () => requestAnimationFrame(paint), { passive: true });
-    window.addEventListener("resize", paint);
-    dots.forEach((d, i) => d.addEventListener("click", () => rail.scrollTo({ left: items[i].offsetLeft - (rail.clientWidth - items[i].offsetWidth) / 2, behavior: reduce ? "auto" : "smooth" })));
-    items.forEach(el => el.addEventListener("pointermove", e => { const r = el.getBoundingClientRect(); el.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%"); el.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%"); }));
-    paint();
+    app.innerHTML = '<div class="rph"><header class="rph-h"><span class="rph-sub">Référentiel</span><h1>Que veux-tu réviser ?</h1></header>' +
+      '<main class="rph-cards">' + cards.map((c, k) => '<a class="rph-card' + (k ? ' rph-r' : '') + '" href="' + c.href + '"><div class="rph-v"><img src="' + c.img + '" alt="' + esc(c.alt) + '" loading="eager"><span class="rph-i">' + esc(c.i) + '</span></div>' +
+        '<div class="rph-c"><i class="rph-dot"></i><span class="rph-cat">' + esc(c.s) + '</span><h2>' + c.t + '</h2><p class="rph-d">' + esc(c.d) + '</p><footer class="rph-f"><span>' + esc(c.n) + '</span><span class="rph-ar">→</span></footer></div></a>').join("") + '</main>' +
+      '<nav class="rph-more"><a href="#cg-peaknews">PeakNews</a><span>·</span><a href="#notes">' + (EDIT() ? "Mes notes" : "Notes") + '</a></nav></div>';
+    window.scrollTo(0, 0);
   }
 
   // Mode « Modifier » : bouton en haut, poubelles, texte modifiable au clic
