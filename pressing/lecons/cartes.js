@@ -160,7 +160,7 @@ function layoutVm(){
   const B = els.map(el=>({el, id:+el.dataset.id, d:+el.dataset.d, k:+(el.dataset.k ?? -1), p:+(el.dataset.p ?? -1), w:el.offsetWidth, h:el.offsetHeight, x:0, y:0, kids:[]}));
   const byId = {}; B.forEach(b=>byId[b.id]=b);
   B.forEach(b=>{ if(b.d>0){ b.par = byId[b.p]; b.par.kids.push(b); } });
-  const C = B[0], EX = 1.3, T = C.kids;
+  const C = B[0], EX = window.CartesEX || 1.3, T = C.kids;
   const sub = b => { const o=[b]; for(let i=0;i<o.length;i++) o.push(...o[i].kids); return o; };
   const wt = b => b._w ?? (b._w = Math.sqrt(b.w*b.h)/45 + b.kids.reduce((s,c)=>s+wt(c),0)*0.9);
   B.forEach(wt);

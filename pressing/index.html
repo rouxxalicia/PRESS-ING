@@ -2505,12 +2505,14 @@ a.rail-box:hover .t { color: var(--accent); }
           const sps = b.sp.filter(x => x.sens !== "limite"), ids = sps.slice(0, 2).map(x => clean(x.t));
           let ex = ""; if (nex < 2) { const x = sps.map(y => (y.ex || [])[0]).find(Boolean); if (x) { let t = String(x).split(" → ")[0].replace(/\*\*?/g, ""); if (t.length > 150) { const m = t.slice(0, 150).lastIndexOf(", "); t = t.slice(0, m > 60 ? m : 150) + "…"; } ex = "{e:" + clean(t) + "}"; nex++; } }
           map += "      " + head + " : " + ids.concat(ex ? [ex] : []).join(" · ") + "\n"; }); }); });
-    const lesson = { id: "cg-" + e.id, short: e.code, title: e.code + " · " + e.nom, vmaps: qs.map(q => [clean(q)]), map: map };
+    const fait = (cg.cartesMap || {})[e.id]; if (fait) map = fait;
+    const qv = fait ? fait.split("\n").filter(l => /^  \S/.test(l)).map(l => l.trim()) : qs.map(q => clean(q));
+    const lesson = { id: "cg-" + e.id, short: e.code, title: e.code + " · " + e.nom, vmaps: qv.map(q => [q]), map: map };
     app.innerHTML = '<div class="wrap-wide cg-noir">' + back("#" + base + "/cartes", "Cartes mentales") + '<div class="page-head"><span class="label muted">Carte mentale · ' + esc(e.code) + '</span><h1>' + esc(e.nom) + '</h1></div>' +
       '<section class="cm-stage" id="cm-stage" aria-label="Carte mentale"><div class="cm-picker" id="cm-picker"></div><div class="cm-bar">' +
       '<button type="button" class="cm-btn" id="cm-prev" aria-label="Débat précédent">←</button><span class="cm-where" id="cm-where"></span><button type="button" class="cm-btn" id="cm-next" aria-label="Débat suivant">→</button>' +
       '<button type="button" class="cm-btn" id="cm-hide" aria-pressed="false">Mode révision</button><button type="button" class="cm-btn" id="cm-zoom">Taille réelle</button><span class="sp"></span>' +
-      '<a class="cm-btn cm-pdf" href="data/cg/cartes/' + e.id + '.pdf" download="Carte mentale ' + esc(e.code + ' - ' + e.nom) + '.pdf">↓ PDF à assembler (4 feuilles)</a><button type="button" class="cm-btn" id="cm-fs" aria-pressed="false">⛶ Plein écran</button></div>' +
+      '<a class="cm-btn cm-pdf" href="data/cg/cartes/' + e.id + '.pdf" download="Carte mentale ' + esc(e.code + ' - ' + e.nom) + '.pdf">↓ PDF (une feuille par débat)</a><button type="button" class="cm-btn" id="cm-fs" aria-pressed="false">⛶ Plein écran</button></div>' +
       '<div class="vm-viewport" id="cm-viewport"><div class="vm-sizer" id="cm-sizer"><div class="vm-canvas" id="cm-canvas"></div></div></div></section></div>';
     window.scrollTo(0, 0);
     window.Cartes.mount(lesson, 0);
