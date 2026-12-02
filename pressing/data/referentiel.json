@@ -11328,6 +11328,308 @@
           ]
         }
       ]
+    },
+    {
+      "id": "club-climatique-nordhaus",
+      "nom": "Le club climatique et le prix du carbone",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "2013",
+      "auteur": "William Nordhaus",
+      "accroche": "Sans un prix universel du carbone ni sanctions commerciales contre les passagers clandestins, la transition climatique se heurte aux fuites de carbone.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**William Nordhaus**, *Le Casino climatique* (*The Climate Casino*, 2013), et son discours de réception du prix Nobel d'économie (2018).",
+            "Le climat est un **bien public mondial** : lorsqu'un pays réduit ses émissions, il supporte seul le coût économique immédiat tandis que tous profitent du bénéfice climatique. Dans ce **dilemme du prisonnier**, les États sont incités à se comporter en **passagers clandestins** (*free riders*), comme l'illustre la fragilité des accords volontaires sans contrainte."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un groupe de pays volontaires fixe un **prix minimal commun du carbone** (taxe ou marché de permis) pour internaliser l'externalité climatique.",
+            "Pour éviter que leurs entreprises ne perdent en compétitivité ou ne délocalisent vers des pays moins disants (**fuites de carbone**), les membres du club instaurent un **tarif douanier uniforme** sur les importations en provenance des pays non-membres.",
+            "Le coût de la non-participation dépasse ainsi l'avantage du comportement de passager clandestin, incitant les autres grandes économies à rejoindre progressivement le **club climatique**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette théorie explique pourquoi les politiques climatiques nationales ou purement volontaires restent insuffisantes face aux **émissions importées** et aux délocalisations industrielles. Elle justifie l'articulation entre **fiscalité écologique** et **politique commerciale** (comme le mécanisme d'ajustement carbone aux frontières de l'Union européenne) pour aligner les incitations économiques à l'échelle mondiale."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le MACF européen (2023-2026)",
+              "d": "L'Union européenne taxe le contenu carbone de certains produits importés (acier, ciment, aluminium) pour éviter la concurrence déloyale face au marché **EU ETS**."
+            },
+            {
+              "t": "La comptabilité en empreinte carbone",
+              "d": "Mesurer les **émissions importées** en plus des émissions territoriales met en lumière la responsabilité réelle des pays consommateurs nets."
+            },
+            {
+              "t": "Le modèle DICE de Nordhaus",
+              "d": "Modèle intégré économie-climat qui compare le coût des dommages climatiques au coût de la décarbonation pour définir une trajectoire optimale."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les tarifs douaniers climatiques risquent d'être perçus comme du **protectionnisme déguisé** par les pays émergents et de déclencher des guerres commerciales contraires aux règles de l'OMC. De plus, la théorie suppose qu'un prix unique du carbone suffit, alors que l'innovation verte exige aussi des **investissements publics** massifs et une compensation sociale pour les ménages modestes."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les émissions importées en France et en Europe",
+              "d": "Malgré la baisse des émissions territoriales depuis 2015, les émissions liées aux importations continuent de croître faute de régulation mondiale."
+            },
+            {
+              "t": "L'impasse des COP climatiques",
+              "d": "Le blocage d'accords contraignants illustre l'échec de la coopération purement volontaire sans mécanisme de sanction."
+            },
+            {
+              "t": "Les tensions UE–Chine sur les industries vertes",
+              "d": "Le mécanisme d'ajustement carbone aux frontières traduit une logique partielle de club climatique."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Arthur Cecil Pigou (1920)",
+              "idee": "le prix du carbone internalise l'externalité négative des émissions"
+            },
+            {
+              "sens": "=",
+              "nom": "Mancur Olson (1965)",
+              "idee": "l'action collective échoue sans incitation sélective face au passager clandestin"
+            },
+            {
+              "sens": "≠",
+              "nom": "Mariana Mazzucato (2013)",
+              "idee": "le signal-prix ne suffit pas, l'État doit orienter l'innovation par la politique industrielle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entreprises-publiques-rapport-nora",
+      "nom": "Efficacité et autonomie des entreprises publiques",
+      "categorie": "politiques",
+      "type": "Théorie",
+      "annee": "1967",
+      "auteur": "Simon Nora (Rapport Nora)",
+      "accroche": "Protégées de la concurrence et soumises à des tutelles politiques multiples, les entreprises publiques tendent à fonctionner en sous-régime sans critères clairs de gestion.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Simon Nora**, *Rapport sur les entreprises publiques* (dit **Rapport Nora**), remis au Premier ministre français en **1967**.",
+            "Après les nationalisations de la Libération (1945-1946), l'État français pilote directement de grands monopoles et groupes industriels. Le rapport dresse le constat que la confusion entre **missions de service public** et **gestion commerciale** nuit à la fois à l'efficacité productive et aux finances publiques."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Lorsqu'une entreprise publique bénéficie d'un statut protégé et de subventions automatiques, la **contrainte budgétaire** devient lâche et les incitations à l'efficacité diminuent.",
+            "L'État impose souvent des objectifs contradictoires (maintenir des tarifs bas, préserver l'emploi, investir) sans chiffrer le coût de chaque contrainte de **service public**.",
+            "Le rapport préconise de clarifier les comptes par des **contrats de programme**, d'accorder une réelle **autonomie de gestion** aux dirigeants et de soumettre les entreprises publiques du secteur concurrentiel aux mêmes règles que le secteur privé."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette analyse permet de nuancer l'opposition simpliste entre **nationalisation** et **privatisation** dans une dissertation sur le rôle économique de l'État. Elle montre que la propriété publique n'est pas intrinsèquement inefficace, mais qu'elle exige une gouvernance transparente, la séparation entre missions régaliennes et gestion marchande, et une évaluation rigoureuse de la rentabilité des capitaux publics."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les vagues de privatisations (1986 et 1993)",
+              "d": "L'État se désengage des secteurs concurrentiels (banque, industrie, télécoms) pour désendetter et soumettre les firmes à la discipline du marché."
+            },
+            {
+              "t": "La création de l'APE (2004)",
+              "d": "L'**Agence des participations de l'État** professionnalise le rôle d'État actionnaire en séparant sa fonction de régulateur et celle de propriétaire."
+            },
+            {
+              "t": "Le retour de l'État stratégique",
+              "d": "Depuis 2022, l'État renationalise EDF à 100 % et recapitalise des acteurs jugés stratégiques (Eutelsat, ASN) au nom de la souveraineté."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La recherche de rentabilité financière à court terme selon les standards privés peut entrer en conflit avec des investissements de **long terme** peu rentables immédiatement mais indispensables à la collectivité (réseaux électriques, transition écologique, recherche fondamentale). De plus, certaines privatisations de monopoles naturels se sont soldées par des **rentes privées** et une baisse de qualité de service."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le débat sur la cession de participations de l'APE",
+              "d": "Vendre des actifs publics rapporte du cash ponctuel mais prive l'État de dividendes durables et de contrôle stratégique."
+            },
+            {
+              "t": "La gouvernance d'EDF et de la SNCF",
+              "d": "Arbitrage permanent entre missions d'aménagement ou de sécurité d'approvisionnement et soutenabilité de la dette d'entreprise."
+            },
+            {
+              "t": "La crise des privatisations de réseaux au Royaume-Uni",
+              "d": "Le surendettement de Thames Water rappelle les dérives possibles d'un monopole naturel confié au secteur privé."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "James Buchanan et Gordon Tullock (1962)",
+              "idee": "l'action publique souffre de défaillances bureaucratiques et d'objectifs politiques"
+            },
+            {
+              "sens": "≠",
+              "nom": "Richard Musgrave (1959)",
+              "idee": "la fonction d'allocation justifie la présence publique face aux défaillances de marché"
+            },
+            {
+              "sens": "≠",
+              "nom": "Mariana Mazzucato (2013)",
+              "idee": "l'État stratège doit assumer des investissements risqués que le privé refuse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efficience-marches-fama",
+      "nom": "Efficience informationnelle des marchés",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1970",
+      "auteur": "Eugene Fama",
+      "accroche": "Sur un marché efficient, les prix intègrent instantanément toute l'information disponible, rendant impossible de battre durablement le marché.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Eugene Fama**, *Efficient Capital Markets: A Review of Theory and Empirical Work* (1970), prix de la Banque de Suède en 2013.",
+            "Inspiré par les travaux de Louis Bachelier sur la marche aléatoire des cours boursiers, Fama formalise l'idée qu'un marché financier concurrentiel et liquide reflète à tout moment l'ensemble des informations pertinentes sur la valeur fondamentale des actifs."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Dès qu'une nouvelle information économique, financière ou politique apparaît, des milliers d'investisseurs et d'algorithmes l'analysent immédiatement.",
+            "Par leurs ordres d'achat ou de vente, ils ajustent instantanément le prix de l'actif à sa nouvelle **valeur fondamentale**.",
+            "Les variations futures des cours ne dépendent alors que d'informations futures imprévisibles (marche aléatoire), si bien qu'aucun acteur ne peut surperformer durablement l'indice."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'hypothèse d'efficience explique la réactivité extrême des marchés financiers à l'actualité et justifie la montée en puissance de la **gestion passive** (fonds indiciels ou ETF) ainsi que la faible régulation des prix boursiers. Elle permet aussi d'analyser en négatif pourquoi une **fausse information** virale ou un choc de confiance provoque des mouvements boursiers massifs en quelques minutes."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les trois formes d'efficience",
+              "d": "Fama distingue l'efficience **faible** (prix passés), **semi-forte** (toute information publique) et **forte** (même les informations privilégiées)."
+            },
+            {
+              "t": "La finance comportementale (Shiller, Thaler)",
+              "d": "Les biais cognitifs, le mimétisme et les bulles montrent que les cours s'écartent durablement de la valeur fondamentale."
+            },
+            {
+              "t": "La théorie de la gestion indicielle",
+              "d": "Si le marché est efficient, il est plus rationnel et moins coûteux de répliquer un indice que de payer une gestion active."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'efficience informationnelle n'empêche ni les **bulles spéculatives** ni les krachs, comme l'ont montré la bulle internet de 2000 et la crise de 2008. De plus, à l'ère des réseaux sociaux et de l'intelligence artificielle, les marchés peinent à distinguer en temps réel une information vérifiée d'une **désinformation** virale, ce qui amplifie la volatilité."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les fausses rumeurs sur les marchés",
+              "d": "En avril 2025, un faux message sur X évoquant une pause sur les droits de douane a fait varier le S&P 500 de 2 400 milliards de dollars en trente minutes."
+            },
+            {
+              "t": "L'essor des fonds indiciels (ETF)",
+              "d": "L'héritage intellectuel de Fama soutient la domination croissante de la gestion passive face aux gérants actifs."
+            },
+            {
+              "t": "Les crises financières de 2008",
+              "d": "L'aveuglement des marchés face aux subprimes a nourri la critique de l'efficience par la finance comportementale et Minsky."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Friedrich Hayek (1945)",
+              "idee": "le système de prix agrège plus efficacement l'information dispersée que tout planificateur"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "le concours de beauté pousse les marchés à anticiper l'opinion moyenne plutôt que la valeur fondamentale"
+            },
+            {
+              "sens": "≠",
+              "nom": "George Akerlof (1970)",
+              "idee": "les asymétries d'information faussent les marchés et créent de l'antisélection"
+            },
+            {
+              "sens": "≠",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "la stabilité engendre l'endettement spéculatif et des retournements brutaux de confiance"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

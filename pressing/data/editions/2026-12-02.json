@@ -1,0 +1,1167 @@
+{
+ "date": "2026-12-02",
+ "cards": [
+  {
+   "id": "2026-12-02-esh-1",
+   "matiere": "esh",
+   "source": "France Culture",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-18h/journal-de-18h-emission-du-mardi-01-decembre-2026-6784464",
+   "minutes": 3,
+   "titre": "France : la pauvreté atteint son plus haut niveau depuis vingt ans, à 5,6 millions de personnes",
+   "dossier": "pauvrete-inegalites-france",
+   "faits": "Dans son cinquième rapport publié le 1er décembre et fondé sur les données de l'Insee, l'Observatoire des inégalités alerte sur une progression continue de la pauvreté en France. Le pays compte désormais 5,6 millions de personnes vivant sous le seuil de pauvreté, contre 3,8 millions en 2002. Cette part atteint 8,8 % de la population, soit le niveau le plus élevé enregistré depuis vingt ans. Le seuil retenu par l'Observatoire place ces ménages à moins de 1 114 euros par mois. Ce constat rejoint celui d'autres organismes comme le ministère des Solidarités et le Secours catholique, dans un climat social tendu marqué le même jour par des mobilisations syndicales sur le pouvoir d'achat et l'ouverture des négociations commerciales face à l'inflation alimentaire.",
+   "enjeux": "Cette hausse durable de la pauvreté interroge l'efficacité du modèle social français, pourtant caractérisé par un niveau élevé de **prélèvements obligatoires** et de **redistribution**. Malgré les transferts sociaux qui réduisent fortement les écarts de niveau de vie, l'inflation cumulée sur l'alimentation et les biens de première nécessité érode le **pouvoir d'achat** des ménages les plus fragiles. En outre, le poids croissant des **dépenses contraintes** comme le logement et l'énergie réduit le revenu arbitrable des travailleurs modestes et des bénéficiaires de minima sociaux. Sur le plan macroéconomique, cette concentration des difficultés en bas de l'échelle des revenus risque de freiner la **demande globale**, car les ménages modestes ont la propension marginale à consommer la plus élevée.",
+   "image": {
+    "url": "https://www.radiofrance.fr/pikapi/images/7e5e6f8c-da30-4f10-a844-6a35ff41528e/720x405?webp=false",
+    "alt": "Distribution alimentaire organisée par le Secours populaire en France",
+    "credit": "France Culture",
+    "source": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-18h/journal-de-18h-emission-du-mardi-01-decembre-2026-6784464"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : inégalités et stratégies de développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Régis Bigot",
+     "ouvrage": "Les Classes moyennes sous pression",
+     "annee": "2008",
+     "ref": "depenses-contraintes-bigot",
+     "cours": "1A-transformations-sociales",
+     "texte": "Bigot montre que, même lorsque le revenu nominal progresse, la hausse des **dépenses contraintes** (logement, énergie, assurances) étrangle les ménages modestes et les classes moyennes inférieures. Ce mécanisme éclaire le paradoxe français actuel : la pauvreté augmente alors que le chômage est plus bas que dans les années 2010, parce que le coût de la vie de base absorbe une part croissante des budgets. À mobiliser dans les sujets sur le **pouvoir d'achat** et le sentiment de déclassement."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "demande-effective-keynes",
+     "cours": "1A-croissance",
+     "texte": "Selon la **loi psychologique fondamentale** de Keynes, les ménages les plus aisés consomment une proportion plus faible de leur revenu que les ménages modestes. Par conséquent, une progression de la pauvreté et des **inégalités** ampute la **demande effective** et pèse sur la croissance et l'emploi. À utiliser pour justifier le rôle macroéconomique des politiques de **redistribution** et de soutien aux bas salaires."
+    }
+   ],
+   "notions": [
+    [
+     "Seuil de pauvreté",
+     "Niveau de revenu en deçà duquel un individu est considéré comme pauvre (souvent fixé à 50 % ou 60 % du niveau de vie médian)."
+    ],
+    [
+     "Dépenses contraintes",
+     "Dépenses engagées par un ménage sur la base d'un contrat difficilement renégociable à court terme (loyer, énergie, assurances)."
+    ],
+    [
+     "Propension marginale à consommer",
+     "Part d'une unité de revenu supplémentaire consacrée à la consommation plutôt qu'à l'épargne."
+    ],
+    [
+     "Redistribution",
+     "Mécanisme par lequel l'État corrige les inégalités primaires grâce aux prélèvements obligatoires et aux prestations sociales."
+    ]
+   ],
+   "sujets": [
+    "La croissance économique suffit-elle à faire reculer la pauvreté dans les pays développés ?",
+    "Le modèle social français réduit-il encore efficacement les inégalités de niveau de vie ?"
+   ],
+   "anki": [
+    {
+     "q": "Part de la population et nombre de personnes sous le seuil de pauvreté en France (Observatoire des inégalités, déc. 2026)",
+     "r": "C{5,6 millions} de personnes (C{8,8 %} de la population), contre C{3,8 millions} en D{2002}.\n→ Montre l'érosion du pouvoir d'achat par les B{dépenses contraintes} malgré le modèle redistributif français. A{Régis Bigot}, O{Les Classes moyennes sous pression} (D{2008}) : la hausse des dépenses pré-engagées fragilise les ménages modestes."
+    },
+    {
+     "q": "Effet macroéconomique d'une hausse de la pauvreté sur la croissance selon Keynes",
+     "r": "B{Loi psychologique fondamentale} : les ménages modestes ont une propension marginale à consommer plus élevée que les plus riches.\n→ Leur appauvrissement ampute directement la B{demande effective}. A{John Maynard Keynes}, O{Théorie générale de l'emploi, de l'intérêt et de la monnaie} (D{1936}) : la redistribution soutient la croissance."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-esh-2",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/les-emissions-importees-l-angle-mort-des-politiques-climatiques_02-12-2026",
+   "minutes": 3,
+   "titre": "Climat : les émissions importées, angle mort de la gouvernance mondiale",
+   "dossier": "emissions-importees-climat",
+   "faits": "Selon une analyse publiée par Alternatives économiques le 2 décembre, les émissions de gaz à effet de serre liées au commerce international représentent 21,7 % du total mondial (soit une part majeure de 51 831,53 MtCO2eq). Depuis 1995, ces émissions dites importées augmentent de 1,9 % par an, plus vite que les émissions mondiales totales (+1,6 %). Entre 2015 et aujourd'hui, les émissions territoriales de l'Union européenne ont baissé de 2,32 % par an, mais ses émissions importées ont crû de 1,41 % par an, pesant l'équivalent de 42 % de son bilan territorial (et 67,36 % pour la France). Les engagements actuels de l'accord de Paris, fondés sur les seules émissions territoriales, conduisent à un réchauffement de 2,3 °C à 2,5 °C d'ici 2100 selon le PNUE. En juillet 2026, la France s'est toutefois dotée d'un objectif pionnier de réduction de son empreinte carbone dans sa troisième Stratégie nationale bas-carbone (SNBC).",
+   "enjeux": "Cette asymétrie statistique met en lumière le phénomène des **fuites de carbone** : les pays développés désindustrialisés affichent une baisse apparente de leurs émissions nationales tout en délocalisant la pollution vers la Chine, la Russie ou l'Inde via leurs importations. Le climat étant un **bien public mondial**, le seul comptage territorial fausse la répartition de l'effort entre pays producteurs et pays consommateurs. Intégrer l'**empreinte carbone** dans les politiques publiques impose de combiner tarification domestique et instruments commerciaux aux frontières, à l'image du **Mécanisme d'ajustement carbone aux frontières (MACF)** européen. L'enjeu statistique reste également majeur pour mesurer la déforestation importée et l'empreinte des centres de données situés hors des frontières nationales.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/images/AFP__20260618__2586943056932503559__v1__MidRes__GuizhouElectronicsManufacturerRampsU.jpg",
+    "alt": "Usine de composants électroniques en Chine alimentant les chaînes de valeur mondiales",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/les-emissions-importees-l-angle-mort-des-politiques-climatiques_02-12-2026"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "William Nordhaus",
+     "ouvrage": "Le Casino climatique",
+     "annee": "2013",
+     "ref": "club-climatique-nordhaus",
+     "cours": "1A-soutenabilite",
+     "texte": "Nordhaus montre que le réchauffement climatique souffre du problème du **passager clandestin**, car chaque État profite des efforts des autres sans vouloir supporter le coût de la décarbonation. Il propose donc un **club climatique** imposant un prix commun du carbone et des droits de douane uniformes contre les pays non-membres. À mobiliser pour justifier les mécanismes d'ajustement carbone aux frontières face aux fuites de carbone."
+    },
+    {
+     "nom": "Christian Gollier",
+     "ouvrage": "Le climat après la fin du mois",
+     "annee": "2019",
+     "ref": "double-dividende-gollier",
+     "cours": "1A-soutenabilite",
+     "texte": "Gollier défend l'application stricte du **principe pollueur-payeur** via un prix unique et croissant du carbone (autour de 50 euros la tonne initialement), estimant que les acteurs ne sont pas spontanément altruistes. L'article montre toutefois qu'un prix appliqué aux seuls producteurs nationaux perd de son efficacité s'il ne s'étend pas au contenu carbone des produits importés. À utiliser dans les sujets sur la **fiscalité écologique** et la compétitivité."
+    }
+   ],
+   "notions": [
+    [
+     "Émissions importées",
+     "Émissions de gaz à effet de serre générées à l'étranger lors de la fabrication et du transport de biens consommés sur le territoire national."
+    ],
+    [
+     "Fuites de carbone",
+     "Déplacement d'activités émettrices vers des pays aux normes climatiques moins strictes, annulant les réductions locales d'émissions."
+    ],
+    [
+     "Bien public mondial",
+     "Bien non rival et non excluable à l'échelle planétaire, comme la stabilité du climat, exposé aux comportements de passager clandestin."
+    ],
+    [
+     "Empreinte carbone",
+     "Total des émissions liées à la demande finale d'un pays, incluant les émissions territoriales et les émissions importées."
+    ]
+   ],
+   "sujets": [
+    "Le commerce international est-il un obstacle à la transition écologique ?",
+    "Comment éviter les fuites de carbone dans une économie ouverte ?"
+   ],
+   "anki": [
+    {
+     "q": "Part des émissions mondiales de GES liées au commerce international et poids pour la France (Alternatives économiques, 2026)",
+     "r": "C{21,7 %} des émissions mondiales ; en France, les émissions importées représentent C{67,36 %} du bilan territorial (C{42 %} pour l'UE).\n→ Illustre les B{fuites de carbone} et la limite d'une comptabilité purement territoriale. A{William Nordhaus}, O{Le Casino climatique} (D{2013}) : seul un club climatique taxant les non-membres corrige le passager clandestin."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-esh-3",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/privatiser-les-entreprises-publiques-pour-renflouer-les-caisses-une-fausse-bonne-idee_01-12-2026",
+   "minutes": 3,
+   "titre": "Finances publiques : pourquoi privatiser les entreprises publiques reste un remède trompeur",
+   "dossier": "etat-actionnaire-privatisations",
+   "faits": "À la mi-2026, le portefeuille de l'Agence des participations de l'État (APE) était évalué à 229,6 milliards d'euros pour 87 entreprises, auxquels s'ajoutent 31,6 milliards d'euros détenus par la Caisse des dépôts selon la Cour des comptes. Vendre 10 % de ces participations rapporterait environ 25 milliards d'euros de recettes immédiates, mais priverait durablement le budget d'une partie des 2,3 milliards d'euros de dividendes annuels moyens. Surtout, l'État détient ces actifs dans des secteurs jugés stratégiques : EDF (30 % du portefeuille de l'APE, nationalisé à 100 % en 2023), la SNCF (plus de 10 %), Engie, Thales, Airbus, Orange ou Safran. Loin de se désengager depuis 2017, la puissance publique est passée de 81 à 87 participations en intervenant pour recapitaliser Eutelsat fin 2025, nationaliser Alcatel Submarine Networks en 2024 et soutenir Eramet fin 2026.",
+   "enjeux": "Ce bilan révèle l'opposition entre une logique comptable de **désendettement** à court terme et une stratégie industrielle de **souveraineté**. Céder des actifs publics procure une ressource non renouvelable qui ne corrige pas le déséquilibre structurel entre recettes et dépenses publiques. De plus, la présence d'actionnaires minoritaires contraint la gouvernance des **monopoles naturels** et des entreprises de réseaux ou de défense, ce qui avait motivé la renationalisation d'EDF. À l'heure de la rivalité technologique entre les États-Unis et la Chine, le retour de l'**État actionnaire** dans les satellites, les câbles sous-marins ou les minerais critiques illustre la réhabilitation des politiques industrielles face aux **défaillances de marché**.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/images/05_PRIVATISATIONS.jpg",
+    "alt": "Illustration sur le portefeuille des entreprises publiques et les privatisations en France",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/privatiser-les-entreprises-publiques-pour-renflouer-les-caisses-une-fausse-bonne-idee_01-12-2026"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Richard Musgrave",
+     "ouvrage": "Théorie des finances publiques",
+     "annee": "1959",
+     "ref": "fonctions-etat",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Musgrave attribue à l'État trois fonctions économiques : l'**allocation des ressources** pour pallier les défaillances de marché, la **redistribution** et la **stabilisation**. Liquider des participations dans EDF, la SNCF ou Thales pour réduire ponctuellement le déficit sacrifierait la fonction d'allocation dans des secteurs à fortes **externalités** et rendements croissants. À mobiliser dans tout sujet sur le rôle économique de l'État et les privatisations."
+    },
+    {
+     "nom": "Mariana Mazzucato",
+     "ouvrage": "L'État entrepreneur",
+     "annee": "2013",
+     "ref": "etat-entrepreneur",
+     "texte": "Mazzucato démontre que la puissance publique n'est pas qu'un simple régulateur : elle assume les risques technologiques et financiers de long terme que les capitaux privés refusent de porter. Les recapitalisations d'Eutelsat ou d'Alcatel Submarine Networks confirment ce rôle d'**État stratège** face à des monopoles privés étrangers comme Starlink. À utiliser pour nuancer l'idée que le secteur privé alloue toujours mieux le capital."
+    }
+   ],
+   "notions": [
+    [
+     "Privatisation",
+     "Transfert au secteur privé de la propriété ou du contrôle majoritaire d'une entreprise jusque-là détenue par l'État."
+    ],
+    [
+     "Monopole naturel",
+     "Situation où les coûts fixes sont si élevés qu'une seule entreprise peut desservir le marché à moindre coût que plusieurs concurrents."
+    ],
+    [
+     "État actionnaire",
+     "Rôle de l'État lorsqu'il détient des parts de capital dans des entreprises pour en orienter la stratégie et préserver la souveraineté."
+    ],
+    [
+     "Défaillance de marché",
+     "Situation dans laquelle le marché ne parvient pas à allouer efficacement les ressources (externalités, biens publics, asymétries)."
+    ]
+   ],
+   "sujets": [
+    "L'État doit-il rester actionnaire d'entreprises dans une économie de marché ?",
+    "Les privatisations sont-elles une réponse efficace à la dégradation des finances publiques ?"
+   ],
+   "anki": [
+    {
+     "q": "Valeur du portefeuille de l'APE et nombre d'entreprises publiques concernées en France (mi-2026)",
+     "r": "C{229,6 Md€} pour C{87} entreprises (contre C{81} en D{2017}) ; céder C{10 %} rapporterait C{25 Md€} ponctuels mais réduirait les C{2,3 Md€} de dividendes annuels.\n→ Montre le dilemme entre trésorerie de court terme et souveraineté industrielle. A{Richard Musgrave}, O{Théorie des finances publiques} (D{1959}) : préserve la fonction d'allocation dans les secteurs stratégiques."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-esh-4",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/economie/finances-publiques/10772041063039/une-premiere-depuis-douze-ans-la-ville-de-lille-augmente-la-taxe-fonciere-et-rejette-la-faute-sur-letat",
+   "minutes": 3,
+   "titre": "Finances locales : Lille relève sa taxe foncière de près de 10 points et met en cause le budget de l'État",
+   "dossier": "fiscalite-locale-collectivites",
+   "faits": "Le 30 novembre, le maire socialiste de Lille, Arnaud Deslandes, a annoncé une hausse de la taxe foncière de 48,35 % à 58,02 % pour 2027, soit une augmentation de 9,67 points de pourcentage. C'est la première hausse de cet impôt dans la ville depuis 2014. Cette mesure représente un surcoût moyen estimé à 190 euros par an pour les propriétaires concernés et doit rapporter 30 millions d'euros supplémentaires au budget municipal. L'exécutif local justifie ce choix par le projet de loi de finances 2027 de l'État, qui coûterait 16,3 millions d'euros à la commune, soit 67 euros par habitant. Selon le maire, le gouvernement reporte ainsi une partie de l'effort de redressement budgétaire sur les collectivités territoriales.",
+   "enjeux": "La décision lilloise illustre le resserrement de l'**autonomie fiscale** des communes françaises depuis la suppression de la taxe d'habitation. Privées de ce levier et soumises à une baisse ou une stagnation des **dotations de l'État**, les municipalités concentrent l'ajustement sur la taxe foncière, devenue le principal impôt local modulable. Cette configuration pose un problème de **consentement à l'impôt** et de lisibilité politique, car les propriétaires supportent seuls la hausse des charges publiques locales tandis que l'État et les élus locaux se renvoient la responsabilité. À moyen terme, des écarts marqués de fiscalité locale peuvent également influencer l'attractivité résidentielle et la **concurrence fiscale** entre territoires.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/11/30/l-hotel-de-ville-de-lille-1796073835_6b4384d9228965f4384d9228913538v_.jpg",
+    "alt": "Façade de l'hôtel de ville de Lille",
+    "credit": "latribune.fr",
+    "source": "https://www.latribune.fr/article/economie/finances-publiques/10772041063039/une-premiere-depuis-douze-ans-la-ville-de-lille-augmente-la-taxe-fonciere-et-rejette-la-faute-sur-letat"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Richard Musgrave",
+     "ouvrage": "Théorie des finances publiques",
+     "annee": "1959",
+     "ref": "fonctions-etat",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Dans la lignée de Musgrave sur le **fédéralisme budgétaire**, la fonction de **stabilisation** revient à l'État central, tandis que les collectivités assurent une fonction d'**allocation** de proximité (services publics locaux). Lorsque l'État réduit ses transferts aux communes pour redresser ses comptes, il crée un conflit d'objectifs entre rigueur macroéconomique nationale et financement des services locaux. À mobiliser sur la décentralisation et la maîtrise des dépenses publiques."
+    },
+    {
+     "nom": "Charles Tiebout",
+     "ouvrage": "« A Pure Theory of Local Expenditures »",
+     "annee": "1956",
+     "ref": "concurrence-fiscale-tiebout",
+     "texte": "Tiebout modélise la **concurrence fiscale** entre collectivités : les ménages arbitrent entre le niveau d'impôts locaux et la qualité des services publics offerts, et « **votent avec leurs pieds** » en déménageant si le rapport qualité-prix se dégrade. Une hausse brutale de près de 10 points de la taxe foncière à Lille peut ainsi peser sur l'attractivité de la ville-centre face aux communes périphériques. À utiliser pour analyser les effets économiques de la fiscalité locale."
+    }
+   ],
+   "notions": [
+    [
+     "Autonomie fiscale",
+     "Capacité d'une collectivité territoriale à fixer le taux ou l'assiette de ses propres impôts pour financer ses compétences."
+    ],
+    [
+     "Concurrence fiscale",
+     "Rivalité entre États ou collectivités cherchant à attirer ménages et entreprises par des taux d'imposition plus avantageux."
+    ],
+    [
+     "Consentement à l'impôt",
+     "Acceptation sociale des prélèvements obligatoires lorsque les contribuables en jugent la répartition juste et l'usage efficace."
+    ]
+   ],
+   "sujets": [
+    "Faut-il renforcer l'autonomie fiscale des collectivités locales pour responsabiliser la dépense publique ?",
+    "La hausse de la fiscalité locale nuit-elle à l'attractivité des territoires ?"
+   ],
+   "anki": [
+    {
+     "q": "Hausse de la taxe foncière annoncée à Lille pour 2027 et recettes attendues (La Tribune, nov. 2026)",
+     "r": "Passage de C{48,35 %} à C{58,02 %} (+C{9,67} points, première hausse depuis D{2014}), pour C{30 M€} de recettes.\n→ Illustre l'effet ciseau entre baisse des dotations de l'État et autonomie fiscale réduite, créant un risque de B{vote avec les pieds}. A{Charles Tiebout}, O{« A Pure Theory of Local Expenditures »} (D{1956}) : les ménages arbitrent entre impôts locaux et services publics."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-esh-5",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261202-l-indon%C3%A9sie-une-destination-de-plus-en-plus-importante-pour-les-producteurs-d-aluminium-chinois",
+   "minutes": 3,
+   "titre": "Matières premières : les géants chinois de l'aluminium investissent massivement en Indonésie",
+   "dossier": "aluminium-chine-indonesie",
+   "faits": "Selon des informations de Bloomberg relayées par RFI le 2 décembre, le groupe sidérurgique chinois Tsingshan Holding s'apprête à céder une part majoritaire d'une grande fonderie d'aluminium en Indonésie à un autre acteur chinois, Xinfa, quatrième producteur mondial d'aluminium. Lancée en octobre 2026 par le président indonésien Prabowo Subianto dans la zone industrielle de la baie de Weda, la construction de cette fonderie représente un investissement de 3 milliards de dollars. Alors que la Chine assure 60 % de la production mondiale d'aluminium, les quotas imposés par Pékin pour éviter une chute des cours poussent ses industriels à se tourner vers l'Indonésie, riche en bauxite. De son côté, Jakarta entend retenir une part plus grande de la transformation industrielle sur son territoire, tandis que les tensions au Moyen-Orient et les coûts de l'énergie maintiennent les prix de l'aluminium à un niveau élevé (2 875 dollars la tonne prévus en 2027 par Natixis).",
+   "enjeux": "Cette opération illustre la recomposition des **chaînes de valeur mondiales** dans les métaux stratégiques sous l'effet des politiques industrielles publiques. D'un côté, les groupes chinois déploient des **investissements directs à l'étranger (IDE)** pour contourner les plafonds de capacité domestiques et sécuriser l'accès aux matières premières. De l'autre, l'Indonésie mène une stratégie de **remontée de filière** — déjà appliquée avec succès dans le nickel — afin de ne plus exporter de minerai brut à faible valeur ajoutée. Parallèlement, l'entrée des grands négociants occidentaux comme Glencore, Trafigura et Mercuria aux côtés des groupes chinois montre que la diversification de l'offre devient vitale face aux **chocs énergétiques** et géopolitiques.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/e49bbcd6-edbf-11f1-b51b-2196f73d5710/w:1024/p:16x9/AFP-20170305-LZ2XI-v1-HighRes-IndonesiaMiningEconomy.jpg",
+    "alt": "Site d'extraction de bauxite en Indonésie sur l'île de Bornéo",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261202-l-indon%C3%A9sie-une-destination-de-plus-en-plus-importante-pour-les-producteurs-d-aluminium-chinois"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'ouverture des économies depuis le XIXe siècle, évolution et acteurs"
+   },
+   "auteurs": [
+    {
+     "nom": "John Dunning",
+     "ouvrage": "International Production and the Multinational Enterprise",
+     "annee": "1981",
+     "ref": "paradigme-oli-dunning",
+     "cours": "2A-02-ftn",
+     "texte": "Selon le **paradigme OLI** de Dunning, une firme réalise un IDE lorsqu'elle combine un avantage spécifique de firme (*Ownership*, ici la maîtrise métallurgique de Tsingshan et Xinfa), un avantage de **localisation** (*Location*, abondance de bauxite et absence des quotas chinois en Indonésie) et un intérêt à internaliser (*Internalisation*) plutôt qu'à sous-traiter. Ce projet de 3 milliards de dollars répond exactement à cette logique d'intégration. À mobiliser sur les déterminants des **firmes multinationales**."
+    },
+    {
+     "nom": "Raúl Prebisch",
+     "ouvrage": "Le Développement économique de l'Amérique latine et ses principaux problèmes",
+     "annee": "1950",
+     "ref": "degradation-termes-echange-prebisch",
+     "cours": "1A-inegalites-developpement",
+     "texte": "Prebisch montre que la spécialisation dans l'exportation de **matières premières** brutes expose les pays en développement à une **dégradation des termes de l'échange** et à une dépendance envers les pays industriels. En contraignant les groupes étrangers à transformer la bauxite en aluminium sur place, l'Indonésie cherche précisément à rompre ce schéma centre-périphérie. À utiliser dans les sujets sur le commerce Nord-Sud et les stratégies d'industrialisation des **pays émergents**."
+    }
+   ],
+   "notions": [
+    [
+     "Investissement direct à l'étranger (IDE)",
+     "Prise de participation durable d'une entreprise dans une unité de production située à l'étranger (au moins 10 % du capital)."
+    ],
+    [
+     "Remontée de filière",
+     "Stratégie consistant à passer de l'extraction de matières premières brutes à leur transformation industrielle à plus forte valeur ajoutée."
+    ],
+    [
+     "Dégradation des termes de l'échange",
+     "Baisse relative du prix des exportations d'un pays (souvent des matières premières) par rapport au prix de ses importations."
+    ],
+    [
+     "Chaîne de valeur mondiale",
+     "Organisation internationale de la production répartissant chaque étape (conception, extraction, transformation, assemblage) entre plusieurs pays."
+    ]
+   ],
+   "sujets": [
+    "Les matières premières sont-elles une chance ou une malédiction pour les pays émergents ?",
+    "Quels sont les déterminants actuels des investissements directs à l'étranger des firmes multinationales ?"
+   ],
+   "anki": [
+    {
+     "q": "Part de la Chine dans la production mondiale d'aluminium et montant de la fonderie sino-indonésienne de Weda Bay (RFI, déc. 2026)",
+     "r": "La Chine assure C{60 %} de la production mondiale ; Tsingshan et Xinfa investissent C{3 Md$} en Indonésie pour transformer la bauxite sur place.\n→ Illustre l'IDE de localisation face aux quotas et la B{remontée de filière} des émergents. A{Raúl Prebisch}, O{Le Développement économique de l'Amérique latine} (D{1950}) : sortir de la spécialisation primaire pour capter la valeur ajoutée."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-esh-6",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/medias/l-ia-est-en-train-de-changer-l-economie-de-cette-industrie-la-desinformation-a-coute-688-milliards-de-dollars-au-monde-en-2025-20261201",
+   "minutes": 3,
+   "titre": "Économie numérique : la désinformation dopée par l'IA a coûté 688 milliards de dollars en 2025",
+   "dossier": "cout-economique-desinformation",
+   "faits": "Selon une méta-étude de Sopra Steria présentée par Le Figaro le 1er décembre, la désinformation a engendré un coût estimé autour de 688 milliards de dollars à l'échelle mondiale en 2025. L'essor de l'intelligence artificielle générative permet d'industrialiser ces attaques à très faible coût, via des faux avis en ligne, des sites contrefaits et des vidéos truquées (deepfakes) comme une fausse publicité utilisant l'image de Bernard Arnault pour piéger des épargnants. L'impact s'étend aux marchés financiers : le 7 avril 2025, un faux message sur le réseau X annonçant une pause des droits de douane américains a provoqué un mouvement de 2 400 milliards de dollars sur le S&P 500 en une demi-heure. Les coûts touchent aussi la santé publique, à l'image d'une épidémie de rougeole aux États-Unis liée au discrédit vaccinal et chiffrée à 244 millions de dollars.",
+   "enjeux": "Ces chiffres rappellent que la **transparence de l'information** constitue une condition fondamentale de la concurrence pure et parfaite et du bon fonctionnement des marchés. Lorsque l'IA abaisse le coût marginal de production du faux, les **asymétries d'information** et les fraudes se multiplient, dégradant la **confiance** des consommateurs, des épargnants et des citoyens. Sur les bourses, la rapidité des algorithmes de trading amplifie la volatilité face aux rumeurs virales, remettant en cause l'ajustement rationnel des cours. La désinformation devient ainsi une **externalité négative** majeure de l'économie numérique, appelant une régulation accrue des plateformes et des outils de certification.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/3000x1827_crop/2026/12/01/9a59a56997f8831ae88699de4ac140c8e57921a7a4ab8a09fcadb458f646aad8.jpg",
+    "alt": "Illustration symbolisant les fausses informations générées par l'intelligence artificielle",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/medias/l-ia-est-en-train-de-changer-l-economie-de-cette-industrie-la-desinformation-a-coute-688-milliards-de-dollars-au-monde-en-2025-20261201"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les grands courants de la pensée économique depuis le XVIe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "George Akerlof",
+     "ouvrage": "« Le marché des tacots »",
+     "annee": "1970",
+     "ref": "asymetrie-d-information-akerlof",
+     "cours": "1A-hpe",
+     "texte": "Akerlof montre que l'**asymétrie d'information** empêche les acheteurs de distinguer la qualité réelle, ce qui évince les bons produits et dégrade l'échange (**antisélection**). La prolifération de faux avis, de sites clones et de deepfakes financiers étend ce mécanisme au commerce numérique et à l'épargne, justifiant l'intervention de régulateurs pour restaurer la confiance. À mobiliser dans les sujets sur les **défaillances de marché** et la régulation du numérique."
+    },
+    {
+     "nom": "Eugene Fama",
+     "ouvrage": "Efficient Capital Markets: A Review of Theory and Empirical Work",
+     "annee": "1970",
+     "ref": "efficience-marches-fama",
+     "cours": "2A-06-globalisation-financiere",
+     "texte": "Selon Fama, sur un marché efficient, les prix intègrent instantanément toute l'information publique disponible. L'épisode du 7 avril 2025, où un faux message sur les droits de douane a déplacé 2 400 milliards de dollars sur le S&P 500 en trente minutes, confirme l'extrême vitesse de réaction des marchés tout en révélant leur vulnérabilité à la **désinformation**. À mobiliser pour nuancer l'hypothèse d'**efficience des marchés**."
+    }
+   ],
+   "notions": [
+    [
+     "Asymétrie d'information",
+     "Situation dans laquelle un agent économique dispose d'informations que sa contrepartie ignore lors d'un échange."
+    ],
+    [
+     "Transparence de l'information",
+     "Hypothèse de la concurrence pure et parfaite selon laquelle tous les agents ont accès gratuitement à une information complète et fiable."
+    ],
+    [
+     "Efficience des marchés",
+     "Propriété d'un marché financier dont les prix reflètent à tout instant toute l'information disponible sur la valeur des actifs."
+    ],
+    [
+     "Externalité négative",
+     "Coût infligé à des tiers par l'activité d'un agent économique sans compensation financière par le mécanisme des prix."
+    ]
+   ],
+   "sujets": [
+    "L'économie numérique remet-elle en cause la transparence et l'efficience des marchés ?",
+    "Les défaillances liées à l'information imparfaite justifient-elles une régulation renforcée de l'intelligence artificielle ?"
+   ],
+   "anki": [
+    {
+     "q": "Coût mondial estimé de la désinformation en 2025 et choc boursier sur le S&P 500 d'avril 2025 (Sopra Steria / Le Figaro)",
+     "r": "C{688 Md$} dans le monde en D{2025} ; le D{7 avril 2025}, un faux message sur X a déplacé C{2 400 Md$} sur le S&P 500 en 30 minutes.\n→ Montre la vulnérabilité des marchés à la manipulation virale par IA. A{Eugene Fama}, O{Efficient Capital Markets} (D{1970}) : l'ajustement instantané des prix suppose une information fiable."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-anglais-1",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+   "minutes": 3,
+   "titre": "États-Unis : le Congrès adopte une grande réforme des permis énergétiques qui divise les écologistes",
+   "dossier": "reforme-permis-energie-us",
+   "faits": "Le 1er décembre, la Chambre des représentants des États-Unis a adopté par 249 voix contre 176 le projet de loi BAAJA (Bipartisan American Affordability and Jobs Act), déjà voté par le Sénat en novembre. Le texte part désormais sur le bureau du président Donald Trump, qui a déjà annoncé son intention de le promulguer. La réforme accélère et simplifie les procédures fédérales d'autorisation pour l'ensemble des grands projets d'infrastructures et d'énergie, des centrales à gaz aux parcs éoliens et solaires, en passant par les centres de données. En contrepartie, la loi assouplit plusieurs textes historiques de protection de l'environnement et de préservation patrimoniale. Elle est défendue par ses partisans comme un levier de compétitivité énergétique, mais critiquée par des organisations environnementales et autochtones qui dénoncent un affaiblissement des garanties écologiques.",
+   "enjeux": "Ce vote bipartisan révèle l'arbitrage central de la politique énergétique américaine entre **déréglementation** de l'offre et préservation de l'environnement. Sous la pression de la demande électrique explosive liée aux **centres de données** d'intelligence artificielle et à la réindustrialisation, Washington privilégie la rapidité de construction de nouvelles capacités, qu'elles soient fossiles ou renouvelables. L'accord illustre aussi les compromis pragmatiques au sein d'un Congrès divisé, où certains élus soutiennent la réforme pour débloquer les raccordements électriques nécessaires aux énergies propres malgré le recul des normes fédérales. Cette stratégie renforce le thème de l'**indépendance énergétique** porté par l'administration Trump tout en attisant les fractures au sein du camp démocrate et écologiste.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2304+0+304/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg",
+    "alt": "Panneaux solaires et terrain destiné à un centre de données dans le Nevada aux États-Unis",
+    "credit": "NPR",
+    "source": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+   },
+   "vo": {
+    "titre": "US: House passes sweeping energy permitting reform that divides environmentalists",
+    "faits": "On 1 December, the US House of Representatives passed the Bipartisan American Affordability and Jobs Act (BAAJA) by 249 votes to 176, following Senate approval in November. The legislation now heads to President Donald Trump, who has signalled he will sign it into law. The overhaul streamlines federal permitting for major energy and infrastructure projects, spanning gas-fired power plants, wind and solar farms, and data centres. To achieve this acceleration, the bill weakens several bedrock environmental and historic preservation statutes. Supporters argue it will boost grid capacity and lower energy costs, whereas environmental and Indigenous critics warn it undermines vital ecological safeguards.",
+    "enjeux": "This bipartisan vote highlights the central trade-off in US energy policy between supply-side deregulation and environmental protection. Faced with surging electricity demand from artificial intelligence data centres and industrial expansion, lawmakers are prioritising construction speed across both fossil fuel and renewable projects. It also underscores a strategic split among climate advocates: some tolerate looser federal reviews in order to unblock clean-energy grid connections, while others reject concessions to oil and gas interests. More broadly, the measure reinforces Donald Trump's push for US energy dominance while exposing tensions within the environmental coalition."
+   },
+   "vocab": [
+    [
+     "to cut red tape",
+     "réduire les lourdeurs administratives",
+     "Governments often promise to cut red tape to speed up infrastructure building."
+    ],
+    [
+     "sweeping overhaul",
+     "refonte en profondeur",
+     "The Senate backed a sweeping overhaul of federal permitting rules."
+    ],
+    [
+     "power grid",
+     "réseau électrique",
+     "Data centres are putting unprecedented strain on the national power grid."
+    ],
+    [
+     "bedrock law",
+     "loi fondamentale / socle législatif",
+     "Critics argue the reform weakens bedrock environmental laws."
+    ],
+    [
+     "fossil fuels",
+     "énergies fossiles",
+     "The bill fast-tracks both clean energy and fossil fuel projects."
+    ],
+    [
+     "to fast-track",
+     "accélérer la procédure de",
+     "Lawmakers agreed to fast-track approvals for strategic power lines."
+    ]
+   ],
+   "sujets": [
+    "Can the United States reconcile rapid AI-driven energy expansion with environmental protection?",
+    "Is deregulation the right answer to America's infrastructure bottlenecks?"
+   ],
+   "anki": [
+    {
+     "q": "Vote of the US House on the BAAJA permitting reform bill (Dec. 2026)",
+     "r": "Passed C{249} to C{176} on D{1 December 2026}, streamlining permits for gas, renewables and data centres while weakening environmental laws.\n→ Shows the US bipartisan trade-off between B{deregulation} for AI energy demand and ecological safeguards."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-anglais-2",
+   "matiere": "anglais",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
+   "minutes": 3,
+   "titre": "Royaume-Uni : les créanciers de Thames Water présentent un plan de sauvetage de la dernière chance",
+   "dossier": "thames-water-nationalisation",
+   "faits": "Le 1er décembre, le consortium de créanciers de Thames Water, baptisé London and Valley Water, a soumis au régulateur Ofwat et au gouvernement britannique une nouvelle offre présentée comme finale pour éviter l'effondrement financier du premier distributeur d'eau du pays, qui dessert 16 millions de clients à Londres et dans le sud de l'Angleterre. Le plan prévoit d'effacer 40 % de la dette de 17 milliards de livres de l'entreprise (contre 30 % dans une offre rejetée en juin), d'injecter 10 milliards de livres d'argent frais et de constituer un fonds de 1,5 milliard pour couvrir les futures pénalités liées aux défaillances opérationnelles. Les créanciers s'engagent à ne verser aucun dividende pendant près de dix ans et proposent d'accorder à l'État une « action spécifique » (*golden share*) offrant un droit de veto sur les fusions ou acquisitions. En parallèle, de nombreux députés réclament le placement du groupe sous administration publique temporaire, alors que l'exécutif prépare une loi sur l'eau renforçant le contrôle local et levant le plafond de 3 % de participation publique.",
+   "enjeux": "La crise de Thames Water symbolise les limites du modèle britannique de **privatisation des services publics en réseau**, lancé sous Margaret Thatcher en 1989. Accumulant une dette colossale tout en versant d'importants dividendes pendant des années, l'opérateur est aujourd'hui critiqué pour ses fuites dans les canalisations et ses rejets d'eaux usées. L'offre des créanciers place le gouvernement travailliste face à un dilemme financier et idéologique : accepter une restructuration privée encadrée par une *golden share*, ou déclencher une **nationalisation temporaire** coûteuse pour les finances publiques sous le régime d'administration spéciale. Au-delà du cas britannique, ce dossier pose la question de la régulation des **monopoles naturels** face à la financiarisation des infrastructures vitales.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
+    "alt": "Station de traitement des eaux de Thames Water au Royaume-Uni",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o"
+   },
+   "vo": {
+    "titre": "UK: Thames Water's lenders submit last-ditch rescue plan",
+    "faits": "On 1 December, Thames Water's creditor consortium, London and Valley Water, submitted what it called its best and final rescue offer to the regulator Ofwat and the British government to restructure the country's largest water utility, which serves 16 million customers. The proposal includes writing off 40% of Thames Water's £17bn debt—up from 30% in a plan rejected in June—injecting £10bn in new funding, and setting aside £1.5bn for expected environmental and performance penalties. Lenders also pledged to take no dividends for nearly a decade and offered the government a 'golden share' granting veto power over major deals. Meanwhile, many MPs are calling for temporary state administration as ministers prepare a Water Bill creating regional water councils and lifting the 3% cap on public ownership.",
+    "enjeux": "Thames Water's crisis exposes the structural flaws of Britain's 1989 privatisation of water utilities, which allowed private owners to pile up debt and pay dividends while infrastructure deteriorated. Years of sewage spills and leaking pipes have turned the company into a political flashpoint over corporate governance in essential natural monopolies. The Labour government now faces a difficult choice between accepting a private restructuring backed by state veto rights or triggering a Special Administration Regime that could burden taxpayers. More widely, the rescue battle highlights the tension between financial market discipline and public accountability in vital infrastructure."
+   },
+   "vocab": [
+    [
+     "to write off debt",
+     "effacer / annuler une dette",
+     "Creditors offered to write off 40% of the utility's £17bn debt."
+    ],
+    [
+     "last-ditch",
+     "de la dernière chance",
+     "The board presented a last-ditch rescue plan to avoid administration."
+    ],
+    [
+     "golden share",
+     "action spécifique (donnant un droit de veto)",
+     "A golden share allows ministers to block unwanted foreign takeovers."
+    ],
+    [
+     "sewage discharges",
+     "rejets d'eaux usées",
+     "Public anger has grown over frequent sewage discharges into British rivers."
+    ],
+    [
+     "utility company",
+     "entreprise de service public en réseau",
+     "Regulators are tightening oversight of privatised utility companies."
+    ],
+    [
+     "special administration",
+     "mise sous administration publique temporaire",
+     "MPs urged ministers to place the failing firm into special administration."
+    ]
+   ],
+   "sujets": [
+    "Has the privatisation of British public utilities been a failure?",
+    "How should the British state regulate natural monopolies without overburdening taxpayers?"
+   ],
+   "anki": [
+    {
+     "q": "Terms of Thames Water creditors' rescue offer (Dec. 2026)",
+     "r": "Write off C{40 %} of C{£17bn} debt, inject C{£10bn}, set aside C{£1.5bn} for penalties, no dividends for ~10 years, and a government B{golden share}.\n→ Highlights the crisis of British privatised utilities and the debate over B{temporary nationalisation}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-anglais-3",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+   "minutes": 3,
+   "titre": "États-Unis : l'état vétuste du contrôle aérien met l'administration Trump sous pression au Congrès",
+   "dossier": "infrastructure-aerienne-faa",
+   "faits": "Auditionné le 1er décembre devant une sous-commission de la Chambre des représentants, le patron de l'agence fédérale de l'aviation (FAA), Bryan Bedford, a expliqué que la panne nationale ayant immobilisé tous les vols américains le 13 novembre résultait d'une erreur d'un prestataire privé, L3Harris Technologies, lors du passage d'un circuit du cuivre à la fibre optique en Arkansas. L'incident s'inscrit dans un vieillissement chronique du réseau de contrôle aérien américain, où certains sites recourent encore à des disquettes, à des fiches papier et à l'impression 3D de pièces de rechange. Bedford a reconnu une situation embarrassante pour la première économie mondiale et réclamé 10 milliards de dollars d'urgence pour moderniser les logiciels et l'architecture numérique. La Maison-Blanche demande désormais 50 milliards de dollars au Congrès pour rénover l'ensemble du système, contre 30 milliards juste avant la panne de novembre, suscitant des questions des élus démocrates sur le chiffrage et l'utilisation des 12,5 milliards déjà alloués.",
+   "enjeux": "Cette audition révèle le sous-investissement prolongé dans les **infrastructures publiques** américaines et les risques liés à une **externalisation** mal supervisée auprès de sous-traitants technologiques. Comme en 2023 lors de la panne du système NOTAM, une défaillance technique locale suffit à paralyser un secteur clé de la **compétitivité** et des chaînes logistiques américaines. Le débat budgétaire au Congrès oppose l'urgence d'une modernisation numérique massive au scepticisme des législateurs sur la hausse brutale de 20 milliards de la facture demandée par l'exécutif. À l'approche de l'entrée en fonctions du nouveau Congrès à majorité démocrate, le financement des infrastructures critiques s'annonce comme un dossier politique majeur.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2F93%2Fd31a29294475aa386c813d81bd48%2Fgettyimages-2307202028.jpg",
+    "alt": "Bryan Bedford, administrateur de la FAA, lors de son audition au Congrès américain",
+    "credit": "NPR",
+    "source": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control"
+   },
+   "vo": {
+    "titre": "US: ageing air traffic control network sparks $50bn funding clash in Congress",
+    "faits": "Testifying before a House aviation subcommittee on 1 December, Federal Aviation Administration (FAA) chief Bryan Bedford revealed that November's nationwide ground stop was triggered by a contractor error at L3Harris Technologies during a copper-to-fibre upgrade in Arkansas. Bedford warned lawmakers that US air traffic control remains crippled by obsolete equipment, including floppy disks, paper flight strips and 3D-printed replacement parts. He urged Congress to approve $10bn immediately for modern software and secure digital architecture. The Trump administration is now requesting $50bn to overhaul the system—up sharply from $30bn just days before the shutdown—prompting sharp questioning from Democratic lawmakers ahead of next year's handover of House control.",
+    "enjeux": "The hearing highlights decades of underinvestment in core US public infrastructure as well as the risks of poorly supervised outsourcing to private contractors. Much like the 2023 NOTAM outage, a single technical mistake exposed the fragility of an aviation network vital to American trade and mobility. Politically, the clash underscores growing congressional scrutiny over executive spending requests, with incoming Democratic committee leaders backing modernisation in principle while demanding stricter accountability over unspent funds. The episode illustrates the tension between fiscal oversight and urgent capital renewal in the United States."
+   },
+   "vocab": [
+    [
+     "ground stop",
+     "immobilisation au sol des vols",
+     "A network failure forced a rare nationwide ground stop across US airports."
+    ],
+    [
+     "federal contractor",
+     "prestataire / sous-traitant fédéral",
+     "The agency promised tighter oversight of its federal contractors."
+    ],
+    [
+     "outdated / obsolete",
+     "vétuste / obsolète",
+     "Outdated air traffic systems rely on legacy hardware that is hard to maintain."
+    ],
+    [
+     "appropriations / to appropriate",
+     "crédits budgétaires / allouer des fonds",
+     "Lawmakers debated whether to appropriate $50bn for aviation upgrades."
+    ],
+    [
+     "line-item accounting",
+     "justification détaillée poste par poste",
+     "Committee members demanded line-item accounting before releasing new money."
+    ],
+    [
+     "oversight",
+     "contrôle / supervision",
+     "Congressional oversight is intensifying ahead of the new legislative term."
+    ]
+   ],
+   "sujets": [
+    "Why is modernising public infrastructure such a persistent political challenge in the United States?",
+    "Should essential US public networks rely less on private contractors?"
+   ],
+   "anki": [
+    {
+     "q": "Cause of the Nov. 13 US nationwide ground stop and upgrade budget requested by the Trump administration (NPR, Dec. 2026)",
+     "r": "A contractor (L3Harris) incompatibility during a copper-to-fibre upgrade flooded the network; the White House now seeks C{$50bn} (up from C{$30bn}).\n→ Exposes the fragility of ageing US B{public infrastructure} and weak contractor oversight."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-anglais-4",
+   "matiere": "anglais",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go",
+   "minutes": 3,
+   "titre": "Inde : le gouvernement fait voter l'élargissement du Parlement tout en gelant les équilibres entre États",
+   "dossier": "reforme-parlement-quotas-inde",
+   "faits": "Le gouvernement de Narendra Modi a obtenu à la chambre basse indienne l'approbation d'une vaste réforme institutionnelle portant le nombre maximal de sièges de la Lok Sabha de moitié jusqu'à 850 députés. Le texte avance également la mise en œuvre du quota d'un tiers des sièges réservés aux femmes et relève le plafond des assemblées d'États de 500 à 650 élus, tandis que la chambre haute reste inchangée à 245 membres. Pour surmonter un premier revers parlementaire, l'exécutif a prolongé jusqu'en 2051 le gel de la répartition proportionnelle issu du recensement de 1971 : chaque État verra sa représentation augmenter de 50 %, évitant ainsi de pénaliser le Sud plus riche et moins fécond face au Nord plus peuplé. Le redécoupage des circonscriptions s'appuiera néanmoins sur le recensement de 2011, et le gouvernement a rallié des partis régionaux du Sud comme le DMK tamoul, fracturant l'opposition.",
+   "enjeux": "Cette réforme met en lumière la fracture géographique et démographique qui traverse le **fédéralisme indien** : les États du Sud, plus développés et ayant maîtrisé leur croissance démographique, craignent de perdre leur poids politique au profit des États pauvres et peuplés du Nord comme l'Uttar Pradesh. En garantissant aux régions du Sud le maintien de leur part de sièges, Modi sécurise une victoire politique majeure tout en avançant sur la **représentation des femmes** en politique, adoptée sur le principe depuis 2010. Toutefois, les critiques soulignent que ce compromis reporte à 2051 le principe d'égalité démographique entre électeurs et renforce la fragmentation de l'opposition face au **BJP**. L'équilibre entre unité nationale, justice territoriale et représentation démocratique demeure ainsi au cœur du modèle indien.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg",
+    "alt": "Meeting électoral en Uttar Pradesh, l'État le plus peuplé de l'Inde",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go"
+   },
+   "vo": {
+    "titre": "India: Modi wins approval to expand parliament while freezing north-south seat shares",
+    "faits": "Narendra Modi's government has secured lower house approval for a sweeping parliamentary expansion that raises the Lok Sabha's maximum size by 50% to 850 seats. The package also accelerates the reservation of one-third of seats for women and expands state assemblies from 500 to 650 members, while leaving the 245-seat upper house untouched. To overcome an earlier defeat, ministers extended the 1971 census seat-share freeze until 2051, granting every state a 50% seat increase so richer southern states are not penalised for slower population growth. By winning over Tamil regional party the DMK, Modi's BJP secured a breakthrough while further splitting India's opposition.",
+    "enjeux": "The reform underscores a defining tension in Indian federalism between demographic equality and regional fairness. Because southern states curbed birth rates faster and grew wealthier than the northern Hindi belt, strict population-based reapportionment threatened to marginalise them politically. Freezing inter-state shares until 2051 defuses that immediate crisis and unlocks long-delayed gender quotas, yet leaves unresolved debates over unequal constituency sizes and who controls boundary delimitation. Politically, the compromise strengthens the BJP's dominance by peeling away regional allies from a weakened national opposition."
+   },
+   "vocab": [
+    [
+     "lower house",
+     "chambre basse (du Parlement)",
+     "The delimitation bill passed a crucial vote in India's lower house."
+    ],
+    [
+     "constituency",
+     "circonscription électorale",
+     "Rapid urbanisation has left some urban constituencies with over two million voters."
+    ],
+    [
+     "seat-share freeze",
+     "gel de la répartition des sièges",
+     "Extending the seat-share freeze reassured southern leaders."
+    ],
+    [
+     "women's reservation",
+     "quota réservé aux femmes",
+     "The bill brings forward the one-third women's reservation in parliament."
+    ],
+    [
+     "boundary delimitation",
+     "redécoupage électoral",
+     "Opposition parties fear boundary delimitation could favour the ruling coalition."
+    ],
+    [
+     "to splinter",
+     "se fragmenter / se diviser",
+     "The compromise helped splinter an already fragile regional opposition."
+    ]
+   ],
+   "sujets": [
+    "How does demographic divergence threaten India's federal balance?",
+    "Are parliamentary quotas an effective tool to strengthen democracy in India?"
+   ],
+   "anki": [
+    {
+     "q": "Key provisions of India's parliamentary expansion bill (BBC, Dec. 2026)",
+     "r": "Expands the Lok Sabha by C{50 %} to max C{850} seats, advances a C{1/3} women's quota, and freezes state seat shares based on the D{1971} census until D{2051}.\n→ Balances B{north-south federalism} by preventing southern states from losing clout despite slower population growth."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-anglais-5",
+   "matiere": "anglais",
+   "source": "Politico Europe",
+   "url": "https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/",
+   "minutes": 3,
+   "titre": "Royaume-Uni : des fonctionnaires incités à prévoir sept jours de réserves face au risque de panne majeure",
+   "dossier": "preparation-crises-royaume-uni",
+   "faits": "Selon Politico le 2 décembre, des fonctionnaires britanniques du ministère du Logement et des Collectivités locales (MHCLG) ont reçu en réunion interne le conseil de constituer des stocks d'eau et de nourriture pour sept jours en cas de crise nationale grave. Ce briefing de l'équipe de résilience s'est tenu avant le lancement fin octobre de la campagne publique « Be Ready », qui recommande aux citoyens britanniques seulement trois jours de réserves en cas d'urgence. Les intervenants ont notamment souligné qu'une coupure prolongée d'électricité entraînerait rapidement l'arrêt des réseaux d'eau, dont le rétablissement pourrait prendre une semaine. L'écart entre le discours interne et les recommandations officielles suscite des interrogations, alors que la commission de la Chambre des lords sur la résilience nationale jugeait le mois dernier le gouvernement trop complaisant face aux risques de cyberattaques et de défaillances des réseaux.",
+   "enjeux": "Cette révélation illustre les fragilités des **infrastructures critiques** britanniques, après des années de sous-investissement dans les réseaux d'eau et d'énergie et dans un contexte de **menaces hybrides** accrues en Europe. Tandis que la Norvège a relevé dès 2024 ses consignes nationales à sept jours de réserves, Londres maintient officiellement le seuil de trois jours, comme la France ou la Suède, par crainte d'alarmer la population. Ce décalage pose la question de la **transparence de l'État** et de la crédibilité de la **préparation civile** britannique. Il rappelle aussi que la résilience d'une économie avancée repose sur l'interdépendance critique entre réseaux électriques, hydrauliques et télécommunications.",
+   "image": {
+    "url": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/01/GettyImages-2304453695.jpg",
+    "alt": "Bâtiments ministériels de Whitehall à Londres",
+    "credit": "POLITICO",
+    "source": "https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/"
+   },
+   "vo": {
+    "titre": "UK: civil servants privately advised to stockpile seven days of supplies despite three-day public guidance",
+    "faits": "According to Politico on 2 December, UK civil servants at the Ministry of Housing, Communities and Local Government were privately advised by resilience officials to stockpile seven days of food and water in case of a national emergency. The internal briefing took place ahead of the government's 'Be Ready' public campaign launched in late October, which urges British households to keep only three days of supplies. Officials warned staff that if the electricity grid fails, water networks could stop functioning and take up to seven days to restore. The disparity has drawn scrutiny after a House of Lords committee warned last month that Britain remains underprepared for cyberattacks and prolonged utility outages.",
+    "enjeux": "The gap between private briefings and public advice reflects the UK government's struggle to balance crisis preparedness against the fear of alarming citizens. With hybrid threats and cyber risks rising across Europe, ministers face mounting pressure to harden interconnected power, water and communications networks. While Norway shifted to a seven-day household guideline in 2024, London has stuck to a three-day standard in line with France and Sweden. Ultimately, the episode underscores growing doubts over Britain's civil resilience and public-sector transparency."
+   },
+   "vocab": [
+    [
+     "to stockpile",
+     "constituer des réserves / stocker",
+     "Households were urged to stockpile water and batteries before winter storms."
+    ],
+    [
+     "power outage",
+     "coupure de courant / panne électrique",
+     "A prolonged power outage would rapidly disrupt water distribution."
+    ],
+    [
+     "national resilience",
+     "résilience nationale",
+     "Peers warned that Britain's national resilience remains dangerously weak."
+    ],
+    [
+     "complacent",
+     "trop confiant / complaisant",
+     "A Lords report accused ministers of being complacent about cyber threats."
+    ],
+    [
+     "back-up power",
+     "alimentation électrique de secours",
+     "Critical hospitals rely on back-up power generators during grid failures."
+    ],
+    [
+     "to alarm the public",
+     "inquiéter l'opinion publique",
+     "Ministers say they want citizens alert without alarming the public."
+    ]
+   ],
+   "sujets": [
+    "Is the United Kingdom adequately prepared for major infrastructure or cyber crises?",
+    "Should governments be more transparent with citizens about national security risks?"
+   ],
+   "anki": [
+    {
+     "q": "Contrast between internal Whitehall guidance and the UK public 'Be Ready' campaign (Politico, Dec. 2026)",
+     "r": "Civil servants were privately advised to stockpile C{7} days of food and water for power-water failures, while the public campaign advises only C{3} days.\n→ Raises questions over B{national resilience} and government transparency amid hybrid threats."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-espagnol-1",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/garamendi-defiende-buena-inmigracion-guste-no-falta-gente_1_13708256.html",
+   "minutes": 3,
+   "titre": "Espagne : le patronat défend l'immigration face au manque de main-d'œuvre malgré les pressions de Vox",
+   "dossier": "immigration-emploi-espagne",
+   "faits": "Le 1er décembre, le président de l'organisation patronale espagnole CEOE, Antonio Garamendi, a défendu publiquement la nécessité de l'immigration pour l'économie espagnole. « Que cela nous plaise ou non, il nous manque des bras », a-t-il affirmé sur la radio RNE, en estimant que le marché du travail espagnol ne peut tout simplement pas se passer des travailleurs étrangers. Garamendi a rappelé que les entreprises avaient soutenu la régularisation extraordinaire de migrants décidée en 2026, qui a contribué à porter l'emploi à des niveaux historiques, tout en plaidant pour une immigration « ordonnée » et liée aux besoins des secteurs comme la construction et les transports. Cette prise de position intervient alors que Vox exige du futur gouvernement conservateur des mesures restrictives et de « remigration », et que les marchés financiers alertent sur l'impact négatif d'un frein migratoire sur la croissance espagnole.",
+   "enjeux": "Cette déclaration met à nu une contradiction économique majeure au sein du camp conservateur espagnol après le basculement politique du 29 novembre. Alors que l'Espagne connaît un vieillissement démographique rapide, l'arrivée de travailleurs étrangers a été l'un des principaux moteurs de la croissance du PIB et des cotisations sociales ces dernières années. Le patronat se retrouve ainsi plus proche d'une logique économique d'ouverture contrôlée que de la priorité nationale réclamée par l'extrême droite. À l'échelle européenne, le cas espagnol illustre le dilemme entre **tensions sur le marché du travail** et politisation croissante de la **question migratoire**.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/d53231aa-8763-422d-ad08-e6ee42bbeb40_facebook-aspect-ratio-1200-675_default_0_x765y353.jpg",
+    "alt": "Antonio Garamendi, président de la confédération patronale espagnole CEOE",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/economia/garamendi-defiende-buena-inmigracion-guste-no-falta-gente_1_13708256.html"
+   },
+   "vo": {
+    "titre": "España: la patronal defiende la inmigración ante la falta de mano de obra frente a las exigencias de Vox",
+    "faits": "El 1 de diciembre, el presidente de la patronal española CEOE, Antonio Garamendi, defendió públicamente la necesidad de contar con trabajadores extranjeros para sostener la economía del país. «Nos guste o no nos guste, nos falta gente», afirmó en RNE, asegurando de forma tajante que el mercado laboral español no puede prescindir de la mano de obra inmigrante. Garamendi recordó que los empresarios respaldaron el proceso de regularización extraordinario aprobado en 2026, clave en el impulso reciente del empleo en sectores como la construcción y el transporte, aunque insistió en que los flujos deben ser «ordenados». Sus palabras llegan en pleno debate sobre las exigencias restrictivas y de «remigración» de Vox, mientras los mercados advierten de que frenar la inmigración lastraría el crecimiento español.",
+    "enjeux": "La intervención de la CEOE evidencia una profunda contradicción económica en el bloque conservador tras el giro político en España. Frente al rápido envejecimiento demográfico, la llegada de población extranjera ha sido uno de los pilares de la creación de empleo, del dinamismo del PIB y de la sostenibilidad de las cotizaciones sociales en los últimos años. El empresariado prioriza así la cobertura de vacantes sobre la retórica de preferencia nacional defendida por la extrema derecha. En última instancia, el debate español refleja la tensión europea entre las necesidades estructurales del mercado de trabajo y el endurecimiento político del discurso migratorio."
+   },
+   "vocab": [
+    [
+     "la patronal",
+     "le patronat",
+     "La patronal advirtió de los riesgos económicos de restringir la llegada de trabajadores."
+    ],
+    [
+     "la mano de obra",
+     "la main-d'œuvre",
+     "Sectores como la construcción sufren una grave escasez de mano de obra."
+    ],
+    [
+     "prescindir de",
+     "se passer de",
+     "La economía española no puede prescindir de los empleados extranjeros."
+    ],
+    [
+     "regularización extraordinaria",
+     "régularisation exceptionnelle",
+     "La regularización extraordinaria permitió incorporar miles de trabajadores al mercado formal."
+    ],
+    [
+     "envejecimiento demográfico",
+     "vieillissement démographique",
+     "El envejecimiento demográfico reduce la población activa en toda Europa."
+    ],
+    [
+     "las cotizaciones sociales",
+     "les cotisations sociales",
+     "El aumento del empleo refuerza los ingresos por cotizaciones sociales."
+    ]
+   ],
+   "sujets": [
+    "¿Puede la economía española sostener su crecimiento sin recurrir a la mano de obra extranjera?",
+    "¿Cómo conciliar las necesidades del mercado laboral con el debate político sobre la inmigración?"
+   ],
+   "anki": [
+    {
+     "q": "Postura de la CEOE sobre la inmigración en España (elDiario.es, dic. 2026)",
+     "r": "Antonio Garamendi defiende una inmigración «ordenada» y la regularización laboral porque «nos falta gente» y el mercado no puede prescindir de ella.\n→ Ilustra el choque entre B{necesidades demográficas del mercado laboral} y el discurso restrictivo de Vox."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-espagnol-2",
+   "matiere": "espagnol",
+   "source": "La Nación",
+   "url": "https://www.lanacion.com.ar/estados-unidos/texas/sheinbaum-pide-a-eeuu-una-reunion-por-uso-del-espacio-aereo-mexicano-en-los-lanzamientos-de-spacex-nid01122026/",
+   "minutes": 3,
+   "titre": "Mexique : Claudia Sheinbaum réclame des règles aux États-Unis après la chute de débris de SpaceX",
+   "dossier": "espace-aerien-spacex-mexique",
+   "faits": "La présidente mexicaine Claudia Sheinbaum a annoncé avoir demandé une réunion bilatérale aux États-Unis pour encadrer l'usage de l'espace aérien mexicain lors des tirs de fusées SpaceX depuis Boca Chica, au Texas, tout près de la frontière. Cette démarche fait suite à l'arrivée de débris sur Playa Bagdad, à Matamoros (Tamaulipas), quatre jours après le lancement d'une fusée Starship le 13 novembre. L'agence environnementale mexicaine Profepa a déjà collecté au moins 5,9 kilos de fragments, tandis que l'organisation Conibio Global en recense plus de 1 500 pièces attribuées au propulseur Super Heavy. Mexico pose trois exigences : soumettre ces survols à une autorisation formelle, limiter leur fréquence et envisager, en dernier recours, une relocalisation du pas de tir. Parallèlement, la Profepa instruit un dossier distinct sur d'éventuelles sanctions environnementales contre l'entreprise d'Elon Musk.",
+   "enjeux": "Ce différend illustre les nouvelles frictions entre le Mexique et les États-Unis autour de la **souveraineté territoriale** et de la régulation environnementale de l'industrie spatiale privée. Alors que Washington mise sur la croissance fulgurante de SpaceX pour sa suprématie spatiale, les communautés côtières du nord du Mexique subissent des **externalités** transfrontalières directes sans pouvoir de décision. Claudia Sheinbaum cherche à combiner fermeté juridique — en distinguant la négociation diplomatique des amendes écologiques — et pragmatisme pour éviter une crise ouverte avec la Maison-Blanche. L'affaire pose plus largement la question de la gouvernance internationale du **secteur spatial commercial**.",
+   "image": {
+    "url": "https://resizer.glanacion.com/resizer/v2/Y6LXOHLSY5FCZL2DEUIUB3GTLM.JPG?auth=db259d31924eff02dc7b5edb4c0d0bfd97ccec6cc2f91ddd5c3318b8eb9a638d&smart=true&width=5048&height=3365",
+    "alt": "La présidente du Mexique Claudia Sheinbaum lors d'une prise de parole publique",
+    "credit": "La Nación",
+    "source": "https://www.lanacion.com.ar/estados-unidos/texas/sheinbaum-pide-a-eeuu-una-reunion-por-uso-del-espacio-aereo-mexicano-en-los-lanzamientos-de-spacex-nid01122026/"
+   },
+   "vo": {
+    "titre": "México: Claudia Sheinbaum pide a EE.UU. regular el uso del espacio aéreo tras la caída de restos de SpaceX",
+    "faits": "La presidenta mexicana Claudia Sheinbaum anunció que ha solicitado una reunión bilateral a Estados Unidos para fijar reglas sobre el uso del espacio aéreo mexicano en los lanzamientos de SpaceX desde Boca Chica, en Texas, junto a la frontera. La petición responde a la llegada de fragmentos a Playa Bagdad, en Matamoros (Tamaulipas), cuatro días después del despegue de un cohete Starship el 13 de noviembre. La procuraduría ambiental Profepa ha recogido al menos 5,9 kilos de residuos, mientras que la organización Conibio Global contabiliza más de 1.500 piezas presuntamente del propulsor Super Heavy. México exige permiso previo para los sobrevuelos, limitar su frecuencia y, en última instancia, evaluar la reubicación de la base, al margen de las sanciones ambientales que analiza Profepa.",
+    "enjeux": "El conflicto refleja las nuevas fricciones entre México y Estados Unidos en torno a la soberanía nacional y al impacto ambiental de la industria espacial privada. Mientras Washington impulsa la expansión de SpaceX como activo estratégico, el litoral del noreste mexicano asume externalidades transfronterizas sin capacidad de control. Con esta iniciativa, Sheinbaum intenta combinar firmeza institucional —separando el diálogo diplomático de posibles multas ecológicas— con cautela frente a la Casa Blanca. El episodio abre además el debate sobre la regulación internacional del sector aeroespacial comercial."
+   },
+   "vocab": [
+    [
+     "el espacio aéreo",
+     "l'espace aérien",
+     "México exige autorización previa para cualquier uso de su espacio aéreo."
+    ],
+    [
+     "los restos / fragmentos",
+     "les débris / fragments",
+     "Las autoridades ambientales recolectaron restos del cohete en la costa."
+    ],
+    [
+     "la zona de lanzamiento",
+     "le pas de tir / la zone de lancement",
+     "La cercanía de la zona de lanzamiento a la frontera genera tensiones ecológicas."
+    ],
+    [
+     "la contaminación",
+     "la pollution",
+     "Los inspectores evalúan si los residuos causaron contaminación marina."
+    ],
+    [
+     "la vía diplomática",
+     "la voie diplomatique",
+     "El gobierno optó por canalizar la protesta por la vía diplomática."
+    ],
+    [
+     "la reubicación",
+     "la relocalisation / le déplacement",
+     "Como último recurso, México plantea discutir la reubicación de los despegues."
+    ]
+   ],
+   "sujets": [
+    "¿Cómo afecta el auge de las empresas espaciales privadas a la soberanía y al medio ambiente de los países vecinos?",
+    "¿Qué margen de maniobra tiene México frente a Estados Unidos en los conflictos transfronterizos?"
+   ],
+   "anki": [
+    {
+     "q": "Exigencias de México a EE.UU. por los lanzamientos de SpaceX desde Texas (La Nación, dic. 2026)",
+     "r": "Permiso previo para usar el espacio aéreo mexicano, límites de frecuencia y posible reubicación tras hallarse C{5,9 kg} (más de C{1.500} piezas) de restos en Tamaulipas.\n→ Muestra el choque entre la B{expansión espacial privada} y la B{soberanía ambiental} transfronteriza."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-espagnol-3",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o",
+   "minutes": 3,
+   "titre": "Venezuela : pour la première fois en dix ans, les retours dépassent les départs selon l'OIM",
+   "dossier": "retour-migrants-venezuela",
+   "faits": "Selon la directrice générale de l'Organisation internationale pour les migrations (OIM), Amy Pope, en visite à Caracas le 1er décembre, le nombre de Vénézuéliens rentrant au pays dépasse en 2026 celui des personnes qui émigrent, pour la première fois depuis une décennie. Entre janvier et septembre 2026, les entrées au Venezuela ont représenté 61 % des mouvements transfrontaliers terrestres recensés, soit huit points de plus qu'un an plus tôt. Six personnes rentrées sur dix interrogées par l'OIM disent vouloir rester durablement dans leur pays. Ce renversement intervient après un exode massif d'environ 8 millions de Vénézuéliens depuis 2014 — dont 6,5 millions accueillis en Amérique latine et aux Caraïbes — provoqué par un effondrement de 80 % de l'économie et une inflation galopante. Tant la présidente par intérim Delcy Rodríguez, en poste depuis la capture de Nicolás Maduro en janvier, que la dirigeante de l'opposition María Corina Machado appellent la diaspora à revenir participer à la reconstruction nationale.",
+   "enjeux": "Ce basculement migratoire marque un tournant majeur pour l'ensemble du continent latino-américain, qui a dû absorber pendant dix ans l'une des plus graves crises de réfugiés au monde. Toutefois, l'OIM prévient que le retour seul ne garantit pas la stabilité : sans investissements massifs dans l'emploi, le logement, les papiers d'identité et les services essentiels, le pays risque une nouvelle crise sociale. Le consensus rare entre le pouvoir intérimaire et l'opposition sur la nécessité de récupérer ce **capital humain** souligne l'ampleur de la **fuite des cerveaux** subie par le Venezuela. La réussite de cette réintégration conditionnera la reprise économique et la transition politique vénézuélienne.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/cbca/live/4b15d650-ed8d-11f1-97fd-45a1fb62e199.jpg",
+    "alt": "Voyageurs et migrants traversant un poste frontière en Amérique du Sud",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/c95y1j5jn415o"
+   },
+   "vo": {
+    "titre": "Venezuela: por primera vez en una década, los retornos superan a las salidas según la OIM",
+    "faits": "Según declaró en Caracas el 1 de diciembre la directora general de la Organización Internacional para las Migraciones (OIM), Amy Pope, en 2026 regresan a Venezuela más ciudadanos de los que abandonan el país por primera vez en diez años. Entre enero y septiembre, las entradas representaron el 61% de los cruces terrestres monitoreados en las fronteras, ocho puntos más que en el mismo periodo de 2025, y seis de cada diez retornados expresan su intención de permanecer de forma indefinida. Este giro sucede a un éxodo de cerca de 8 millones de personas desde 2014 —6,5 millones en América Latina y el Caribe— causado por una contracción del 80% de la economía. Tanto la presidenta encargada, Delcy Rodríguez, como la líder opositora María Corina Machado han llamado a la diáspora a regresar para reconstruir el país.",
+    "enjeux": "El cambio de tendencia migratoria abre una nueva etapa tanto para Venezuela como para los países latinoamericanos receptores de la mayor crisis de movilidad de la región. No obstante, la OIM advierte de que el regreso por sí solo no basta y exige inversiones urgentes en empleo, vivienda, documentación y servicios básicos para evitar nuevas frustraciones. La coincidencia inusual entre oficialismo y oposición para atraer de vuelta a sus compatriotas refleja la gravedad de la pérdida de capital humano sufrida durante la última década. De la capacidad del Estado para ofrecer condiciones de vida dignas dependerá que este retorno impulse una recuperación duradera."
+   },
+   "vocab": [
+    [
+     "el retorno / los retornados",
+     "le retour / les rapatriés",
+     "La OIM reclama apoyo económico para integrar a los retornados."
+    ],
+    [
+     "los movimientos transfronterizos",
+     "les mouvements transfrontaliers",
+     "Las entradas ya superan el 60% de los movimientos transfronterizos registrados."
+    ],
+    [
+     "la inflación galopante",
+     "l'inflation galopante",
+     "La inflación galopante destruyó los ahorros y salarios durante años."
+    ],
+    [
+     "los medios de vida",
+     "les moyens de subsistance",
+     "Quienes regresan necesitan acceso a vivienda y medios de vida estables."
+    ],
+    [
+     "la reconstrucción nacional",
+     "la reconstruction nationale",
+     "El país requiere talento joven para afrontar la reconstrucción nacional."
+    ],
+    [
+     "el éxodo",
+     "l'exode",
+     "Cerca de ocho millones de personas salieron del país durante el éxodo."
+    ]
+   ],
+   "sujets": [
+    "¿Qué desafíos económicos y sociales plantea el retorno de millones de migrantes a Venezuela?",
+    "¿Cómo impactó la diáspora venezolana en la economía y las sociedades de América Latina?"
+   ],
+   "anki": [
+    {
+     "q": "Cambio migratorio en Venezuela en 2026 según la OIM (BBC Mundo, dic. 2026)",
+     "r": "Por primera vez en D{10} años, los retornos superan a las salidas: C{61 %} de los cruces fronterizos (ene.-sept. D{2026}) fueron entradas, tras un éxodo de C{8 millones} desde D{2014}.\n→ Marca un giro regional clave, pero exige recuperar B{capital humano}, empleo y servicios básicos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-espagnol-4",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html",
+   "minutes": 3,
+   "titre": "Espagne : entrée en vigueur de nouveaux arrêts de travail spéciaux liés à la ménopause et aux violences sexistes",
+   "dossier": "arrets-travail-speciaux-espagne",
+   "faits": "Le 1er décembre, de nouveaux arrêts maladie spéciaux d'incapacité temporaire sont entrés en vigueur en Espagne pour les salariées souffrant de pathologies invalidantes associées à la ménopause ainsi que pour les victimes de violences de genre empêchées de travailler. Approuvé fin octobre par décret-loi afin de renforcer la protection de la Sécurité sociale, ce dispositif s'applique sans condition de durée minimale de cotisation. Contrairement aux arrêts ordinaires, où les trois premiers jours ne sont pas indemnisés, l'allocation est versée dès le lendemain de l'arrêt de travail. Le montant atteint 60 % de la base de calcul salariale jusqu'au vingtième jour, puis 75 % à compter du vingt-et-unième jour. Pour les victimes de violences sexistes, la reconnaissance repose sur des documents médicaux officiels transmis à la justice, une ordonnance de protection ou un rapport du parquet.",
+   "enjeux": "Cette réforme prolonge le tournant pris par l'Espagne en matière de **droits sociaux et de santé au travail des femmes**, après l'instauration pionnière du congé menstruel ces dernières années. Elle vise à lever les freins économiques qui dissuadaient des travailleuses précaires ou récemment embauchées de s'arrêter en cas de troubles graves ou de violences conjugales, grâce à la suppression des **jours de carence** et du seuil de cotisation. Toutefois, ces avancées sociales pourraient raviver le débat avec les organisations patronales et la nouvelle majorité parlementaire issue du 29 novembre sur le coût des absences et le financement de la **Sécurité sociale**. L'Espagne confirme néanmoins son rôle de laboratoire européen sur l'articulation entre égalité de genre et protection du travail.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/7ecfb586-be07-4394-adf8-0d065db7cf2c_facebook-aspect-ratio-1200-675_default_0.jpg",
+    "alt": "Deux femmes marchant le long de la mer en Espagne",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html"
+   },
+   "vo": {
+    "titre": "España: entran en vigor nuevas bajas laborales especiales por menopausia y violencia de género",
+    "faits": "Este 1 de diciembre entraron en vigor en España las nuevas bajas especiales de incapacidad temporal destinadas a trabajadoras con patologías incapacitantes asociadas a la menopausia y a víctimas de violencia de género cuyas lesiones les impidan trabajar. Aprobada a finales de octubre mediante real decreto-ley para reforzar la Seguridad Social, la medida elimina el requisito de acreditar un periodo mínimo de cotización previa. A diferencia de la baja común, en la que los tres primeros días no se cobran, la prestación se percibe desde el día siguiente al inicio de la incapacidad. La cuantía asciende al 60% de la base reguladora hasta el día veinte y al 75% a partir del día veintiuno, exigiendo informes médicos o resoluciones judiciales acreditativas en el caso de violencia machista.",
+    "enjeux": "La entrada en vigor de estas bajas consolida la posición pionera de España en materia de derechos laborales y salud de las mujeres, tras la introducción previa del permiso por menstruación incapacitante. Al suprimir los días de carencia y la exigencia de cotización mínima, la reforma protege especialmente a las empleadas con trayectorias más precarias o intermitentes. Sin embargo, el nuevo marco podría reabrir el debate con la patronal y con la mayoría parlamentaria surgida del 29N sobre el absentismo y el coste para la Seguridad Social. El caso español ilustra cómo las políticas de igualdad redefinen el contenido de la protección social."
+   },
+   "vocab": [
+    [
+     "la baja laboral",
+     "l'arrêt de travail",
+     "Las nuevas bajas laborales ofrecen mayor cobertura desde el primer día."
+    ],
+    [
+     "la incapacidad temporal",
+     "l'incapacité temporaire",
+     "La Seguridad Social amplió los supuestos de incapacidad temporal especial."
+    ],
+    [
+     "el periodo de cotización",
+     "la durée de cotisation",
+     "No se exige un periodo mínimo de cotización para acceder a esta ayuda."
+    ],
+    [
+     "la base reguladora",
+     "le salaire de référence / l'assiette de calcul",
+     "La prestación cubre el sesenta por ciento de la base reguladora."
+    ],
+    [
+     "la violencia machista / de género",
+     "les violences sexistes / conjugales",
+     "La ley refuerza la protección económica de las víctimas de violencia de género."
+    ],
+    [
+     "el real decreto-ley",
+     "le décret-loi",
+     "El Ejecutivo aprobó la reforma laboral mediante un real decreto-ley."
+    ]
+   ],
+   "sujets": [
+    "¿Es España un referente europeo en la ampliación de los derechos laborales ligados a la igualdad de género?",
+    "¿Cómo equilibrar la protección social de las trabajadoras con las preocupaciones empresariales sobre el absentismo?"
+   ],
+   "anki": [
+    {
+     "q": "Condiciones de las nuevas bajas especiales por menopausia y violencia de género en España (dic. 2026)",
+     "r": "Vigentes desde el D{1 de diciembre}: sin cotización mínima, cobro desde el día siguiente (C{60 %} hasta el día 20, C{75 %} desde el 21).\n→ Amplía la B{protección social} eliminando los días de carencia para las trabajadoras más vulnerables."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-espagnol-5",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261201/11698419/inteligencia-militar-amplia-contrato-palantir-pesar-veto-gobierno.html",
+   "minutes": 3,
+   "titre": "Espagne : le renseignement militaire prolonge son contrat avec l'américain Palantir malgré le veto du gouvernement",
+   "dossier": "palantir-defense-espagne",
+   "faits": "Selon La Vanguardia du 1er décembre, le Centre de renseignement des forces armées espagnoles (Cifas) a prolongé discrètement son contrat avec la société américaine Palantir Technologies, fondée par Peter Thiel, alors que le gouvernement de Pedro Sánchez avait ordonné d'écarter l'entreprise de toute administration centrale. Le Cifas utilise depuis octobre 2023 la plateforme d'intelligence artificielle de Palantir — acquise initialement sans publicité pour 19 millions d'euros — afin de fusionner et d'analyser les données des trois armées. Les spécialistes militaires ont averti en interne que renoncer à cet outil américain affaiblirait les capacités opérationnelles du renseignement. Ni la division IA d'Indra (IndraMind) ni Telefónica ne disposent à ce jour d'une solution nationale équivalente, alors que l'OTAN, l'Ukraine et la Pologne (pour 300 millions de dollars) recourent déjà massivement à Palantir.",
+   "enjeux": "Cet épisode met crûment en évidence l'écart entre le discours politique sur la **souveraineté numérique** européenne et la **dépendance technologique** réelle des armées envers les géants américains. Le gouvernement sortant avait fait de l'opposition aux « techno-oligarques » proches de Donald Trump un axe politique fort, mais les impératifs militaires de sécurité nationale se sont imposés face au manque d'alternatives industrielles nationales. Cette tension révèle la difficulté de bâtir une autonomie stratégique européenne dans l'**intelligence artificielle** de défense sans investissements massifs et pluriannuels. Le prochain exécutif espagnol devra trancher entre maintien du veto idéologique et renouvellement durable du partenariat avec Palantir.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/03/26/69c50dc7e7666.jpeg",
+    "alt": "Salle d'analyse numérique et de cybersécurité illustrant le renseignement militaire",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261201/11698419/inteligencia-militar-amplia-contrato-palantir-pesar-veto-gobierno.html"
+   },
+   "vo": {
+    "titre": "España: la inteligencia militar amplía el contrato con Palantir pese al veto del Gobierno",
+    "faits": "Según informó La Vanguardia el 1 de diciembre, el Centro de Inteligencia de las Fuerzas Armadas (Cifas) ha prorrogado de forma extraordinaria y sin publicidad su contrato con la firma estadounidense Palantir Technologies, pese al veto político dictado por el Gobierno de Pedro Sánchez. El Cifas utiliza desde octubre de 2023 la plataforma de inteligencia artificial de la empresa fundada por Peter Thiel —contratada inicialmente por 19 millones de euros— para fusionar datos de los tres ejércitos. Los mandos militares advirtieron internamente de que desconectarse de esta tecnología restaría capacidad operativa diaria, ya que ni Indra ni Telefónica cuentan hoy con un sistema equivalente. El caso contrasta con el despliegue creciente de Palantir en la OTAN, Ucrania y Polonia, que firmó un acuerdo por 300 millones de dólares.",
+    "enjeux": "El episodio revela la brecha entre el discurso político sobre la soberanía tecnológica europea y la dependencia real de las fuerzas armadas respecto a los proveedores estadounidenses. Aunque el Ejecutivo saliente convirtió el pulso contra los «tecnoligarcas» próximos a Donald Trump en una seña de identidad, las exigencias operativas de defensa se impusieron ante la falta de alternativas nacionales maduras. Esta contradicción evidencia los límites de la autonomía estratégica europea en inteligencia artificial militar sin una base industrial propia más sólida. Corresponderá al próximo Gobierno decidir si levanta el veto o busca una sustitución a largo plazo."
+   },
+   "vocab": [
+    [
+     "la inteligencia militar",
+     "le renseignement militaire",
+     "La inteligencia militar considera imprescindible mantener sus herramientas de análisis de datos."
+    ],
+    [
+     "ampliar un contrato",
+     "prolonger / étendre un contrat",
+     "El organismo decidió ampliar el contrato antes de que expirara la licencia."
+    ],
+    [
+     "el veto",
+     "le veto / l'interdiction",
+     "La prórroga se aprobó pese al veto oficial del Consejo de Ministros."
+    ],
+    [
+     "la capacidad operativa",
+     "la capacité opérationnelle",
+     "Prescindir del programa habría mermado la capacidad operativa del ejército."
+    ],
+    [
+     "la soberanía tecnológica",
+     "la souveraineté technologique",
+     "Europa debate cómo alcanzar la soberanía tecnológica en el sector de la defensa."
+    ],
+    [
+     "sin publicidad",
+     "sans appel d'offres public / confidentiel",
+     "El contrato de seguridad se tramitó sin publicidad por motivos clasificados."
+    ]
+   ],
+   "sujets": [
+    "¿Es realista la soberanía tecnológica europea en el ámbito de la defensa y la inteligencia artificial?",
+    "¿Deben prevalecer los criterios operativos militares sobre las prioridades geopolíticas del Gobierno?"
+   ],
+   "anki": [
+    {
+     "q": "Motivo por el que el Cifas español prorrogó su contrato con Palantir pese al veto del Gobierno (La Vanguardia, dic. 2026)",
+     "r": "Ni IndraMind ni Telefónica pueden sustituir aún la plataforma de IA contratada por C{19 M€} en D{2023} sin mermar la capacidad operativa.\n→ Evidencia la brecha entre ambición de B{soberanía digital} y dependencia tecnológica en defensa."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/cultura/2026/12/01/6b0f1705e9cf4a574b8b45ad.html",
+   "minutes": 3,
+   "titre": "Culture : la Real Academia Española prépare sa succession dans un climat de tensions internes",
+   "dossier": "direction-rae-espagne",
+   "faits": "Le jeudi 3 décembre, les membres de la Real Academia Española (RAE) votent à Madrid pour désigner le successeur de Santiago Muñoz Machado, qui a renoncé à briguer un troisième mandat après huit années à la tête de l'institution. Trois candidats possibles se détachent : le journaliste et ancien patron de presse Juan Luis Cebrián, et deux philologues influents, Inés Fernández-Ordóñez et Salvador Gutiérrez. Le scrutin obéit à des traditions discrètes, sans campagne publique, mais reflète des fractures internes entre les linguistes et le reste des 46 académiciens, dont trois fauteuils sont vacants. Après la disparition de grands romanciers comme Javier Marías et Mario Vargas Llosa, l'aile philologique occupe une place dominante, tandis que certains membres critiquaient le style jugé trop présidentialiste du directeur sortant malgré son bilan sur la viabilité financière de la RAE.",
+   "enjeux": "Au-delà d'une querelle de personnes, l'élection à la RAE pose une question centrale pour l'Espagne et le monde hispanophone : qui doit piloter la norme d'une langue parlée par plus de 500 millions de locuteurs ? L'institution oscille historiquement entre la rigueur scientifique des philologues, garants des dictionnaires et de la grammaire, et le rayonnement culturel incarné par les écrivains et les personnalités publiques. La possible candidature d'Inés Fernández-Ordóñez relance aussi l'enjeu de la féminisation d'une académie fondée en 1713 qui n'a encore jamais élu de femme à sa direction. Préserver l'unité panhispanique de l'espagnol à l'ère de l'intelligence artificielle et des anglicismes constitue le grand défi du prochain mandat.",
+   "image": {
+    "url": "https://e01-phantom-elmundo.uecdn.es/400555c19b50d503c36e4b6a39d5d3f6/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961510096569.jpg",
+    "alt": "Siège néoclassique de la Real Academia Española à Madrid",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/cultura/2026/12/01/6b0f1705e9cf4a574b8b45ad.html"
+   },
+   "vo": {
+    "titre": "Cultura: la Real Academia Española vota nueva dirección entre tensiones internas",
+    "faits": "Este jueves 3 de diciembre, el pleno de la Real Academia Española (RAE) vota en Madrid para elegir al sucesor de Santiago Muñoz Machado, quien renunció a un tercer mandato tras ocho años al frente de la institución. Tres posibles aspirantes suenan con fuerza: el periodista Juan Luis Cebrián y los filólogos Inés Fernández-Ordóñez y Salvador Gutiérrez. Aunque la votación se desarrolla de forma reservada y sin campaña abierta, revela tensiones entre el peso predominante del sector filológico y otros miembros de los 46 sillones de número (con tres plazas vacantes). Tras el fallecimiento de escritores de peso como Javier Marías y Mario Vargas Llosa, los lingüistas dominan la vida interna frente a las críticas por el estilo presidencialista del director saliente, pese a haber saneado las cuentas de la Casa.",
+    "enjeux": "Más allá de las rivalidades personales, la sucesión en la RAE plantea quién debe orientar el futuro de una lengua común de más de 500 millones de hablantes. La institución busca un equilibrio entre el rigor científico de los filólogos —responsables del diccionario y la gramática— y la proyección pública de escritores o gestores culturales. Asimismo, la eventual candidatura de Inés Fernández-Ordóñez reabre el debate sobre el acceso de una mujer por primera vez a la dirección desde la fundación en 1713. En plena era de la inteligencia artificial y de presión del inglés, defender la unidad panhispánica será el principal reto del próximo director."
+   },
+   "vocab": [
+    [
+     "el pleno",
+     "l'assemblée plénière",
+     "El pleno de la Academia se reúne los jueves para debatir reformas lingüísticas."
+    ],
+    [
+     "el académico de número",
+     "le membre titulaire de l'Académie",
+     "La institución cuenta con cuarenta y seis plazas de académico de número."
+    ],
+    [
+     "el filólogo",
+     "le philologue / linguiste",
+     "El sector de los filólogos defiende criterios científicos en el diccionario."
+    ],
+    [
+     "la sostenibilidad económica",
+     "la viabilité financière",
+     "El director saliente logró consolidar la sostenibilidad económica de la institución."
+    ],
+    [
+     "el sillón",
+     "le fauteuil (d'académicien)",
+     "Cada miembro ocupa un sillón identificado con una letra del alfabeto."
+    ],
+    [
+     "panhispánico",
+     "panhispanique",
+     "La política panhispánica integra el español de América y el de España."
+    ]
+   ],
+   "reperes": [
+    [
+     "Fondation de la RAE (1713)",
+     "Créée à Madrid sous Philippe V sur le modèle de l'Académie française, avec pour devise « Limpia, fija y da esplendor » ; elle compte 46 fauteuils identifiés chacun par une lettre."
+    ],
+    [
+     "L'ASALE et la politique panhispanique",
+     "La RAE coordonne désormais la norme avec 22 autres académies d'Amérique, des États-Unis, des Philippines et de Guinée équatoriale réunies au sein de l'ASALE (fondée en 1951), actant que l'espagnol appartient à tous ses locuteurs et non à la seule Espagne."
+    ],
+    [
+     "L'Institut Cervantes (1991)",
+     "Bras diplomatique de la langue espagnole dans le monde, complémentaire du travail normatif de la RAE et souvent partenaire sur l'enseignement de l'espagnol et la certification DELE."
+    ],
+    [
+     "La place des écrivains vs linguistes",
+     "De Benito Pérez Galdós à Mario Vargas Llosa ou Arturo Pérez-Reverte, la RAE mêle créateurs et philologues ; ces derniers dirigent aujourd'hui les grands chantiers numériques comme le Diccionario de la lengua española et le corpus linguistique pour l'IA."
+    ]
+   ],
+   "entretien": "En entretien, je peux amener ce sujet si l'on évoque la culture espagnole, mon goût pour les langues ou mes voyages en Espagne : j'expliquerais que j'ai suivi cette semaine l'élection du nouveau directeur de la Real Academia Española à Madrid après huit ans de mandat de Santiago Muñoz Machado. À mon avis, le débat interne entre philologues et écrivains résume bien l'enjeu d'une langue vivante : elle a besoin d'une base scientifique rigoureuse, notamment à l'heure des modèles d'IA hispanophones, mais aussi de figures capables de faire rayonner la création littéraire des deux côtés de l'Atlantique. J'ajouterais que voir une femme comme Inés Fernández-Ordóñez pressentie pour diriger une institution vieille de trois siècles montrerait une modernisation bienvenue, sans renier sa tradition. Si le jury me demande : « Pourquoi une académie nationale reste-t-elle utile quand une langue est majoritairement parlée hors d'Espagne ? », je répondrais que la RAE a justement réussi sa mue en partageant la norme avec les 22 autres académies de l'ASALE pour préserver une langue commune compréhensible partout.",
+   "sujets": [
+    "¿Sigue siendo pertinente el papel de la RAE para regular una lengua hablada por más de 500 millones de personas?",
+    "¿Cómo debe equilibrar la Academia la defensa de la tradición lingüística y la adaptación a la era digital?"
+   ],
+   "anki": [
+    {
+     "q": "Fecha de fundación de la RAE y número de sillones académicos (El Mundo, dic. 2026)",
+     "r": "Fundada en D{1713}, cuenta con C{46} académicos de número ; elige nuevo director el D{3 de diciembre de 2026} tras la salida de Santiago Muñoz Machado.\n→ Permite analizar el equilibrio entre B{tradición normativa} y proyección panhispánica moderna."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Le FMI exhorte l'Europe à réduire le fossé d'innovation avec les Etats-Unis et la Chine",
+   "url": "https://www.lesechos.fr/monde/europe/le-fmi-exhorte-leurope-a-reduire-le-fosse-dinnovation-avec-les-etats-unis-et-la-chine-2265550",
+   "pourquoi": "Utile pour un sujet sur le **décrochage européen de productivité** et l'achèvement du marché unique des capitaux pour financer la R&D."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Le repli de l'inflation reste fragile en Europe avant la décision de la BCE sur les taux",
+   "url": "https://www.lesechos.fr/monde/europe/le-repli-de-linflation-reste-fragile-en-europe-avant-la-decision-de-la-bce-sur-les-taux-2265479",
+   "pourquoi": "Donne le chiffre clé d'inflation en zone euro (**3,7 %** en novembre contre 4 % en octobre) et éclaire le dilemme de **politique monétaire** de la BCE."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "« Attention au relâchement » : le classement exclusif sur l'égalité entre femmes et hommes au sein du CAC 40",
+   "url": "https://www.lesechos.fr/idees-debats/leadership-management/attention-au-relachement-le-classement-exclusif-sur-legalite-entre-femmes-et-hommes-au-sein-du-cac-40-2265614",
+   "pourquoi": "Permet d'illustrer la **gouvernance d'entreprise** et les effets concrets — mais plafonnés autour du seuil légal de 30 % — de la loi Rixain sur la mixité."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Entre colère des salariés et fronde patronale, les négociations salariales se tiennent dans un climat social tendu",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/entre-colere-des-salaries-et-fronde-patronale-les-negociations-salariales-se-tiennent-dans-un-climat-social-tendu_6817486_3234.html",
+   "pourquoi": "Analyse les tensions du **dialogue social** et l'arbitrage entre compétitivité-coût des entreprises et revalorisation des salaires en période d'inflation."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "La population des Etats-Unis pourrait connaître un recul historique en 2026, sous l’effet de la politique migratoire de Donald Trump",
+   "url": "https://www.lemonde.fr/international/article/2026/12/02/la-population-des-etats-unis-pourrait-connaitre-un-recul-historique-en-2026-sous-l-effet-de-la-politique-migratoire-de-donald-trump_6817482_3210.html",
+   "pourquoi": "Appuie une réflexion sur la **démographie** et les effets économiques d'un choc négatif sur l'offre de travail (rapport Brookings)."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/02/au-gabon-le-manganese-dernier-actif-majeur-de-la-france-en-afrique-sous-la-menace_6817489_3212.html",
+   "pourquoi": "Illustre le **nationalisme des ressources** (volonté de transformation locale face au français Eramet) et la souveraineté européenne sur les minerais critiques."
+  }
+ ]
+}
