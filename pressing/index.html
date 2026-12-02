@@ -729,25 +729,14 @@ body.fs-lock { overflow: hidden; }
 .cg-pblk .cg-ex2.dbf-body, .cg-pq.dbf-body { display: block !important; }
 .cg-pp .dbf-body { display: inline !important; flex-direction: initial; gap: 0; }
 .cg-plead { display: inline; }
-/* ---- Cartes mentales CG (radiales) ---- */
-.cm-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 18px 0 20px; }
-.cm-dl { display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid #111; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #111; text-decoration: none; background: #fff; }
-.cm-dl:hover { background: #111; color: #fff; }
-.cm-fit { position: relative; width: 100%; overflow-x: auto; overflow-y: hidden; }
-.cmr { position: absolute; left: 0; top: 0; transform-origin: 0 0; background: #fff; color: #111; }
-.cmr-svg { position: absolute; left: 0; top: 0; overflow: visible; }
-.cmr-svg path { fill: none; stroke: #111; stroke-linecap: round; }
-.cmr-n { position: absolute; }
-.cmr-root { padding: 22px 34px; border: 3px solid #111; border-radius: 999px; font-size: 30px; font-weight: 750; letter-spacing: -.02em; text-align: center; background: #fff; white-space: nowrap; }
-.cmr-root span { display: block; font-size: 12px; letter-spacing: .18em; font-weight: 700; }
-.cmr-q { width: 190px; padding: 12px 14px; border: 2px solid #111; border-radius: 16px; font-size: 15.5px; font-weight: 700; line-height: 1.3; text-align: center; background: #fff; }
-.cmr-k { padding: 4px 12px; border: 1.5px solid #111; border-radius: 999px; font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; background: #fff; white-space: nowrap; }
-.cmr-l { width: 270px; font-size: 14px; line-height: 1.4; }
-.cmr-l.l { text-align: right; }
-.cmr-a { color: #ec5c07; font-weight: 700; }
-.cmr-a.na { color: #111; }
-.cmr-w { color: #ec5c07; font-style: italic; }
-.cmr-r { display: block; }
+/* ---- Cartes mentales CG : moteur ESH, tout en noir sauf auteurs et œuvres ---- */
+.cg-noir .vm-viewport, .cg-noir .vm-canvas { --h2: #111; --h3: #111; --date: #111; --num: #111; --wire: #111; }
+.cg-noir .vm-canvas .d { font-weight: 400; }
+.cg-noir .vm-arrows path.ln { stroke: #111; opacity: .85; }
+.cg-noir .vm-arrows path.hd { fill: #111; opacity: .85; }
+.cg-noir .vm-arrows path.sl { stroke: #111; opacity: .55; }
+.cg-noir .vm-arrows path.sh { fill: #111; opacity: .55; }
+.cm-pdf { text-decoration: none; display: inline-flex; align-items: center; }
 /* ---- Accueil Culture G ---- */
 .ch-top { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 20px 0 4px; }
 .ch-top h1 { margin: 0; font-size: 28px; font-weight: 650; letter-spacing: -.02em; color: var(--fg); }
@@ -2488,8 +2477,8 @@ a.rail-box:hover .t { color: var(--accent); }
   function cgTabs(cur) { return '<nav class="subtabs label" aria-label="Culture générale"><a href="#cg"' + (cur === "cg" ? ' aria-current="page"' : '') + '>Mon cours</a><a href="#cg-peaknews"' + (cur === "cg-peaknews" ? ' aria-current="page"' : '') + '>PeakNews</a></nav>'; }
   // fiche de thème en philo : style appli, cartes de verre qu'on fait glisser, un bloc dépliable par auteur
   const BULB = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2V16h5v-.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg>';
-  // ---- Cartes mentales CG (radiales) : titre au centre, débats autour, tout en noir sauf auteurs/œuvres ----
-  function cgCartes(cg, base, back, sub) {
+  // ---- Cartes mentales CG : même moteur que les cartes ESH, tout en noir sauf auteurs et œuvres ----
+  async function cgCartes(cg, base, back, sub) {
     const dispo = (cg.cartes || []).map(id => cg.enjeux.find(e => e.id === id)).filter(Boolean);
     const e = sub[0] ? dispo.find(x => x.id === sub[0]) : null;
     if (!e) {
@@ -2497,48 +2486,28 @@ a.rail-box:hover .t { color: var(--accent); }
         (dispo.length ? '<div class="au-rows">' + dispo.map(x => '<a class="au-row" href="#' + base + '/cartes/' + x.id + '"><b>' + esc(x.code + ' · ' + x.nom) + '</b><span class="d">Carte mentale</span><span class="i">' + esc(x.question || "") + '</span><span class="x">→</span></a>').join("") + '</div>' : '<div class="empty"><p>Pas encore de carte.</p></div>') + '</div>';
       window.scrollTo(0, 0); return;
     }
+    await loadScript("lecons/cartes.js");
     const W = s => { const m = String(s || "").split("\n")[0].match(/\[w:([^\]]+)\]\s*,?\s*(?:[IVXL]+[^()]*)?(?:\(([^)]+)\))?/); return m ? { w: m[1], d: m[2] || "" } : null; };
     const strip = r => { r = String(r || ""); const k = r.indexOf(" : "); r = k > 0 && k < 40 ? r.slice(k + 3) : r; return r.charAt(0).toUpperCase() + r.slice(1); };
+    const clean = s => String(s).replace(/[\[\]{}]/g, "").replace(/ : /g, " – ").replace(/ · /g, ", ");
     const LAB = { oui: "Oui", non: "Non", nuance: "Nuance" }, NA = /^(Naturalisme|Le |La |Les |L'|L’)/;
     const debs = e.dossier.blocs.filter(b => b.type === "debat"); const qs = []; debs.forEach(b => { if (!qs.includes(b.ti)) qs.push(b.ti); });
-    const D = qs.map(q => { const camps = []; debs.filter(b => b.ti === q).forEach(b => { const s0 = b.sp.find(x => x.sens !== "limite") || b.sp[0]; const k = s0.lab || LAB[s0.sens] || s0.sens; let c = camps.find(x => x.k === k); if (!c) camps.push(c = { k, it: [] });
-      const na = NA.test(b.auteur); let w = null; if (!na) b.sp.some(sp => (sp.p || []).some(p => (w = W(p)))); c.it.push({ a: b.auteur, na, w, r: strip(b.reponse) }); }); return { q, camps }; });
-    // côtés : le débat le plus fourni à gauche, les autres à droite
-    const cnt = d => d.camps.reduce((s, c) => s + c.it.length, 0);
-    const order = D.map((d, i) => i).sort((a, b) => cnt(D[b]) - cnt(D[a]));
-    const L = [], R = []; order.forEach((i, k) => { const sl = L.reduce((s, j) => s + cnt(D[j]), 0), sr = R.reduce((s, j) => s + cnt(D[j]), 0); (sl <= sr ? L : R).push(i); });
-    let h = '<div class="narrow cg-wide cm-page">' + back("#" + base + "/cartes", "Cartes mentales") + '<div class="cm-bar"><span class="label muted">Carte mentale · ' + esc(e.code) + '</span><a class="cm-dl" href="data/cg/cartes/' + e.id + '.pdf" download="Carte mentale ' + esc(e.code + ' - ' + e.nom) + '.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Télécharger en PDF</a></div><div class="cm-fit"><div class="cm-sz" style="height:1px"></div><div class="cmr" id="cm"><svg class="cmr-svg"></svg>';
-    h += '<div class="cmr-n cmr-root" data-id="root"><span>' + esc(e.code) + '</span>' + esc(e.nom) + '</div>';
-    D.forEach((d, i) => { const side = L.includes(i) ? "l" : "r";
-      h += '<div class="cmr-n cmr-q ' + side + '" data-id="q' + i + '">' + esc(d.q) + '</div>';
-      d.camps.forEach((c, j) => { h += '<div class="cmr-n cmr-k ' + side + '" data-id="k' + i + '_' + j + '">' + esc(c.k) + '</div>';
-        c.it.forEach((x, k) => { h += '<div class="cmr-n cmr-l ' + side + '" data-id="l' + i + '_' + j + '_' + k + '"><span class="cmr-a' + (x.na ? ' na' : '') + '">' + esc(x.a) + '</span>' + (x.w ? ' <span class="cmr-w">' + esc(x.w.w) + '</span>' + (x.w.d ? ' (' + esc(x.w.d) + ')' : '') : '') + '<span class="cmr-r">' + esc(x.r) + '</span></div>'; }); }); });
-    h += '</div></div></div>';
-    app.innerHTML = h; window.scrollTo(0, 0);
-    // mise en place
-    const box = document.getElementById("cm"), LW = 270, GAP = 12, QW = 190, PAD = 30;
-    const N = id => box.querySelector('[data-id="' + id + '"]');
-    const set = (el, x, y) => { el.style.left = x + "px"; el.style.top = y + "px"; };
-    const sideH = idx => idx.reduce((s, i) => s + D[i].camps.reduce((t, c, j) => t + c.it.reduce((u, x, k) => u + N('l' + i + '_' + j + '_' + k).offsetHeight + GAP, 0) + 18, 0) + 40, 0);
-    const KW = Math.max(...[...box.querySelectorAll(".cmr-k")].map(k => k.offsetWidth)), RW = N("root").offsetWidth; const CW = 2 * (RW / 2 + 36 + QW + 40 + KW + 34 + LW + PAD); const H = Math.max(sideH(L), sideH(R)) + 2 * PAD; box.style.width = CW + "px"; box.style.height = H + "px";
-    const cx = CW / 2, cy = H / 2, root = N("root"); set(root, cx - root.offsetWidth / 2, cy - root.offsetHeight / 2);
-    const P = []; // chemins
-    const curve = (x1, y1, x2, y2, w) => P.push('<path d="M' + x1 + ' ' + y1 + ' C' + (x1 + (x2 - x1) * .5) + ' ' + y1 + ' ' + (x1 + (x2 - x1) * .5) + ' ' + y2 + ' ' + x2 + ' ' + y2 + '" stroke-width="' + w + '"/>');
-    [[L, -1], [R, 1]].forEach(([idx, sg]) => { const tot = sideH(idx); let y = (H - tot) / 2;
-      const xq = cx + sg * (RW / 2 + 36 + QW / 2), xk = cx + sg * (RW / 2 + 36 + QW + 40 + KW / 2), xl = sg < 0 ? PAD : CW - PAD - LW;
-      idx.forEach(i => { const y0 = y; const ks = [];
-        D[i].camps.forEach((c, j) => { const ys = y; const ls = [];
-          c.it.forEach((x, k) => { const el = N('l' + i + '_' + j + '_' + k); set(el, xl, y); ls.push([y + 12]); y += el.offsetHeight + GAP; });
-          const kel = N('k' + i + '_' + j), kyc = (ys + y - GAP) / 2; set(kel, xk - kel.offsetWidth / 2, kyc - kel.offsetHeight / 2); ks.push([kel, kyc]);
-          ls.forEach(([ly]) => curve(sg < 0 ? xk - kel.offsetWidth / 2 : xk + kel.offsetWidth / 2, kyc, sg < 0 ? xl + LW + 6 : xl - 6, ly, 1.4));
-          y += 18; });
-        const q = N('q' + i), qyc = (y0 + y - 18) / 2; set(q, xq - q.offsetWidth / 2, qyc - q.offsetHeight / 2);
-        ks.forEach(([kel, kyc]) => curve(sg < 0 ? xq - q.offsetWidth / 2 : xq + q.offsetWidth / 2, qyc, sg < 0 ? xk + kel.offsetWidth / 2 : xk - kel.offsetWidth / 2, kyc, 2));
-        curve(sg < 0 ? cx - root.offsetWidth / 2 : cx + root.offsetWidth / 2, cy, sg < 0 ? xq + q.offsetWidth / 2 : xq - q.offsetWidth / 2, qyc, 2.6);
-        y += 40; }); });
-    const svg = box.querySelector(".cmr-svg"); svg.setAttribute("viewBox", "0 0 " + CW + " " + H); svg.setAttribute("width", CW); svg.setAttribute("height", H); svg.innerHTML = P.join("");
-    const fit = () => { const w = box.parentElement.clientWidth, s = Math.max(.6, Math.min(1, w / CW)); box.style.transform = "scale(" + s + ")"; box.parentElement.style.height = H * s + "px"; const inn = box.parentElement.querySelector(".cm-sz"); if (inn) inn.style.width = CW * s + "px"; };
-    fit(); window.addEventListener("resize", fit, { once: false });
+    let map = "Culture G\n  " + clean(e.nom) + "\n";
+    qs.forEach(q => { map += "    " + clean(q) + "\n"; const camps = [];
+      debs.filter(b => b.ti === q).forEach(b => { const s0 = b.sp.find(x => x.sens !== "limite") || b.sp[0]; const k = s0.lab || LAB[s0.sens] || s0.sens; let c = camps.find(x => x.k === k); if (!c) camps.push(c = { k, it: [] }); c.it.push(b); });
+      camps.forEach(c => { map += "      " + clean(c.k) + "\n";
+        c.it.forEach(b => { const na = NA.test(b.auteur); let w = null; if (!na) b.sp.some(sp => (sp.p || []).some(p => (w = W(p))));
+          const head = na ? clean(b.auteur) : "[a:" + clean(b.auteur) + "]" + (w ? ", [w:" + clean(w.w) + "]" + (w.d ? " (" + clean(w.d) + ")" : "") : "");
+          map += "        " + head + " : " + clean(strip(b.reponse)) + "\n"; }); }); });
+    const lesson = { id: "cg-" + e.id, short: e.code, title: "Culture G · " + e.code, vmaps: [[clean(e.nom)]], map: map };
+    app.innerHTML = '<div class="wrap-wide cg-noir">' + back("#" + base + "/cartes", "Cartes mentales") + '<div class="page-head"><span class="label muted">Carte mentale · ' + esc(e.code) + '</span><h1>' + esc(e.nom) + '</h1></div>' +
+      '<section class="cm-stage" id="cm-stage" aria-label="Carte mentale"><div class="cm-picker" id="cm-picker" hidden></div><div class="cm-bar">' +
+      '<button type="button" class="cm-btn" id="cm-prev" hidden>←</button><span class="cm-where" id="cm-where" hidden></span><button type="button" class="cm-btn" id="cm-next" hidden>→</button>' +
+      '<button type="button" class="cm-btn" id="cm-hide" aria-pressed="false">Mode révision</button><button type="button" class="cm-btn" id="cm-zoom">Taille réelle</button><span class="sp"></span>' +
+      '<a class="cm-btn cm-pdf" href="data/cg/cartes/' + e.id + '.pdf" download="Carte mentale ' + esc(e.code + ' - ' + e.nom) + '.pdf">↓ Télécharger en PDF</a><button type="button" class="cm-btn" id="cm-fs" aria-pressed="false">⛶ Plein écran</button></div>' +
+      '<div class="vm-viewport" id="cm-viewport"><div class="vm-sizer" id="cm-sizer"><div class="vm-canvas" id="cm-canvas"></div></div></div></section></div>';
+    window.scrollTo(0, 0);
+    window.Cartes.mount(lesson, 0);
   }
   // ---- Accueil Culture G (mon cours) : recherche, débats par thème, auteurs, œuvres en tranches ----
   function cgHome(cg, base, back) {
