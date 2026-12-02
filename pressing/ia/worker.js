@@ -5,7 +5,7 @@
 //   CODE_HASH   (type Text)   : l'empreinte du code d'accès du site (la valeur HASH dans index.html)
 
 const ORIGINES = ["https://rouxxalicia.github.io"];
-const MODELE = "gemini-2.5-flash";
+const MODELE = "gemini-flash-latest";
 
 const CONSIGNE = `Tu es l'assistant de révision d'Index prépa, le site d'Alicia, étudiante en 2e année de prépa ECG (voie ESH), qui prépare BCE et Ecricome.
 Elle a sélectionné un passage d'une page du site et te pose une question dessus.
@@ -69,7 +69,8 @@ export default {
     const j = await r.json().catch(() => ({}));
     if (!r.ok) {
       const quota = r.status === 429;
-      return repondre({ erreur: quota ? "Limite gratuite de Gemini atteinte pour le moment, réessaie dans une minute." : "L'IA n'a pas répondu." }, 502);
+      console.log("Erreur Gemini", r.status, JSON.stringify(j).slice(0, 500));
+      return repondre({ erreur: quota ? "Limite gratuite de Gemini atteinte pour le moment, réessaie dans une minute." : "L'IA n'a pas répondu (" + r.status + " : " + ((j.error && j.error.message) || "").slice(0, 200) + ")." }, 502);
     }
     const texte = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("").trim();
     return repondre({ reponse: texte || "Pas de réponse, reformule ta question." });
