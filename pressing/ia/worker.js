@@ -7,7 +7,7 @@
 //   COMS        (KV namespace) : le stockage « index-commentaires »
 
 const ORIGINES = ["https://rouxxalicia.github.io"];
-const MODELE = "gemini-flash-latest";
+const MODELE = "gemini-3.5-flash-lite";
 
 const CONSIGNE = `Tu es l'assistant de révision d'Index prépa, le site d'Alicia, étudiante en 2e année de prépa ECG (voie ESH), qui prépare BCE et Ecricome.
 Elle a sélectionné un passage d'une page du site et te pose une question dessus.
