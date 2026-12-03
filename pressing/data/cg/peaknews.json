@@ -35,66 +35,21 @@
     }
   ],
   "enjeux": [
-    {
-      "id": "e1",
-      "nom": "L'humanité face à la déshumanisation"
-    },
-    {
-      "id": "e2",
-      "nom": "L'humanité et l'animalité"
-    },
-    {
-      "id": "e3",
-      "nom": "La nature humaine"
-    },
-    {
-      "id": "e4",
-      "nom": "L'humanité à l'épreuve de la technique"
-    },
-    {
-      "id": "e5",
-      "nom": "L'unité et la diversité de l'humanité"
-    },
-    {
-      "id": "e6",
-      "nom": "La vulnérabilité humaine et le soin"
-    },
-    {
-      "id": "e7",
-      "nom": "Les exclus de l'humanité"
-    },
-    {
-      "id": "e8",
-      "nom": "L'humanité à venir et la transmission"
-    },
-    {
-      "id": "e9",
-      "nom": "La mémoire de l'humanité et le témoignage"
-    },
-    {
-      "id": "e10",
-      "nom": "La dignité humaine"
-    },
-    {
-      "id": "e11",
-      "nom": "L'humanité dans le rapport à autrui"
-    },
-    {
-      "id": "e12",
-      "nom": "La civilisation humaine et la barbarie"
-    },
-    {
-      "id": "e13",
-      "nom": "La condition mortelle de l'humanité"
-    },
-    {
-      "id": "e14",
-      "nom": "L'humanité dans la nature"
-    },
-    {
-      "id": "e15",
-      "nom": "L'art et l'humanité"
-    }
+    { "id": "e1", "nom": "L'humanité face à la déshumanisation" },
+    { "id": "e2", "nom": "L'humanité et l'animalité" },
+    { "id": "e3", "nom": "La nature humaine" },
+    { "id": "e4", "nom": "L'humanité à l'épreuve de la technique" },
+    { "id": "e5", "nom": "L'unité et la diversité de l'humanité" },
+    { "id": "e6", "nom": "La vulnérabilité humaine et le soin" },
+    { "id": "e7", "nom": "Les exclus de l'humanité" },
+    { "id": "e8", "nom": "L'humanité à venir et la transmission" },
+    { "id": "e9", "nom": "La mémoire de l'humanité et le témoignage" },
+    { "id": "e10", "nom": "La dignité humaine" },
+    { "id": "e11", "nom": "L'humanité dans le rapport à autrui" },
+    { "id": "e12", "nom": "La civilisation humaine et la barbarie" },
+    { "id": "e13", "nom": "La condition mortelle de l'humanité" },
+    { "id": "e14", "nom": "L'humanité dans la nature" },
+    { "id": "e15", "nom": "L'art et l'humanité" }
   ],
   "refs": [
     {
@@ -102,739 +57,207 @@
       "rub": "auteurs",
       "titre": "Hannah Arendt",
       "sous": "1906 - 1975",
-      "enjeux": [
-        "e1",
-        "e3",
-        "e7",
-        "e9",
-        "e10",
-        "e13"
-      ]
+      "enjeux": ["e1", "e3", "e7", "e9", "e10", "e13"]
     },
     {
       "id": "pn-simone-weil",
       "rub": "auteurs",
       "titre": "Simone Weil",
       "sous": "1909 - 1943",
-      "enjeux": [
-        "e1",
-        "e5",
-        "e6",
-        "e8",
-        "e9",
-        "e10",
-        "e11"
-      ]
+      "enjeux": ["e1", "e5", "e6", "e8", "e9", "e10", "e11"]
     },
     {
       "id": "pn-emmanuel-levinas",
       "rub": "auteurs",
       "titre": "Emmanuel Levinas",
       "sous": "1906 - 1995",
-      "enjeux": [
-        "e5",
-        "e6",
-        "e10",
-        "e11"
-      ]
+      "enjeux": ["e5", "e6", "e10", "e11"]
     },
     {
       "id": "pn-claude-levi-strauss",
       "rub": "auteurs",
       "titre": "Claude Lévi-Strauss",
       "sous": "1908 - 2009",
-      "enjeux": [
-        "e2",
-        "e5",
-        "e7",
-        "e12"
-      ]
+      "enjeux": ["e2", "e5", "e7", "e12"]
     },
     {
       "id": "pn-michel-foucault",
       "rub": "auteurs",
       "titre": "Michel Foucault",
       "sous": "1926 - 1984",
-      "enjeux": [
-        "e1",
-        "e3",
-        "e4",
-        "e7"
-      ]
+      "enjeux": ["e1", "e3", "e4", "e7"]
     },
     {
       "id": "pn-ballade-des-pendus",
       "rub": "poemes",
       "titre": "Ballade des pendus",
       "sous": "François Villon · vers 1462",
-      "enjeux": [
-        "e1",
-        "e5",
-        "e6",
-        "e9",
-        "e10",
-        "e11",
-        "e13"
-      ]
+      "enjeux": ["e1", "e5", "e6", "e9", "e10", "e11", "e13"]
     },
     {
       "id": "pn-choeur-antigone",
       "rub": "poemes",
       "titre": "Le chœur d'Antigone sur l'homme",
       "sous": "Sophocle · vers 441 av. J.-C.",
-      "enjeux": [
-        "e3",
-        "e4",
-        "e13",
-        "e14"
-      ]
+      "enjeux": ["e3", "e4", "e13", "e14"]
     },
     {
       "id": "pn-ozymandias",
       "rub": "poemes",
       "titre": "Ozymandias",
       "sous": "Percy Bysshe Shelley · 1818",
-      "enjeux": [
-        "e8",
-        "e13",
-        "e15"
-      ]
+      "enjeux": ["e8", "e13", "e15"]
     },
     {
       "id": "pn-mort-du-loup",
       "rub": "poemes",
       "titre": "La Mort du loup",
       "sous": "Alfred de Vigny · 1843",
-      "enjeux": [
-        "e2",
-        "e10"
-      ]
+      "enjeux": ["e2", "e10"]
     },
     {
       "id": "pn-chanson-de-moi-meme",
       "rub": "poemes",
       "titre": "Chanson de moi-même",
       "sous": "Walt Whitman · 1855",
-      "enjeux": [
-        "e5",
-        "e11"
-      ]
+      "enjeux": ["e5", "e11"]
     },
     {
       "id": "pn-homme-et-la-mer",
       "rub": "poemes",
       "titre": "L'Homme et la Mer",
       "sous": "Charles Baudelaire · 1857",
-      "enjeux": [
-        "e3",
-        "e12"
-      ]
+      "enjeux": ["e3", "e12"]
     },
     {
       "id": "pn-epopee-de-gilgamesh",
       "rub": "litterature",
       "titre": "L'Épopée de Gilgamesh",
       "sous": "Mésopotamie · vers 1200 av. J.-C.",
-      "enjeux": [
-        "e2",
-        "e5",
-        "e8",
-        "e9",
-        "e13",
-        "e14",
-        "e15"
-      ]
+      "enjeux": ["e2", "e5", "e8", "e9", "e13", "e14", "e15"]
     },
     {
       "id": "pn-frankenstein",
       "rub": "litterature",
       "titre": "Frankenstein ou le Prométhée moderne",
       "sous": "Mary Shelley · 1818",
-      "enjeux": [
-        "e3",
-        "e4",
-        "e7"
-      ]
+      "enjeux": ["e3", "e4", "e7"]
     },
     {
       "id": "pn-la-metamorphose",
       "rub": "litterature",
       "titre": "La Métamorphose",
       "sous": "Franz Kafka · 1915",
-      "enjeux": [
-        "e1",
-        "e2",
-        "e7",
-        "e10"
-      ]
+      "enjeux": ["e1", "e2", "e7", "e10"]
     },
     {
       "id": "pn-meilleur-des-mondes",
       "rub": "litterature",
       "titre": "Le Meilleur des mondes",
       "sous": "Aldous Huxley · 1932",
-      "enjeux": [
-        "e3",
-        "e4",
-        "e7"
-      ]
+      "enjeux": ["e3", "e4", "e7"]
     },
     {
       "id": "pn-si-c-est-un-homme",
       "rub": "litterature",
       "titre": "Si c'est un homme",
       "sous": "Primo Levi · 1947",
-      "enjeux": [
-        "e1",
-        "e6",
-        "e9",
-        "e10"
-      ]
+      "enjeux": ["e1", "e6", "e9", "e10"]
     },
     {
       "id": "pn-triomphe-de-la-mort",
       "rub": "art",
       "titre": "Le Triomphe de la Mort",
       "sous": "Pieter Bruegel l'Ancien · vers 1562",
-      "enjeux": [
-        "e1",
-        "e6",
-        "e8",
-        "e9",
-        "e13"
-      ],
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg/1280px-The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
-        "credit": "Domaine public (Musée du Prado)"
-      }
+      "enjeux": ["e1", "e6", "e8", "e9", "e13"]
     },
     {
       "id": "pn-galate-mourant",
       "rub": "art",
       "titre": "Le Galate mourant",
       "sous": "École de Pergame · vers 230-220 av. J.-C.",
-      "enjeux": [
-        "e5",
-        "e6",
-        "e10"
-      ],
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/The_Dying_Gaul%2C_second-century_AD_Roman_copy_of_a_third-century_BC_Hellenistic_bronze%2C_Capitoline_Museums_%2811340686655%29.jpg/1280px-The_Dying_Gaul%2C_second-century_AD_Roman_copy_of_a_third-century_BC_Hellenistic_bronze%2C_Capitoline_Museums_%2811340686655%29.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Dying_Gaul,_second-century_AD_Roman_copy_of_a_third-century_BC_Hellenistic_bronze,_Capitoline_Museums_(11340686655).jpg",
-        "credit": "Photo Wikimedia Commons, CC BY-SA 2.0"
-      }
+      "enjeux": ["e5", "e6", "e10"]
     },
     {
       "id": "pn-adam-et-eve",
       "rub": "art",
       "titre": "Adam et Ève",
       "sous": "Albrecht Dürer · 1507",
-      "enjeux": [
-        "e2",
-        "e3"
-      ],
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Albrecht_D%C3%BCrer_-_Adam_and_Eve_%28Prado%29_2.jpg/1280px-Albrecht_D%C3%BCrer_-_Adam_and_Eve_%28Prado%29_2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Adam_and_Eve_(Prado)_2.jpg",
-        "credit": "Domaine public (Musée du Prado)"
-      }
+      "enjeux": ["e2", "e3"]
     },
     {
       "id": "pn-judith-holopherne",
       "rub": "art",
       "titre": "Judith décapitant Holopherne",
       "sous": "Artemisia Gentileschi · vers 1620",
-      "enjeux": [
-        "e1"
-      ],
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Judith_beheading_Holofernes_%28Florence%29_by_Artemisia_Gentileschi-Uffizi.jpg/1280px-Judith_beheading_Holofernes_%28Florence%29_by_Artemisia_Gentileschi-Uffizi.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Judith_beheading_Holofernes_(Florence)_by_Artemisia_Gentileschi-Uffizi.jpg",
-        "credit": "Photo Wikimedia Commons, CC BY-SA 4.0"
-      }
+      "enjeux": ["e1"]
     },
     {
       "id": "pn-peste-asdod",
       "rub": "art",
       "titre": "La Peste d'Asdod",
       "sous": "Nicolas Poussin · 1630-1631",
-      "enjeux": [
-        "e6",
-        "e7"
-      ],
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Poussin_-_La_Peste_d%27Asdod%2C_1630-1631%2C_INV_7276_%3B_MR_2312.jpg/1280px-Poussin_-_La_Peste_d%27Asdod%2C_1630-1631%2C_INV_7276_%3B_MR_2312.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Poussin_-_La_Peste_d%27Asdod,_1630-1631,_INV_7276_;_MR_2312.jpg",
-        "credit": "Domaine public (Musée du Louvre)"
-      }
+      "enjeux": ["e6", "e7"]
     },
     {
       "id": "pn-ruban-blanc",
       "rub": "films",
       "titre": "Le Ruban blanc",
       "sous": "Michael Haneke · 2009",
-      "enjeux": [
-        "e1",
-        "e3",
-        "e7",
-        "e12"
-      ]
+      "enjeux": ["e1", "e3", "e7", "e12"]
     },
     {
       "id": "pn-metropolis",
       "rub": "films",
       "titre": "Metropolis",
       "sous": "Fritz Lang · 1927",
-      "enjeux": [
-        "e4",
-        "e7"
-      ]
+      "enjeux": ["e4", "e7"]
     },
     {
       "id": "pn-temps-modernes",
       "rub": "films",
       "titre": "Les Temps modernes",
       "sous": "Charlie Chaplin · 1936",
-      "enjeux": [
-        "e4"
-      ]
+      "enjeux": ["e4"]
     },
     {
       "id": "pn-2001-odyssee-espace",
       "rub": "films",
       "titre": "2001 : l'Odyssée de l'espace",
       "sous": "Stanley Kubrick · 1968",
-      "enjeux": [
-        "e2",
-        "e4",
-        "e15"
-      ]
+      "enjeux": ["e2", "e4", "e15"]
     },
     {
       "id": "pn-blade-runner",
       "rub": "films",
       "titre": "Blade Runner",
       "sous": "Ridley Scott · 1982",
-      "enjeux": [
-        "e3",
-        "e4",
-        "e13"
-      ]
+      "enjeux": ["e3", "e4", "e13"]
     },
     {
       "id": "pn-dissert-animal",
       "rub": "dissertations",
       "titre": "L'homme est-il un animal comme les autres ?",
-      "enjeux": [
-        "e2",
-        "e3"
-      ]
+      "enjeux": ["e2", "e3"]
     },
     {
       "id": "pn-dissert-perdre-humanite",
       "rub": "dissertations",
       "titre": "Peut-on perdre son humanité ?",
-      "enjeux": [
-        "e1",
-        "e10"
-      ]
+      "enjeux": ["e1", "e10"]
     },
     {
       "id": "pn-dissert-technique",
       "rub": "dissertations",
       "titre": "La technique menace-t-elle l'humanité ?",
-      "enjeux": [
-        "e4",
-        "e8"
-      ]
+      "enjeux": ["e4", "e8"]
     },
     {
       "id": "pn-dissert-freres",
       "rub": "dissertations",
       "titre": "Sommes-nous tous frères ?",
-      "enjeux": [
-        "e5",
-        "e11"
-      ]
+      "enjeux": ["e5", "e11"]
     }
   ],
-  "fiches": {
-    "pn-triomphe-de-la-mort": {
-      "lieu": "Huile sur panneau · Musée du Prado, Madrid",
-      "idee": "Une armée de squelettes envahit le monde et emporte tout le monde, rois, cardinaux, paysans et amoureux : devant la mort, l'humanité n'a plus de rangs, et personne n'y échappe.",
-      "blocs": [
-        {
-          "titre": "L'œuvre",
-          "type": "texte",
-          "paras": [
-            "**Pieter Bruegel l'Ancien**, peintre flamand, peint *Le Triomphe de la Mort* vers 1562. Il reprend un thème médiéval, la **danse macabre**, né après les grandes pestes du XIVe siècle : la mort entraîne tous les vivants, quel que soit leur rang. Mais là où la danse macabre fait défiler les vivants un par un, Bruegel peint une **attaque générale** contre toute l'humanité."
-          ]
-        },
-        {
-          "titre": "Ce qu'il faut savoir décrire",
-          "type": "texte",
-          "paras": [
-            "Un paysage brûlé, sans un arbre vivant : au loin des incendies, des navires qui sombrent, des gibets et des roues de supplice. Au centre, un squelette sur un cheval décharné fauche la foule et la pousse vers un **immense cercueil** gardé par des squelettes en armure, comme dans un piège.",
-            "En bas à gauche, un **roi** en manteau rouge s'effondre : un squelette lui montre un sablier pendant qu'un autre pille son or. Un cardinal est emporté. À droite, une table de banquet renversée, un bouffon caché dessous, un homme qui tire l'épée pour rien. Dans le coin, deux **amoureux** font de la musique sans rien voir, alors qu'un squelette joue derrière eux."
-          ]
-        },
-        {
-          "titre": "Ce que ça montre",
-          "type": "texte",
-          "paras": [
-            "**La mort fait l'égalité que la société refuse.** Le roi, le cardinal et le paysan meurent de la même façon : ni l'or, ni le pouvoir, ni la religion ne protègent. Ce que tous les hommes ont en commun, avant toute différence, c'est leur **condition mortelle**.",
-            "**Les hommes ne savent pas regarder leur mort en face.** Ils fuient, se battent pour rien, se cachent ou, comme les amoureux, s'absorbent dans le plaisir : c'est le **divertissement** de Pascal, qui consiste à ne pas penser à sa condition. Le tableau force le spectateur à faire ce que ses personnages refusent.",
-            "Il n'y a **ni jugement dernier ni salut** : aucun ange, aucun paradis. La mort ne trie pas les justes et les méchants, elle détruit tout. Ce n'est pas un homme qui meurt, c'est **un monde entier** qui disparaît."
-          ]
-        },
-        {
-          "titre": "Trois usages",
-          "type": "cartes",
-          "items": [
-            {
-              "t": "La condition mortelle de l'humanité",
-              "d": "La mortalité est le seul trait que rien ne rachète ni ne contourne : c'est elle qui fait de tous les hommes des semblables, du roi au paysan."
-            },
-            {
-              "t": "La vulnérabilité est-elle le propre de l'homme ?",
-              "d": "Aucune puissance humaine, armée, argent ou Église, ne résiste : la vulnérabilité n'est pas réservée aux faibles, elle définit l'homme."
-            },
-            {
-              "t": "L'humanité peut-elle disparaître ?",
-              "d": "Le tableau montre la fin d'une humanité entière, pas d'une vie : utile pour les sujets sur la fin de l'humanité et sur ce qu'on doit transmettre aux générations futures."
-            }
-          ]
-        },
-        {
-          "titre": "Limite",
-          "type": "texte",
-          "paras": [
-            "C'est une méditation chrétienne sur la vanité des choses humaines : la catastrophe vient d'une puissance extérieure, pas des hommes. Pour parler de déshumanisation, il faut l'opposer à une violence que les hommes organisent eux-mêmes, comme la guerre ou les camps."
-          ]
-        },
-        {
-          "titre": "Liens",
-          "type": "liens",
-          "items": [
-            {
-              "sens": "=",
-              "nom": "Pascal, Pensées",
-              "idee": "le divertissement détourne l'homme de penser à sa misère et à sa mort"
-            },
-            {
-              "sens": "=",
-              "nom": "Montaigne, Essais (I, 20)",
-              "idee": "« philosopher, c'est apprendre à mourir » : apprivoiser la mort au lieu de la fuir"
-            },
-            {
-              "sens": "=",
-              "nom": "Freud, Considérations actuelles sur la guerre et la mort",
-              "idee": "au fond, personne ne croit à sa propre mort"
-            },
-            {
-              "sens": "≠",
-              "nom": "Pic de la Mirandole, De la dignité de l'homme",
-              "idee": "l'homme se façonne librement ; ici, il ne maîtrise rien"
-            }
-          ]
-        }
-      ]
-    },
-    "pn-galate-mourant": {
-      "lieu": "Copie romaine en marbre d'un bronze grec perdu · Musées du Capitole, Rome",
-      "idee": "Un monument de victoire qui donne au vaincu la noblesse d'un héros : l'ennemi « barbare » devient un semblable au moment où il meurt.",
-      "blocs": [
-        {
-          "titre": "L'œuvre",
-          "type": "texte",
-          "paras": [
-            "L'original en bronze est réalisé à **Pergame** vers 230-220 av. J.-C. pour célébrer les victoires du roi Attale Ier sur les **Galates**, des Celtes installés en Asie Mineure. On ne connaît la statue que par cette copie romaine en marbre, longtemps appelée à tort *Le Gladiateur mourant*."
-          ]
-        },
-        {
-          "titre": "Ce qu'il faut savoir décrire",
-          "type": "texte",
-          "paras": [
-            "Un guerrier nu, assis sur son bouclier, appuyé sur un bras, la tête baissée. Autour du cou, un **torque** ; des cheveux en mèches épaisses, une moustache : tous les signes du « barbare » pour un Grec. Sous la poitrine, une plaie d'où coule le sang. À terre, une trompette brisée. Il ne crie pas, ne supplie pas : il lutte en silence pour ne pas s'effondrer."
-          ]
-        },
-        {
-          "titre": "Ce que ça montre",
-          "type": "texte",
-          "paras": [
-            "C'est un monument de victoire paradoxal. Au lieu d'humilier l'ennemi, le sculpteur lui donne **une intériorité et une dignité** de héros tragique. Le barbare est désigné par des signes extérieurs (le torque, la coiffure), mais sa souffrance et sa mort le rendent semblable à n'importe quel homme.",
-            "La statue montre que la frontière entre « nous » et « eux » tient aux apparences, et qu'elle cède devant **ce que tous partagent : la blessure et la mort**."
-          ]
-        },
-        {
-          "titre": "Trois usages",
-          "type": "cartes",
-          "items": [
-            {
-              "t": "L'unité et la diversité de l'humanité",
-              "d": "Le « barbare » est une catégorie du regard grec, pas une réalité : la statue la défait en le montrant noble. Lien direct avec Lévi-Strauss."
-            },
-            {
-              "t": "La vulnérabilité est-elle le propre de l'homme ?",
-              "d": "C'est dans la blessure que l'ennemi devient un semblable : la vulnérabilité fonde la reconnaissance là où la culture divisait."
-            },
-            {
-              "t": "Sommes-nous tous frères ?",
-              "d": "L'humanité commune se reconnaît jusque chez l'adversaire, mais seulement au moment où il est vaincu et mourant."
-            }
-          ]
-        },
-        {
-          "titre": "Limite",
-          "type": "texte",
-          "paras": [
-            "La noblesse du vaincu sert la gloire du vainqueur : plus l'ennemi est grand, plus la victoire l'est. La reconnaissance reste esthétique et intéressée, elle ne remet jamais en cause la domination."
-          ]
-        },
-        {
-          "titre": "Liens",
-          "type": "liens",
-          "items": [
-            {
-              "sens": "=",
-              "nom": "Lévi-Strauss, Race et histoire",
-              "idee": "le barbare, c'est d'abord celui qui croit à la barbarie"
-            },
-            {
-              "sens": "=",
-              "nom": "Bruegel, Le Triomphe de la Mort",
-              "idee": "la mort efface les distinctions entre les hommes"
-            },
-            {
-              "sens": "≠",
-              "nom": "Aristote, Politique",
-              "idee": "le barbare serait esclave par nature, inférieur au Grec"
-            }
-          ]
-        }
-      ]
-    },
-    "pn-adam-et-eve": {
-      "lieu": "Deux panneaux à l'huile · Musée du Prado, Madrid",
-      "idee": "Dürer peint l'homme et la femme les plus beaux qu'il puisse imaginer, au moment exact où ils vont tout perdre : la perfection de l'homme et sa chute tiennent dans la même image.",
-      "blocs": [
-        {
-          "titre": "L'œuvre",
-          "type": "texte",
-          "paras": [
-            "**Albrecht Dürer**, peintre et graveur de Nuremberg, peint *Adam et Ève* en 1507, sur deux panneaux, au retour d'un séjour à **Venise**. Il veut importer en Allemagne ce qu'il a découvert en Italie : le nu inspiré de l'Antiquité et la recherche des **proportions idéales** du corps humain, qu'il étudiait déjà dans sa gravure *Adam et Ève* de 1504."
-          ]
-        },
-        {
-          "titre": "Ce qu'il faut savoir décrire",
-          "type": "texte",
-          "paras": [
-            "Deux figures grandeur nature sur un fond noir, sans aucun paysage. **Adam**, à gauche, avance d'un pas, la bouche entrouverte, une branche feuillue à la main ; il semble surpris, presque hésitant. **Ève**, à droite, penche la tête, les cheveux dénoués ; elle tient une **pomme**, et le serpent, enroulé dans l'arbre au-dessus d'elle, lui en tend une autre. Près d'elle pend à une branche une petite tablette avec la signature du peintre et la date."
-          ]
-        },
-        {
-          "titre": "Ce que ça montre",
-          "type": "texte",
-          "paras": [
-            "**L'homme est montré au sommet de sa perfection.** Les corps sont élancés, harmonieux, lumineux : c'est l'homme créé « à l'image de Dieu », le chef-d'œuvre de la création. Le fond noir les isole comme des modèles.",
-            "**Mais c'est l'instant qui précède la chute.** En prenant le fruit, l'homme désobéit, perd le paradis et devient **mortel, souffrant, honteux de son corps**. Dürer réunit donc les deux faces de la nature humaine : la grandeur et la misère.",
-            "Le tableau pose surtout la question de la **liberté**. Aucun animal ne peut « tomber », parce qu'il suit sa nature. L'homme, lui, peut choisir, donc mal choisir : sa chute est le prix d'une nature qui n'est pas fixée d'avance."
-          ]
-        },
-        {
-          "titre": "Trois usages",
-          "type": "cartes",
-          "items": [
-            {
-              "t": "L'homme est-il un animal comme les autres ?",
-              "d": "Non, parce qu'il peut désobéir : l'animal suit sa nature, l'homme choisit, et c'est ce choix qui le fait tomber. Ce qui le distingue est aussi ce qui le rend fragile."
-            },
-            {
-              "t": "Y a-t-il une nature humaine ?",
-              "d": "Le tableau montre une nature double, parfaite et faillible à la fois : l'homme n'est pas mauvais par nature, mais il porte en lui la possibilité du mal."
-            },
-            {
-              "t": "L'humanité est-elle un modèle à atteindre ?",
-              "d": "Dürer fait de l'homme une norme de beauté et de proportion, mais ce modèle n'existe qu'avant la chute : l'homme réel est toujours en dessous de son idéal."
-            }
-          ]
-        },
-        {
-          "titre": "Limite",
-          "type": "texte",
-          "paras": [
-            "C'est une œuvre religieuse et une étude de proportions : Dürer illustre la Genèse, il ne la discute pas. Pour l'utiliser en philosophie, il faut traduire la chute en termes de liberté, comme le font Pic de la Mirandole ou Rousseau."
-          ]
-        },
-        {
-          "titre": "Liens",
-          "type": "liens",
-          "items": [
-            {
-              "sens": "=",
-              "nom": "Pic de la Mirandole, De la dignité de l'homme",
-              "idee": "l'homme n'a pas de place fixe : il peut dégénérer jusqu'à la bête ou s'élever jusqu'au divin"
-            },
-            {
-              "sens": "=",
-              "nom": "Pascal, Pensées",
-              "idee": "grandeur et misère de l'homme, qui n'est ni ange ni bête"
-            },
-            {
-              "sens": "=",
-              "nom": "Rousseau, Discours sur l'origine de l'inégalité",
-              "idee": "la liberté distingue l'homme de l'animal, qui ne peut s'écarter de la règle de sa nature"
-            },
-            {
-              "sens": "≠",
-              "nom": "Aristote, Politique",
-              "idee": "l'homme a une nature et une fin déterminées : il n'a pas à choisir ce qu'il est"
-            }
-          ]
-        }
-      ]
-    },
-    "pn-judith-holopherne": {
-      "lieu": "Huile sur toile · Galerie des Offices, Florence",
-      "idee": "Deux femmes maintiennent un homme et lui tranchent la gorge avec effort : Artemisia montre la violence humaine sans l'embellir, et du côté de celles qui la subissaient d'habitude.",
-      "blocs": [
-        {
-          "titre": "L'œuvre",
-          "type": "texte",
-          "paras": [
-            "**Artemisia Gentileschi**, l'une des rares femmes peintres reconnues de son temps, peint cette version vers 1620 (une première, vers 1612-1613, est à Naples). Le sujet vient de la Bible : pour sauver la ville juive de Béthulie assiégée, la veuve **Judith** séduit le général assyrien **Holopherne**, l'enivre et lui coupe la tête.",
-            "En 1611, Artemisia a été violée par le peintre Agostino Tassi ; au procès de 1612, c'est elle qu'on soumet à la torture pour vérifier son témoignage. Beaucoup lisent le tableau à la lumière de cette histoire."
-          ]
-        },
-        {
-          "titre": "Ce qu'il faut savoir décrire",
-          "type": "texte",
-          "paras": [
-            "Un cadrage serré, un fond noir, une lumière violente à la manière du **Caravage**. Holopherne, renversé sur le lit, se débat. La servante **Abra** pèse sur lui de tout son poids pour le maintenir. Judith, les manches relevées, lui tient la tête par les cheveux et enfonce l'épée dans son cou avec un effort visible. Le sang jaillit en jets et coule sur les draps blancs."
-          ]
-        },
-        {
-          "titre": "Ce que ça montre",
-          "type": "texte",
-          "paras": [
-            "**La violence est un travail physique, pas un geste héroïque.** Chez le Caravage (vers 1599), Judith tient l'épée à bout de bras, l'air dégoûté, comme si elle tuait à distance. Chez Artemisia, les deux femmes s'y mettent ensemble et forcent : tuer un homme est difficile, sale, concret. Le tableau refuse de rendre le meurtre beau.",
-            "**Le bourreau devient victime.** Holopherne, chef d'une armée qui affame une ville, n'est plus qu'un corps qui se débat. Le tableau pose la question de la **violence légitime** : tuer un homme pour sauver un peuple, est-ce encore inhumain ?",
-            "**La femme cesse d'être un objet.** Dans la peinture de l'époque, la femme est souvent un corps à regarder ; ici, elle agit, décide et frappe. Artemisia montre que la frontière entre ceux qui font l'histoire et ceux qui la subissent n'a rien de naturel."
-          ]
-        },
-        {
-          "titre": "Trois usages",
-          "type": "cartes",
-          "items": [
-            {
-              "t": "La violence fait-elle sortir de l'humanité ?",
-              "d": "Judith tue et reste humaine : la violence n'est pas l'opposé de l'humain, elle en fait partie. Toute la question est de savoir pourquoi et contre qui on l'exerce."
-            },
-            {
-              "t": "Faut-il craindre la déshumanisation ?",
-              "d": "Le danger est la violence qu'on embellit ou qu'on rend abstraite : en montrant le sang, Artemisia empêche d'oublier qu'on tue un homme."
-            },
-            {
-              "t": "Les exclus de l'humanité",
-              "d": "Les femmes, tenues à l'écart de la vie publique et de l'art, prennent ici la place du héros : l'humanité « pleine » a longtemps été réservée aux hommes."
-            }
-          ]
-        },
-        {
-          "titre": "Limite",
-          "type": "texte",
-          "paras": [
-            "Lire le tableau seulement comme une revanche d'Artemisia sur Tassi le réduit à sa biographie. Surtout, il célèbre un meurtre justifié par une cause : c'est le raisonnement de toutes les violences qui se disent légitimes, ce qu'il faut nuancer."
-          ]
-        },
-        {
-          "titre": "Liens",
-          "type": "liens",
-          "items": [
-            {
-              "sens": "=",
-              "nom": "Freud, Malaise dans la civilisation",
-              "idee": "l'agressivité est une pulsion humaine que la culture contient sans la supprimer"
-            },
-            {
-              "sens": "≠",
-              "nom": "Le Caravage, Judith et Holopherne (vers 1599)",
-              "idee": "même scène, mais une Judith distante, qui tue à bout de bras"
-            }
-          ]
-        }
-      ]
-    },
-    "pn-peste-asdod": {
-      "lieu": "Huile sur toile · Musée du Louvre, Paris",
-      "idee": "Dans une ville frappée par la peste, un homme se bouche le nez en écartant un bébé de sa mère morte : l'épidémie fait du corps de l'autre un danger, et met à l'épreuve le soin qu'on lui doit.",
-      "blocs": [
-        {
-          "titre": "L'œuvre",
-          "type": "texte",
-          "paras": [
-            "**Nicolas Poussin**, peintre français installé à Rome, peint *La Peste d'Asdod* en 1630-1631, pendant la grande épidémie de peste qui ravage le nord de l'Italie. Le sujet vient de l'Ancien Testament (premier livre de Samuel) : les Philistins ont pris l'**Arche d'alliance** des Hébreux et l'ont placée dans le temple de leur dieu **Dagon**, à Asdod ; Dieu les frappe de la peste."
-          ]
-        },
-        {
-          "titre": "Ce qu'il faut savoir décrire",
-          "type": "texte",
-          "paras": [
-            "Une place entourée de bâtiments antiques, construite en perspective comme un décor de théâtre. À gauche, devant le temple, la statue de Dagon est tombée et brisée, près de l'Arche. Au premier plan, une **mère morte** est étendue ; son bébé cherche encore son sein. Un homme se penche pour l'écarter en se **bouchant le nez** de l'autre main. Autour, on porte des cadavres, on lève les bras, on fuit. Au sol, des **rats**."
-          ]
-        },
-        {
-          "titre": "Ce que ça montre",
-          "type": "texte",
-          "paras": [
-            "**Le soin et la peur dans le même geste.** L'homme du premier plan sauve l'enfant, mais il se protège en même temps : il évite de respirer la mort. L'épidémie oblige à choisir entre secourir l'autre et se protéger de lui. Le corps d'autrui, qui appelle d'habitude le soin, devient une **menace**.",
-            "**Personne n'est à l'abri.** Les morts sont des mères, des enfants, des hommes jeunes : la maladie ne choisit pas. Les temples et les belles façades de la ville, signes de sa puissance, ne protègent de rien.",
-            "**L'épidémie fabrique des exclus.** La peste conduit à isoler, enfermer, chasser les malades, et à chercher des coupables. Chez Poussin, ce sont les Philistins, les ennemis d'Israël, qui sont frappés : la maladie devient la punition des « autres »."
-          ]
-        },
-        {
-          "titre": "Trois usages",
-          "type": "cartes",
-          "items": [
-            {
-              "t": "La vulnérabilité est-elle le propre de l'homme ?",
-              "d": "L'homme peut tomber malade, contaminer et mourir avec les siens ; la ville, qui fait sa force, est aussi ce qui propage la maladie."
-            },
-            {
-              "t": "Le soin définit-il l'humanité ?",
-              "d": "L'homme qui sauve le bébé malgré sa peur montre que l'humanité tient au soin de l'autre, surtout quand l'autre fait peur."
-            },
-            {
-              "t": "Les exclus de l'humanité",
-              "d": "Le malade contagieux devient celui qu'on évite : la peur suffit à retirer à quelqu'un, sans haine, sa place de semblable."
-            }
-          ]
-        },
-        {
-          "titre": "Limite",
-          "type": "texte",
-          "paras": [
-            "C'est d'abord une peinture religieuse : la peste y est une punition divine infligée à un peuple idolâtre. Pour s'en servir, il faut laisser cette lecture de côté et garder ce que Poussin observe des épidémies de son temps."
-          ]
-        },
-        {
-          "titre": "Liens",
-          "type": "liens",
-          "items": [
-            {
-              "sens": "=",
-              "nom": "Rousseau, Discours sur l'origine de l'inégalité",
-              "idee": "la pitié, répugnance naturelle à voir souffrir son semblable, pousse l'homme à sauver l'enfant malgré la peur"
-            },
-            {
-              "sens": "=",
-              "nom": "Bruegel, Le Triomphe de la Mort",
-              "idee": "la mort frappe tout le monde, sans distinction de rang"
-            }
-          ]
-        }
-      ]
-    }
-  }
+  "fiches": {}
 }
