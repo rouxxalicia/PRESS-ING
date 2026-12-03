@@ -123,8 +123,8 @@
        },
        {
         "sens": "=",
-        "nom": "Bossuet",
-        "idee": "une différence de nature, pas de degré"
+        "nom": "Kant",
+        "idee": "une essence raisonnable, qui fonde la dignité"
        },
        {
         "sens": "≠",
@@ -198,50 +198,97 @@
      },
      {
       "type": "debat",
-      "titre": "Bossuet : l'image de Dieu",
+      "titre": "Rousseau : la perfectibilité",
       "ti": "L'homme a-t-il une essence ?",
-      "auteur": "Bossuet",
-      "reponse": "Oui : l'homme connaît Dieu, et cela le sépare de l'animal par une différence de nature.",
+      "auteur": "Rousseau",
+      "reponse": "Oui : une différence de nature sépare l'homme de l'animal, la perfectibilité.",
       "sp": [
        {
         "sens": "oui",
-        "t": "Entre l'homme et l'animal, la différence n'est pas de degré mais de nature",
+        "t": "L'animal est, l'homme devient : la perfectibilité sépare l'homme de toute bête par une différence de nature",
         "p": [
-         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même], V, 6\nL'homme connaît Dieu, et cette seule connaissance place les animaux au-dessous de lui « jusqu'à l'infini ».\nSeul l'homme connaît des vérités éternelles et se sait **image de Dieu**. Il doit donc aimer tous les hommes, qui portent cette ressemblance : de là naissent la **fraternité**, la **justice** et les sociétés. La preuve de la différence est l'**invention** : les animaux n'ont rien inventé depuis l'origine du monde."
+         "[a:Rousseau], [w:Discours sur l'origine et les fondements de l'inégalité parmi les hommes] (1755)\nCe qui définit l'homme n'est pas une liste de qualités, mais une faculté qu'aucun animal ne possède : la **perfectibilité**.\nUn animal est au bout de quelques mois ce qu'il restera toute sa vie, et son espèce, au bout de mille ans, ce qu'elle était la première année. L'homme, lui, n'est pas prisonnier d'un code biologique : il **apprend**, **accumule** et possède une **histoire**. Rousseau garde donc l'idée d'une essence commune à toute l'espèce, mais cette essence n'est pas un contenu fixe : c'est une **capacité de se transformer**."
         ],
         "ex": [
-         "Les sourds-muets, privés de la parole, inventent un langage avec leurs doigts, et les hommes les plus « stupides » trouvent au moins des signes pour se faire comprendre ; les animaux, eux, n'ont jamais inventé le moindre signal pour s'entendre contre l'homme. → Le langage ne dépend pas des organes mais de la raison : entre l'homme et l'animal, la différence est **de nature**, pas de degré."
+         "Seul l'homme peut « devenir imbécile » : un vieillard ou un accidenté perd tout ce qu'il avait acquis et retombe « plus bas que la bête même », alors que l'animal, qui n'a rien acquis, n'a rien à perdre. → Ce qui fait l'homme, c'est ce qu'il a acquis et peut perdre : la perfectibilité est bien sa marque propre, jusque dans ses échecs."
         ],
-        "clair": "L'homme n'est pas un animal un peu plus doué : il appartient à un autre ordre, parce qu'il connaît Dieu."
+        "clair": "L'homme a bien une essence, mais elle consiste à pouvoir changer : l'animal reste ce qu'il est, l'homme a une histoire."
        },
        {
-        "sens": "oui",
-        "t": "L'essence se mesure à l'espèce, pas à l'individu",
+        "sens": "limite",
+        "t": "Une essence qui consiste à changer ne dit pas ce que l'homme doit être",
         "p": [
-         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même]\nBossuet répond directement à Montaigne : la perfection de l'âme se mesure à la capacité de l'**espèce**, non à celle de l'individu.\nLe moins doué des hommes appartient donc pleinement à la nature humaine. Une définition par l'espèce **inclut** ceux qu'une définition par la performance exclurait."
-        ],
-        "clair": "Définir l'homme par une essence commune à l'espèce protège ceux qui ne remplissent pas les critères."
+         "[a:Rousseau]\n__Limite__ : définir l'homme par sa capacité à changer, c'est lui donner une essence presque vide.\nLa perfectibilité fait éclore les vertus comme les vices : elle rend l'homme « le tyran de lui-même et de la nature », au point que Rousseau se demande si elle n'est pas « la source de tous les malheurs de l'homme ». Cette essence très mince rapproche Rousseau de ceux qui nient toute nature fixée ([a:Pic de la Mirandole], [a:Sartre])."
+        ]
        }
       ],
       "diss": {
-       "montre": "La connaissance de Dieu sépare l'homme de l'animal par une **différence de nature**, et cette essence appartient à toute l'espèce, même au moins doué.",
-       "phrase": "Selon Bossuet, l'homme est séparé de l'animal « jusqu'à l'infini » parce qu'il connaît Dieu : la différence n'est pas de degré mais de nature."
+       "montre": "Il y a une **différence de nature** entre l'homme et l'animal, mais l'essence humaine n'est pas un contenu : c'est la **perfectibilité**, la capacité de se transformer.",
+       "phrase": "Pour Rousseau, l'animal est au bout de quelques mois ce qu'il sera toute sa vie, alors que l'homme apprend et a une histoire : sa perfectibilité le sépare de toute bête."
       },
       "liens": [
        {
+        "sens": "=",
+        "nom": "Aristote",
+        "idee": "une différence de nature, mais ce n'est plus la raison"
+       },
+       {
         "sens": "≠",
-        "nom": "Montaigne",
-        "idee": "Bossuet lui répond directement"
+        "nom": "Pic de la Mirandole",
+        "idee": "la même plasticité, lue comme absence de nature"
+       },
+       {
+        "sens": "≠",
+        "nom": "Sartre",
+        "idee": "aucune nature humaine du tout"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Kant : l'être raisonnable",
+      "ti": "L'homme a-t-il une essence ?",
+      "auteur": "Kant",
+      "reponse": "Oui : l'homme est l'être capable de moralité, et cette capacité, la même en tous, fonde sa dignité.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Ce qui définit l'homme est la capacité d'agir moralement, la même en tout homme : elle fonde sa dignité",
+        "p": [
+         "[a:Kant], [w:Fondements de la métaphysique des mœurs] (1785)\nKant ne cherche pas l'essence de l'homme dans ses talents ni dans son corps, mais dans sa **raison pratique** : la capacité d'obéir à une loi morale.\nCette capacité est **universelle** : elle ne dépend ni des talents ni de la réussite sociale. C'est pourquoi toute personne doit être traitée **comme une fin, et jamais simplement comme un moyen** : elle est un **sujet** capable de se donner ses propres buts, non une chose. L'essence de l'homme n'est donc pas seulement un constat : elle fonde un **devoir de respect** envers chacun."
+        ],
+        "ex": [
+         "Dans la [w:Critique de la raison pratique] (1788), Kant compare le bonheur et la morale : pour être heureux, la raison ne donne que des conseils incertains (l'épargne de toute une vie peut être ruinée par une faillite bancaire), alors que le devoir commande sans condition, à tous. → Ce qui est sûr et commun à tous les hommes n'est pas le bonheur mais la **capacité d'agir moralement** : c'est elle qui fait l'homme et le rend « digne d'être heureux »."
+        ],
+        "clair": "L'homme est l'être capable de moralité : c'est ce qui le rend digne de respect, quoi qu'il réussisse ou possède."
+       },
+       {
+        "sens": "limite",
+        "t": "Une essence définie par une capacité laisse dans le doute ceux qui ne peuvent pas l'exercer",
+        "p": [
+         "[a:Kant]\n__Limite__ : faire reposer la dignité sur la raison pose la question de ceux qui ne peuvent pas l'exercer (le nourrisson, le malade mental, la personne lourdement handicapée).\nC'est la critique de [a:Fontenay] contre toute définition de l'homme par une capacité : elle risque de trier les hommes au lieu de les protéger tous."
+        ]
+       }
+      ],
+      "diss": {
+       "montre": "L'homme a une essence : être **raisonnable**, capable de moralité ; et cette essence, commune à tous, fonde sa **dignité**.",
+       "phrase": "Pour Kant, ce qui fait l'homme n'est ni le talent ni la réussite, mais la capacité d'obéir au devoir : c'est pourquoi toute personne doit être traitée comme une fin, jamais simplement comme un moyen."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Descartes",
+        "idee": "l'homme défini par la raison"
        },
        {
         "sens": "=",
         "nom": "Aristote",
-        "idee": "une essence propre à l'homme"
+        "idee": "le logos permet de juger du juste et de l'injuste"
        },
        {
         "sens": "≠",
-        "nom": "Naturalisme",
-        "idee": "l'homme n'est qu'un animal parmi les autres"
+        "nom": "Fontenay",
+        "idee": "une définition par la capacité peut exclure"
        }
       ]
      },
@@ -273,11 +320,6 @@
        "phrase": "Montaigne rabaisse la raison et élève l'animal : il y a selon lui « plus de différence de tel homme à tel homme que de tel animal à tel homme »."
       },
       "liens": [
-       {
-        "sens": "≠",
-        "nom": "Bossuet",
-        "idee": "qui « a pitié » de cette formule"
-       },
        {
         "sens": "≠",
         "nom": "Aristote",
@@ -656,11 +698,6 @@
         "sens": "=",
         "nom": "Fontenay",
         "idee": "le critère qui définit l'homme permet de trier"
-       },
-       {
-        "sens": "≠",
-        "nom": "Bossuet",
-        "idee": "une définition par l'espèce peut inclure"
        }
       ]
      },
@@ -763,56 +800,6 @@
         "sens": "≠",
         "nom": "Fontenay",
         "idee": "une analyse « indécente »"
-       },
-       {
-        "sens": "≠",
-        "nom": "Bossuet",
-        "idee": "l'espèce inclut le moins doué"
-       }
-      ]
-     },
-     {
-      "type": "debat",
-      "titre": "Bossuet : l'espèce inclut",
-      "ti": "Définir l'homme, est-ce exclure ?",
-      "auteur": "Bossuet",
-      "reponse": "Non : si l'essence se mesure à l'espèce, le moins doué des hommes reste pleinement homme.",
-      "sp": [
-       {
-        "sens": "non",
-        "t": "Une définition par l'espèce inclut ceux qu'une définition par la performance exclurait",
-        "p": [
-         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même], V, 6\nLa perfection de l'âme se mesure à la capacité de l'**espèce**, non à celle de l'individu.\nContre Montaigne, Bossuet refuse de comparer tel homme à tel animal. Le moins doué des hommes appartient donc pleinement à la nature humaine : une définition de l'homme n'exclut pas forcément, elle peut au contraire **protéger** les plus faibles."
-        ],
-        "clair": "On est homme parce qu'on appartient à l'espèce humaine, pas parce qu'on est performant."
-       },
-       {
-        "sens": "limite",
-        "t": "Bossuet place encore la barre dans une capacité",
-        "p": [
-         "[a:Bossuet]\n__Limite__ : comme Descartes, Bossuet fait reposer la différence sur une capacité, l'**invention**.\nLes hommes les plus « stupides » trouvent au moins un signe : celui qui n'en trouverait aucun serait-il encore homme ? Le critère reste là, même placé très bas."
-        ]
-       }
-      ],
-      "diss": {
-       "montre": "Une définition par l'**espèce** n'exclut pas : elle protège ceux qu'une définition par la performance laisserait dehors.",
-       "phrase": "Pour Bossuet, la perfection de l'âme se mesure à l'espèce et non à l'individu : le moins doué des hommes reste donc pleinement homme."
-      },
-      "liens": [
-       {
-        "sens": "≠",
-        "nom": "Singer",
-        "idee": "la valeur selon les capacités"
-       },
-       {
-        "sens": "=",
-        "nom": "Fontenay",
-        "idee": "ne pas définir l'homme par une performance"
-       },
-       {
-        "sens": "≠",
-        "nom": "Les frontières de l'humanité",
-        "idee": "toute définition exclut"
        }
       ]
      },
@@ -904,11 +891,6 @@
         "sens": "≠",
         "nom": "Singer",
         "idee": "une hiérarchie entre les êtres"
-       },
-       {
-        "sens": "=",
-        "nom": "Bossuet",
-        "idee": "l'espèce plutôt que la performance"
        },
        {
         "sens": "=",
@@ -1395,7 +1377,7 @@
     "sujets": [
      {
       "s": "Y a-t-il une nature humaine ?",
-      "u": "**Oui** avec [a:Aristote], [a:Descartes] et [a:Bossuet] : l'homme a une essence (le logos, la pensée, la connaissance de Dieu). **Non** avec [a:Pic de la Mirandole], [a:Sartre] et [a:Ferry] : l'homme n'a pas de nature fixée, il se fait. **Limite** : fixer une nature fonde une hiérarchie et la discrimination.",
+      "u": "**Oui** avec [a:Aristote], [a:Descartes], [a:Rousseau] et [a:Kant] : l'homme a une essence (le logos, la pensée, la perfectibilité, la capacité morale). **Non** avec [a:Pic de la Mirandole], [a:Sartre] et [a:Ferry] : l'homme n'a pas de nature fixée, il se fait. **Limite** : fixer une nature fonde une hiérarchie et la discrimination.",
       "d": 0
      },
      {
@@ -1415,7 +1397,7 @@
      },
      {
       "s": "Définir l'homme, est-ce exclure ?",
-      "u": "**Oui** : toute définition trace un partage (les frontières de l'humanité), et une définition par la capacité trie les hommes ([a:Fontenay], [a:Singer]). **Non** si l'on définit par l'espèce ([a:Bossuet]) ou si l'on respecte l'homme indépendamment de ses capacités (humanisme abstrait de [a:Ferry]). **Dépassement** : l'humanité comme devoir ([a:Fontenay]).",
+      "u": "**Oui** : toute définition trace un partage (les frontières de l'humanité), et une définition par la capacité trie les hommes ([a:Fontenay], [a:Singer]). **Non** si l'on respecte l'homme indépendamment de ses capacités (humanisme abstrait de [a:Ferry]). **Dépassement** : l'humanité comme devoir ([a:Fontenay]).",
       "d": 1
      },
      {
@@ -1512,11 +1494,6 @@
       },
       "liens": [
        {
-        "sens": "=",
-        "nom": "Bossuet",
-        "idee": "une différence de nature, pas de degré"
-       },
-       {
         "sens": "≠",
         "nom": "Montaigne",
         "idee": "cette supériorité n'est que suffisance"
@@ -1568,55 +1545,8 @@
        },
        {
         "sens": "≠",
-        "nom": "Bossuet",
-        "idee": "« a pitié » de cette formule"
-       },
-       {
-        "sens": "≠",
         "nom": "Aristote",
         "idee": "l'homme, modèle du vivant"
-       }
-      ]
-     },
-     {
-      "type": "debat",
-      "titre": "Bossuet : la connaissance de Dieu",
-      "ti": "Y a-t-il un propre de l'homme ?",
-      "auteur": "Bossuet",
-      "reponse": "Différence de nature : l'homme connaît Dieu et invente, l'animal non.",
-      "sp": [
-       {
-        "sens": "non",
-        "t": "Seul l'homme invente, parce que seul il connaît des vérités éternelles",
-        "p": [
-         "[a:Bossuet], [w:De la connaissance de Dieu et de soi-même], V, 6\nL'homme connaît Dieu, et cette connaissance place les animaux au-dessous de lui « jusqu'à l'infini ».\nLa preuve est l'**invention** : les animaux n'ont rien inventé depuis l'origine du monde. Bossuet « a pitié » de la formule de Montaigne : la perfection de l'âme se mesure à l'**espèce**, pas à l'individu."
-        ],
-        "lab": "Nature",
-        "ex": [
-         "Les sourds-muets inventent un langage avec leurs doigts ; les animaux, eux, n'ont jamais inventé le moindre signal pour s'entendre contre l'homme. → Seul l'homme **invente**, parce que sa raison ne dépend pas des sens ; l'animal, réglé par l'instinct, refait toujours la même chose."
-        ],
-        "clair": "Depuis toujours, les animaux font la même chose ; l'homme, lui, invente : c'est le signe d'une autre nature."
-       }
-      ],
-      "diss": {
-       "montre": "La différence se voit dans l'**invention** : l'animal refait toujours la même chose, l'homme crée parce qu'il connaît des vérités éternelles.",
-       "phrase": "Pour Bossuet, la preuve que l'homme est d'une autre nature est qu'il invente, alors que les animaux n'ont rien inventé depuis l'origine du monde."
-      },
-      "liens": [
-       {
-        "sens": "=",
-        "nom": "Pascal",
-        "idee": "l'instinct reste le même, la raison progresse"
-       },
-       {
-        "sens": "=",
-        "nom": "Aristote",
-        "idee": "une différence de nature"
-       },
-       {
-        "sens": "≠",
-        "nom": "Montaigne",
-        "idee": "la perfection se mesure à l'espèce, pas à l'individu"
        }
       ]
      },
@@ -1653,11 +1583,6 @@
         "sens": "=",
         "nom": "Rousseau",
         "idee": "la perfectibilité donne une histoire à l'homme"
-       },
-       {
-        "sens": "=",
-        "nom": "Bossuet",
-        "idee": "seul l'homme invente"
        },
        {
         "sens": "≠",
@@ -2196,12 +2121,12 @@
     "sujets": [
      {
       "s": "Y a-t-il un propre de l'homme ?",
-      "u": "**Nature** : [a:Aristote], [a:Bossuet], [a:Pascal] (l'histoire), [a:Ferry] (le désintéressement). **Degré** : [a:Montaigne], le naturalisme (céphalopodes, bipédie). **Renversement** : [a:Plutarque].",
+      "u": "**Nature** : [a:Aristote], [a:Rousseau] (la perfectibilité), [a:Pascal] (l'histoire), [a:Ferry] (le désintéressement). **Degré** : [a:Montaigne], le naturalisme (céphalopodes, bipédie). **Renversement** : [a:Plutarque].",
       "d": 0
      },
      {
       "s": "L'homme est-il un animal comme les autres ?",
-      "u": "[a:Montaigne] contre [a:Bossuet] ; [a:Aristote] fait de l'homme le modèle du vivant.",
+      "u": "[a:Montaigne] contre [a:Aristote], qui fait de l'homme le modèle du vivant.",
       "d": 0
      },
      {
@@ -6159,7 +6084,7 @@
     }
    ],
    "obj": [
-    "La formule « plus de différence de tel homme à tel homme » a un revers : elle **classe les hommes entre eux**, et une humanité par degrés peut finir par exclure les plus faibles, ce que refuse [a:Fontenay]. Face à lui, Bossuet maintient une différence de nature : seul l'homme invente, parce que seul il connaît des vérités éternelles."
+    "La formule « plus de différence de tel homme à tel homme » a un revers : elle **classe les hommes entre eux**, et une humanité par degrés peut finir par exclure les plus faibles, ce que refuse [a:Fontenay]."
    ],
    "mob": [
     {
@@ -7294,6 +7219,6 @@
   "t1"
  ],
  "cartesMap": {
-  "t1": "Culture G\n  L'homme a-t-il une essence ?\n    1. Oui : une essence le sépare de l'animal\n      {f:essence = ce qui fait qu'une chose est ce qu'elle est (la quidditas)}\n      [a:Aristote], [w:Politique] : animal rationnel et politique · le logos dit le juste et l'injuste, la voix n'exprime que plaisir et peine · {e:l'abeille suit l'instinct, Athènes vote et change ses lois}\n      [a:Descartes], [w:Méditations métaphysiques] ([d:1641]) : « une chose qui pense », trouvée par le doute · âme et corps unis mais distincts : dualisme · {e:le chiliogone : conçu par l'entendement, pas imaginé}\n      [a:Bossuet], [w:De la connaissance de Dieu et de soi-même] : différence de nature, pas de degré · mesurée à l'espèce, pas à l'individu · {e:les sourds-muets inventent un langage}\n      Limite : [a:Montaigne], [w:Apologie de Raymond Sebond] ([d:1580]) : la supériorité humaine n'est que « suffisance » · {e:la tortue va chercher de l'origan après la vipère}\n    2. Non : l'homme se fait\n      [a:Pic de la Mirandole], [w:De la dignité de l'homme] ([d:1486]) : créé sans place ni qualités · {f:plasticité = capacité de se donner sa forme par le libre arbitre} · dégénérer en bête ou se régénérer en ange\n      [a:Sartre], [w:L'existentialisme est un humanisme] ([d:1946]) : « l'existence précède l'essence » · sans Dieu artisan, pas de nature humaine · {e:le coupe-papier : son concept précède sa fabrication}\n      [a:Ferry], [w:Qu'est-ce que l'homme ?] : le propre de l'homme est une absence de nature, la liberté · lui assigner une nature ouvre la voie au racisme et au sexisme\n      [a:Stiegler], [w:Philosopher par accident] ([d:2004]) : oublié par Épiméthée, l'homme reçoit les techniques de Prométhée · être prothétique : il « n'est qu'en devenant »\n    3. Ni l'un ni l'autre : une nature en tension\n      [a:Homère], [w:L'Odyssée] : ni bête ni dieu, l'homme est « le mortel » · {e:Circé change les compagnons d'Ulysse en porcs} · {e:Ulysse refuse l'immortalité offerte par Calypso}\n      [a:Nisand], [w:Où va l'humanité ?] ([d:2013]) : né incomplet : première nature biologique, seconde nature culturelle · limite – les NBIC refont la première nature · {e:Bienvenue à Gattaca}\n      La science ne trouve pas l'homme : l'espèce n'est que la photographie d'une lignée (sapiens, Néandertal) · [a:Weber] : l'idéal-type, un homme qui n'existe nulle part · {e:l'homo œconomicus}\n  Définir l'homme, est-ce exclure ?\n    1. Oui : définir, c'est tracer une frontière\n      {f:partager = séparer et créer du commun} : toute définition crée du même et de l'autre (l'animal, le barbare) · {e:Grec et Barbare, libre et esclave ; au XVIIe, le fou n'est pas un homme}\n      [a:Fontenay], [w:Gaspard de la nuit] ([d:2018]) : Descartes « n'a pas su mettre la barre assez bas » · le critère qui définit devient celui qui trie · {e:sous l'Occupation, les internés du Vinatier meurent de faim}\n      [a:Fanon], [w:Peau noire, masques blancs] ([d:1952]) : la langue du dominant fixe un modèle d'homme · le colonisé doit se « blanchir » pour être reconnu · {e:« le masculin l'emporte sur le féminin »}\n    2. L'humanité par degrés\n      [a:Singer], [w:La Libération animale] ([d:1975]) : refuse le privilège de l'espèce · ce qui compte : la capacité de souffrir · {e:le bateau : sacrifier le handicapé plutôt que le chien}\n      Limite : [a:Guillebaud], [w:Le Principe d'humanité] ([d:2001]) : une gradation est réversible et rabaisse l'homme · {e:Vacher de Lapouge et ses « demi-hommes »}\n    3. Non : une définition peut protéger\n      [a:Bossuet] : mesurée à l'espèce, la définition inclut le moins doué des hommes · limite – la barre reste une capacité, l'invention\n      [a:Ferry] : {f:humanisme abstrait = respecter l'homme quelles que soient ses appartenances} · la trajectoire : le nourrisson, le vieillard · limite – et celui qui ne sera jamais actif ?\n      L'humanitaire : soigne le bourreau comme la victime · {e:Médecins sans frontières ([d:1971])} · limite – agir au nom de la dignité, c'est déjà définir\n      [a:Fontenay] : l'humanité devient un devoir, pas un constat · {e:De Gaulle sur la tombe d'Anne : « Maintenant elle est comme les autres »}\n  La définition de l'homme est-elle un constat ou une décision ?\n    1. Un constat : on connaît l'homme comme la nature\n      [a:Hume], [w:Traité de la nature humaine] ([d:1739-1740]) : importer la méthode expérimentale · limite – l'homme est juge et partie\n      [a:Durkheim], [w:Les Règles de la méthode sociologique] ([d:1895]) : traiter les faits sociaux « comme des choses » · {e:[w:Le Suicide] : les célibataires se suicident plus que les mariés}\n      L'homme dissous : [a:Freud] : « le moi n'est pas maître dans sa propre maison » · [a:Marx] : l'essence humaine est l'ensemble des rapports sociaux · [a:Lévi-Strauss] : {e:l'interdit de l'inceste, universel mais variable}\n      Limite : si l'homme est déterminé, que deviennent sa liberté et sa responsabilité ?\n    2. Une construction historique\n      [a:Foucault], [w:Les Mots et les Choses] ([d:1966]) : l'homme, « une invention » récente du savoir · et peut-être sa fin prochaine\n      [a:Wolff], [w:Notre humanité] ([d:2010]) : animal rationnel, substance pensante, sujet assujetti, animal comme les autres · {f:autodétermination = en se définissant, une époque dit ce que l'homme doit être}\n      [a:Descola], [w:Les Formes du visible] ([d:2021]) : quatre ontologies, le naturalisme n'en est qu'une · {e:les Achuar n'ont pas de mot pour « nature »}\n    3. Une décision\n      [a:Vercors], [w:Les Animaux dénaturés] ([d:1952]) : la science ne tranche pas, le Parlement décide · l'homme, un « animal dénaturé » · {e:les Tropis : hommes ou main-d'œuvre ?}\n      [a:Sartre], [w:L'existentialisme est un humanisme] ([d:1946]) : chaque choix engage une image de l'homme · {e:en me mariant, j'engage l'humanité dans la monogamie}\n      [a:Wolff] : l'homme est la seule espèce à se juger · {e:les nazis invoquaient leur idée de l'humanité}\n"
+  "t1": "Culture G\n  L'homme a-t-il une essence ?\n    1. Oui : une essence le sépare de l'animal\n      {f:essence = ce qui fait qu'une chose est ce qu'elle est (la quidditas)}\n      [a:Aristote], [w:Politique] : animal rationnel et politique · le logos dit le juste et l'injuste, la voix n'exprime que plaisir et peine · {e:l'abeille suit l'instinct, Athènes vote et change ses lois}\n      [a:Descartes], [w:Méditations métaphysiques] ([d:1641]) : « une chose qui pense », trouvée par le doute · âme et corps unis mais distincts : dualisme · {e:le chiliogone : conçu par l'entendement, pas imaginé}\n      [a:Rousseau], [w:Discours sur l'origine de l'inégalité] ([d:1755]) : l'animal est, l'homme devient · {f:perfectibilité = faculté de se perfectionner, qui donne à l'homme une histoire} · {e:seul l'homme peut « devenir imbécile » et retomber plus bas que la bête}\n      [a:Kant], [w:Fondements de la métaphysique des mœurs] ([d:1785]) : être raisonnable, capable de moralité · une fin, jamais seulement un moyen · {e:le bonheur ne donne que des conseils incertains, le devoir commande à tous}\n      Limite : [a:Montaigne], [w:Apologie de Raymond Sebond] ([d:1580]) : la supériorité humaine n'est que « suffisance » · {e:la tortue va chercher de l'origan après la vipère}\n    2. Non : l'homme se fait\n      [a:Pic de la Mirandole], [w:De la dignité de l'homme] ([d:1486]) : créé sans place ni qualités · {f:plasticité = capacité de se donner sa forme par le libre arbitre} · dégénérer en bête ou se régénérer en ange\n      [a:Sartre], [w:L'existentialisme est un humanisme] ([d:1946]) : « l'existence précède l'essence » · sans Dieu artisan, pas de nature humaine · {e:le coupe-papier : son concept précède sa fabrication}\n      [a:Ferry], [w:Qu'est-ce que l'homme ?] : le propre de l'homme est une absence de nature, la liberté · lui assigner une nature ouvre la voie au racisme et au sexisme\n      [a:Stiegler], [w:Philosopher par accident] ([d:2004]) : oublié par Épiméthée, l'homme reçoit les techniques de Prométhée · être prothétique : il « n'est qu'en devenant »\n    3. Ni l'un ni l'autre : une nature en tension\n      [a:Homère], [w:L'Odyssée] : ni bête ni dieu, l'homme est « le mortel » · {e:Circé change les compagnons d'Ulysse en porcs} · {e:Ulysse refuse l'immortalité offerte par Calypso}\n      [a:Nisand], [w:Où va l'humanité ?] ([d:2013]) : né incomplet : première nature biologique, seconde nature culturelle · limite – les NBIC refont la première nature · {e:Bienvenue à Gattaca}\n      La science ne trouve pas l'homme : l'espèce n'est que la photographie d'une lignée (sapiens, Néandertal) · [a:Weber] : l'idéal-type, un homme qui n'existe nulle part · {e:l'homo œconomicus}\n  Définir l'homme, est-ce exclure ?\n    1. Oui : définir, c'est tracer une frontière\n      {f:partager = séparer et créer du commun} : toute définition crée du même et de l'autre (l'animal, le barbare) · {e:Grec et Barbare, libre et esclave ; au XVIIe, le fou n'est pas un homme}\n      [a:Fontenay], [w:Gaspard de la nuit] ([d:2018]) : Descartes « n'a pas su mettre la barre assez bas » · le critère qui définit devient celui qui trie · {e:sous l'Occupation, les internés du Vinatier meurent de faim}\n      [a:Fanon], [w:Peau noire, masques blancs] ([d:1952]) : la langue du dominant fixe un modèle d'homme · le colonisé doit se « blanchir » pour être reconnu · {e:« le masculin l'emporte sur le féminin »}\n    2. L'humanité par degrés\n      [a:Singer], [w:La Libération animale] ([d:1975]) : refuse le privilège de l'espèce · ce qui compte : la capacité de souffrir · {e:le bateau : sacrifier le handicapé plutôt que le chien}\n      Limite : [a:Guillebaud], [w:Le Principe d'humanité] ([d:2001]) : une gradation est réversible et rabaisse l'homme · {e:Vacher de Lapouge et ses « demi-hommes »}\n    3. Non : une définition peut protéger\n      [a:Ferry] : {f:humanisme abstrait = respecter l'homme quelles que soient ses appartenances} · la trajectoire : le nourrisson, le vieillard · limite – et celui qui ne sera jamais actif ?\n      L'humanitaire : soigne le bourreau comme la victime · {e:Médecins sans frontières ([d:1971])} · limite – agir au nom de la dignité, c'est déjà définir\n      [a:Fontenay] : l'humanité devient un devoir, pas un constat · {e:De Gaulle sur la tombe d'Anne : « Maintenant elle est comme les autres »}\n  La définition de l'homme est-elle un constat ou une décision ?\n    1. Un constat : on connaît l'homme comme la nature\n      [a:Hume], [w:Traité de la nature humaine] ([d:1739-1740]) : importer la méthode expérimentale · limite – l'homme est juge et partie\n      [a:Durkheim], [w:Les Règles de la méthode sociologique] ([d:1895]) : traiter les faits sociaux « comme des choses » · {e:[w:Le Suicide] : les célibataires se suicident plus que les mariés}\n      L'homme dissous : [a:Freud] : « le moi n'est pas maître dans sa propre maison » · [a:Marx] : l'essence humaine est l'ensemble des rapports sociaux · [a:Lévi-Strauss] : {e:l'interdit de l'inceste, universel mais variable}\n      Limite : si l'homme est déterminé, que deviennent sa liberté et sa responsabilité ?\n    2. Une construction historique\n      [a:Foucault], [w:Les Mots et les Choses] ([d:1966]) : l'homme, « une invention » récente du savoir · et peut-être sa fin prochaine\n      [a:Wolff], [w:Notre humanité] ([d:2010]) : animal rationnel, substance pensante, sujet assujetti, animal comme les autres · {f:autodétermination = en se définissant, une époque dit ce que l'homme doit être}\n      [a:Descola], [w:Les Formes du visible] ([d:2021]) : quatre ontologies, le naturalisme n'en est qu'une · {e:les Achuar n'ont pas de mot pour « nature »}\n    3. Une décision\n      [a:Vercors], [w:Les Animaux dénaturés] ([d:1952]) : la science ne tranche pas, le Parlement décide · l'homme, un « animal dénaturé » · {e:les Tropis : hommes ou main-d'œuvre ?}\n      [a:Sartre], [w:L'existentialisme est un humanisme] ([d:1946]) : chaque choix engage une image de l'homme · {e:en me mariant, j'engage l'humanité dans la monogamie}\n      [a:Wolff] : l'homme est la seule espèce à se juger · {e:les nazis invoquaient leur idée de l'humanité}\n"
  }
 }

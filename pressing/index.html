@@ -761,6 +761,21 @@ body.fs-lock { overflow: hidden; }
 .com-act button.sure { color: #6b1424; }
 .com-orph { margin: 40px 0 0; }
 .com-orph .com-bub::before { display: none; }
+/* débats CG : retirer / glisser un auteur en mode Modifier */
+.au-edit .cg-au { position: relative; }
+.au-edit .cg-au .au-grip { position: absolute; top: 10px; right: 40px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 8px; color: var(--muted); cursor: grab; touch-action: none; user-select: none; font-size: 16px; }
+.au-edit .cg-au .au-grip:hover { background: rgba(0,0,0,.06); color: var(--fg); }
+.au-edit .cg-au .au-del { position: absolute; top: 10px; right: 10px; min-width: 26px; height: 26px; padding: 0 7px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font: inherit; font-size: 12px; }
+.au-edit .cg-au .au-del:hover { background: rgba(0,0,0,.06); color: var(--fg); }
+.au-edit .cg-au .au-del.sure { background: #6b1424; color: #fff; }
+.au-edit .cg-camp { border-radius: 18px; transition: background .15s, box-shadow .15s; min-height: 120px; }
+.au-edit .cg-camp.au-over { background: rgba(107,20,36,.06); box-shadow: inset 0 0 0 1.5px rgba(107,20,36,.35); }
+.cg-au.au-moving { opacity: .35; }
+.au-ghost { position: fixed; z-index: 200; pointer-events: none; transform: rotate(1.5deg); box-shadow: 0 18px 40px -12px rgba(0,0,0,.3); opacity: .95; }
+body.au-dragging, body.au-dragging * { cursor: grabbing !important; user-select: none !important; }
+.au-vide { margin: 14px 4px; }
+.au-retires { margin: 10px 0 0; }
+.au-retires .au-back { border: 0; background: none; padding: 0; color: #6b1424; cursor: pointer; font: inherit; text-decoration: underline; }
 @keyframes cgbub { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
 .cg-pblk + .cg-pblk { margin-top: 10px; }
 .cg-pp { margin: 0 0 12px; font-size: 17px; line-height: 1.8; }
@@ -2720,7 +2735,10 @@ a.rail-box:hover .t { color: var(--accent); }
     const qs = []; debs.forEach(b => { if (b.ti && !qs.includes(b.ti)) qs.push(b.ti); });
     const pillOf = sp => { const lim = sp.sens === "limite"; return '<span class="cg-pill' + (lim ? ' lim' : sp.sens === "non" ? ' non' : '') + '">' + (sp.lab ? esc(sp.lab) : lim ? 'Limite' : sp.sens === "non" ? 'Non' : sp.sens === "nuance" ? 'Nuance' : 'Oui') + '</span>'; };
     const autOf = b => b.auteur || ((b.sp[0].p[0] || "").match(/^\[a:([^\]]+)\]/) || [])[1] || b.titre;
-    const campOf = b => b.sp.find(x => x.sens !== "limite") || b.sp[0];
+    // rangée et suppression choisies par Alicia en mode Modifier (enregistrées dans modifs.json)
+    const auKey = b => "cgau|" + e.id + "|" + b.titre;
+    const delOf = b => edits[auKey(b) + "|del"] === "1";
+    const campOf = b => { const s0 = b.sp.find(x => x.sens !== "limite") || b.sp[0], o = edits[auKey(b) + "|camp"]; if (!o) return s0; return ["oui", "non", "nuance", "limite"].includes(o) ? { sens: o } : { sens: "oui", lab: o }; };
     const dateG = x => x.replace(/\((\d{3,4}[^()]*)\)/g, '(<span class="dt">$1</span>)');
     const oeuvres = b => { const o = []; b.sp.forEach(sp => (sp.p || []).forEach(x => { const m = String(x).split("\n")[0].match(/^\[a:[^\]]+\],?\s*(.+)$/); if (m && m[1]) { const w = m[1].replace(/,\s*[IVXL]+[^,]*$|,\s*chap\.[^,]*$/,""); if (!o.some(y => y.replace(/\s*\(.*\)/,"") === w.replace(/\s*\(.*\)/,""))) o.push(w); } })); return o; };
     const repOf = b => { let r = (b.reponse || "").replace(/^[^:]{1,48}\s:\s*/, ""); return r.charAt(0).toUpperCase() + r.slice(1); };
@@ -2780,10 +2798,12 @@ a.rail-box:hover .t { color: var(--accent); }
     groups.forEach((gb, qi) => {
       h += '<div class="cg-dset" data-q="' + qi + '"' + (qs.length > 1 && qi !== qSel ? ' hidden' : '') + '>';
       if (qs.length < 2 && gb[0] && gb[0].ti) h += '<p class="cg-dq">' + F(gb[0].ti) + '</p>';
-      const cols = [];
-      gb.forEach(b => { const s0 = campOf(b); const key = s0.lab || s0.sens; let c = cols.find(x => x.key === key); if (!c) { c = { key: key, sp: s0, items: [] }; cols.push(c); } c.items.push(b); });
-      h += '<div class="cg-camps" style="--n:' + Math.min(cols.length, 3) + '">' + cols.map(c => '<section class="cg-camp"><header class="cg-camph">' + pillOf(c.sp) + '<span class="label muted">' + c.items.length + ' auteur' + (c.items.length > 1 ? 's' : '') + '</span></header>' + c.items.map(b => { const ov = oeuvres(b)[0];
-          return '<a class="cg-au" href="' + href(b._i) + '"><span class="cg-aun' + (NA.test(autOf(b)) ? ' na' : '') + '">' + esc(autOf(b)) + '</span>' + (ov ? '<span class="cg-auo">' + dateG(F(ov)) + '</span>' : '') + '<span class="cg-aur">' + F(repOf(b)) + '</span><span class="cg-aux" aria-hidden="true">Lire la leçon →</span></a>'; }).join("") + '</section>').join("") + '</div>';
+      const cols = [], ed = editOn(), retires = gb.filter(delOf);
+      gb.filter(b => !delOf(b)).forEach(b => { const s0 = campOf(b); const key = s0.lab || s0.sens; let c = cols.find(x => x.key === key); if (!c) { c = { key: key, sp: s0, items: [] }; cols.push(c); } c.items.push(b); });
+      if (ed) ["oui", "non"].forEach(k => { if (!cols.some(c => c.key === k)) cols.push({ key: k, sp: { sens: k }, items: [] }); });
+      h += '<div class="cg-camps' + (ed ? ' au-edit' : '') + '" style="--n:' + Math.min(cols.length, 3) + '">' + cols.map(c => '<section class="cg-camp" data-camp="' + esc(c.key) + '"><header class="cg-camph">' + pillOf(c.sp) + '<span class="label muted">' + c.items.length + ' auteur' + (c.items.length > 1 ? 's' : '') + '</span></header>' + c.items.map(b => { const ov = oeuvres(b)[0];
+          return '<a class="cg-au" href="' + href(b._i) + '"' + (ed ? ' data-au="' + esc(auKey(b)) + '"' : '') + '>' + (ed ? '<span class="au-grip" title="Glisser vers une autre colonne" aria-label="Déplacer">⠿</span><button type="button" class="au-del" data-au-del="' + esc(auKey(b)) + '" aria-label="Retirer ' + esc(autOf(b)) + '">✕</button>' : '') + '<span class="cg-aun' + (NA.test(autOf(b)) ? ' na' : '') + '">' + esc(autOf(b)) + '</span>' + (ov ? '<span class="cg-auo">' + dateG(F(ov)) + '</span>' : '') + '<span class="cg-aur">' + F(repOf(b)) + '</span><span class="cg-aux" aria-hidden="true">Lire la leçon →</span></a>'; }).join("") + (ed && !c.items.length ? '<p class="au-vide label muted">Dépose un auteur ici</p>' : '') + '</section>').join("") + '</div>';
+      if (ed && retires.length) h += '<p class="au-retires label muted">Retirés : ' + retires.map(b => esc(autOf(b)) + ' <button type="button" class="au-back" data-au-back="' + esc(auKey(b)) + '">Remettre</button>').join(" · ") + '</p>';
       h += '</div>';
     });
     const sujD = x => qs.length > 1 && x.d != null ? x.d : null;
@@ -3408,6 +3428,53 @@ a.rail-box:hover .t { color: var(--accent); }
     comAPI(corps).then(() => { comBox.hidden = true; getSelection().removeAllRanges(); toast("Commentaire enregistré · visible par tous"); }).catch(err => toast(err.message)).finally(() => { ok.disabled = false; });
   };
   comBox.querySelector("textarea").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) comBox.querySelector(".com-ok").click(); if (e.key === "Escape") comBox.hidden = true; });
+
+  // ——— Débats CG en mode Modifier : retirer un auteur, ou le faire glisser d'une colonne (Oui / Non…) à une autre ———
+  let auDrag = null;
+  function auSave(msg) { persist(msg); route(); }
+  document.addEventListener("click", e => {
+    if (!editOn() || !e.target.closest) return;
+    const del = e.target.closest("[data-au-del]");
+    if (del) { e.preventDefault(); e.stopPropagation();
+      if (!del.classList.contains("sure")) { del.classList.add("sure"); del.textContent = "Retirer ?"; setTimeout(() => { if (del.isConnected) { del.classList.remove("sure"); del.textContent = "✕"; } }, 3000); return; }
+      edits[del.dataset.auDel + "|del"] = "1"; toast("Auteur retiré"); auSave("Retire un auteur"); return; }
+    const back = e.target.closest("[data-au-back]");
+    if (back) { e.preventDefault(); delete edits[back.dataset.auBack + "|del"]; edits[back.dataset.auBack + "|del"] = "0"; toast("Auteur remis"); auSave("Remet un auteur"); return; }
+    if (e.target.closest(".au-edit .cg-au")) e.preventDefault();
+  }, true);
+  document.addEventListener("pointerdown", e => {
+    if (!editOn() || e.button > 0 || !e.target.closest) return;
+    const g = e.target.closest(".au-edit .au-grip"); if (!g) return;
+    const card = g.closest(".cg-au"); e.preventDefault();
+    auDrag = { card, key: card.dataset.au, from: card.closest(".cg-camp").dataset.camp, x: e.clientX, y: e.clientY, ghost: null };
+  });
+  document.addEventListener("pointermove", e => {
+    if (!auDrag) return;
+    if (!auDrag.ghost) {
+      if (Math.hypot(e.clientX - auDrag.x, e.clientY - auDrag.y) < 5) return;
+      const r = auDrag.card.getBoundingClientRect(), gh = auDrag.card.cloneNode(true);
+      gh.classList.add("au-ghost"); gh.style.width = r.width + "px"; gh.dataset.dx = e.clientX - r.left; gh.dataset.dy = e.clientY - r.top;
+      document.body.appendChild(gh); auDrag.ghost = gh; auDrag.card.classList.add("au-moving"); document.body.classList.add("au-dragging");
+    }
+    const gh = auDrag.ghost; gh.style.left = (e.clientX - gh.dataset.dx) + "px"; gh.style.top = (e.clientY - gh.dataset.dy) + "px";
+    gh.hidden = true; const under = document.elementFromPoint(e.clientX, e.clientY); gh.hidden = false;
+    const camp = under && under.closest && under.closest(".au-edit .cg-camp");
+    document.querySelectorAll(".cg-camp.au-over").forEach(c => { if (c !== camp) c.classList.remove("au-over"); });
+    if (camp && camp.dataset.camp !== auDrag.from) camp.classList.add("au-over");
+  });
+  function auFin(e, annule) {
+    if (!auDrag) return;
+    const d = auDrag; auDrag = null;
+    document.body.classList.remove("au-dragging");
+    if (!d.ghost) return;
+    d.ghost.remove(); d.card.classList.remove("au-moving");
+    const camp = document.querySelector(".cg-camp.au-over"); document.querySelectorAll(".cg-camp.au-over").forEach(c => c.classList.remove("au-over"));
+    if (annule || !camp) return;
+    edits[d.key + "|camp"] = camp.dataset.camp; toast("Auteur déplacé"); auSave("Déplace un auteur");
+  }
+  document.addEventListener("pointerup", e => auFin(e, false));
+  document.addEventListener("pointercancel", e => auFin(e, true));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") auFin(e, true); });
   // enregistrer quand on quitte un texte
   document.addEventListener("focusout", e => {
     if (!editOn()) return;
