@@ -603,6 +603,14 @@
          "[a:Blanchot], [w:L'Entretien infini] (1969)\n__Limite__ : les sciences humaines ont dû construire leur domaine, et l'homme en est absent.\nChacune se demande seulement quelle connaissance objective on peut tirer d'un découpage de l'humanité (historique, sociologique…). L'homme ne correspond à aucun de ces découpages et n'est pas non plus leur somme : seule la **philosophie** se pose encore la question."
         ],
         "clair": "Renoncer à l'essence, c'est laisser la question de l'homme à la philosophie."
+       },
+       {
+        "sens": "limite",
+        "t": "Une science de l'homme qui évacue le sujet vivant manque l'homme",
+        "p": [
+         "[a:Husserl], [w:La Crise des sciences européennes et la phénoménologie transcendantale] (1936)\n__Limite__ : des sciences qui traitent l'homme seulement de l'extérieur, comme un objet, laissent de côté ce qui le fait homme : sa **subjectivité**, sa manière de vivre et de donner sens au monde.\nHusserl ne rejette pas la science : il veut fonder des sciences qui s'intéressent vraiment à l'homme en y réintégrant le sujet. Il y voit « la lutte de l'humanité pour la **compréhension de soi-même** »."
+        ],
+        "clair": "On ne comprend pas l'homme si l'on oublie qu'il est d'abord quelqu'un qui vit et pense le monde."
        }
       ],
       "diss": {
@@ -1324,6 +1332,57 @@
         "idee": "vouloir « tuer la mort »"
        }
       ]
+     },
+     {
+      "type": "debat",
+      "titre": "Zola : l'homme physiologique",
+      "ti": "La définition de l'homme est-elle un constat ou une décision ?",
+      "auteur": "Zola",
+      "reponse": "Un constat : le roman expérimental étudie l'homme comme un corps soumis aux lois de la nature.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "Le roman peut étudier l'homme comme un savant étudie la nature : un même déterminisme régit la pierre et le cerveau",
+        "p": [
+         "[a:Zola], [w:Le Roman expérimental] (1880)\nSous l'influence du **positivisme**, de Darwin et du médecin Claude Bernard, Zola veut appliquer au roman la méthode expérimentale : « Un même **déterminisme** doit régir la pierre des chemins et le cerveau de l'homme. »\nÀ « l'homme métaphysique », doué d'une âme et d'une liberté, succède « l'homme naturel, soumis aux lois physico-chimiques et déterminé par les influences du **milieu** ». La définition de l'homme devient un **constat** de savant : « L'homme métaphysique est mort ».",
+         "[a:Zola], [w:Thérèse Raquin] (1867), préface\nZola dit avoir étudié « des **tempéraments** et non des caractères » : ses personnages sont « des brutes humaines, rien de plus ». Le remords n'y est plus une épreuve morale mais un « simple désordre organique ». Le titre de [w:La Bête humaine] (1890) résume cet homme traversé de forces qu'il ne maîtrise pas."
+        ],
+        "lab": "Constat",
+        "ex": [
+         "Dans [w:Thérèse Raquin] (1867), Thérèse et son amant Laurent noient Camille, le mari de Thérèse, en faisant chavirer une barque ; ils sont ensuite hantés par le noyé jusqu'à se suicider ensemble. Zola ne décrit pas une conscience qui se juge : il décrit des nerfs qui se dérèglent. → Même la culpabilité, qu'on croyait le propre d'un sujet moral, devient un **phénomène physiologique** qu'on observe comme un symptôme."
+        ],
+        "clair": "Pour Zola, on peut connaître l'homme comme on connaît une pierre : il suffit d'observer son corps et son milieu."
+       },
+       {
+        "sens": "limite",
+        "t": "Réduire l'homme à une mécanique biologique, c'est nier le libre arbitre",
+        "p": [
+         "[a:Zola]\n__Limite__ : le naturalisme de Zola repose sur une **naïveté scientiste**. Un romancier n'observe pas des faits indépendants de lui : il invente ses personnages, et son « expérience » est donc truquée d'avance.\nSurtout, ramener toute décision aux nerfs et au milieu efface la frontière entre l'homme et l'animal soumis à l'instinct. La question revient aujourd'hui avec certaines **neurosciences**, qui ramènent toute décision aux neurones et aux synapses. C'est parce qu'il sauve la **liberté de choix** que l'existentialisme de [a:Sartre] reste un humanisme."
+        ],
+        "clair": "Si tout en l'homme est déterminé, on ne peut plus parler ni de choix ni de responsabilité."
+       }
+      ],
+      "diss": {
+       "montre": "On peut faire de l'homme un objet de science, jusqu'à le réduire à son corps et à son milieu ; mais ce **réductionnisme** efface ce qui distingue l'homme de l'animal : le libre arbitre.",
+       "phrase": "Zola veut que « un même déterminisme » régisse « la pierre des chemins et le cerveau de l'homme » : l'homme métaphysique laisse place à l'homme physiologique, au prix de sa liberté."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Hume",
+        "idee": "faire de l'homme un objet de science"
+       },
+       {
+        "sens": "=",
+        "nom": "Le naturalisme",
+        "idee": "l'homme, un animal parmi les autres"
+       },
+       {
+        "sens": "≠",
+        "nom": "Sartre",
+        "idee": "l'homme est liberté et se choisit"
+       }
+      ]
      }
     ],
     "sujets": [
@@ -1379,7 +1438,7 @@
      },
      {
       "s": "Peut-on connaître l'homme scientifiquement ?",
-      "u": "[a:Hume] (méthode expérimentale) et [a:Durkheim] ; limite : l'homme juge et partie, et un homme entièrement déterminé n'est plus libre.",
+      "u": "[a:Hume] (méthode expérimentale) et [a:Durkheim] ; [a:Zola] (l'homme physiologique) ; limite : l'homme juge et partie, et un homme entièrement déterminé n'est plus libre ; [a:Husserl] : réintégrer le sujet.",
       "d": 2
      },
      {
@@ -3325,12 +3384,55 @@
         "idee": "une loi universelle de la raison"
        }
       ]
+     },
+     {
+      "type": "debat",
+      "titre": "Homère et du Bellay : se perdre pour se trouver",
+      "ti": "Naît-on homme ou le devient-on ?",
+      "auteur": "Homère",
+      "reponse": "On le devient : l'identité n'est pas donnée, elle se conquiert au terme de l'épreuve, contre l'oubli.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "L'identité n'est pas un donné : on ne sait qui l'on est qu'après avoir risqué de se perdre",
+        "p": [
+         "[a:Homère], [w:L'Odyssée] (VIIIe s. av. J.-C.)\nUlysse côtoie la mort pour apprendre à aimer la vie, frôle les bêtes et les dieux pour comprendre ce qu'est un homme civilisé, et perd un temps son nom pour savoir qui il est.\nL'identité est une **conquête**, gagnée au terme de l'épreuve. En grec, la vérité (***a-létheia***) est littéralement le contraire de l'oubli (***lêthê***) : être dans le vrai, c'est **se souvenir de ce que l'on est**.",
+         "[a:Du Bellay], [w:Les Regrets] (1558)\nExilé à Rome, du Bellay reprend cette leçon : « Heureux qui, comme Ulysse, a fait un beau voyage, […] Et puis est retourné, plein d'usage et raison, / Vivre entre ses parents le reste de son âge ! » Le détour ne prend sens que par le **retour à soi**."
+        ],
+        "lab": "On le devient",
+        "ex": [
+         "Chez les Lotophages, les compagnons d'Ulysse qui goûtent le lotos oublient tout, leur patrie comme leur retour, et ne veulent plus repartir : Ulysse doit les ramener de force, en pleurs, attachés sous les bancs du navire. → Perdre la **mémoire**, c'est cesser d'être quelqu'un : on reste vivant, mais on n'a plus d'identité à conquérir."
+        ],
+        "clair": "On ne devient soi-même qu'en traversant ce qui menace de nous faire oublier qui nous sommes."
+       }
+      ],
+      "diss": {
+       "montre": "L'humanité ne se reçoit pas d'un coup : elle se **conquiert** par l'épreuve et se garde par la mémoire. Devenir humain, c'est se retrouver après s'être perdu.",
+       "phrase": "Ulysse doit perdre son nom pour savoir qui il est : comme le rappelle l'étymologie grecque de la vérité, a-létheia, être soi, c'est échapper à l'oubli."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Sartre",
+        "idee": "l'homme se fait"
+       },
+       {
+        "sens": "=",
+        "nom": "Les humanistes",
+        "idee": "on ne naît pas homme, on le devient"
+       },
+       {
+        "sens": "≠",
+        "nom": "Aristote",
+        "idee": "une essence donnée par la nature"
+       }
+      ]
      }
     ],
     "sujets": [
      {
       "s": "Naît-on homme ou le devient-on ?",
-      "u": "**On le devient** : [a:Wolff] (être un humain / être humain), [a:Mill] (perfectibilité), [a:Cicéron] (les lettres), [a:Érasme] et [a:Rabelais] (l'éducation), [a:Pic de la Mirandole] (le caméléon), [a:Sartre] (l'existence précède l'essence), [a:Leroi-Gourhan] (hominisation n'est pas humanisation). **On naît homme, mais incomplet** : [a:Nisand].",
+      "u": "**On le devient** : [a:Wolff] (être un humain / être humain), [a:Mill] (perfectibilité), [a:Cicéron] (les lettres), [a:Érasme] et [a:Rabelais] (l'éducation), [a:Pic de la Mirandole] (le caméléon), [a:Sartre] (l'existence précède l'essence), [a:Leroi-Gourhan] (hominisation n'est pas humanisation), [a:Homère] et [a:Du Bellay] (l'identité se conquiert contre l'oubli). **On naît homme, mais incomplet** : [a:Nisand].",
       "d": 0
      },
      {
@@ -3476,7 +3578,8 @@
          "[a:Finkielkraut], [w:La Défaite de la pensée] (1987)\nL'ethnologie a eu raison de respecter la diversité des cultures, mais poussé à l'extrême, le **relativisme culturel** devient un piège.\n« Aimer dans l'autre homme la culture où il se tient », c'est l'enfermer dans ses coutumes et dissoudre son nom propre dans son groupe. L'universalisme des Lumières maintenait un **« jeu »** entre l'individu et sa communauté : la liberté de critiquer sa tradition et d'en sortir. Sans lui, on détruit l'idée d'humanité commune qui fonde l'antiracisme."
         ],
         "ex": [
-         "Dans la fable de La Fontaine (« L'Ours et l'Amateur des jardins »), l'ours veut chasser une mouche du visage de son ami endormi et lui écrase la tête avec un pavé. Finkielkraut y compare le relativisme : par respect des cultures, on enferme chacun dans sa tradition. → Au nom de la générosité, le relativisme **prive les individus de la liberté d'en sortir** ; l'universalisme, lui, la leur laisse."
+         "Dans la fable de La Fontaine (« L'Ours et l'Amateur des jardins »), l'ours veut chasser une mouche du visage de son ami endormi et lui écrase la tête avec un pavé. Finkielkraut y compare le relativisme : par respect des cultures, on enferme chacun dans sa tradition. → Au nom de la générosité, le relativisme **prive les individus de la liberté d'en sortir** ; l'universalisme, lui, la leur laisse.",
+         "En 1947, l'Association américaine d'anthropologie propose à l'ONU, qui prépare la Déclaration universelle des droits de l'homme, que « le respect des différences individuelles entraîne un respect des différences culturelles ». L'idée a aidé les peuples colonisés à retrouver la fierté de leurs cultures. → Mais poussé à l'extrême, ce respect fait passer le **groupe** avant l'**individu** : c'est ce glissement que Finkielkraut dénonce."
         ]
        },
        {
@@ -3834,6 +3937,99 @@
         "idee": "chaque époque trace ses partages"
        }
       ]
+     },
+     {
+      "type": "debat",
+      "titre": "Homère : Ulysse enraciné contre les Lotophages",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Homère",
+      "reponse": "Non : on n'est homme que quelque part, dans une mémoire et des attaches ; l'homme sans racines cesse d'être un sujet.",
+      "sp": [
+       {
+        "sens": "non",
+        "t": "Sans mémoire ni attaches, il n'y a plus de sujet : l'humanité se vit enracinée",
+        "p": [
+         "[a:Homère], [w:L'Odyssée] (VIIIe s. av. J.-C.), chant IX\nChez les **Lotophages**, manger le lotos efface toute mémoire : origines, parents, destination. Leur société est paisible, égalitaire et accueillante, mais au prix de toute singularité. Ce ne sont pas des loups pour l'homme : ce sont « des choux pour l'homme », car **sans mémoire il n'y a plus de sujet**.",
+         "Ulysse, lui, est le héros du ***nostos***, le retour (d'où « nostalgie ») : il ne veut pas être citoyen du monde, il veut rentrer à Ithaque.\n[a:Jankélévitch] ([w:L'Irréversible et la Nostalgie], 1974) le résume : « qu'on lui rende seulement son île, et la faim de départs sera rassasiée ». Avec les mots du sociologue [a:Goodhart] ([w:The Road to Somewhere], 2017), Ulysse n'est pas un ***anywhere*** (quelqu'un de partout) mais un ***somewhere*** (attaché à un lieu et à une communauté)."
+        ],
+        "lab": "Enracinée",
+        "ex": [
+         "À son retour, Ulysse se fait reconnaître de Pénélope par un secret : leur lit est taillé dans un olivier encore enraciné dans le sol, autour duquel il a construit la chambre. Personne ne peut le déplacer. → L'identité d'Ulysse est littéralement **enracinée** : être soi, c'est appartenir à un lieu, à une histoire et à des proches, pas flotter partout."
+        ],
+        "clair": "Un homme coupé de toute mémoire et de toute appartenance n'est plus vraiment quelqu'un."
+       },
+       {
+        "sens": "nuance",
+        "t": "Ni déraciné ni enfermé : un cosmopolitisme raisonné",
+        "p": [
+         "[a:Wolff], [w:Trois utopies contemporaines] (2017)\nEntre l'abstraction déracinée des Lotophages et l'enfermement dans son identité, la difficulté est de penser un **cosmopolitisme raisonné** : être ouvert au monde sans renoncer à sa mémoire.\nWolff refuse le **cosmopolitisme radical**, qui voudrait abolir les frontières entre les peuples, mais il ne renonce pas à l'humanité commune : l'appartenance à un peuple et l'appartenance à l'humanité doivent tenir ensemble."
+        ],
+        "clair": "On peut appartenir à l'humanité tout entière sans cesser d'être de quelque part."
+       }
+      ],
+      "diss": {
+       "montre": "L'humanité ne se vit pas dans l'abstrait : elle passe par une **mémoire** et des **attaches**. Mais l'enracinement ne doit pas devenir enfermement : il faut un cosmopolitisme raisonné.",
+       "phrase": "Les Lotophages, paisibles mais sans mémoire, ne sont plus des sujets ; Ulysse, héros du nostos, montre qu'on n'est homme que quelque part."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Ferry",
+        "idee": "Maistre : l'homme abstrait n'existe pas"
+       },
+       {
+        "sens": "≠",
+        "nom": "Térence",
+        "idee": "rien d'humain ne m'est étranger"
+       },
+       {
+        "sens": "=",
+        "nom": "Le transhumanisme",
+        "idee": "le soma, nouveau lotos"
+       }
+      ]
+     },
+     {
+      "type": "debat",
+      "titre": "Rousseau : contre l'amour de l'humanité à distance",
+      "ti": "L'humanité est-elle une ?",
+      "auteur": "Rousseau",
+      "reponse": "Limite : Rousseau se moque de ceux qui aiment l'humanité en général pour se dispenser d'aimer les hommes réels.",
+      "sp": [
+       {
+        "sens": "limite",
+        "t": "Aimer l'humanité en général peut dispenser d'aimer les hommes qu'on a sous les yeux",
+        "p": [
+         "[a:Rousseau], [w:Émile] (1762), livre I\n__Limite__ : « Tel philosophe aime les Tartares, pour être dispensé d'aimer ses voisins. » L'amour d'une humanité lointaine et abstraite ne coûte rien : il donne bonne conscience sans rien exiger.\nLe danger est actuel : l'**humanitarisme** réduit l'humanité à une **émotion médiatique à distance**, au lieu d'un engagement concret envers les proches.",
+         "[a:Bernanos], [w:Les Grands Cimetières sous la lune] (1938)\nBernanos résume ce paradoxe : « l'homme de ce temps a le cœur dur et la tripe sensible ». On s'émeut d'une image, mais on ne s'engage pas."
+        ],
+        "ex": [
+         "Médecins sans frontières naît en 1971, Médecins du monde en 1980 : l'époque qui craint la fin de l'humanité construit, sur les mêmes zones de guerre, ce qui détruit les hommes et ce qui tente de les sauver. Mais l'humanitaire vit dans le temps court de l'urgence, et le téléspectateur peut s'indigner le soir devant une famine lointaine sans rien changer à sa vie. → L'unité du genre humain reste **sentimentale** tant qu'elle ne se traduit pas en actes envers des hommes réels."
+        ],
+        "clair": "Il est facile d'aimer l'humanité de loin ; le vrai test, c'est la personne d'à côté."
+       }
+      ],
+      "diss": {
+       "montre": "L'unité de l'humanité peut rester une **abstraction** confortable : aimer tous les hommes en général peut dispenser d'aimer chacun en particulier.",
+       "phrase": "Rousseau raille le philosophe qui « aime les Tartares, pour être dispensé d'aimer ses voisins » : l'amour de l'humanité n'a de valeur que s'il s'éprouve envers des hommes réels."
+      },
+      "liens": [
+       {
+        "sens": "≠",
+        "nom": "Térence",
+        "idee": "la bienveillance générale de l'Encyclopédie"
+       },
+       {
+        "sens": "=",
+        "nom": "Freud",
+        "idee": "l'amour d'un groupe a besoin d'un dehors"
+       },
+       {
+        "sens": "=",
+        "nom": "Humaniser la guerre",
+        "idee": "l'humanitaire vit dans l'urgence"
+       }
+      ]
      }
     ],
     "sujets": [
@@ -3844,7 +4040,7 @@
      },
      {
       "s": "Y a-t-il une seule humanité ou des humanités ?",
-      "u": "[a:Térence] et l'Encyclopédie contre les partages de l'histoire ; biologiquement, plusieurs espèces humaines ont coexisté (naturalisme). [a:Ferry] : Finkielkraut contre le relativisme, Maistre contre l'homme abstrait.",
+      "u": "[a:Térence] et l'Encyclopédie contre les partages de l'histoire ; biologiquement, plusieurs espèces humaines ont coexisté (naturalisme). [a:Ferry] : Finkielkraut contre le relativisme, Maistre contre l'homme abstrait. [a:Homère] : Ulysse enraciné contre les Lotophages ; [a:Wolff] : un cosmopolitisme raisonné.",
       "d": 0
      },
      {
@@ -3854,7 +4050,7 @@
      },
      {
       "s": "Peut-on aimer l'humanité ?",
-      "u": "Oui : la « bienveillance générale » de l'Encyclopédie ([a:Térence]). Non sans dehors : [a:Freud]. À construire : [a:Jaurès].",
+      "u": "Oui : la « bienveillance générale » de l'Encyclopédie ([a:Térence]). Non sans dehors : [a:Freud]. En général, c'est facile : [a:Rousseau] (aimer les Tartares pour ne pas aimer ses voisins), [a:Bernanos] (« le cœur dur et la tripe sensible »). À construire : [a:Jaurès].",
       "d": 0
      },
      {
@@ -4197,7 +4393,8 @@
         "sens": "oui",
         "t": "La grandeur de l'homme est de se connaître misérable",
         "p": [
-         "[a:Pascal], [w:Pensées], pensée 397\n« La grandeur de l'homme est grande en ce qu'il se connaît misérable. Un arbre ne se connaît pas misérable. »\nL'homme est un **paradoxe** : misérable par sa vulnérabilité et sa mortalité, grand par la conscience qu'il en a. Le **divertissement** est la fuite de cette pensée."
+         "[a:Pascal], [w:Pensées], pensée 397\n« La grandeur de l'homme est grande en ce qu'il se connaît misérable. Un arbre ne se connaît pas misérable. »\nL'homme est un **paradoxe** : misérable par sa vulnérabilité et sa mortalité, grand par la conscience qu'il en a. Le **divertissement** est la fuite de cette pensée.",
+         "[a:Pascal], [w:Pensées], pensée 72 (« Disproportion de l'homme »)\nAprès Copernic, l'homme n'est plus au centre du monde : l'univers est « une sphère infinie dont le centre est partout, la circonférence nulle part ». Égaré dans « ce petit cachot », un « canton détourné de la nature », l'homme n'est qu'une poussière : « Qu'est-ce qu'un homme dans l'infini ? »\nC'est cette **misère** qui fait ressortir sa **grandeur** : l'homme est le seul à pouvoir penser la place infime qu'il occupe."
         ],
         "lab": "La pensée",
         "def": [
@@ -4448,7 +4645,8 @@
         "lab": "Violent par nature",
         "ex": [
          "Freud cite la prise de Jérusalem en 1099 par les « pieux croisés », qui massacrent les habitants musulmans et juifs. → L'ironie est voulue : même ceux qui se réclament de l'amour du prochain massacrent ; la violence n'est pas l'apanage des barbares, elle est en l'homme.",
-         "Si le christianisme ordonne « aimez vos ennemis » (*Matthieu* 5, 44), c'est que rien n'est moins naturel : « Ce qu'aucune âme humaine ne désire, on n'a pas besoin de le prescrire ». → Le commandement révèle ce qu'il combat."
+         "Si le christianisme ordonne « aimez vos ennemis » (*Matthieu* 5, 44), c'est que rien n'est moins naturel : « Ce qu'aucune âme humaine ne désire, on n'a pas besoin de le prescrire ». → Le commandement révèle ce qu'il combat.",
+         "Freud convoque l'histoire : les invasions des Huns menés par Attila (IVe-Ve s.), celles des Mongols de Gengis Khan (XIIIe s.) et de Tamerlan (XIVe s.), puis les horreurs de la Grande Guerre (1914-1918). D'un siècle à l'autre, d'une civilisation à l'autre, la même violence revient. → Si elle se répète partout, ce n'est pas un **accident** d'une société mal faite : l'agressivité est une **pulsion** de l'homme."
         ],
         "clair": "La violence est en nous dès le départ ; la civilisation est un barrage, pas une guérison."
        },
@@ -4567,6 +4765,48 @@
         "idee": "la discipline arrache à la « liberté sauvage »"
        }
       ]
+     },
+     {
+      "type": "debat",
+      "titre": "Euripide : la cité qui refuse l'autre devient monstrueuse",
+      "ti": "Peut-on perdre son humanité ?",
+      "auteur": "Euripide",
+      "reponse": "Oui : une raison sûre de sa supériorité, qui refuse toute altérité, bascule elle-même dans le monstrueux.",
+      "sp": [
+       {
+        "sens": "oui",
+        "t": "La barbarie n'est pas le contraire de la civilisation : elle peut naître en son sein, quand la raison exclut l'autre",
+        "p": [
+         "[a:Euripide], [w:Les Bacchantes] (405 av. J.-C.)\nLe roi Penthée veut chasser de Thèbes Dionysos, le dieu étranger et « anormal ». Ce **refus orgueilleux de l'altérité** se retourne contre la cité : les Thébaines, rendues folles, mettent Penthée en pièces, sa propre mère Agavé en tête.\nPour l'helléniste [a:Vernant], ce sont « les citoyens grecs sûrs de leur supériorité » qui « basculent dans l'altérité absolue, dans l'horreur, et le monstrueux ». D'où l'exigence grecque d'équilibrer **Apollon** (l'ordre, la mesure) par **Dionysos** (l'élan, l'altérité)."
+        ],
+        "lab": "Par orgueil",
+        "ex": [
+         "Penthée se croit le défenseur de l'ordre et de la raison contre un culte étranger qu'il juge barbare ; à la fin, c'est sa mère qui rentre à Thèbes en brandissant sa tête, qu'elle prend pour celle d'un lion. → Celui qui voulait protéger la cité contre l'inhumain le fait surgir chez lui : la **barbarie** naît de la civilisation qui se croit pure."
+        ],
+        "clair": "Une société qui se croit purement raisonnable et chasse tout ce qui lui est étranger finit par commettre le pire."
+       }
+      ],
+      "diss": {
+       "montre": "L'inhumain n'est pas seulement un dehors sauvage : il peut naître d'une raison **fermée**, qui exclut l'autre au nom de sa supériorité.",
+       "phrase": "Dans Les Bacchantes, Penthée chasse Dionysos au nom de l'ordre, et la cité « bascule dans l'horreur et le monstrueux » : la barbarie peut naître au cœur de la civilisation."
+      },
+      "liens": [
+       {
+        "sens": "=",
+        "nom": "Horkheimer et Adorno",
+        "idee": "inhumains par excès de culture"
+       },
+       {
+        "sens": "=",
+        "nom": "Foucault",
+        "idee": "la raison se définit en excluant son autre"
+       },
+       {
+        "sens": "=",
+        "nom": "Rabelais",
+        "idee": "Picrochole, la démesure du tyran"
+       }
+      ]
      }
     ],
     "sujets": [
@@ -4577,7 +4817,7 @@
      },
      {
       "s": "L'inhumain est-il le contraire de l'humain ?",
-      "u": "[a:Wolff] : la barbarie est une idée de l'humanité ; [a:Glazer] : des hommes ordinaires.",
+      "u": "[a:Wolff] : la barbarie est une idée de l'humanité ; [a:Glazer] : des hommes ordinaires ; [a:Euripide] : la cité qui refuse l'autre devient monstrueuse.",
       "d": 0
      },
      {
@@ -4819,7 +5059,8 @@
         "sens": "oui",
         "t": "Face à ses machines, l'homme méprise son propre corps",
         "p": [
-         "[a:Anders], [w:L'Obsolescence de l'homme] (1956)\nLa technique moderne pousse l'homme à regarder son corps comme « **une enveloppe obsolète** ».\nComparé à la perfection de ses machines, l'homme se trouve lent, fragile, périssable : il a honte d'être né plutôt que fabriqué. Le progrès technique crée ainsi une humiliation nouvelle, qui nourrit le désir de dépasser la condition humaine."
+         "[a:Anders], [w:L'Obsolescence de l'homme] (1956)\nLa technique moderne pousse l'homme à regarder son corps comme « **une enveloppe obsolète** ».\nComparé à la perfection de ses machines, l'homme se trouve lent, fragile, périssable : il a honte d'être né plutôt que fabriqué. Le progrès technique crée ainsi une humiliation nouvelle, qui nourrit le désir de dépasser la condition humaine.",
+         "[a:Ehrenberg], [w:La Fatigue d'être soi] (1998)\nCe mépris de la condition humaine ordinaire rejoint le diagnostic d'Ehrenberg : quand chacun doit sans cesse se réaliser lui-même, être simplement soi devient **épuisant**. La promesse d'un homme « augmenté » répond à cette fatigue : on rêve d'échapper à une condition devenue trop lourde à porter."
         ],
         "ex": [
          "Des transhumanistes rêvent de « télécharger » leur esprit sur un ordinateur pour échapper à la mort. → C'est la **honte prométhéenne** d'Anders : face à ses machines parfaites et réparables, l'homme a honte d'être né, fragile et mortel, et méprise son propre corps."
@@ -5055,7 +5296,7 @@
      },
      {
       "s": "L'intelligence artificielle menace-t-elle l'humanité ?",
-      "u": "[a:Horkheimer et Adorno] : déléguer la pensée ; [a:Descartes] : une science sans bénéfice humain est absurde.",
+      "u": "[a:Horkheimer et Adorno] : déléguer la pensée ; [a:Descartes] : une science sans bénéfice humain est absurde. ; [a:Anders] : après Hiroshima, la démission de Jacob Coxon (2026) et l'estimation d'Evan Hubinger (plus de 10 % de risque d'extinction en dix ans) étendent à l'IA le pouvoir de s'anéantir.",
       "d": 0
      }
     ]
@@ -5084,7 +5325,8 @@
         ],
         "lab": "Comme espèce",
         "ex": [
-         "Depuis Hiroshima (1945), l'humanité peut se détruire entièrement ; aujourd'hui, des chercheurs en intelligence artificielle quittent leur laboratoire en alertant sur les risques de ce qu'ils développent. → L'humanité est devenue **mortelle en tant qu'espèce**, et par ses propres œuvres : nous produisons plus que nous ne pouvons imaginer."
+         "Depuis Hiroshima (1945), l'humanité peut se détruire entièrement ; aujourd'hui, des chercheurs en intelligence artificielle quittent leur laboratoire en alertant sur les risques de ce qu'ils développent. → L'humanité est devenue **mortelle en tant qu'espèce**, et par ses propres œuvres : nous produisons plus que nous ne pouvons imaginer.",
+         "En septembre 2026, Jacob Coxon, chercheur chargé de l'entraînement des modèles chez Anthropic, démissionne en accusant les laboratoires d'IA de « jouer avec nos vies » dans leur course vers une superintelligence capable de s'améliorer seule. Evan Hubinger, responsable de la recherche sur l'alignement chez Anthropic, lui donne publiquement raison et estime personnellement à plus de 10 % le risque que l'IA tue tous les humains dans la décennie. → Ce ne sont plus des philosophes mais ceux qui fabriquent la technique qui jugent possible la **fin de l'espèce** : le pouvoir de s'anéantir, ouvert par Hiroshima, s'étend à l'**IA**."
         ],
         "clair": "Pendant des siècles, on pouvait mourir, mais l'humanité continuait ; depuis 1945, elle peut finir."
        }
@@ -5234,6 +5476,22 @@
          "[a:Perec], [w:Les Choses] (1965)\nJérôme et Sylvie rêvent, au conditionnel, d'un intérieur parfait : leur vie se résume à un désir d'objets.\nC'est le **kitsch**, « l'art de la bonne conscience, vide et heureuse dans son vide », ce que Lipovetsky appelle [w:L'Ère du vide] (1983). Tout tient dans la scène finale du wagon-restaurant : une vaisselle luxueuse pour un repas « franchement insipide »."
         ],
         "clair": "L'humanité peut aussi disparaître sans catastrophe : quand les hommes ne font plus que répéter et consommer."
+       },
+       {
+        "sens": "oui",
+        "t": "Une fois lancée, la critique des valeurs ne s'arrête plus : elle finit par abolir l'homme lui-même",
+        "p": [
+         "[a:Armand Robin], « Le programme en quelques siècles » (1946)\nLe poème résume la trajectoire moderne : chaque valeur est supprimée au nom d'une autre, jugée plus moderne (l'âme au nom de la raison, l'amour au nom de la fraternité), avant que celle-ci ne disparaisse à son tour.\nC'est un **engrenage** : la critique qui devait **émanciper** l'homme finit par **abolir** l'homme lui-même, dernier fondement qui restait debout."
+        ],
+        "clair": "À force de tout démolir au nom du progrès, on finit par démolir l'homme qu'on voulait libérer."
+       },
+       {
+        "sens": "oui",
+        "t": "L'économie libérale brise ce qui est collectif et laisse l'individu seul, jusqu'à consentir à sa propre fin",
+        "p": [
+         "[a:Houellebecq], [w:Extension du domaine de la lutte] (1994)\nLa concurrence économique s'étend à la vie affective et sexuelle : il y a des gagnants et des perdants, comme sur un marché.\n[a:Maris] ([w:Houellebecq économiste], 2014) l'analyse ainsi : « l'économie libérale brise tout ce qui est collectif » et fait de cette guerre permanente un nouvel **état de nature**. Dans le prologue des [w:Particules élémentaires] (1998), une génération vit « dans la solitude et l'amertume », où amour, tendresse et fraternité « avaient dans une large mesure disparu ». L'homme **atomisé**, sans liens, est prêt à accepter sa propre disparition."
+        ],
+        "clair": "Quand tout devient concurrence, les liens se défont et l'homme se retrouve seul, sans raison de tenir à son humanité."
        }
       ],
       "diss": {
@@ -5408,7 +5666,7 @@
      },
      {
       "s": "L'humanisme a-t-il encore un sens aujourd'hui ?",
-      "u": "Non : [a:Nietzsche] (Dieu est mort), le posthumanisme. Oui : [a:Russell], [a:Jaurès], la théorie critique.",
+      "u": "Non : [a:Nietzsche] (Dieu est mort), le posthumanisme, [a:Armand Robin] (la critique finit par abolir l'homme). Oui : [a:Russell], [a:Jaurès], la théorie critique.",
       "d": 0
      },
      {
