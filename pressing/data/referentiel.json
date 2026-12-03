@@ -11630,6 +11630,521 @@
           ]
         }
       ]
+    },
+    {
+      "id": "privilege-exorbitant-eichengreen",
+      "nom": "Privilège exorbitant et monnaie internationale",
+      "categorie": "monnaie",
+      "type": "Notion",
+      "annee": "2011",
+      "auteur": "Barry Eichengreen",
+      "accroche": "Le statut de monnaie de réserve mondiale permet aux États-Unis de s'endetter dans leur propre devise à faible coût, un avantage que l'euro ne peut concurrencer sans union budgétaire ni dette commune unifiée.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Barry Eichengreen**, *Un privilège exorbitant. Le déclin du dollar et l'avenir du système monétaire international* (2011), reprenant l'expression attribuée à Valéry Giscard d'Estaing dans les années 1960.",
+            "L'économiste retrace la montée du **dollar** au XXe siècle, consacrée par les accords de Bretton Woods (1944) et maintenue après la fin de la convertibilité-or (1971), et explique pourquoi l'euro peine à lui disputer ce statut depuis 1999."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les banques centrales et investisseurs mondiaux détiennent massivement des **bons du Trésor américains**, jugés liquides et sûrs.",
+            "Cette demande mondiale abaisse le **taux d'intérêt** auquel l'État américain emprunte et lui permet de financer des déficits courants durables dans sa propre devise.",
+            "À l'inverse, la zone euro reste une « **monnaie sans État** » : l'absence de Trésor européen et la fragmentation des dettes nationales privent l'euro d'un actif sûr unifié de même profondeur."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le statut international d'une monnaie dépend autant de la **profondeur du marché obligataire** et des institutions budgétaires que de la taille de l'économie. Sans **dette commune** ni capacité budgétaire fédérale, l'Union européenne subit un coût de financement plus élevé, limite la liquidité de l'euro et peine à financer ses grands investissements stratégiques."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le dilemme de Triffin (1960)",
+              "d": "L'émetteur de la monnaie internationale doit accumuler des **déficits** pour fournir des liquidités au monde, ce qui mine à terme la confiance dans sa devise."
+            },
+            {
+              "t": "La théorie des ZMO (Mundell, 1961)",
+              "d": "James Ingram et Harry Johnson (1969) ajoutent qu'une union monétaire suppose des **transferts budgétaires** pour absorber les chocs asymétriques."
+            },
+            {
+              "t": "Le plan NextGenerationEU (2020)",
+              "d": "Premier emprunt européen mutualisé de grande ampleur, mais encore temporaire et morcelé entre plusieurs signatures."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le privilège exorbitant a aussi une contrepartie : une monnaie surévaluée par la demande mondiale pénalise la **compétitivité-prix** de l'industrie du pays émetteur et entretient le déficit commercial. De plus, mutualiser les dettes sans discipline commune expose les États membres à un risque d'**aléa moral** budgétaire."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'appel à un Trésor européen",
+              "d": "Unifier les 1 000 milliards d'euros de dettes européennes aujourd'hui dispersées entre Commission, BEI, MES et FESF."
+            },
+            {
+              "t": "Les déficits jumeaux américains",
+              "d": "Expliquer comment les États-Unis financent simultanément leur déficit public et leur déficit courant."
+            },
+            {
+              "t": "La réforme du SMI",
+              "d": "Discuter l'hégémonie du dollar face à l'euro, au yuan ou aux DTS du FMI."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Robert Mundell (1961)",
+              "idee": "une union monétaire sans intégration budgétaire reste vulnérable aux chocs"
+            },
+            {
+              "sens": "=",
+              "nom": "José Antonio Ocampo (2017)",
+              "idee": "le SMI doit réduire sa dépendance à une monnaie nationale via les DTS"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Barro (1974)",
+              "idee": "la dette publique est neutre si les agents anticipent les impôts futurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depenses-publiques-croissance-barro",
+      "nom": "Dépenses publiques productives et croissance endogène",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "1990",
+      "auteur": "Robert Barro",
+      "accroche": "Les dépenses publiques d'infrastructures, d'éducation ou de services collectifs élèvent la productivité du capital privé, mais la pression fiscale nécessaire pour les financer freine la croissance au-delà d'un seuil optimal.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert Barro**, *« Government Spending in a Simple Model of Endogenous Growth »*, paru dans le *Journal of Political Economy* (1990).",
+            "À la suite des modèles de **croissance endogène** de Paul Romer (1986) et Robert Lucas (1988), Barro réhabilite le rôle économique de l'État en intégrant les services et infrastructures publics comme facteur de production complémentaire du capital privé."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'État prélève un impôt proportionnel sur le revenu pour financer des **dépenses publiques productives** (réseaux, justice, école, santé, sécurité).",
+            "Ces biens et services publics augmentent la **productivité marginale du capital privé**, ce qui encourage l'investissement et génère des rendements constants à l'échelle.",
+            "Toutefois, plus le taux d'imposition augmente, plus il réduit le rendement net du capital privé : la croissance suit une **courbe en cloche** (en U inversé) en fonction de la taille de l'État."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Toutes les dépenses publiques ne sont pas un frein à l'économie : couper indistinctement dans la fonction publique ou les services collectifs (santé, éducation, infrastructures) peut dégrader le **potentiel de croissance**. Le véritable enjeu n'est pas seulement le volume de la dépense publique, mais son **efficacité productive** par rapport au coût de l'impôt."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Richard Musgrave (1959)",
+              "d": "Distingue les trois fonctions de l'État : **allocation** des ressources, **redistribution** et **stabilisation**."
+            },
+            {
+              "t": "Paul Romer (1986) et Robert Lucas (1988)",
+              "d": "Montrent le rôle des externalités de connaissance et du **capital humain** dans la croissance auto-entretenue."
+            },
+            {
+              "t": "La loi de Wagner (1872)",
+              "d": "Avec le développement économique, la part des **dépenses publiques** tend à croître sous l'effet de la demande d'éducation, de santé et d'infrastructures."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose que l'État alloue efficacement les fonds publics, ce que contestent les théoriciens du **Public Choice** (Buchanan et Tullock), pour qui les intérêts bureaucratiques et électoraux gonflent les dépenses improductives. En pratique, distinguer les dépenses « productives » des dépenses de fonctionnement reste délicat."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le débat sur le nombre de fonctionnaires",
+              "d": "Distinguer les effets d'une baisse d'effectifs dans les métiers relationnels (école, hôpital) et les gains d'efficience."
+            },
+            {
+              "t": "La règle d'or des finances publiques",
+              "d": "Exclure ou protéger l'investissement public productif lors des cures d'austérité."
+            },
+            {
+              "t": "La comparaison internationale des prélèvements",
+              "d": "Analyser pourquoi des pays à forte dépense publique (pays nordiques) maintiennent une forte compétitivité."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Richard Musgrave (1959)",
+              "idee": "la fonction d'allocation justifie la production publique de biens collectifs"
+            },
+            {
+              "sens": "=",
+              "nom": "Mariana Mazzucato (2013)",
+              "idee": "l'État investisseur crée des marchés et tire l'innovation privée"
+            },
+            {
+              "sens": "≠",
+              "nom": "James Buchanan et Gordon Tullock (1962)",
+              "idee": "les défaillances de l'État (bureaucratie, rentes) gaspillent la dépense publique"
+            },
+            {
+              "sens": "≠",
+              "nom": "Arthur Laffer (1974)",
+              "idee": "une fiscalité excessive décourage l'offre de travail et d'investissement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desaffiliation-castel",
+      "nom": "Désaffiliation et crise du salariat",
+      "categorie": "societe",
+      "type": "Notion",
+      "annee": "1995",
+      "auteur": "Robert Castel",
+      "accroche": "La précarisation de l'emploi fragilise la société salariale et fait basculer de l'intégration vers la vulnérabilité puis la désaffiliation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert Castel**, *Les Métamorphoses de la question sociale. Une chronique du salariat* (1995).",
+            "Le sociologue montre que la **société salariale** des Trente Glorieuses avait transformé le statut subordonné du salarié en socle de sécurité : droits sociaux, retraite, protection contre la maladie et appartenance collective. À partir des années 1970, la montée du chômage et des formes d'emploi atypiques fissure ce compromis et réactive la « question sociale »."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Castel croise deux axes : l'**intégration par le travail** (emploi stable ou précaire) et l'**insertion relationnelle** (liens familiaux, amicaux, collectifs).",
+            "Lorsque l'emploi devient instable (CDD, intérim, autoentrepreneuriat contraint), l'individu quitte la **zone d'intégration** pour entrer dans la **zone de vulnérabilité**.",
+            "Si la perte de revenu se combine à l'isolement social, le décrochage conduit à la **désaffiliation**, un processus progressif de rupture plutôt qu'un état figé d'exclusion."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le salariat n'est pas qu'un simple échange économique contre un salaire : c'est une **institution d'intégration sociale** qui protège contre l'incertitude. Remplacer des emplois stables par de la micro-entreprise ou des statuts précaires peut masquer le chômage statistique tout en étendant la **zone de vulnérabilité**, notamment chez les jeunes diplômés."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Précariat (Guy Standing, 2011)",
+              "d": "Émergence d'une classe sociale définie par l'**insécurité chronique** de l'emploi, des revenus et des droits."
+            },
+            {
+              "t": "Dualisation du marché du travail",
+              "d": "Opposition entre **insiders** protégés (CDI, droits pleins) et **outsiders** exposés à la précarité."
+            },
+            {
+              "t": "Disqualification sociale (Serge Paugam, 1991)",
+              "d": "Analyse complémentaire centrée sur le rapport aux services d'assistance et la **stigmatisation** des ménages assistés."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'approche de Castel reste très ancrée dans le modèle fordiste du **salariat masculin à temps plein** des Trente Glorieuses. Elle sous-estime parfois l'aspiration d'une partie des travailleurs qualifiés à l'autonomie ou à des formes hybrides d'activité lorsque celles-ci s'accompagnent de protections portables et d'un filet social universel."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Ubérisation et travailleurs des plateformes",
+              "d": "Statut d'indépendant sans protection chômage ni retraite pleine malgré une dépendance économique."
+            },
+            {
+              "t": "Autoentrepreneurs de l'IA en Chine",
+              "d": "Le recours aux « One Person Companies » subventionnées atténue le chômage des jeunes mais installe une **vulnérabilité** durable."
+            },
+            {
+              "t": "Débats sur la flexisécurité",
+              "d": "Comment concilier souplesse des contrats et sécurisation des parcours professionnels."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Karl Polanyi (1944)",
+              "idee": "le travail n'est pas une marchandise pure ; le marché autorégulateur appelle des protections sociales"
+            },
+            {
+              "sens": "=",
+              "nom": "Émile Durkheim (1893)",
+              "idee": "la division du travail crée du lien social, mais sa dérégulation engendre l'**anomie**"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman",
+              "idee": "les rigidités du salariat freinent l'ajustement ; la **flexibilité** réduit le chômage"
+            },
+            {
+              "sens": "≠",
+              "nom": "Gary Becker (1964)",
+              "idee": "l'individu maximise son **capital humain** et arbitre librement entre statuts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decroissance-decouplage-parrique",
+      "nom": "Limites du découplage et décroissance",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "2023",
+      "auteur": "Timothée Parrique",
+      "accroche": "Un découplage absolu, global et permanent entre croissance du PIB et pressions écologiques est empiriquement improbable, ce qui impose la sobriété.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Timothée Parrique**, *Ralentir ou périr. L'économie de la décroissance* (2023), dans le sillage des travaux de l'économie écologique (Nicholas Georgescu-Roegen, Herman Daly) et du rapport Meadows (1972).",
+            "Alors que la **croissance verte** parie sur le progrès technique pour décarboner l'économie sans réduire la production, Parrique examine les données empiriques du **découplage** entre PIB, émissions de gaz à effet de serre et consommation de matières premières."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Le **découplage relatif** (les émissions croissent moins vite que le PIB) ne suffit pas face aux limites planétaires ; il faut un **découplage absolu** rapide et mondial.",
+            "Or, les gains d'efficacité énergétique ou matérielle sont en partie annulés par l'**effet rebond** et par le déplacement des industries polluantes vers d'autres pays.",
+            "Parrique en déduit que l'offre technologique décarbonée (nucléaire, renouvelables) doit s'accompagner d'une réduction planifiée et démocratique de la production et de la demande dans les pays riches (**sobriété**)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La transition écologique ne se résume pas à un choix technique entre filières énergétiques : si la demande d'électricité et de biens continue d'augmenter fortement, même un mix décarboné se heurte aux contraintes de ressources, de réseaux et de délais. Cette approche permet d'articuler **soutenabilité forte** et politiques de demande."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Soutenabilité faible vs forte",
+              "d": "Solow et Hartwick supposent le capital naturel substituable par du capital technique ; Daly et Parrique défendent sa **non-substituabilité**."
+            },
+            {
+              "t": "Effet rebond (William Stanley Jevons, 1865)",
+              "d": "L'amélioration de l'efficacité énergétique baisse le coût d'usage et stimule la consommation totale."
+            },
+            {
+              "t": "Post-croissance et théorie du donut",
+              "d": "Kate Raworth propose de piloter l'économie par des indicateurs sociaux et écologiques plutôt que par le PIB."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les critiques reprochent à la décroissance son **impasse politique et financière** : une contraction volontaire du PIB réduit les recettes fiscales nécessaires au financement de l'État social et de la R&D verte, et soulève une forte opposition sociale si elle pèse sur le pouvoir d'achat."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Scénarios énergétiques 2050 de RTE",
+              "d": "Arbitrage entre hausse attendue de la demande électrique (réindustrialisation, data centers) et leviers de **sobriété**."
+            },
+            {
+              "t": "Débat sur l'automobile électrique",
+              "d": "Le passage au véhicule électrique ne supprime pas la pression sur les métaux critiques si le poids et le parc continuent de croître."
+            },
+            {
+              "t": "Critique des indicateurs de richesse",
+              "d": "Pourquoi le PIB mesure mal la soutenabilité et le bien-être."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Rapport Meadows (1972)",
+              "idee": "une croissance matérielle infinie est incompatible avec un monde fini"
+            },
+            {
+              "sens": "=",
+              "nom": "Kate Raworth (2017)",
+              "idee": "il faut rester sous le plafond écologique sans sacrifier le plancher social"
+            },
+            {
+              "sens": "≠",
+              "nom": "Philippe Aghion",
+              "idee": "la **croissance verte** par l'innovation dirigée permet de décarboner sans récession"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Solow (1974)",
+              "idee": "le progrès technique et le capital productif peuvent se substituer au capital naturel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consensus-de-washington-williamson",
+      "nom": "Consensus de Washington et conditionnalité",
+      "categorie": "politiques",
+      "type": "Notion",
+      "annee": "1989",
+      "auteur": "John Williamson",
+      "accroche": "Dix prescriptions libérales partagées par le FMI, la Banque mondiale et le Trésor américain pour stabiliser et ouvrir les économies en développement.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**John Williamson**, économiste britannique, formule l'expression en **1989** pour résumer les dix réformes jugées consensuelles à Washington (FMI, Banque mondiale, Trésor américain) face aux crises de la dette en Amérique latine.",
+            "Ces principes ont servi de matrice aux **Plans d'ajustement structurel (PAS)** et aux conditionnalités attachées aux prêts d'urgence du FMI dans les pays en développement et émergents."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Sur le plan macroéconomique : **discipline budgétaire**, réorientation des dépenses publiques et réforme fiscale élargissant l'assiette.",
+            "Sur le plan financier et commercial : taux d'intérêt déterminés par le marché, taux de change compétitif, **libéralisation commerciale** et ouverture aux investissements directs étrangers.",
+            "Sur le plan microéconomique : **privatisations**, déréglementation et garantie des droits de propriété, en contrepartie des tranches d'aide du FMI."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Les prêts multilatéraux reposent sur un arbitrage délicat entre **crédibilité** et **pragmatisme** : des critères quantitatifs stricts (réserves de change, déficit primaire) visent à éviter l'**aléa moral** et à rassurer les créanciers, mais une application dogmatique peut aggraver la récession et provoquer des crises sociales."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Critique de Joseph Stiglitz (2002)",
+              "d": "Dans *La Grande Désillusion*, Stiglitz dénonce des remèdes uniformes qui ont aggravé la crise asiatique de 1997."
+            },
+            {
+              "t": "Consensus augmenté (Dani Rodrik)",
+              "d": "Ajout des **institutions**, de la gouvernance, de la lutte contre la pauvreté et des filets sociaux."
+            },
+            {
+              "t": "Dérogations (waivers) du FMI",
+              "d": "Le FMI assouplit parfois ses objectifs quantitatifs pour ne pas interrompre la stabilisation d'un pays vulnérable."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle néglige la **qualité des institutions** locales, l'ordre des réformes (libéraliser les capitaux avant de réguler les banques expose aux crises de change) et le rôle stratégique de l'État développeur qui a pourtant permis le décollage de la Corée du Sud ou de Taïwan."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Plans de sauvetage du FMI (Sri Lanka, Argentine)",
+              "d": "Débat sur l'octroi de **dérogations** lorsque les réserves de devises restent sous les cibles fixées."
+            },
+            {
+              "t": "Stratégies de développement comparées",
+              "d": "Opposition entre ouverture rapide (Amérique latine des années 1990) et pilotage étatique graduel (Asie de l'Est)."
+            },
+            {
+              "t": "Gouvernance du Système monétaire international",
+              "d": "Critique de la légitimité et de l'asymétrie de pouvoir au sein des institutions de Bretton Woods."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Walter Bagehot (1873)",
+              "idee": "le prêteur en dernier ressort doit imposer des conditions strictes pour contenir l'**aléa moral**"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joseph Stiglitz (2002)",
+              "idee": "l'austérité et la libéralisation financière rapides détruisent le tissu productif et social"
+            },
+            {
+              "sens": "≠",
+              "nom": "Dani Rodrik (2006)",
+              "idee": "il n'existe pas de recette universelle ; les réformes doivent s'adapter au contexte institutionnel"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich List (1841)",
+              "idee": "les pays en rattrapage ont besoin d'une protection transitoire plutôt que d'un libre-échange immédiat"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
