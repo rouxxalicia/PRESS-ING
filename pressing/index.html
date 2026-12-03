@@ -739,7 +739,14 @@ body.fs-lock { overflow: hidden; }
   .cg-lesson .cg-bub::before { top: 22px; left: -7px; border-left: 1px solid var(--line); border-top: 0; border-bottom: 1px solid var(--line); }
   .cg-lesson .cg-lmain { position: relative; }
 }
-/* commentaires d'Alicia (culture G) */
+/* commentaires (surlignage fin + bulle au clic) */
+.com-hl { background: rgba(107,20,36,.075); cursor: pointer; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; transition: background .15s; }
+.com-hl:hover, .com-hl.on { background: rgba(107,20,36,.16); }
+[data-theme="dark"] .com-hl { background: rgba(200,90,110,.16); }
+[data-theme="dark"] .com-hl:hover, [data-theme="dark"] .com-hl.on { background: rgba(200,90,110,.3); }
+#com-voir { position: absolute; z-index: 96; width: min(320px, calc(100vw - 16px)); margin: 0; animation: cgbub .18s ease; }
+#com-voir[hidden] { display: none; }
+
 #com-ask { position: absolute; display: none; align-items: center; gap: 5px; z-index: 90; background: #fff; color: #111; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px 6px 10px; font: inherit; font-size: 13px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.14); }
 #com-ask svg { width: 15px; height: 15px; }
 #com-edit { position: absolute; z-index: 96; width: min(340px, calc(100vw - 16px)); margin: 0; }
@@ -3290,36 +3297,69 @@ a.rail-box:hover .t { color: var(--accent); }
     let full = "", map = [], n;
     while ((n = w.nextNode())) { const v = n.nodeValue; for (let i = 0; i < v.length; i++) if (!/\s/.test(v[i])) { full += v[i]; map.push([n, i]); } }
     const at = full.indexOf(q); if (at < 0) return null;
-    const [node, off] = map[at + q.length - 1]; return { node, off: off + 1 };
+    return { start: map[at], end: map[at + q.length - 1] };
+  }
+  // entoure le passage (qui peut couvrir plusieurs bouts de texte) d'un surlignage fin
+  function comWrap(f, id, nom) {
+    const r = document.createRange(); r.setStart(f.start[0], f.start[1]); r.setEnd(f.end[0], f.end[1] + 1);
+    const nodes = []; const w = document.createTreeWalker(r.commonAncestorContainer.nodeType === 3 ? r.commonAncestorContainer.parentNode : r.commonAncestorContainer, NodeFilter.SHOW_TEXT);
+    let n; while ((n = w.nextNode())) if (r.intersectsNode(n) && n.nodeValue.trim() && !n.parentElement.closest(COM_SKIP)) nodes.push(n);
+    nodes.forEach(t => {
+      let s = 0, e = t.nodeValue.length;
+      if (t === f.start[0]) s = f.start[1];
+      if (t === f.end[0]) e = f.end[1] + 1;
+      if (e <= s) return;
+      if (e < t.nodeValue.length) t.splitText(e);
+      const mid = s > 0 ? t.splitText(s) : t;
+      const sp = document.createElement("span"); sp.className = "com-hl"; sp.dataset.com = id; sp.title = "Commentaire de " + (nom || "");
+      mid.parentNode.insertBefore(sp, mid); sp.appendChild(mid);
+    });
   }
   function comActions(id, c) { return (c.nom === comNom() || EDIT()) ? '<span class="com-act"><button type="button" class="label" data-com-mod="' + id + '">Modifier</button><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span>' : ""; }
-  function comRefaire() { app.querySelectorAll(".com-btn, .com-bub, .com-orph").forEach(el => { const p = el.parentNode; el.remove(); if (p) p.normalize(); }); comApply(); }
+  function comRefaire() {
+    comVoir.hidden = true;
+    app.querySelectorAll(".com-hl").forEach(sp => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); sp.remove(); p.normalize(); });
+    app.querySelectorAll(".com-orph").forEach(el => el.remove());
+    comApply();
+  }
   function comApply() {
     if (editOn() || !comPret) return;
     const pk = pageKey();
     const liste = Object.entries(coms).filter(([, c]) => c && c.page === pk).sort((a, b) => (a[1].date || "").localeCompare(b[1].date || ""));
     const orph = [];
     liste.forEach(([id, c]) => {
-      if (app.querySelector('[data-com="' + id + '"]')) return;
+      if (app.querySelector('.com-hl[data-com="' + id + '"]')) return;
       const f = comFind(c.quote); if (!f) { orph.push([id, c]); return; }
-      const after = f.node.splitText(f.off);
-      const btn = document.createElement("button"); btn.type = "button"; btn.className = "cg-bulb com-btn"; btn.dataset.com = id; btn.setAttribute("aria-expanded", "false"); btn.setAttribute("aria-label", "Commentaire de " + (c.nom || "")); btn.innerHTML = BULB;
-      after.parentNode.insertBefore(btn, after);
-      const bub = document.createElement("span"); bub.className = "cg-bub com-bub"; bub.hidden = true; bub.dataset.comBub = id;
-      bub.innerHTML = '<span class="label">Commentaire · ' + esc(c.nom || "") + '</span>' + comFmt(c.texte) + comActions(id, c);
-      const blk = btn.parentElement.closest("p, li, h1, h2, h3, h4, blockquote, .cg-p, .cg-these") || btn.parentElement;
-      (blk.closest("a") || blk).after(bub);
+      comWrap(f, id, c.nom);
     });
     const old = app.querySelector(".com-orph"), sig = orph.map(x => x[0]).join(",");
     if (old && old.dataset.sig === sig) return;
     if (old) old.remove();
     if (orph.length) app.insertAdjacentHTML("beforeend", '<section class="com-orph" data-sig="' + sig + '"><p class="label muted">Autres commentaires sur cette page</p>' + orph.map(([id, c]) => '<div class="cg-bub com-bub"><span class="label">' + esc(c.nom || "") + ' · « ' + esc(c.quote.slice(0, 90)) + (c.quote.length > 90 ? "…" : "") + ' »</span>' + comFmt(c.texte) + comActions(id, c) + '</div>').join("") + '</section>');
   }
+  // bulle qui s'ouvre au clic sur un passage surligné
+  const comVoir = document.createElement("div"); comVoir.id = "com-voir"; comVoir.className = "cg-bub"; comVoir.hidden = true; document.body.appendChild(comVoir);
+  function comOuvrir(sp) {
+    const id = sp.dataset.com, c = coms[id]; if (!c) return;
+    if (!comVoir.hidden && comVoir.dataset.id === id) { comVoir.hidden = true; app.querySelectorAll(".com-hl.on").forEach(x => x.classList.remove("on")); return; }
+    app.querySelectorAll(".com-hl.on").forEach(x => x.classList.remove("on"));
+    app.querySelectorAll('.com-hl[data-com="' + id + '"]').forEach(x => x.classList.add("on"));
+    comVoir.dataset.id = id;
+    comVoir.innerHTML = '<span class="label">' + esc(c.nom || "Commentaire") + '</span>' + comFmt(c.texte) + comActions(id, c);
+    comVoir.hidden = false;
+    const parts = app.querySelectorAll('.com-hl[data-com="' + id + '"]'), r = parts[parts.length - 1].getBoundingClientRect();
+    const w = comVoir.offsetWidth;
+    comVoir.style.left = Math.max(8, Math.min(r.left + scrollX, scrollX + innerWidth - w - 8)) + "px";
+    comVoir.style.top = (r.bottom + scrollY + 10) + "px";
+  }
+  document.addEventListener("click", e => {
+    if (!comVoir.hidden && e.target.closest && !e.target.closest("#com-voir, .com-hl, #com-edit")) { comVoir.hidden = true; app.querySelectorAll(".com-hl.on").forEach(x => x.classList.remove("on")); }
+  });
   let comT; new MutationObserver(() => { clearTimeout(comT); comT = setTimeout(comApply, 150); }).observe(app, { childList: true, subtree: true });
   document.addEventListener("click", e => {
     if (!e.target.closest) return;
-    const b = e.target.closest(".com-btn");
-    if (b) { e.preventDefault(); e.stopPropagation(); const bub = app.querySelector('[data-com-bub="' + b.dataset.com + '"]'); if (!bub) return; const on = bub.hidden; bub.hidden = !on; b.setAttribute("aria-expanded", on); bub.style.top = ""; if (on && getComputedStyle(bub).position === "absolute" && bub.offsetParent) bub.style.top = Math.max(0, b.getBoundingClientRect().top - bub.offsetParent.getBoundingClientRect().top - 12) + "px"; return; }
+    const b = e.target.closest(".com-hl");
+    if (b && !getSelection().toString().trim()) { e.preventDefault(); e.stopPropagation(); comOuvrir(b); return; }
     const d = e.target.closest("[data-com-del]");
     if (d) { e.preventDefault(); e.stopPropagation(); if (!d.classList.contains("sure")) { d.classList.add("sure"); d.textContent = "Confirmer"; return; } comAPI({ action: "supprimer", id: d.dataset.comDel }).then(() => toast("Commentaire supprimé")).catch(err => toast(err.message)); return; }
     const m = e.target.closest("[data-com-mod]");
@@ -3348,6 +3388,7 @@ a.rail-box:hover .t { color: var(--accent); }
   comAsk.addEventListener("mousedown", e => e.preventDefault());
   comAsk.addEventListener("click", () => { comAsk.style.display = "none"; comEditer(comRect, comSel, "", null, pageKey()); });
   function comEditer(r, quote, texte, id, page) {
+    comVoir.hidden = true;
     if (!comNom()) { const n = (prompt("Ton prénom (il s'affichera sur tes commentaires) :") || "").trim().slice(0, 40); if (!n) return; try { localStorage.setItem("pressing:comNom", n); } catch (e) {} }
     comSel = quote; comId = id; comPage = page;
     comBox.querySelector(".com-who").textContent = id ? "Modifier le commentaire" : "Mon commentaire · " + comNom();
