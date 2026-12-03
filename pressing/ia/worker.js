@@ -3,6 +3,8 @@
 // Variables à créer dans le Worker (Settings → Variables and Secrets) :
 //   GEMINI_KEY  (type Secret) : ta clé Gemini (aistudio.google.com → Get API key)
 //   CODE_HASH   (type Text)   : l'empreinte du code d'accès du site (la valeur HASH dans index.html)
+// Commentaires du site (Bindings → Add binding → KV namespace) :
+//   COMS        (KV namespace) : le stockage « index-commentaires »
 
 const ORIGINES = ["https://rouxxalicia.github.io"];
 const MODELE = "gemini-flash-latest";
@@ -42,6 +44,29 @@ export default {
     let d;
     try { d = await req.json(); } catch (e) { return repondre({ erreur: "Requête invalide." }, 400); }
     if (!d.code || (await sha256(String(d.code))) !== env.CODE_HASH) return repondre({ erreur: "code" }, 401);
+
+    // Commentaires : lire / ajouter / modifier / supprimer (stockés dans le KV « COMS »)
+    if (new URL(req.url).pathname === "/coms") {
+      if (!env.COMS) return repondre({ erreur: "Stockage des commentaires pas encore branché (binding COMS)." }, 500);
+      const txt = (v, n) => String(v || "").slice(0, n);
+      let tout = {};
+      try { tout = JSON.parse((await env.COMS.get("tout")) || "{}"); } catch (e) { tout = {}; }
+      const a = d.action, c = d.com || {};
+      if (a === "ajouter") {
+        if (!txt(c.texte, 4000).trim() || !c.page || !c.quote) return repondre({ erreur: "Commentaire vide." }, 400);
+        const id = "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+        tout[id] = { page: txt(c.page, 300), quote: txt(c.quote, 400), texte: txt(c.texte, 4000), nom: txt(c.nom, 40), date: new Date().toISOString() };
+      } else if (a === "modifier") {
+        const id = String(d.id || "");
+        if (!tout[id]) return repondre({ erreur: "Commentaire introuvable." }, 404);
+        if (txt(c.texte, 4000).trim()) tout[id].texte = txt(c.texte, 4000);
+        tout[id].maj = new Date().toISOString();
+      } else if (a === "supprimer") {
+        delete tout[String(d.id || "")];
+      } else if (a !== "lire") return repondre({ erreur: "Action inconnue." }, 400);
+      if (a !== "lire") await env.COMS.put("tout", JSON.stringify(tout));
+      return repondre({ coms: tout });
+    }
 
     const passage = String(d.passage || "").slice(0, 3000);
     const page = String(d.page || "").slice(0, 20000);
