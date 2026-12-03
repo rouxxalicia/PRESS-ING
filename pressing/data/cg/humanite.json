@@ -5740,105 +5740,6 @@
    "cours": true
   },
   {
-   "id": "piero",
-   "rub": "art",
-   "titre": "La Chasse primitive",
-   "sous": "Piero di Cosimo · vers 1494-1500",
-   "enjeux": [
-    "t2",
-    "t1",
-    "t7"
-   ],
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/A_Hunting_Scene_MET_DT6.jpg/1280px-A_Hunting_Scene_MET_DT6.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:A_Hunting_Scene_MET_DT6.jpg",
-    "credit": "Domaine public (Metropolitan Museum)"
-   }
-  },
-  {
-   "id": "rembrandt-deijman",
-   "rub": "art",
-   "titre": "La Leçon d'anatomie du docteur Deijman",
-   "sous": "Rembrandt · 1656",
-   "enjeux": [
-    "t6",
-    "t5",
-    "t1"
-   ],
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rembrandt_-_Anatomische_les_van_Dr._Jan_Deijman.jpg/1280px-Rembrandt_-_Anatomische_les_van_Dr._Jan_Deijman.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Anatomische_les_van_Dr._Jan_Deijman.jpg",
-    "credit": "Domaine public"
-   }
-  },
-  {
-   "id": "nussbaum",
-   "rub": "art",
-   "titre": "Le Réfugié (Vision européenne)",
-   "sous": "Felix Nussbaum · 1939",
-   "enjeux": [
-    "t5",
-    "t6"
-   ],
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Le_r%C3%A9fugi%C3%A9%2C_1939.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Le_r%C3%A9fugi%C3%A9,_1939.jpg",
-    "credit": "Domaine public (Felix-Nussbaum-Haus, Osnabrück)"
-   }
-  },
-  {
-   "id": "tooker",
-   "rub": "art",
-   "titre": "The Subway",
-   "sous": "George Tooker · 1950",
-   "enjeux": [
-    "t6",
-    "t7"
-   ],
-   "voir": "https://www.google.com/search?tbm=isch&q=The+Subway+George+Tooker"
-  },
-  {
-   "id": "music",
-   "rub": "art",
-   "titre": "Nous ne sommes pas les derniers",
-   "sous": "Zoran Mušič · cycle commencé en 1970",
-   "enjeux": [
-    "t6",
-    "t8"
-   ],
-   "voir": "https://www.google.com/search?tbm=isch&q=Nous+ne+sommes+pas+les+derniers+Zoran+Mušič"
-  },
-  {
-   "id": "boccioni",
-   "rub": "art",
-   "titre": "Formes uniques de la continuité dans l'espace",
-   "sous": "Umberto Boccioni · 1913",
-   "enjeux": [
-    "t7",
-    "t8",
-    "t1"
-   ],
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg/1280px-Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg",
-    "credit": "Domaine public (Metropolitan Museum)"
-   }
-  },
-  {
-   "id": "goya",
-   "rub": "art",
-   "titre": "Tres de mayo",
-   "sous": "Francisco de Goya · 1814",
-   "enjeux": [
-    "t6"
-   ],
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/1280px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg",
-    "credit": "Domaine public"
-   }
-  },
-  {
    "id": "galate",
    "rub": "art",
    "titre": "Le Galate mourant",
@@ -5866,21 +5767,6 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg/1280px-The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
     "credit": "Domaine public (Musée du Prado)"
-   }
-  },
-  {
-   "id": "michel-ange",
-   "rub": "art",
-   "titre": "La Création d'Adam",
-   "sous": "Michel-Ange · vers 1512",
-   "enjeux": [
-    "t1",
-    "t2"
-   ],
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1280px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
-    "credit": "Domaine public"
    }
   },
   {
@@ -6305,520 +6191,6 @@
     }
    ]
   },
-  "piero": {
-   "lieu": "Panneau · Metropolitan Museum of Art, New York",
-   "idee": "L'homme n'est pas né roi de la création : il sort à peine de la bête, et rien ne garantit qu'il en sorte meilleur.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Piero di Cosimo**, peintre florentin, compose vers 1494-1500 une série sur les premiers âges de l'humanité. Il s'inspire du livre V du *De la nature* de **Lucrèce**, qui raconte une humanité née dans la boue et la violence, loin de tout paradis originel."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "Une forêt en feu à l'arrière-plan. Au premier plan, des hommes nus armés de gourdins se battent contre des lions, des ours, des sangliers, avec la même fureur qu'eux. Parmi eux, des **satyres et des centaures**, mi-hommes mi-bêtes. Aucun personnage ne domine la scène."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "En pleine Renaissance, alors que Pic de la Mirandole célèbre la dignité de l'homme, Piero montre l'inverse : **la frontière entre l'homme et l'animal est floue à l'origine**. Les hybrides le disent directement.",
-      "Ce qui distingue l'homme, c'est déjà la **technique** : le gourdin, le feu. Mais elle le rend plus redoutable, pas plus doux. Devenir humain ne veut pas dire devenir moralement humain."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "L'homme est-il un animal comme les autres ?",
-       "d": "À l'origine, presque : seule la technique le distingue, et elle sert d'abord à tuer mieux."
-      },
-      {
-       "t": "Y a-t-il une nature humaine ?",
-       "d": "L'humanité n'est pas une essence donnée mais un devenir, une sortie lente et incertaine de l'animalité."
-      },
-      {
-       "t": "La technique menace-t-elle l'humanité ?",
-       "d": "Dès l'origine, l'outil et le feu portent à la fois le progrès et la destruction : la forêt brûle déjà."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "C'est une vision mythologique, pas une connaissance des premiers hommes : elle illustre une thèse philosophique (Lucrèce) plus qu'elle ne la prouve."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Rousseau, Discours sur l'origine de l'inégalité",
-       "idee": "la perfectibilité distingue l'homme de la bête, et c'est aussi la source de ses maux"
-      },
-      {
-       "sens": "≠",
-       "nom": "Pic de la Mirandole",
-       "idee": "l'homme créé libre et digne, au sommet de la création"
-      }
-     ]
-    }
-   ]
-  },
-  "rembrandt-deijman": {
-   "lieu": "Fragment (le reste a brûlé en 1723) · Amsterdam Museum",
-   "idee": "La science fouille le cerveau d'un pendu pour comprendre l'homme ; la peinture, elle, lui rend la dignité que la justice et la médecine lui ont retirée.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Rembrandt** peint en 1656 la leçon publique d'anatomie du docteur **Jan Deijman**. Le corps est celui de **Joris Fonteijn**, un voleur pendu. Bien moins connu que *La Leçon d'anatomie du docteur Tulp* (1632), le tableau est aussi plus radical."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "Le cadavre fait face au spectateur, **en raccourci, les pieds vers nous**, comme le *Christ mort* de Mantegna. Le ventre est vidé. Le crâne est ouvert : le chirurgien écarte les hémisphères du cerveau, tandis qu'un assistant tient la calotte crânienne comme un bol."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "Le savoir moderne cherche l'homme dans **la matière** : on ouvre le cerveau, siège supposé de la pensée. Mais plus on fouille, moins on trouve la personne : il ne reste qu'un organe.",
-      "En donnant au corps d'un criminel la pose du Christ, Rembrandt **renverse la hiérarchie** : celui que la société a exécuté puis livré à la dissection retrouve, par la peinture, une **dignité sacrée**."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "Peut-on perdre son humanité ?",
-       "d": "Même le criminel exécuté, réduit à un spécimen, garde une dignité que le peintre lui rend."
-      },
-      {
-       "t": "Y a-t-il une nature humaine ?",
-       "d": "Connaître l'organisme n'est pas connaître la personne : l'humain échappe à la seule description biologique."
-      },
-      {
-       "t": "La dignité humaine",
-       "d": "Kant : la personne doit toujours être traitée comme une fin, jamais seulement comme un moyen, ici un moyen d'enseignement."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "La dissection a aussi fait progresser la médecine, donc servi les vivants : réduire le corps à un objet peut être un moyen de soigner l'humanité, pas seulement de la nier."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Kant, Fondements de la métaphysique des mœurs",
-       "idee": "traiter l'humanité toujours comme une fin"
-      },
-      {
-       "sens": "=",
-       "nom": "Foucault, Naissance de la clinique",
-       "idee": "la médecine moderne fait du corps un objet de savoir"
-      },
-      {
-       "sens": "≠",
-       "nom": "Descartes",
-       "idee": "le corps comme machine, séparable de l'esprit"
-      }
-     ]
-    }
-   ]
-  },
-  "nussbaum": {
-   "lieu": "Huile sur toile · Felix-Nussbaum-Haus, Osnabrück",
-   "idee": "Un homme a la Terre entière sous les yeux et pas un endroit où vivre : l'humanité ne protège pas celui qui n'appartient plus à aucune communauté.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Felix Nussbaum**, peintre juif allemand en exil en Belgique, peint ce tableau en 1939. Il est arrêté en 1944 avec sa femme et assassiné à Auschwitz."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "Une pièce nue. Un homme seul, assis au bout d'une longue table, **la tête dans les mains**. Sur la table, un grand **globe terrestre**. Au fond, une porte ouverte donne sur un paysage désolé. Les lignes du sol et de la table semblent pousser l'homme vers la sortie."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "Le globe, symbole d'une humanité unie et d'une Terre commune, devient **ironique** : le monde entier est là, et il n'y a nulle part où aller.",
-      "Le tableau montre que **l'appartenance à l'espèce ne suffit pas** : sans pays qui l'accueille, l'homme n'est plus protégé par rien."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "Peut-on perdre son humanité ?",
-       "d": "On ne la perd pas, mais on peut perdre tout ce qui la fait respecter : le réfugié reste homme et n'a plus aucun droit."
-      },
-      {
-       "t": "Sommes-nous tous frères ?",
-       "d": "La fraternité universelle est une promesse que les États ne tiennent pas : le globe est commun, l'hospitalité ne l'est pas."
-      },
-      {
-       "t": "L'humanité est-elle une communauté ?",
-       "d": "Pas spontanément : elle n'existe concrètement qu'à travers des communautés politiques qui accueillent ou rejettent."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "Le tableau dit une situation historique précise, celle des Juifs d'Europe en 1939. En faire une vérité générale sur l'humanité demande de l'expliquer, par exemple avec Arendt."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Arendt, Les Origines du totalitarisme",
-       "idee": "le « droit d'avoir des droits » : sans communauté politique, les droits de l'homme ne protègent personne"
-      },
-      {
-       "sens": "≠",
-       "nom": "Kant, Vers la paix perpétuelle",
-       "idee": "le droit universel d'hospitalité, fondé sur la Terre sphérique que tous partagent"
-      }
-     ]
-    }
-   ]
-  },
-  "tooker": {
-   "lieu": "Tempera à l'œuf · Whitney Museum of American Art, New York",
-   "idee": "Jamais les hommes n'ont été aussi nombreux ensemble, ni aussi seuls : la ville moderne rassemble les corps et sépare les personnes.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**George Tooker**, peintre américain, peint *The Subway* en 1950, dans le style du réalisme magique : une scène ordinaire rendue inquiétante."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "Les couloirs carrelés du métro new-yorkais, des grilles, des tourniquets, des alcôves étroites. Beaucoup de personnages ont **le même visage**, comme copiés. **Aucun regard ne se croise** ; les yeux sont écarquillés par l'angoisse."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "La foule n'est pas une communauté : les hommes sont **côte à côte sans monde commun**.",
-      "En dupliquant les visages, Tooker montre comment la société technique et administrée efface **la singularité** de chacun : l'individu devient un exemplaire interchangeable."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "L'humanité dans le rapport à autrui",
-       "d": "Sans rencontre ni regard, autrui n'est plus qu'un corps qui passe : c'est une déshumanisation sans violence."
-      },
-      {
-       "t": "Faut-il craindre la déshumanisation ?",
-       "d": "Elle n'a pas besoin de camps : la rationalisation du quotidien peut suffire à rendre les hommes indifférents les uns aux autres."
-      },
-      {
-       "t": "L'humanité est-elle une communauté ?",
-       "d": "Une masse n'est pas une communauté : il faut un monde partagé, pas seulement une proximité physique."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "Le tableau exagère : la ville est aussi un lieu de rencontres et de liberté, où l'on échappe au contrôle du village."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Arendt, Condition de l'homme moderne",
-       "idee": "la société de masse détruit le monde commun, qui relie et sépare les hommes comme une table"
-      },
-      {
-       "sens": "=",
-       "nom": "Levinas",
-       "idee": "l'humanité commence dans la rencontre du visage d'autrui"
-      },
-      {
-       "sens": "=",
-       "nom": "Weber",
-       "idee": "la rationalisation enferme les individus dans une « cage d'acier »"
-      }
-     ]
-    }
-   ]
-  },
-  "music": {
-   "lieu": "Cycle de toiles ; un tableau de 1972 au Centre Pompidou, Paris",
-   "idee": "Vingt-cinq ans après Dachau, un survivant peint des corps qui se dissolvent dans la terre, et prévient : ce n'était pas la dernière fois.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Zoran Mušič**, peintre né en 1909 dans l'actuelle Slovénie, est déporté à **Dachau** en 1944 ; il y dessine en secret. En 1970, il commence le cycle *Nous ne sommes pas les derniers*. Le titre répond au cri d'un détenu pendu peu avant la libération des camps : « Camarades, je suis le dernier »."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "Des tons de terre, d'ocre et de cendre. Des corps décharnés, presque confondus avec le fond de la toile, entassés. Bouches ouvertes, orbites creuses. Pourtant, la touche est douce, presque délicate."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "Mušič peint le moment où **la forme humaine est sur le point de disparaître** dans la matière : c'est ce que les bourreaux cherchaient.",
-      "Le titre refuse toute consolation : l'inhumain n'est pas une parenthèse refermée en 1945, c'est **une possibilité permanente** de l'humanité.",
-      "Peindre ces corps avec soin, c'est déjà leur rendre ce qu'on leur a pris : l'art devient **un acte de mémoire**."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "Peut-on perdre son humanité ?",
-       "d": "Les victimes semblent la perdre, mais la peinture montre qu'elles restent des hommes jusqu'au bout : c'est le regard d'autrui qui la leur rend."
-      },
-      {
-       "t": "Faut-il craindre la déshumanisation ?",
-       "d": "Oui, parce qu'elle peut se répéter : le titre en fait un avertissement, pas un souvenir."
-      },
-      {
-       "t": "L'art et l'humanité",
-       "d": "Là où le bourreau efface les visages, l'artiste recueille leurs traces et refuse l'oubli."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "Le cycle est attaché à l'expérience d'un survivant : on ne peut pas le citer sans dire d'où il parle, et il ne suffit pas à prouver que l'horreur se répétera."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Levi, Si c'est un homme",
-       "idee": "les « musulmans », ceux qui ont touché le fond"
-      },
-      {
-       "sens": "=",
-       "nom": "Antelme, L'Espèce humaine",
-       "idee": "les bourreaux ne peuvent pas faire sortir un homme de l'espèce humaine"
-      },
-      {
-       "sens": "=",
-       "nom": "Goya, Tres de mayo",
-       "idee": "l'art comme témoignage contre la violence"
-      }
-     ]
-    }
-   ]
-  },
-  "boccioni": {
-   "lieu": "Bronze · MoMA, New York, et Museo del Novecento, Milan",
-   "idee": "L'homme devenu machine : le futurisme rêve d'un corps sans faiblesse, et c'est justement ce qui le rend inquiétant.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Umberto Boccioni**, peintre et sculpteur du **futurisme** italien, réalise cette sculpture en 1913. Le futurisme, lancé par **Marinetti** en 1909, célèbre la vitesse, la machine et la guerre, et rejette le passé."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "Une figure humaine en marche rapide, **sans bras et sans visage**. Les jambes s'étirent en formes aérodynamiques, comme des ailerons ou des pièces de moteur. Le corps semble modelé par la résistance de l'air."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "La frontière entre l'organique et le mécanique disparaît : l'homme **n'utilise plus la machine, il en devient une**. Le visage, siège de la singularité, est effacé au profit d'une pure force en mouvement.",
-      "La sculpture annonce le rêve de dépasser la fragilité humaine par la technique, celui du transhumanisme."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "La technique menace-t-elle l'humanité ?",
-       "d": "Le danger n'est pas la machine qui nous remplace, mais l'homme qui veut s'y fondre et cesse d'accepter ses limites."
-      },
-      {
-       "t": "La vulnérabilité est-elle le propre de l'homme ?",
-       "d": "En voulant supprimer la faiblesse, le futurisme supprime le visage : la fragilité fait partie de ce qui nous rend humains."
-      },
-      {
-       "t": "Y a-t-il une nature humaine ?",
-       "d": "Si l'homme peut se transformer techniquement, sa nature n'est pas fixe ; mais jusqu'où peut-il aller sans cesser d'être un homme ?"
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "L'œuvre exalte la puissance sans la critiquer : c'est au lecteur de montrer, avec Benjamin, que ce culte de la machine a conduit à esthétiser la guerre et à mépriser la chair."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "≠",
-       "nom": "Benjamin, L'Œuvre d'art à l'époque de sa reproductibilité technique",
-       "idee": "le futurisme esthétise la guerre et prépare le fascisme"
-      },
-      {
-       "sens": "=",
-       "nom": "Anders, L'Obsolescence de l'homme",
-       "idee": "l'homme a honte de ne pas être aussi parfait que ses machines"
-      },
-      {
-       "sens": "≠",
-       "nom": "Jonas, Le Principe responsabilité",
-       "idee": "préserver la condition humaine plutôt que la dépasser"
-      }
-     ]
-    }
-   ]
-  },
-  "goya": {
-   "lieu": "Huile sur toile · Musée du Prado, Madrid",
-   "idee": "Face à un homme seul, Goya peint une machine à tuer sans visage : l'inhumanité moderne n'a plus besoin de monstres, seulement de rouages.",
-   "blocs": [
-    {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Francisco de Goya**, *El tres de mayo de 1808 en Madrid* (1814). Goya le peint après le départ des troupes françaises, avec son pendant, *Le Deux Mai*, pour rappeler le soulèvement de Madrid contre l'occupation napoléonienne. Le lendemain de l'insurrection, les Français fusillent des centaines de Madrilènes."
-     ]
-    },
-    {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "À droite, le peloton vu de dos : des soldats alignés, fusils à l'horizontale, **aucun visage visible**. À gauche, les condamnés, éclairés par une grosse lanterne posée au sol. Au centre, un homme en **chemise blanche lève les bras en croix** ; une marque sur sa paume évoque les stigmates du Christ. À ses pieds, des corps dans le sang ; derrière lui, d'autres attendent en se cachant les yeux. Au fond, la ville et un clocher dans la nuit."
-     ]
-    },
-    {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "Tout repose sur une opposition. Côté bourreaux, **l'uniformité mécanique** : mêmes gestes, mêmes uniformes, pas de visage, donc pas de haine individuelle. Côté victimes, **des individus** : chacun a une expression, une réaction, une peur différente. L'humanité est du côté de la singularité, l'inhumanité du côté de l'anonymat.",
-      "Goya déplace aussi la gloire. Pas de général, pas de bataille, pas de victoire : le héros est un anonyme du peuple, et c'est lui que le tableau sacralise. La figure du Christ ne sert plus la religion, elle dit que **toute victime innocente porte une dignité sacrée**."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "Peut-on perdre son humanité ?",
-       "d": "Ce sont les bourreaux, pas les victimes, qui la perdent : en devenant un rouage, on cesse d'avoir un visage. La victime, elle, garde le sien jusqu'au bout."
-      },
-      {
-       "t": "Faut-il craindre la déshumanisation ?",
-       "d": "Le tableau annonce la violence moderne : anonyme, organisée, exécutée sans passion par des hommes interchangeables. Le danger n'est pas la sauvagerie, c'est la discipline."
-      },
-      {
-       "t": "La dignité humaine",
-       "d": "L'anonyme en chemise blanche reçoit la place du Christ : la dignité ne dépend ni du rang ni du nom, elle tient à la seule condition d'homme exposé à la mort."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "Le tableau est aussi une œuvre patriotique, réalisée avec le soutien du gouvernement espagnol pour célébrer la résistance à Napoléon : les bourreaux sont des étrangers. Pour en tirer une thèse universelle, il faut le dire, puis montrer que Goya dépasse la propagande en ne peignant ni héros armé ni victoire."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Arendt, Eichmann à Jérusalem",
-       "idee": "le mal commis sans haine, par des exécutants ordinaires"
-      },
-      {
-       "sens": "=",
-       "nom": "Levinas",
-       "idee": "le visage d'autrui m'interdit de tuer ; les bourreaux de Goya n'en ont plus"
-      },
-      {
-       "sens": "=",
-       "nom": "Picasso, Guernica",
-       "idee": "même refus de la peinture de bataille glorieuse, cent vingt ans plus tard"
-      },
-      {
-       "sens": "≠",
-       "nom": "Elias",
-       "idee": "l'État devait pacifier les mœurs en monopolisant la violence ; ici, c'est lui qui l'organise"
-      }
-     ]
-    }
-   ]
-  },
   "galate": {
    "lieu": "Copie romaine en marbre d'un bronze grec perdu · Musées du Capitole, Rome",
    "idee": "Un monument de victoire qui donne au vaincu la noblesse d'un héros : l'ennemi « barbare » devient un semblable au moment où il meurt.",
@@ -6890,6 +6262,20 @@
        "idee": "le barbare serait esclave par nature, inférieur au Grec"
       }
      ]
+    }
+   ],
+   "args": [
+    {
+     "t": "L'ennemi « barbare » devient un semblable au moment de mourir",
+     "p": "C'est un monument de victoire paradoxal : au lieu d'humilier le vaincu, le sculpteur lui donne une intériorité et la noblesse d'un héros tragique.",
+     "ex": "Le guerrier, assis sur son bouclier, **lutte en silence pour ne pas s'effondrer** ; il ne crie ni ne supplie. → Le spectateur grec est forcé de le respecter.",
+     "clair": "Le vainqueur reconnaît un homme dans l'ennemi qui meurt."
+    },
+    {
+     "t": "La frontière entre « nous » et « eux » ne tient qu'aux apparences",
+     "p": "Le barbare est désigné par des signes extérieurs. Mais la blessure et la mort, que tous partagent, effacent ces différences.",
+     "ex": "Le **torque** autour du cou, les mèches épaisses et la moustache disent « barbare » ; la **plaie sous la poitrine** dit « homme ». → Ce qui sépare est superficiel, ce qui unit est essentiel.",
+     "clair": "Sous le costume du barbare, il y a un homme qui souffre comme nous."
     }
    ]
   },
@@ -6972,6 +6358,26 @@
       }
      ]
     }
+   ],
+   "args": [
+    {
+     "t": "La mort fait l'égalité que la société refuse",
+     "p": "Ni l'or, ni le pouvoir, ni l'Église ne protègent : tous meurent de la même façon. Ce que les hommes ont en commun avant toute différence, c'est leur condition mortelle.",
+     "ex": "Un **roi** en manteau rouge s'effondre pendant qu'un squelette lui montre un sablier et qu'un autre pille son or ; un cardinal est emporté. → Les grands ne sont pas épargnés.",
+     "clair": "Devant la mort, le roi et le paysan sont égaux."
+    },
+    {
+     "t": "Les hommes ne savent pas regarder leur mort en face",
+     "p": "Ils fuient, se battent pour rien ou s'absorbent dans le plaisir : c'est le **divertissement** de Pascal. Le tableau force le spectateur à regarder ce que ses personnages refusent de voir.",
+     "ex": "Dans le coin, deux **amoureux** font de la musique sans rien voir, alors qu'un squelette joue derrière eux. → Le plaisir sert à ne pas penser à la mort.",
+     "clair": "On s'occupe pour ne pas penser qu'on va mourir."
+    },
+    {
+     "t": "C'est l'humanité entière qui peut disparaître",
+     "p": "Il n'y a ni jugement dernier ni salut. La mort ne trie pas les justes et les méchants : c'est un monde entier qui est détruit.",
+     "ex": "Le paysage est **brûlé, sans un arbre vivant**, avec des navires qui sombrent et un **immense cercueil** où l'on pousse la foule. → Rien ne survit.",
+     "clair": "Bruegel peint la fin du monde, pas la mort d'un seul homme."
+    }
    ]
   },
   "durer": {
@@ -7052,6 +6458,26 @@
       }
      ]
     }
+   ],
+   "args": [
+    {
+     "t": "L'homme est montré au sommet de sa perfection",
+     "p": "Les corps sont élancés, harmonieux, lumineux : c'est l'homme créé « à l'image de Dieu ». Dürer applique les proportions idéales qu'il a étudiées en Italie.",
+     "ex": "Les deux figures, **grandeur nature sur un fond noir**, sont isolées comme des statues modèles. → L'homme est présenté comme une norme de beauté.",
+     "clair": "Dürer peint l'homme idéal."
+    },
+    {
+     "t": "Mais c'est l'instant qui précède la chute : grandeur et misère sont liées",
+     "p": "En prenant le fruit, l'homme désobéit et devient mortel, souffrant, honteux de son corps. Le même tableau réunit la grandeur de l'homme et la cause de sa misère.",
+     "ex": "Ève tient une **pomme** pendant que le serpent lui en tend une autre ; Adam avance, **la bouche entrouverte**, hésitant. → La perfection est sur le point de se perdre.",
+     "clair": "L'homme parfait est déjà en train de tomber."
+    },
+    {
+     "t": "Seul un être libre peut tomber",
+     "p": "Aucun animal ne peut « chuter », parce qu'il suit sa nature. L'homme peut choisir, donc mal choisir : sa chute est le prix d'une nature qui n'est pas fixée d'avance.",
+     "ex": "Le geste d'Ève est **un choix**, pas un instinct. → Ce qui distingue l'homme de l'animal, c'est la liberté de désobéir.",
+     "clair": "L'homme se distingue de l'animal parce qu'il peut choisir le mal."
+    }
    ]
   },
   "artemisia": {
@@ -7123,6 +6549,26 @@
       }
      ]
     }
+   ],
+   "args": [
+    {
+     "t": "Tuer un homme est un acte physique, sale et difficile, pas un geste héroïque",
+     "p": "Le tableau refuse de rendre le meurtre beau. En montrant l'effort et le sang, Artemisia empêche d'oublier qu'on tue un être humain.",
+     "ex": "Chez le Caravage (vers 1599), Judith tient l'épée **à bout de bras**, l'air dégoûté ; chez Artemisia, **les deux femmes forcent ensemble** et le sang jaillit sur les draps. → La violence est montrée telle qu'elle est.",
+     "clair": "Artemisia montre la violence sans l'embellir."
+    },
+    {
+     "t": "La violence peut-elle être légitime ?",
+     "p": "Holopherne commande une armée qui affame une ville. Le tableau pose la question : tuer un homme pour sauver un peuple, est-ce encore inhumain ?",
+     "ex": "Le général tout-puissant n'est plus qu'un **corps renversé qui se débat**. → Le bourreau devient victime à son tour.",
+     "clair": "On peut se demander si tuer est parfois juste."
+    },
+    {
+     "t": "La femme cesse d'être un objet et devient sujet de l'histoire",
+     "p": "Dans la peinture de l'époque, la femme est surtout un corps à regarder. Ici, elle agit, décide et frappe.",
+     "ex": "Judith, **les manches relevées**, tient la tête d'Holopherne par les cheveux ; la servante Abra le maintient de tout son poids. → Ce sont les femmes qui agissent.",
+     "clair": "Les femmes ne subissent plus, elles agissent."
+    }
    ]
   },
   "poussin": {
@@ -7193,80 +6639,25 @@
       }
      ]
     }
-   ]
-  },
-  "michel-ange": {
-   "lieu": "Fresque · plafond de la chapelle Sixtine, Vatican",
-   "idee": "L'homme reçoit la vie d'un doigt qu'il ne touche pas tout à fait : Michel-Ange peint un homme magnifique, presque divin, et pourtant séparé de ce qui le fait vivre.",
-   "blocs": [
+   ],
+   "args": [
     {
-     "titre": "L'œuvre",
-     "type": "texte",
-     "paras": [
-      "**Michel-Ange** peint *La Création d'Adam* vers 1511-1512, au centre du plafond de la **chapelle Sixtine**, commandé par le pape Jules II. C'est la pleine Renaissance : les humanistes, comme **Pic de la Mirandole** dans son *Discours sur la dignité de l'homme* (1486), font de l'homme le chef-d'œuvre du monde."
-     ]
+     "t": "L'épidémie fait du corps de l'autre une menace",
+     "p": "Le corps d'autrui appelle d'habitude le soin. Avec la contagion, il devient un danger : il faut choisir entre secourir l'autre et se protéger de lui.",
+     "ex": "Un homme se penche pour écarter un bébé du sein de sa **mère morte**, en se **bouchant le nez** de l'autre main. → Il sauve et se protège dans le même geste.",
+     "clair": "Pendant une épidémie, on a peur de ceux qu'on devrait aider."
     },
     {
-     "titre": "Ce qu'il faut savoir décrire",
-     "type": "texte",
-     "paras": [
-      "À gauche, **Adam**, nu, allongé sur une terre presque vide, tend un bras sans force, la main molle. À droite, Dieu, vieillard à barbe blanche, arrive en vol, porté par des anges dans un grand manteau rouge, le bras tendu et le doigt pointé, plein d'énergie. Les deux index **ne se touchent pas** : il reste un petit espace vide entre eux, au centre exact de la scène. Adam ressemble physiquement à Dieu, en plus jeune."
-     ]
+     "t": "Personne n'est à l'abri : la vulnérabilité est commune",
+     "p": "La maladie ne choisit pas. La puissance de la ville, ses temples et ses façades ne protègent de rien.",
+     "ex": "Les morts sont des mères, des enfants, des hommes jeunes ; **des rats** courent au sol au milieu d'une architecture majestueuse. → La grandeur humaine ne pèse rien face à la maladie.",
+     "clair": "Tout le monde peut tomber malade."
     },
     {
-     "titre": "Ce que ça montre",
-     "type": "texte",
-     "paras": [
-      "**L'homme est grand.** Le corps d'Adam est celui d'un athlète antique, parfaitement proportionné, et il a les traits de son créateur : c'est la traduction en peinture de la **dignité** que lui donnent les humanistes. L'homme n'est pas une créature parmi d'autres, il est mis à part.",
-      "**Mais il ne se suffit pas.** Adam est inerte tant que l'énergie ne passe pas : ce qui fait de lui un homme, l'esprit, la vie, lui vient d'ailleurs. Le petit vide entre les doigts dit à la fois la proximité et la **distance** : l'homme ressemble au divin sans l'être.",
-      "Le tableau répond donc à la question « qu'est-ce que l'homme ? » par une **essence donnée** : l'homme reçoit sa nature, il ne la fabrique pas. C'est exactement ce que contesteront les penseurs qui font de l'homme ce qu'il se fait lui-même."
-     ]
-    },
-    {
-     "titre": "Trois usages",
-     "type": "cartes",
-     "items": [
-      {
-       "t": "Peut-on définir l'homme par une essence ?",
-       "d": "Oui pour la tradition que le tableau illustre : l'homme reçoit une nature qui le distingue de tout le reste. C'est la thèse que Sartre retournera : « l'existence précède l'essence »."
-      },
-      {
-       "t": "Homme et animal : différence de degré ou de nature ?",
-       "d": "Adam n'est pas tiré de l'animal, il est créé à part et ressemble à son créateur : la différence est de nature, et elle fonde sa supériorité."
-      },
-      {
-       "t": "D'où vient la dignité de l'homme ?",
-       "d": "Ici elle vient d'en haut : l'homme est digne parce qu'il ressemble au divin. On peut l'opposer à Kant, pour qui la dignité vient de la raison et de la liberté de chacun."
-      }
-     ]
-    },
-    {
-     "titre": "Limite",
-     "type": "texte",
-     "paras": [
-      "C'est une image religieuse : elle fonde la dignité de l'homme sur Dieu. En dissertation, il faut la présenter comme le modèle à dépasser, celui d'une nature donnée d'avance, et non comme une preuve. Depuis Darwin, l'homme n'est plus pensé comme une création à part, et l'écart entre lui et l'animal devient une question."
-     ]
-    },
-    {
-     "titre": "Liens",
-     "type": "liens",
-     "items": [
-      {
-       "sens": "=",
-       "nom": "Pic de la Mirandole, Discours sur la dignité de l'homme",
-       "idee": "l'homme, merveille du monde, placé au centre de la création"
-      },
-      {
-       "sens": "≠",
-       "nom": "Sartre, L'existentialisme est un humanisme",
-       "idee": "il n'y a pas de nature humaine donnée : l'homme n'est rien d'autre que ce qu'il se fait"
-      },
-      {
-       "sens": "≠",
-       "nom": "Kant, Fondements de la métaphysique des mœurs",
-       "idee": "la dignité vient de l'autonomie de la personne, pas d'une ressemblance avec Dieu"
-      }
-     ]
+     "t": "L'épidémie fabrique des exclus",
+     "p": "La peste conduit à isoler, enfermer, chasser les malades, et à chercher des coupables. La peur suffit à retirer à quelqu'un sa place de semblable.",
+     "ex": "Chez Poussin, ce sont les **Philistins**, ennemis d'Israël, qui sont frappés : la maladie est présentée comme la punition des « autres ». → On fait de l'épidémie la faute de l'étranger.",
+     "clair": "La maladie pousse à rejeter les autres."
     }
    ]
   }

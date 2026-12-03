@@ -840,6 +840,24 @@ body.au-dragging, body.au-dragging * { cursor: grabbing !important; user-select:
 .ch-q span { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; color: var(--accent); border: 1px solid var(--line); transition: background .2s, color .2s; }
 .ch-q:hover { color: var(--accent); }
 .ch-q:hover span { background: var(--accent); color: #fff; border-color: var(--accent); }
+.ch-olist .ch-aut + .ch-aut { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 6px; }
+.tb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 34px 26px; margin-top: 26px; }
+.tb-card { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--fg); }
+.tb-img { aspect-ratio: 4 / 5; border-radius: 16px; overflow: hidden; background: var(--soft); display: grid; place-items: center; }
+.tb-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.tb-card:hover .tb-img img { transform: scale(1.04); }
+.tb-img .vide { font-size: 13px; color: var(--muted); padding: 0 18px; text-align: center; }
+.tb-card b { font-size: 17px; font-weight: 650; letter-spacing: -0.01em; line-height: 1.3; color: #ec5c07; }
+.tb-card:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.tb-card .s { margin-top: -8px; font-size: 13.5px; color: var(--muted); }
+.ov-fig { margin: 0 0 22px; }
+.ov-fig img { display: block; width: 100%; max-height: 72vh; object-fit: contain; border-radius: 18px; background: var(--soft); }
+.ov-fig figcaption { margin-top: 6px; font-size: 12px; color: var(--muted); }
+.ov-fig figcaption a { color: inherit; }
+.ov-sec { margin: 26px 0 0; }
+.ov-sec .cg-pp { margin: 0; }
+.ov-sec .cg-ex2 { font-size: 16px; line-height: 1.65; padding: 14px 18px; }
+.ov-use li b { display: block; margin-bottom: 3px; }
 .ch-aut { display: flex; align-items: baseline; justify-content: space-between; text-decoration: none; color: var(--fg); padding: 2px 0 6px; }
 .ch-aut b { font-size: 24px; font-weight: 650; letter-spacing: -.02em; }
 .ch-aut b span { color: var(--accent); transition: margin .2s; }
@@ -2619,6 +2637,42 @@ a.rail-box:hover .t { color: var(--accent); }
     window.scrollTo(0, 0);
     window.Cartes.mount(lesson, 0);
   }
+  // ---- Fiche d'œuvre d'art, présentée comme les arguments des débats ----
+  function cgOeuvre(cg, r, f, base, back, pref) {
+    const F = x => debFmt(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+    const blk = t => (f.blocs || []).find(b => b.titre === t) || {};
+    const txt = t => (blk(t).paras || []).join(" ");
+    const usages = ((f.blocs || []).find(b => b.type === "cartes") || {}).items || [];
+    const liens = ((f.blocs || []).find(b => b.type === "liens") || {}).items || [];
+    const arts = cg.refs.filter(x => x.rub === "art"), k = arts.findIndex(x => x.id === r.id);
+    const s0 = String(r.sous || "").split(" · ");
+    let n = 0;
+    let h = '<div class="cg-app dbf cg-lesson" id="dbf"><div class="cg-bg" aria-hidden="true"></div><div class="cg-wrap">' + back("#" + base + "/art", "Tableaux");
+    h += '<p class="label cg-kick">Culture G / Tableaux</p><header class="cg-lh"><h1 class="cg-ln">' + esc(r.titre) + '</h1><p class="cg-lo"><b>' + esc(s0[0] || "") + '</b>' + (s0[1] ? ' · <span class="dt">' + esc(s0[1]) + '</span>' : '') + (f.lieu ? ' · ' + esc(f.lieu) : '') + '</p></header>';
+    h += '<div class="cg-lgrid"><div class="cg-lmain">';
+    if (r.image && /^https:\/\//.test(r.image.url)) h += '<figure class="ov-fig"><img src="' + esc(r.image.url) + '" alt="' + esc(r.titre) + '" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()"><figcaption><a href="' + esc(r.image.source) + '" target="_blank" rel="noopener">' + esc(r.image.credit) + '</a></figcaption></figure>';
+    h += '<p class="cg-lr">' + F(f.idee) + '</p>';
+    h += '<div class="dbf-tools"><button type="button" class="cm-btn" id="dbf-hide" aria-pressed="false">Mode révision</button><span class="muted">Tout est flouté sauf les phrases surlignées : récite, puis touche pour vérifier.</span></div>';
+    if (txt("L'œuvre")) h += '<section class="ov-sec"><h2 class="cg-lsh">L\'œuvre</h2><p class="cg-pp"><span class="dbf-body">' + F(txt("L'œuvre")) + '</span></p></section>';
+    if (txt("Ce qu'il faut savoir décrire")) h += '<section class="ov-sec"><h2 class="cg-lsh">Ce qu\'il faut savoir décrire</h2><div class="cg-pblk"><p class="cg-ex2 dbf-body">' + F(txt("Ce qu'il faut savoir décrire")) + '</p></div></section>';
+    h += '<section class="ov-sec"><h2 class="cg-lsh">Ce que ça montre</h2><div class="cg-prose">';
+    f.args.forEach(a => { n++; const id = "cg-b" + n;
+      h += '<div class="cg-pblk"><p class="cg-pp"><strong class="cg-plead">' + F(a.t.replace(/\.?$/, ".")) + '</strong> <span class="dbf-body">' + F(a.p) + (a.clair ? '<button type="button" class="cg-bulb cg-tip" aria-expanded="false" aria-controls="' + id + '" aria-label="En clair">' + BULB + '</button>' : '') + '</span></p>' +
+        (a.clair ? '<span class="cg-bub" id="' + id + '" hidden><span class="label">En clair</span>' + F(a.clair) + '</span>' : '') + (a.ex ? '<p class="cg-ex2 dbf-body">' + F(a.ex) + '</p>' : '') + '</div>'; });
+    if (txt("Limite")) h += '<div class="cg-pblk lim"><p class="cg-pp"><strong class="cg-plead">Limite : </strong><span class="dbf-body">' + F(txt("Limite")) + '</span></p></div>';
+    h += '</div></section></div><aside class="cg-laside">';
+    if (usages.length) h += '<section class="cg-lj ov-use"><h2 class="cg-lsh">Où l\'utiliser</h2><ul>' + usages.map(u => '<li><b>' + F(u.t) + '</b><span class="muted">' + F(u.d) + '</span></li>').join("") + '</ul></section>';
+    if (liens.length) h += '<section class="cg-ll"><h2 class="cg-lsh">Liens</h2>' + liens.map(l => '<div class="cg-lli"><b class="cg-lls">' + esc(l.sens) + '</b><span><b class="cg-lln">' + esc(l.nom) + '</b> <span class="muted">' + F(l.idee) + '</span></span></div>').join("") + '<p class="label muted" style="margin:8px 0 0">= même sens · ≠ contre ou nuance</p></section>';
+    h += '</aside></div>';
+    const pv = arts[k - 1], nx = arts[k + 1];
+    h += '<nav class="cg-lnav">' + (pv ? '<a href="#' + base + '/f/' + pv.id + '"><span class="label muted">← Œuvre précédente</span><b>' + esc(pv.titre) + '</b></a>' : '<span></span>') + (nx ? '<a class="nx" href="#' + base + '/f/' + nx.id + '"><span class="label muted">Œuvre suivante →</span><b>' + esc(nx.titre) + '</b></a>' : '<a class="nx" href="#' + base + '/art"><span class="label muted">Fin</span><b>Tous les tableaux</b></a>') + '</nav>';
+    h += notesBox(pref + r.id, r.titre) + '</div></div>';
+    app.innerHTML = h; window.scrollTo(0, 0);
+    const card = document.getElementById("dbf"), hb = document.getElementById("dbf-hide");
+    hb.addEventListener("click", () => { const on = card.classList.toggle("dbf-hide"); hb.setAttribute("aria-pressed", on); card.querySelectorAll(".dbf-body.open").forEach(x => x.classList.remove("open")); });
+    card.querySelectorAll(".dbf-body").forEach(el => { el.tabIndex = 0; el.addEventListener("click", ev => { if (ev.target.closest(".cg-tip") && !card.classList.contains("dbf-hide")) return; if (card.classList.contains("dbf-hide")) el.classList.toggle("open"); }); });
+    card.querySelectorAll(".cg-tip").forEach(bt => { const tg = ev => { ev.stopPropagation(); if (card.classList.contains("dbf-hide")) return; const bub = document.getElementById(bt.getAttribute("aria-controls")); const on = bub.hidden; bub.hidden = !on; bt.setAttribute("aria-expanded", on); }; bt.addEventListener("click", tg); bt.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); tg(ev); } }); });
+  }
   // ---- Accueil Culture G (mon cours) : recherche, débats par thème, auteurs, œuvres en tranches ----
   function cgHome(cg, base, back) {
     const norm = x => String(x || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -2635,8 +2689,9 @@ a.rail-box:hover .t { color: var(--accent); }
     h += themes.map(t => '<div class="ch-tc" data-e="' + t.e.id + '"><span class="k">' + esc(t.e.code) + '</span><a class="nm" href="#' + base + '/e/' + t.e.id + '">' + esc(t.e.nom) + '</a>' + t.qs.map((q, i) => '<a class="ch-q" data-e="' + t.e.id + '" data-i="' + i + '" data-s="' + esc(norm(q + " " + t.e.nom)) + '" href="#' + base + '/e/' + t.e.id + '">' + esc(q) + '<span aria-hidden="true">→</span></a>').join("") + '</div>').join("");
     h += '</div><p class="muted ch-vide" hidden>Aucun débat pour cette recherche.</p></section>';
     if ((cg.auteurs || []).length) h += '<section class="ch-line"><a class="ch-aut" href="#' + base + '/auteurs"><b>Auteurs <span aria-hidden="true">→</span></b><span>' + cg.auteurs.length + ' auteurs, de A à Z</span></a></section>';
-    if (oeuvres.length) h += '<section class="ch-line"><div class="ch-lh"><h2>Œuvres</h2><span>' + oeuvres.length + '</span></div><div class="ch-shelf">' + oeuvres.map((r, i) => { const s = String(r.sous || "").split(" · "); return '<a class="ch-sp" data-s="' + esc(norm(r.titre + " " + r.sous)) + '" style="height:' + (Math.min(300, Math.max(190, 7.4 * (r.titre.length + (s[0] || "").length) + 60)) + [0, 14, 6, 20][i % 4]) + 'px" href="#' + base + '/f/' + r.id + '" title="' + esc(r.titre + (r.sous ? " · " + r.sous : "")) + '"><span class="t">' + esc(r.titre) + '</span><span class="a">' + esc(s[0] || "") + '</span></a>'; }).join("") + '</div></section>';
-    h += '<section class="ch-line"><div class="ch-lh"><h2>Outils</h2></div><div class="ch-tools"><a href="#cg/definitions">Les définitions</a><a href="#cg/cartes">Cartes mentales</a><a href="#' + base + '/enjeux">Références par thème</a>' + cg.rubriques.filter(r => r.id !== "auteurs" && (cg.refs.some(x => x.rub === r.id)) && r.id !== "litterature" && r.id !== "films").map(r => '<a href="#' + base + '/' + r.id + '">' + esc(r.nom) + '</a>').join("") + '</div></section></div>';
+    if (oeuvres.length) { const RN = { art: ["Tableaux", "tableaux et sculptures"], litterature: ["Littérature", "œuvres littéraires"], poemes: ["Poèmes", "poèmes"], films: ["Films", "films"] };
+      h += '<section class="ch-line"><div class="ch-lh"><h2>Œuvres</h2></div><div class="ch-olist">' + ["art", "litterature", "poemes", "films"].filter(k => oeuvres.some(r => r.rub === k)).map(k => { const n = oeuvres.filter(r => r.rub === k).length; return '<a class="ch-aut" href="#' + base + '/' + k + '"><b>' + RN[k][0] + ' <span aria-hidden="true">→</span></b><span>' + n + ' ' + (n > 1 ? RN[k][1] : RN[k][1].replace(/s( |$)/g, "$1").replace(/x$/, "")) + '</span></a>'; }).join("") + '</div></section>'; }
+    h += '<section class="ch-line"><div class="ch-lh"><h2>Outils</h2></div><div class="ch-tools"><a href="#cg/definitions">Les définitions</a><a href="#cg/cartes">Cartes mentales</a><a href="#' + base + '/enjeux">Références par thème</a>' + cg.rubriques.filter(r => r.id !== "auteurs" && (cg.refs.some(x => x.rub === r.id)) && r.id !== "litterature" && r.id !== "films" && r.id !== "art").map(r => '<a href="#' + base + '/' + r.id + '">' + esc(r.nom) + '</a>').join("") + '</div></section></div>';
     app.innerHTML = h; window.scrollTo(0, 0);
     app.querySelectorAll(".cg-sens .cg-segb").forEach(bt => bt.addEventListener("click", () => { const i = bt.dataset.s;
       app.querySelectorAll(".cg-sens .cg-segb").forEach(x => x.setAttribute("aria-selected", x === bt));
@@ -2959,6 +3014,7 @@ a.rail-box:hover .t { color: var(--accent); }
       const r = cg.refs.find(x => x.id === parts[1]);
       if (!r) { app.innerHTML = '<div class="empty narrow"><p>Référence introuvable.</p><a class="btn label" href="#' + base + '">Retour</a></div>'; return; }
       const f = (cg.fiches || {})[r.id];
+      if (r.rub === "art" && f && f.args && !editOn()) { cgOeuvre(cg, r, f, base, back, pref); return; }
       let h = '<div class="narrow cg-wide">' + back("#" + base + "/" + r.rub, rubNom(r.rub)) + '<article class="card cg-card">';
       if (r.image && /^https:\/\//.test(r.image.url)) h += '<figure class="oeuvre"><img src="' + esc(r.image.url) + '" alt="' + esc(r.titre) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()"><figcaption class="credit"><a href="' + esc(r.image.source) + '" target="_blank" rel="noopener">' + esc(r.image.credit) + '</a></figcaption></figure>';
       h += '<span class="label muted">' + esc(rubNom(r.rub)) + '</span><h1>' + esc(r.titre) + '</h1>';
@@ -2975,6 +3031,12 @@ a.rail-box:hover .t { color: var(--accent); }
     const rub = cg.rubriques.find(x => x.id === parts[0]);
     if (!rub) { location.hash = base; return; }
     const l = cg.refs.filter(x => x.rub === rub.id);
+    if (rub.id === "art") {
+      let h = '<div class="narrow cg-wide">' + back("#" + base, cg.theme) + '<div class="page-head"><span class="label muted">' + l.length + ' œuvres</span><h1>Tableaux</h1><p class="muted" style="margin:4px 0 0">' + esc(rub.desc) + '</p></div><div class="tb-grid">';
+      h += l.map(x => { const s0 = String(x.sous || "").split(" · "); return '<a class="tb-card" href="#' + base + '/f/' + x.id + '"><div class="tb-img">' + (x.image && /^https:\/\//.test(x.image.url) ? '<img src="' + esc(x.image.url) + '" alt="' + esc(x.titre) + '" loading="lazy" referrerpolicy="no-referrer">' : '<span class="vide">Pas d\'image libre de droits</span>') + '</div><b>' + esc(x.titre) + '</b><span class="s">' + esc(s0[0] || "") + (s0[1] ? ' · ' + esc(s0[1]) : '') + '</span></a>'; }).join("");
+      h += '</div>' + (editOn() && !isPeak ? '<a class="btn label" style="margin-top:28px" href="#cg/ajout/art">+ Ajouter une œuvre</a>' : '') + '</div>';
+      app.innerHTML = h; window.scrollTo(0, 0); return;
+    }
     let h = '<div class="narrow">' + back("#" + base, cg.theme) + '<div class="page-head"><span class="label muted">' + l.length + ' références</span><h1>' + esc(rub.nom) + '</h1><p class="muted" style="margin:4px 0 0">' + esc(rub.desc) + '</p></div><div style="border-top:1px solid var(--fg)">';
     h += l.map((x, i) => { const ok = cg.fiches && cg.fiches[x.id]; return (rub.id === "dissertations" ? '<div class="cg-ref" data-id="' + esc(x.id) + '" data-pref="' + pref + '">' : '<a class="cg-ref" href="#' + base + '/f/' + x.id + '">') + (x.image ? '<img class="mini" src="' + esc(x.image.url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<span class="n">' + pad2(i + 1) + '</span>') + '<span><span class="t">' + esc(x.titre) + (x.cours ? ' <span class="vu-cours" title="Vu en cours" aria-label="Vu en cours"></span>' : '') + (x.perso ? ' <span class="label pill cours-pill">Ajout</span>' : '') + '</span>' + (x.sous ? '<span class="s">' + esc(x.sous) + '</span>' : '') + '</span>' + (rub.id === "dissertations" ? '<span></span></div>' : '<span class="label etat' + (ok ? ' ok' : ' muted') + '">' + (ok ? 'Fiche →' : 'À venir') + '</span></a>'); }).join("");
     if (editOn() && !isPeak) h += '</div><a class="btn label" style="margin-top:24px" href="#cg/ajout/' + rub.id + '">+ Ajouter ' + (rub.id === "dissertations" ? "un sujet" : "une référence") + '</a><div>';
