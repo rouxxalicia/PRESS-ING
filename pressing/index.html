@@ -739,6 +739,21 @@ body.fs-lock { overflow: hidden; }
   .cg-lesson .cg-bub::before { top: 22px; left: -7px; border-left: 1px solid var(--line); border-top: 0; border-bottom: 1px solid var(--line); }
   .cg-lesson .cg-lmain { position: relative; }
 }
+/* commentaires d'Alicia (culture G) */
+#com-ask { position: absolute; display: none; align-items: center; gap: 5px; z-index: 90; background: #fff; color: #111; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px 6px 10px; font: inherit; font-size: 13px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.14); }
+#com-ask svg { width: 15px; height: 15px; }
+#com-edit { position: absolute; z-index: 96; width: min(340px, calc(100vw - 16px)); margin: 0; }
+#com-edit::before { left: 24px; }
+#com-edit .com-q { margin: 2px 0 8px; color: var(--muted); font-size: 13px; font-weight: 400; }
+#com-edit textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; font-weight: 400; color: #111; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 9px 11px; resize: vertical; outline: none; }
+#com-edit textarea:focus { border-color: #111; }
+.com-act { display: flex; gap: 14px; margin-top: 8px; }
+.com-act button { border: 0; background: none; padding: 0; color: var(--muted); cursor: pointer; font-size: 12px; }
+.com-act button:hover { color: #111; }
+.com-act .com-ok { color: #6b1424; }
+.com-act button.sure { color: #6b1424; }
+.com-orph { margin: 40px 0 0; }
+.com-orph .com-bub::before { display: none; }
 @keyframes cgbub { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
 .cg-pblk + .cg-pblk { margin-top: 10px; }
 .cg-pp { margin: 0 0 12px; font-size: 17px; line-height: 1.8; }
@@ -1738,13 +1753,13 @@ a.rail-box:hover .t { color: var(--accent); }
   function saveFavs(msg) { favsMaj = Date.now(); save("pressing:favs", favs); save("pressing:dossiers", dossiers); save("pressing:favsMaj", favsMaj); if (EDIT()) persist(msg || "Favoris"); }
   let lues = load("pressing:lues", {});
   // Modifications partagées : enregistrées dans data/modifs.json sur GitHub, visibles par tous
-  let notes = {}, caches = {}, edits = {}, ajouts = { refs: [], fiches: {} }, notesPub = false;
+  let notes = {}, caches = {}, edits = {}, ajouts = { refs: [], fiches: {} }, notesPub = false, coms = {};
   const GH = { repo: "rouxxalicia/PRESS-ING", path: "pressing/data/modifs.json" };
   const EDIT = () => !!load("pressing:gh", null);
   function b64(str) { const b = new TextEncoder().encode(str); let out = ""; for (let i = 0; i < b.length; i += 0x8000) out += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(out); }
   let ghT, ghBusy = false, ghAgain = false;
   function persist(msg) {
-    save("pressing:copie", { notes, caches, edits, ajouts });
+    save("pressing:copie", { notes, caches, edits, ajouts, coms });
     if (!EDIT()) return;
     clearTimeout(ghT); ghT = setTimeout(() => ghPush(msg), 1500);
   }
@@ -1757,7 +1772,7 @@ a.rail-box:hover .t { color: var(--accent); }
       for (let essai = 0; essai < 2; essai++) {
         const g = await fetch(url + "?ref=main&t=" + Date.now(), { headers: H, cache: "no-store" });
         const sha = g.ok ? (await g.json()).sha : undefined;
-        const r = await fetch(url, { method: "PUT", headers: H, body: JSON.stringify({ message: msg || "Modifications d'Alicia", content: b64(JSON.stringify({ notes, notesPub, caches, edits, ajouts, favs, dossiers, favsMaj, demandes }, null, 1)), sha: sha, branch: "main" }) });
+        const r = await fetch(url, { method: "PUT", headers: H, body: JSON.stringify({ message: msg || "Modifications d'Alicia", content: b64(JSON.stringify({ notes, notesPub, caches, edits, ajouts, coms, favs, dossiers, favsMaj, demandes }, null, 1)), sha: sha, branch: "main" }) });
         if (r.ok) { toast("Publié · visible par tous d'ici quelques minutes"); break; }
         if (r.status === 401 || r.status === 403) { toast("Clé GitHub refusée : vérifie-la dans Mes notes"); break; }
         if (essai === 1) toast("Publication impossible, réessaie");
@@ -1767,8 +1782,8 @@ a.rail-box:hover .t { color: var(--accent); }
   }
   async function loadModifs() {
     try { traites = (await getJSON("data/demandes-traitees.json?t=" + Date.now())).ids || []; } catch (e) { traites = []; }
-    try { const m = await getJSON("data/modifs.json?t=" + Date.now()); if (EDIT() && m.demandes) { const par = {}; m.demandes.concat(demandes).forEach(d => { const x = par[d.id]; par[d.id] = x ? Object.assign({}, x, d, { annule: x.annule || d.annule }) : d; }); demandes = Object.values(par).sort((a, b) => (a.date || "").localeCompare(b.date || "")); save("pressing:demandes", demandes); } notesPub = !!m.notesPub; notes = (EDIT() || notesPub) ? (m.notes || {}) : {}; caches = m.caches || {}; edits = m.edits || {}; ajouts = m.ajouts || ajouts; if (EDIT() && (m.favsMaj || 0) > favsMaj) { const anciens = favsMaj ? {} : favs; favs = Object.assign({}, anciens, m.favs || {}); dossiers = m.dossiers || []; favsMaj = m.favsMaj; save("pressing:favs", favs); save("pressing:dossiers", dossiers); save("pressing:favsMaj", favsMaj); if (Object.keys(anciens).some(k => !(m.favs || {})[k])) saveFavs("Favoris : fusionne un appareil"); } else if (EDIT() && !favsMaj && Object.keys(favs).length) saveFavs("Favoris : premier envoi"); } catch (e) {}
-    if (EDIT()) { const c = load("pressing:copie", null); if (c) { notes = Object.assign({}, notes, c.notes); caches = Object.assign({}, caches, c.caches); edits = Object.assign({}, edits, c.edits); if (c.ajouts) ajouts = { refs: ajouts.refs.concat((c.ajouts.refs || []).filter(x => !ajouts.refs.some(y => y.id === x.id))), fiches: Object.assign({}, ajouts.fiches, c.ajouts.fiches) }; } }
+    try { const m = await getJSON("data/modifs.json?t=" + Date.now()); if (EDIT() && m.demandes) { const par = {}; m.demandes.concat(demandes).forEach(d => { const x = par[d.id]; par[d.id] = x ? Object.assign({}, x, d, { annule: x.annule || d.annule }) : d; }); demandes = Object.values(par).sort((a, b) => (a.date || "").localeCompare(b.date || "")); save("pressing:demandes", demandes); } notesPub = !!m.notesPub; notes = (EDIT() || notesPub) ? (m.notes || {}) : {}; caches = m.caches || {}; edits = m.edits || {}; coms = m.coms || {}; ajouts = m.ajouts || ajouts; if (EDIT() && (m.favsMaj || 0) > favsMaj) { const anciens = favsMaj ? {} : favs; favs = Object.assign({}, anciens, m.favs || {}); dossiers = m.dossiers || []; favsMaj = m.favsMaj; save("pressing:favs", favs); save("pressing:dossiers", dossiers); save("pressing:favsMaj", favsMaj); if (Object.keys(anciens).some(k => !(m.favs || {})[k])) saveFavs("Favoris : fusionne un appareil"); } else if (EDIT() && !favsMaj && Object.keys(favs).length) saveFavs("Favoris : premier envoi"); } catch (e) {}
+    if (EDIT()) { const c = load("pressing:copie", null); if (c) { notes = Object.assign({}, notes, c.notes); caches = Object.assign({}, caches, c.caches); edits = Object.assign({}, edits, c.edits); coms = Object.assign({}, coms, c.coms); if (c.ajouts) ajouts = { refs: ajouts.refs.concat((c.ajouts.refs || []).filter(x => !ajouts.refs.some(y => y.id === x.id))), fiches: Object.assign({}, ajouts.fiches, c.ajouts.fiches) }; } }
   }
   function supprBtn(k) { if (!editOn()) return ""; return '<div class="ref-suppr"><button type="button" class="label more" data-cacher="' + esc(k) + '">Supprimer cette référence</button></div>'; }
   function notesBox(key, titre) {
@@ -3250,6 +3265,92 @@ a.rail-box:hover .t { color: var(--accent); }
     });
     app.querySelectorAll('div.cg-ref[data-id]').forEach(row => row.insertAdjacentHTML("beforeend", trashBtn('data-del-ref="' + esc((row.dataset.pref || "cg:") + row.dataset.id) + '"')));
   }
+  // ——— Commentaires d'Alicia sur les pages de culture G : ampoule + bulle comme « En clair » ———
+  const isCG = () => { const h = pageKey(); return h === "cg" || h.startsWith("cg/") || h === "cg-peaknews" || h.startsWith("cg-peaknews/"); };
+  const comNorm = t => String(t || "").replace(/\s+/g, "");
+  const comFmt = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
+  const COM_SKIP = ".cg-bub, .com-bub, button, script, style, textarea, input, #com-edit, .com-orph";
+  function comFind(quote) {
+    const q = comNorm(quote); if (!q) return null;
+    const w = document.createTreeWalker(app, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement && !n.parentElement.closest(COM_SKIP) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+    let full = "", map = [], n;
+    while ((n = w.nextNode())) { const v = n.nodeValue; for (let i = 0; i < v.length; i++) if (!/\s/.test(v[i])) { full += v[i]; map.push([n, i]); } }
+    const at = full.indexOf(q); if (at < 0) return null;
+    const [node, off] = map[at + q.length - 1]; return { node, off: off + 1 };
+  }
+  function comApply() {
+    if (!isCG() || editOn()) return;
+    const pk = pageKey();
+    const liste = Object.entries(coms).filter(([, c]) => c && c.page === pk).sort((a, b) => (a[1].date || "").localeCompare(b[1].date || ""));
+    const orph = [];
+    liste.forEach(([id, c]) => {
+      if (app.querySelector('[data-com="' + id + '"]')) return;
+      const f = comFind(c.quote); if (!f) { orph.push([id, c]); return; }
+      const after = f.node.splitText(f.off);
+      const btn = document.createElement("button"); btn.type = "button"; btn.className = "cg-bulb com-btn"; btn.dataset.com = id; btn.setAttribute("aria-expanded", "false"); btn.setAttribute("aria-label", "Commentaire"); btn.innerHTML = BULB;
+      after.parentNode.insertBefore(btn, after);
+      const bub = document.createElement("span"); bub.className = "cg-bub com-bub"; bub.hidden = true; bub.dataset.comBub = id;
+      bub.innerHTML = '<span class="label">Commentaire</span>' + comFmt(c.texte) + (EDIT() ? '<span class="com-act"><button type="button" class="label" data-com-mod="' + id + '">Modifier</button><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span>' : "");
+      const blk = btn.parentElement.closest("p, li, h1, h2, h3, h4, blockquote, .cg-p, .cg-these") || btn.parentElement;
+      (blk.closest("a") || blk).after(bub);
+    });
+    const old = app.querySelector(".com-orph"), sig = orph.map(x => x[0]).join(",");
+    if (old && old.dataset.sig === sig) return;
+    if (old) old.remove();
+    if (orph.length && EDIT()) app.insertAdjacentHTML("beforeend", '<section class="com-orph" data-sig="' + sig + '"><p class="label muted">Commentaires dont le passage a changé dans la page</p>' + orph.map(([id, c]) => '<div class="cg-bub com-bub"><span class="label">« ' + esc(c.quote.slice(0, 90)) + (c.quote.length > 90 ? "…" : "") + ' »</span>' + comFmt(c.texte) + '<span class="com-act"><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span></div>').join("") + '</section>');
+  }
+  let comT; new MutationObserver(() => { clearTimeout(comT); comT = setTimeout(comApply, 150); }).observe(app, { childList: true, subtree: true });
+  // ouvrir / fermer une bulle, modifier, supprimer
+  document.addEventListener("click", e => {
+    const b = e.target.closest && e.target.closest(".com-btn");
+    if (b) { e.preventDefault(); e.stopPropagation(); const bub = app.querySelector('[data-com-bub="' + b.dataset.com + '"]'); if (!bub) return; const on = bub.hidden; bub.hidden = !on; b.setAttribute("aria-expanded", on); bub.style.top = ""; if (on && getComputedStyle(bub).position === "absolute" && bub.offsetParent) bub.style.top = Math.max(0, b.getBoundingClientRect().top - bub.offsetParent.getBoundingClientRect().top - 12) + "px"; return; }
+    const d = e.target.closest && e.target.closest("[data-com-del]");
+    if (d) { e.preventDefault(); e.stopPropagation(); if (!d.classList.contains("sure")) { d.classList.add("sure"); d.textContent = "Confirmer"; return; } coms[d.dataset.comDel] = null; persist("Supprime un commentaire"); toast("Commentaire supprimé"); route(); return; }
+    const m = e.target.closest && e.target.closest("[data-com-mod]");
+    if (m) { e.preventDefault(); e.stopPropagation(); const c = coms[m.dataset.comMod]; if (c) comEditer(m.getBoundingClientRect(), c.quote, c.texte, m.dataset.comMod); }
+  }, true);
+  // sélectionner un passage → « Commenter »
+  const comAsk = document.createElement("button"); comAsk.type = "button"; comAsk.id = "com-ask"; comAsk.innerHTML = BULB + "<span>Commenter</span>"; document.body.appendChild(comAsk);
+  const comBox = document.createElement("div"); comBox.id = "com-edit"; comBox.className = "cg-bub"; comBox.hidden = true;
+  comBox.innerHTML = '<span class="label">Mon commentaire</span><p class="com-q"></p><textarea rows="4" placeholder="Ton commentaire… (**gras** possible)"></textarea><span class="com-act"><button type="button" class="label com-ok">Enregistrer</button><button type="button" class="label com-no">Annuler</button></span>';
+  document.body.appendChild(comBox);
+  let comSel = "", comRect = null, comId = null;
+  function comMontrer(e) {
+    if (e && e.target && e.target.closest && e.target.closest("#com-ask, #com-edit, #ia-side, #ia-ask")) return;
+    setTimeout(() => {
+      const s = getSelection(), t = s ? s.toString().trim() : "";
+      if (!EDIT() || !isCG() || editOn() || t.length < 3 || !s.rangeCount || !app.contains(s.anchorNode)) { comAsk.style.display = "none"; return; }
+      comSel = t; comRect = s.getRangeAt(0).getBoundingClientRect();
+      comAsk.style.display = "inline-flex";
+      const ia = document.getElementById("ia-ask"), iaOn = ia && ia.style.display === "block";
+      let left = iaOn ? parseFloat(ia.style.left) + ia.offsetWidth + 8 : comRect.left + scrollX + comRect.width / 2 - comAsk.offsetWidth / 2;
+      left = Math.max(8, Math.min(left, scrollX + innerWidth - comAsk.offsetWidth - 8));
+      comAsk.style.left = left + "px"; comAsk.style.top = Math.max(scrollY + 8, comRect.top + scrollY - 44) + "px";
+    }, 30);
+  }
+  document.addEventListener("mouseup", comMontrer); document.addEventListener("touchend", () => setTimeout(comMontrer, 260));
+  document.addEventListener("scroll", () => { if (!getSelection().toString().trim()) comAsk.style.display = "none"; }, { passive: true });
+  comAsk.addEventListener("mousedown", e => e.preventDefault());
+  comAsk.addEventListener("click", () => { comAsk.style.display = "none"; comEditer(comRect, comSel, "", null); });
+  function comEditer(r, quote, texte, id) {
+    comSel = quote; comId = id;
+    comBox.querySelector(".com-q").textContent = "« " + (quote.length > 140 ? quote.slice(0, 140) + "…" : quote) + " »";
+    const ta = comBox.querySelector("textarea"); ta.value = texte || "";
+    comBox.hidden = false;
+    const w = Math.min(340, innerWidth - 16);
+    comBox.style.left = Math.max(8, Math.min(r.left + scrollX, scrollX + innerWidth - w - 8)) + "px";
+    comBox.style.top = (r.bottom + scrollY + 12) + "px";
+    ta.focus();
+  }
+  comBox.querySelector(".com-no").onclick = () => { comBox.hidden = true; };
+  comBox.querySelector(".com-ok").onclick = () => {
+    const t = comBox.querySelector("textarea").value.trim(); if (!t) { comBox.hidden = true; return; }
+    const id = comId || "c" + Date.now().toString(36);
+    coms[id] = { page: pageKey(), quote: comSel.slice(0, 400), texte: t, date: (coms[id] && coms[id].date) || new Date().toISOString() };
+    comBox.hidden = true; getSelection().removeAllRanges();
+    persist(comId ? "Modifie un commentaire" : "Ajoute un commentaire"); toast("Commentaire enregistré"); route();
+  };
+  comBox.querySelector("textarea").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) comBox.querySelector(".com-ok").click(); if (e.key === "Escape") comBox.hidden = true; });
   // enregistrer quand on quitte un texte
   document.addEventListener("focusout", e => {
     if (!editOn()) return;
@@ -3329,6 +3430,7 @@ a.rail-box:hover .t { color: var(--accent); }
       const tg = document.getElementById("edit-toggle"); if (tg) { const cg = h === "cg" || h.startsWith("cg/") || h === "cg-peaknews" || h.startsWith("cg-peaknews/"); tg.hidden = !cg; if (!cg && document.body.classList.contains("edit-on")) { document.body.classList.remove("edit-on"); tg.textContent = "Modifier"; tg.classList.remove("on"); } }
       if (state.view !== "fiche") state.refBack = null;
       if (!/^\d{4}-\d{2}-\d{2}-/.test(h)) { decorate(h); cgPolish(); }
+      comApply();
       sideCur(); sideFavs();
     } catch (e) {
       app.innerHTML = '<div class="empty narrow"><p>Impossible de charger cette page.</p><p class="muted">Les données de l\'édition ne répondent pas. Recharge la page dans un instant.</p></div>';
