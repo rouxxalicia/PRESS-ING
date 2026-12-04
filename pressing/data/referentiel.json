@@ -12145,6 +12145,303 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cout-inaction-climatique-stern",
+      "nom": "Le coût de l'inaction climatique",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "2006",
+      "auteur": "Nicholas Stern",
+      "accroche": "L'inaction climatique coûte 5 à 20 % du PIB mondial par an, contre environ 1 % pour agir dès aujourd'hui : retarder la transition est économiquement irrationnel.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Nicholas Stern**, *The Economics of Climate Change* (Rapport Stern, 2006), commandé par le gouvernement britannique.",
+            "L'auteur part d'un constat d'**économie du bien-être** : le changement climatique est « la plus grande **défaillance de marché** jamais observée », car les émetteurs de gaz à effet de serre ne paient pas le **coût social** des dommages infligés aux générations futures."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'accumulation de gaz à effet de serre génère des **externalités négatives** mondiales et irréversibles (canicules, sécheresses, montée des eaux, chute des rendements agricoles).",
+            "Pour comparer les coûts futurs aux dépenses immédiates de décarbonation, Stern retient un **taux d'actualisation** très faible (environ 1,4 % par an), refusant de dévaloriser le bien-être des générations futures.",
+            "Actualisés à ce taux, les dommages climatiques cumulés atteignent **5 à 20 % du PIB mondial** par an de façon permanente, alors que stabiliser les émissions coûterait environ **1 % du PIB mondial** par an (réévalué autour de 2 % par la suite)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le rapport renverse l'argument selon lequel l'écologie freinerait la croissance : **agir tôt coûte bien moins cher que réparer tard**. En dissertation, il permet de défendre l'investissement public et la **tarification du carbone** dès le court terme, car le statu quo détruit à moyen terme le capital physique, la productivité du travail et le potentiel de croissance."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La controverse sur l'actualisation",
+              "d": "**William Nordhaus** (2007) critique le faible taux d'actualisation de Stern et plaide pour une transition plus graduelle afin de ne pas sacrifier la croissance présente."
+            },
+            {
+              "t": "L'incertitude extrême (Martin Weitzman)",
+              "d": "Même si la probabilité d'une catastrophe climatique extrême est faible, ses conséquences infinies justifient une action immédiate comme **assurance**."
+            },
+            {
+              "t": "La « transition ordonnée » (NGFS)",
+              "d": "Les banques centrales montrent que les coûts d'une **transition retardée** dépassent largement ceux d'une transition précoce et planifiée."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'analyse coûts-bénéfices suppose qu'on peut tout monétiser et compenser le **capital naturel** détruit par du capital technique (**soutenabilité faible**). Or certains seuils écologiques sont irréversibles, ce que soulignent les tenants de la **soutenabilité forte**. De plus, le rapport sous-estime les conflits distributifs : une taxe carbone pèse davantage sur les ménages modestes sans mécanisme de redistribution."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les canicules et sécheresses en Europe",
+              "d": "Les pertes macroéconomiques estivales montrent que le coût de l'inaction est déjà visible dans le PIB européen."
+            },
+            {
+              "t": "Le Pacte vert européen",
+              "d": "Justifie les investissements massifs dans les réseaux électriques et la décarbonation industrielle."
+            },
+            {
+              "t": "Le débat sur la dette climatique",
+              "d": "Montre que réduire l'investissement vert pour équilibrer le budget à court terme alourdit la facture future."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Arthur Cecil Pigou (1920)",
+              "idee": "internaliser les externalités négatives par la fiscalité environnementale"
+            },
+            {
+              "sens": "≠",
+              "nom": "William Nordhaus (2013)",
+              "idee": "taux d'actualisation plus élevé et trajectoire climatique plus graduelle"
+            },
+            {
+              "sens": "≠",
+              "nom": "Nicholas Georgescu-Roegen (1971)",
+              "idee": "la croissance verte est impossible face aux limites physiques de la biosphère"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transferts-budgetaires-ingram-johnson",
+      "nom": "Unions monétaires et transferts budgétaires",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1969",
+      "auteur": "James Ingram et Harry Johnson",
+      "accroche": "Une union monétaire ne peut absorber durablement des chocs asymétriques sans intégration financière ni transferts budgétaires entre États membres.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "À la fin des années 1960, **James Ingram** et **Harry Johnson** prolongent les travaux fondateurs de **Robert Mundell** (1961) sur les **zones monétaires optimales (ZMO)**, dans le sillage des premiers projets d'union monétaire européenne.",
+            "Lorsque des pays adoptent une monnaie unique, ils renoncent au **taux de change** et à une politique monétaire nationale pour amortir les crises locales. Ingram et Johnson montrent que la stabilité de l'union exige alors des **mécanismes alternatifs d'ajustement**, notamment financiers et budgétaires."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un **choc asymétrique** (récession sectorielle, crise immobilière ou choc énergétique) frappe un État membre plus durement que ses partenaires.",
+            "Privé de la **dévaluation** de sa monnaie pour restaurer sa compétitivité, le pays subit une hausse du chômage et une dégradation de ses finances publiques.",
+            "Des **transferts budgétaires** automatiques depuis un budget commun ou une capacité d'endettement fédérale viennent soutenir la demande dans la zone touchée, pendant que l'**intégration financière** facilite le financement privé sans panique obligataire."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La **monnaie unique** reste fragile tant qu'elle ne s'appuie pas sur un **fédéralisme budgétaire** minimal ou sur une dette commune capable de mutualiser les risques. C'est l'argument central pour défendre un **Trésor européen**, un budget fédéral de la zone euro ou des **euro-obligations** face aux chocs."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Peter Kenen (1969)",
+              "d": "L'intégration budgétaire permet de redistribuer les recettes fiscales vers les régions en crise au sein d'une zone monétaire."
+            },
+            {
+              "t": "Barry Eichengreen (2011)",
+              "d": "Dans *Un privilège exorbitant*, il qualifie l'euro de **« monnaie sans État »** : sans dette commune unifiée, il ne peut rivaliser avec le dollar."
+            },
+            {
+              "t": "Le plan NextGenerationEU (2020)",
+              "d": "Premier emprunt commun européen de grande ampleur face au Covid-19, illustrant un pas ponctuel vers la solidarité budgétaire."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La théorie suppose une forte **solidarité politique** entre États. En pratique, les pays dits « frugaux » craignent l'**aléa moral** : si les dettes ou déficits sont mutualisés, certains gouvernements pourraient relâcher leurs efforts de discipline budgétaire et compter sur les transferts de leurs partenaires."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La crise des dettes souveraines (2010-2012)",
+              "d": "Sans budget commun ni prêteur en dernier ressort initial, la zone euro a frôlé l'éclatement face à la divergence des taux souverains."
+            },
+            {
+              "t": "Le débat sur un Trésor européen (2026)",
+              "d": "La Banque de France plaide pour unifier les émissions européennes afin de financer défense, climat et IA."
+            },
+            {
+              "t": "Le modèle fédéral américain",
+              "d": "Aux États-Unis, le budget fédéral absorbe automatiquement une part importante des chocs subis par un État fédéré."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Robert Mundell (1961)",
+              "idee": "pose la question des coûts d'abandon du taux de change en union monétaire"
+            },
+            {
+              "sens": "=",
+              "nom": "Barry Eichengreen (2011)",
+              "idee": "souligne l'absence de dette souveraine unifiée derrière l'euro"
+            },
+            {
+              "sens": "≠",
+              "nom": "Kenneth Arrow (Aléa moral)",
+              "idee": "les transferts peuvent réduire l'incitation à la rigueur budgétaire nationale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avantages-absolus-smith",
+      "nom": "Avantages absolus et division internationale du travail",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "1776",
+      "auteur": "Adam Smith",
+      "accroche": "Chaque nation gagne à se spécialiser dans les productions où sa productivité est supérieure et à importer ce qu'elle fabrique plus cher que l'étranger.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Adam Smith**, *Recherches sur la nature et les causes de la richesse des nations* (1776), livre IV.",
+            "Smith s'oppose frontalement aux **mercantilistes**, pour qui le commerce international est un jeu à somme nulle où l'on s'enrichit aux dépens du voisin en accumulant l'or. Il transpose à l'échelle des nations le principe de la **division du travail** observé dans la manufacture d'épingles."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Chaque pays dispose de coûts de production différents selon ses ressources naturelles, son climat ou le savoir-faire de sa main-d'œuvre.",
+            "Un pays possède un **avantage absolu** lorsqu'il produit un bien avec moins de travail (ou à moindre coût) que ses partenaires commerciaux.",
+            "En se spécialisant dans les biens où il est le plus efficace et en important ceux qu'il produirait plus cher chez lui, l'ensemble des nations accroît sa production et sa consommation."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le **libre-échange** est un jeu à **somme positive** : l'ouverture commerciale élargit la taille du marché, approfondit la division du travail et fait baisser les prix pour les consommateurs. À l'inverse, les barrières douanières renchérissent artificiellement les biens importés et freinent le pouvoir d'achat."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "David Ricardo (1817)",
+              "d": "Avec les **avantages comparatifs**, il montre qu'un pays moins productif partout gagne tout de même à l'échange selon ses coûts relatifs."
+            },
+            {
+              "t": "Heckscher-Ohlin-Samuelson (HOS)",
+              "d": "La spécialisation découle des **dotations factorielles** (abondance relative en terre, travail ou capital)."
+            },
+            {
+              "t": "Échanges agricoles mondiaux",
+              "d": "Les contraintes climatiques et foncières expliquent l'avantage absolu de pays comme le Brésil ou l'Australie dans l'élevage bovin."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Chez Smith, un pays dépourvu de tout avantage absolu semble condamné à ne rien pouvoir exporter — limite que **Ricardo** lèvera dès 1817. Par ailleurs, la spécialisation internationale peut créer des **dépendances stratégiques** ou alimentaires, et fragiliser les producteurs nationaux exposés aux importations."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les tensions sur les droits de douane américains",
+              "d": "Face à la flambée des prix alimentaires, réduire les tarifs douaniers sur les importations restaure le pouvoir d'achat."
+            },
+            {
+              "t": "La critique du mercantilisme",
+              "d": "Montrer pourquoi les guerres commerciales réduisent le bien-être collectif en bloquant la spécialisation."
+            },
+            {
+              "t": "Les filières agroalimentaires",
+              "d": "Illustrer comment les aléas climatiques déplacent les avantages productifs et réorganisent les flux mondiaux."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "David Ricardo (1817)",
+              "idee": "généralise la logique smithienne du gain à l'échange grâce aux coûts relatifs"
+            },
+            {
+              "sens": "≠",
+              "nom": "Antoine de Montchrestien (1615)",
+              "idee": "le commerce est un jeu à somme nulle justifiant le protectionnisme"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich List (1841)",
+              "idee": "le protectionnisme éducateur est nécessaire pour bâtir de futurs avantages"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
