@@ -12442,6 +12442,110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "stagflation-macleod",
+      "nom": "Stagflation et chocs d'offre",
+      "categorie": "politiques",
+      "type": "Notion",
+      "annee": "1965",
+      "auteur": "Iain Macleod",
+      "accroche": "La coexistence d'une croissance atone, d'un chômage élevé et d'une forte inflation met en échec l'arbitrage keynésien traditionnel et place les autorités face à un dilemme.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Iain Macleod**, député conservateur et ancien chancelier de l'Échiquier britannique, lors d'un discours à la Chambre des communes en **1965**.",
+            "Dans les années 1950-1960, la **courbe de Phillips** (1958), popularisée par **Paul Samuelson** et **Robert Solow** (1960), laissait penser aux gouvernements qu'il existait un arbitrage stable entre chômage et inflation : relancer l'activité réduisait le chômage au prix d'un peu d'inflation. Macleod forge le mot-valise « **stagflation** » (stagnation + inflation) pour désigner le pire des deux mondes, qui deviendra la réalité des économies occidentales après les **chocs pétroliers de 1973 et 1979**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un **choc d'offre négatif** (hausse brutale des prix de l'énergie, rupture d'approvisionnement, hausse des coûts salariaux) renchérit les coûts de production des entreprises.",
+            "Les entreprises répercutent ces coûts sur leurs prix de vente (**inflation par les coûts**) tout en réduisant leurs volumes de production et leurs embauches, ce qui freine le **PIB** et fait monter le **chômage**.",
+            "Une relance budgétaire ou monétaire aggrave l'inflation sans restaurer l'offre ; à l'inverse, un durcissement monétaire casse l'inflation mais accentue la récession : le **policy mix** est pris en étau."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La stagflation montre les **limites des politiques keynésiennes de gestion de la demande** : lorsque la crise vient d'un choc d'offre (énergie, matières premières, goulets d'étranglement), soutenir la consommation ne résout pas la contrainte productive et nourrit la hausse des prix. Elle explique aussi pourquoi les banques centrales privilégient aujourd'hui l'**ancrage des anticipations d'inflation** plutôt que la relance à court terme."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Milton Friedman (1968)",
+              "d": "Avec les **anticipations adaptatives**, la courbe de Phillips devient verticale à long terme au niveau du **taux de chômage naturel** : toute relance crée à terme de la stagflation."
+            },
+            {
+              "t": "Le choc Volcker (1979)",
+              "d": "Pour casser la stagflation américaine des années 1970, le président de la Fed **Paul Volcker** porte les taux directeurs à près de 20 %, provoquant une récession sévère mais restaurant la crédibilité monétaire."
+            },
+            {
+              "t": "Politiques d'offre",
+              "d": "À partir des années 1980, les gouvernements déplacent l'action publique vers la baisse des coûts, l'innovation et la concurrence pour desserrer les contraintes d'offre."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Tous les chocs énergétiques ne dégénèrent pas en stagflation durable : tout dépend de l'existence d'une **boucle prix-salaires** (indexation des salaires sur les prix), de la réactivité des banques centrales et de la capacité des économies à substituer d'autres sources d'énergie ou à compenser le choc par des gains de productivité (comme l'essor de l'investissement dans l'IA aujourd'hui)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les chocs pétroliers de 1973 et 1979",
+              "d": "Fin des Trente Glorieuses : quadruplement du prix du pétrole, recul de la croissance et inflation à deux chiffres."
+            },
+            {
+              "t": "La crise énergétique européenne de 2022",
+              "d": "Envolée des prix du gaz après l'invasion de l'Ukraine, inflation supérieure à 8 % en zone euro et quasi-stagnation."
+            },
+            {
+              "t": "Les tensions énergétiques de 2026",
+              "d": "Flambée de l'énergie liée au conflit au Moyen-Orient, alors que l'OCDE souligne le dilemme des banques centrales face à une inflation persistante."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "≠",
+              "nom": "Samuelson et Solow (1960)",
+              "idee": "supposent un arbitrage stable entre chômage et inflation"
+            },
+            {
+              "sens": "=",
+              "nom": "Milton Friedman (1968)",
+              "idee": "montre l'inefficacité à long terme de la relance et la dérive vers la stagflation"
+            },
+            {
+              "sens": "=",
+              "nom": "Nicholas Kaldor (1976)",
+              "idee": "relie l'inflation aux goulets d'étranglement sur les matières premières et aux conflits de répartition"
+            },
+            {
+              "sens": "=",
+              "nom": "Paul Volcker (1979)",
+              "idee": "prouve qu'une hausse crédible des taux brise les anticipations stagflationnistes"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
