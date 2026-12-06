@@ -3341,6 +3341,7 @@ a.rail-box:hover .t { color: var(--accent); }
   const TRASH = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></svg>';
   const editOn = () => EDIT() && document.body.classList.contains("edit-on");
   const ED_SEL = "h1, p, li > span, .t, .s, .d, .lieu, .idee, .cg-head p, .page-head p, .g-t, .g-d, .g-s";
+  const ED_BLOC = ".ex, .au-ex, .cg-ex2, .dbf-ex, blockquote:not(.art-quote)";
   function hsh(t) { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
   function pageKey() { return decodeURIComponent(location.hash.slice(1)).replace(/\?.*$/, "") || "accueil"; }
   function trashBtn(attr) { return '<button type="button" class="trash" ' + attr + ' aria-label="Supprimer">' + TRASH + '</button>'; }
@@ -3363,8 +3364,18 @@ a.rail-box:hover .t { color: var(--accent); }
       body.dataset.o = body.innerHTML;
       if (editOn()) { h2.insertAdjacentHTML("beforeend", trashBtn('data-del-sec="' + esc(key) + '"')); body.contentEditable = "true"; }
     });
+    // exemples et citations : modifiables en entier (dates, auteurs et source compris)
+    const ED_SKIP = ".sec-body, .mes-notes, textarea, input, .form-ref, .squelette";
+    const blocs = [...app.querySelectorAll(ED_BLOC)].filter(el => !el.closest(ED_SKIP) && !el.parentElement.closest(ED_BLOC) && el.textContent.trim());
+    blocs.forEach(bl => bl.querySelectorAll(ED_SEL).forEach(el => { const k = "txt|" + pk + "|" + hsh(el.innerHTML); if (edits[k] != null && edits[k] !== "__SUPPR__") el.innerHTML = edits[k]; }));
+    blocs.forEach(el => {
+      const o = el.innerHTML; const k = "txt|" + pk + "|" + hsh(o); el.dataset.k = k;
+      if (edits[k] === "__SUPPR__") { el.remove(); return; }
+      if (edits[k] != null) el.innerHTML = edits[k];
+      if (editOn()) { el.contentEditable = "true"; el.querySelectorAll(".lab, :scope > .label").forEach(x => x.contentEditable = "false"); }
+    });
     // autres textes de la page
-    [...app.querySelectorAll(ED_SEL)].filter(el => !el.closest(".sec-body, .mes-notes, textarea, input, .form-ref, .squelette") && !el.querySelector("textarea, input, img, " + ED_SEL) && el.textContent.trim()).forEach(el => {
+    [...app.querySelectorAll(ED_SEL)].filter(el => !el.closest(ED_SKIP + ", " + ED_BLOC) && !el.querySelector("textarea, input, img, " + ED_SEL) && el.textContent.trim()).forEach(el => {
       const o = el.innerHTML; const k = "txt|" + pk + "|" + hsh(o); el.dataset.k = k;
       if (edits[k] === "__SUPPR__") { el.remove(); return; }
       if (edits[k] != null) el.innerHTML = edits[k];
@@ -3422,17 +3433,7 @@ a.rail-box:hover .t { color: var(--accent); }
       mid.parentNode.insertBefore(sp, mid); sp.appendChild(mid);
     });
   }
-  // ⌘/Ctrl + ⇧ + X : active (ou coupe) sur cet appareil le droit de modifier et supprimer TOUS les commentaires, ceux d'Aaron compris
-  const comAdmin = () => EDIT() || !!load("pressing:comAdmin", false);
-  document.addEventListener("keydown", e => {
-    if (!(e.metaKey || e.ctrlKey) || !e.shiftKey || e.altKey || e.key.toLowerCase() !== "x") return;
-    if (e.target.closest && e.target.closest("input, textarea, [contenteditable=true]")) return;
-    e.preventDefault();
-    const on = !load("pressing:comAdmin", false); save("pressing:comAdmin", on);
-    toast(on ? "Tu peux supprimer tous les commentaires" : "Suppression limitée à tes commentaires");
-    if (comPret) comRefaire();
-  });
-  function comActions(id, c) { return (c.nom === comNom() || comAdmin()) ? '<span class="com-act"><button type="button" class="label" data-com-mod="' + id + '">Modifier</button><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span>' : ""; }
+  function comActions(id, c) { return (c.nom === comNom() || EDIT()) ? '<span class="com-act"><button type="button" class="label" data-com-mod="' + id + '">Modifier</button><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span>' : ""; }
   function comRefaire() {
     comVoir.hidden = true;
     app.querySelectorAll(".com-hl").forEach(sp => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); sp.remove(); p.normalize(); });
