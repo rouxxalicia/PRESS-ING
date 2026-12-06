@@ -12546,6 +12546,821 @@
           ]
         }
       ]
+    },
+    {
+      "id": "carre-magique-kaldor",
+      "nom": "Le carré magique",
+      "categorie": "politiques",
+      "type": "Modèle",
+      "annee": "1966",
+      "auteur": "Nicholas Kaldor",
+      "accroche": "Les quatre grands objectifs de la politique conjoncturelle — croissance, plein-emploi, stabilité des prix et équilibre extérieur — sont contradictoires et imposent des arbitrages.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Nicholas Kaldor** présente en 1966 cette représentation graphique devenue classique des quatre objectifs de la politique économique conjoncturelle.",
+            "Proche des keynésiens de Cambridge, Kaldor cherche à montrer visuellement pourquoi aucun gouvernement ne parvient à atteindre simultanément l'optimum sur les quatre axes, d'où le qualificatif de **« magique »**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Quatre axes mesurent la performance : le **taux de croissance du PIB** (en haut), le **taux de chômage** inversé (à droite), le **taux d'inflation** inversé (en bas) et le **solde des transactions courantes** en % du PIB (à gauche).",
+            "Plus la surface du quadrilatère reliant les quatre résultats est grande, plus la situation macroéconomique est favorable.",
+            "Chercher à améliorer un sommet dégrade souvent un autre : une **relance budgétaire ou monétaire** stimule la croissance et réduit le chômage, mais nourrit l'**inflation** et creuse le **déficit extérieur** via la hausse des importations."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La politique économique est toujours une affaire d'**arbitrages** entre objectifs conflictuels (notamment le dilemme **inflation-chômage** de la courbe de Phillips). Le modèle permet d'évaluer le bilan global d'un pays ou d'une politique en évitant de ne regarder qu'un seul indicateur, comme la croissance seule."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Courbe de Phillips (1958)",
+              "d": "Formalise l'arbitrage de court terme entre **chômage** et **inflation**."
+            },
+            {
+              "t": "Règle de Tinbergen (1952)",
+              "d": "Il faut autant d'**instruments indépendants** (politique budgétaire, monétaire, change) que d'objectifs poursuivis."
+            },
+            {
+              "t": "Soutenabilité et bien-être",
+              "d": "Les prolongements contemporains ajoutent un cinquième axe **environnemental** ou la soutenabilité de la **dette publique**."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le carré magique est un outil descriptif de **court terme** qui ne mesure ni les **inégalités**, ni la **dette publique**, ni l'état écologique. De plus, les chocs d'offre (hausse des prix de l'énergie) peuvent dégrader simultanément la croissance, l'inflation et la balance commerciale, créant une **stagflation** qui brise le schéma habituel de la relance."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Chocs énergétiques et croissance (OCDE)",
+              "d": "Arbitrage des banques centrales entre soutien à l'activité et maîtrise de l'inflation importée."
+            },
+            {
+              "t": "Divergence France / États-Unis",
+              "d": "Croissance américaine tirée par l'investissement face au ralentissement français et à son déficit courant."
+            },
+            {
+              "t": "Bilan des politiques conjoncturelles",
+              "d": "Comparer les plans de relance post-Covid ou les cures d'austérité des années 2010 en zone euro."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Alban William Phillips (1958)",
+              "idee": "arbitrage de court terme entre chômage et inflation"
+            },
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "rôle central de la demande globale dans l'activité et l'emploi"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1968)",
+              "idee": "à long terme, l'arbitrage inflation-chômage disparaît au taux de chômage naturel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banque-reglementee-krugman",
+      "nom": "Banque réglementée et séparation bancaire",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "2009",
+      "auteur": "Paul Krugman",
+      "accroche": "Une banque « ennuyeuse », strictement encadrée et séparée des activités spéculatives de marché, protège la stabilité financière sans priver l'économie réelle de crédit.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Paul Krugman**, *« Making Banking Boring »* (2009), chronique publiée au lendemain de la crise financière mondiale de 2008.",
+            "L'économiste compare les décennies d'après-guerre, marquées par un secteur bancaire très régulé (héritier du **Glass-Steagall Act** de 1933 aux États-Unis) et presque exempt de krachs systémiques, à l'ère de la déréglementation amorcée dans les années 1980-1990."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La déréglementation financière permet aux banques de dépôts de mêler **collecte de l'épargne** garantie par l'État et **activités de marché** à fort effet de levier.",
+            "Couvertes par un filet de sécurité implicite (*too big to fail*), les banques prennent des **risques excessifs** (**aléa moral**).",
+            "Le retour à une régulation stricte (exigences de **fonds propres**, limitation du levier, séparation des activités) réduit le rendement financier à court terme mais évite les faillites en chaîne et les sauvetages publics."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La **stabilité financière** est un bien public qui prime sur la rentabilité de court terme des banques : les règles prudentielles (accords de **Bâle III** puis **Bâle IV**) sont le prix à payer pour éviter que la prise de risque privée ne soit socialisée lors des crises. À mobiliser dans tout sujet sur la régulation financière ou le financement de l'économie."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Accords de Bâle III et Bâle IV",
+              "d": "Renforcement des **ratios de solvabilité** et de liquidité imposés aux banques européennes et internationales."
+            },
+            {
+              "t": "Shadow banking",
+              "d": "Risque que le durcissement des règles pousse les financements vers des acteurs non bancaires moins régulés."
+            },
+            {
+              "t": "Séparation bancaire en Europe",
+              "d": "Loi bancaire française de 2013 et règle Volcker aux États-Unis, jugées partielles par les partisans d'un Glass-Steagall strict."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Des exigences de fonds propres très élevées peuvent renchérir le coût du crédit ou inciter les banques à **rationner** certains prêts longs (comme le crédit immobilier à taux fixe en France) si elles ne peuvent plus les rentabiliser, créant aussi un différentiel de compétitivité face à des juridictions plus souples."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Réforme Bâle IV et crédit immobilier",
+              "d": "Débat entre sécurité prudentielle des banques et maintien du crédit à taux fixe pour les ménages."
+            },
+            {
+              "t": "Faillites bancaires américaines (SVB, 2023)",
+              "d": "Conséquence d'un allègement réglementaire pour les banques régionales sous la présidence Trump."
+            },
+            {
+              "t": "Compétitivité des banques européennes",
+              "d": "Écart de taille et de rentabilité entre les banques de la zone euro et les géants de Wall Street."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "la finance dérégulée génère mécaniquement sa propre instabilité"
+            },
+            {
+              "sens": "=",
+              "nom": "Michel Aglietta (2009)",
+              "idee": "nécessité d'une régulation prudentielle contraignante face au lobby bancaire"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joseph Stiglitz et Andrew Weiss (1981)",
+              "idee": "le durcissement des conditions peut conduire les banques à rationner le crédit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dumping-social-allais",
+      "nom": "Libre-échange mondial et dumping social",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "1999",
+      "auteur": "Maurice Allais",
+      "accroche": "Le libre-échange entre pays aux systèmes sociaux et salariaux très disparates engendre un dumping social qui détruit des emplois qualifiés et menace l'État-providence.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Maurice Allais**, *La Mondialisation : la destruction des emplois et de la croissance* (1999).",
+            "Prix Nobel d'économie 1988, longtemps favorable à la construction européenne, Allais critique dans cet ouvrage le libre-échange mondial généralisé lorsqu'il met en concurrence directe des économies à **hauts salaires et forte protection sociale** avec des zones à bas coûts."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'ouverture commerciale ou la mise en concurrence des prestataires autorise des entreprises soumises à des **normes sociales moins coûteuses** à concurrencer les producteurs locaux.",
+            "Le différentiel de coût du travail et de cotisations provoque des **délocalisations**, du **chômage** dans les secteurs exposés et une pression à la baisse sur les salaires et le droit du travail.",
+            "Cette concurrence sociale tirée vers le bas réduit la demande globale et sape le financement de l'**État-providence**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Contrairement aux hypothèses d'**Heckscher-Ohlin-Samuelson** où l'échange égalise les rémunérations sans coût durable, l'ouverture entre régimes sociaux asymétriques crée un risque de **dumping social**. L'argument sert à expliquer les tensions entre libre concurrence européenne (ou mondiale) et maintien d'un modèle social national protecteur."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Théorème de Stolper-Samuelson (1941)",
+              "d": "L'ouverture commerciale réduit la rémunération réelle du facteur rare (le travail peu qualifié dans les pays riches)."
+            },
+            {
+              "t": "Directive travailleurs détachés (UE)",
+              "d": "Révisée en 2018 sous l'impulsion française sur le principe « à travail égal, salaire égal au même endroit »."
+            },
+            {
+              "t": "Clauses miroirs et protectionnisme européen",
+              "d": "Conditionner l'accès au marché unique au respect de normes sociales et environnementales équivalentes."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les écarts de salaires reflètent aussi des écarts de **productivité** (coût salarial unitaire) : un pays à hauts salaires reste compétitif s'il est plus productif ou spécialisé hors-prix. De plus, au sein d'un marché unique, le blocage total de la concurrence peut préserver des **rentes sectorielles** au détriment des consommateurs et d'autres entreprises."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Pavillon maritime et ports français",
+              "d": "Grève des marins remorqueurs contre l'injonction européenne d'ouvrir le marché aux pavillons de l'UE/EEE."
+            },
+            {
+              "t": "Concurrence des plateformes et transport routier",
+              "d": "Tensions sur le cabotage et le détachement de chauffeurs routiers en Europe."
+            },
+            {
+              "t": "Accord UE-Mercosur et agriculture",
+              "d": "Critique des écarts de normes sanitaires et sociales pesant sur les producteurs européens."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Pascal Lamy (2015)",
+              "idee": "défend un libre-échange régulé par des normes collectives (« précautionnisme »)"
+            },
+            {
+              "sens": "=",
+              "nom": "Dani Rodrik (2011)",
+              "idee": "trilemme de la mondialisation entre hypermondialisation, État-nation et démocratie"
+            },
+            {
+              "sens": "≠",
+              "nom": "David Ricardo (1817)",
+              "idee": "le commerce reste mutuellement avantageux grâce aux avantages comparatifs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theorie-parties-prenantes-freeman",
+      "nom": "Théorie des parties prenantes (stakeholders)",
+      "categorie": "fondamentaux",
+      "type": "Théorie",
+      "annee": "1984",
+      "auteur": "R. Edward Freeman",
+      "accroche": "La performance durable d'une entreprise suppose de prendre en compte les intérêts de toutes ses parties prenantes — salariés, clients, fournisseurs, territoires et environnement — et pas uniquement ceux des actionnaires.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**R. Edward Freeman**, *Strategic Management: A Stakeholder Approach* (1984).",
+            "Le chercheur américain formalise la notion de **partie prenante** (*stakeholder*) en réponse directe au modèle purement actionnarial (*shareholder*) défendu par Milton Friedman et l'école de Chicago."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'entreprise est un nœud de relations impliquant des **parties prenantes internes** (salariés, dirigeants, actionnaires) et **externes** (clients, fournisseurs, banques, collectivités, société civile).",
+            "Négliger l'une d'elles (conditions de travail, climat, qualité) crée des risques opérationnels, juridiques et de réputation qui menacent la pérennité de la firme.",
+            "Une gouvernance orientée vers la **responsabilité sociétale des entreprises (RSE)** aligne la création de valeur économique sur la légitimité sociale et écologique."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La théorie fournit le socle conceptuel de la **RSE**, de la **codétermination** et en France de la **loi PACTE** (2019), qui inscrit l'intérêt social et les enjeux sociaux et environnementaux dans le Code civil. Elle montre que le profit durable résulte d'une coopération équilibrée entre acteurs plutôt que de sa maximisation solitaire à court terme."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Loi PACTE et société à mission (2019)",
+              "d": "Permet aux entreprises françaises d'inscrire une **raison d'être** sociale et environnementale dans leurs statuts."
+            },
+            {
+              "t": "Codétermination à l'allemande",
+              "d": "Représentation des salariés dans les conseils de surveillance (*Mitbestimmung*)."
+            },
+            {
+              "t": "Segrestin et Hatchuel (2012)",
+              "d": "Appellent à refonder l'entreprise au-delà de la seule gouvernance actionnariale."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Sans règles contraignantes ou contre-pouvoirs syndicaux et réglementaires, la RSE peut rester purement déclarative (**greenwashing**) : dès que le contexte économique ou idéologique se durcit, les entreprises les moins engagées réduisent leurs budgets et leurs emplois dédiés au développement durable."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Recul des métiers de la RSE",
+              "d": "Baisse des recrutements liés au développement durable face au retour des discours climatosceptiques."
+            },
+            {
+              "t": "Débat sur la loi PACTE et l'entreprise à mission",
+              "d": "Évaluer si les engagements volontaires suffisent pour réussir la transition écologique."
+            },
+            {
+              "t": "Partage de la valeur ajoutée",
+              "d": "Arbitrage entre dividendes versés aux actionnaires, salaires et investissements verts."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Blanche Segrestin et Armand Hatchuel (2012)",
+              "idee": "l'entreprise est un projet collectif qui dépasse l'intérêt des seuls actionnaires"
+            },
+            {
+              "sens": "=",
+              "nom": "Karl Polanyi (1944)",
+              "idee": "l'activité économique doit rester encastrée dans les normes sociales"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1970)",
+              "idee": "la seule responsabilité sociale de l'entreprise est d'accroître ses profits"
+            },
+            {
+              "sens": "≠",
+              "nom": "Michael Jensen et William Meckling (1976)",
+              "idee": "la gouvernance vise d'abord à discipliner les dirigeants au profit des actionnaires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primaute-actionnariale-friedman",
+      "nom": "Primauté actionnariale et responsabilité de l'entreprise",
+      "categorie": "fondamentaux",
+      "type": "Théorie",
+      "annee": "1970",
+      "auteur": "Milton Friedman",
+      "accroche": "La seule responsabilité sociale de l'entreprise est d'accroître ses profits dans le respect de la loi : le choix des priorités sociales ou écologiques relève des pouvoirs publics élus, pas des dirigeants privés.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Milton Friedman**, *« The Social Responsibility of Business Is to Increase Its Profits »*, article publié dans le *New York Times Magazine* en **1970** (dans le prolongement de *Capitalisme et liberté*, 1962).",
+            "Chef de file de l'école monétariste de Chicago, Friedman s'oppose aux dirigeants qui revendiquent une « conscience sociale » au nom de leurs entreprises."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les dirigeants sont les **mandataires** des propriétaires de l'entreprise (les actionnaires), dont l'objectif est la rentabilité.",
+            "Lorsqu'un dirigeant dépense l'argent de l'entreprise pour des causes sociales ou environnementales au-delà de ce qu'exige la loi ou la rentabilité, il lève de fait un **impôt privé** sans mandat démocratique.",
+            "La justice sociale et la correction des externalités doivent être assurées par l'**État élu** (fiscalité, réglementation), tandis que l'entreprise maximise son efficacité productive."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La doctrine Friedman explique pourquoi, en l'absence de **normes publiques contraignantes** ou de demande marchande explicite, de nombreuses entreprises abandonnent rapidement leurs engagements RSE ou climatiques lorsque la conjoncture se tend. Elle permet aussi de poser le débat fondamental entre **autorégulation volontaire** et **régulation publique**."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Théorie de l'agence (Jensen et Meckling, 1976)",
+              "d": "Formalise l'alignement des dirigeants sur les intérêts des actionnaires (stock-options, valeur actionnariale)."
+            },
+            {
+              "t": "Retour de l'anti-ESG aux États-Unis",
+              "d": "Contestation politique et juridique des critères environnementaux et sociaux dans la gestion financière."
+            },
+            {
+              "t": "Taxe pigouvienne (Arthur Pigou, 1920)",
+              "d": "Montre que seule une intervention publique tarifant les externalités modifie durablement le calcul de profit."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La doctrine suppose que les lois et les marchés sont complets et que l'État régule parfaitement les **externalités**. En réalité, le lobbying des grandes firmes influence la norme publique, et la recherche du profit à très court terme peut détruire des **biens communs** ou fragiliser le capital humain et naturel nécessaire à la firme elle-même."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Repli de la RSE face aux discours climatosceptiques",
+              "d": "Les entreprises recentrent leurs budgets sur la rentabilité dès que la pression réglementaire ou sociale diminue."
+            },
+            {
+              "t": "Rachats d'actions et versements de dividendes",
+              "d": "Arbitrage entre rémunération du capital et investissement productif ou transition écologique."
+            },
+            {
+              "t": "Débat sur l'efficacité des engagements volontaires",
+              "d": "Limites de la « finance verte » face à une taxe carbone ou à des normes contraignantes."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Michael Jensen et William Meckling (1976)",
+              "idee": "la gouvernance doit contrôler le dirigeant-agent au service de l'actionnaire-principal"
+            },
+            {
+              "sens": "≠",
+              "nom": "R. Edward Freeman (1984)",
+              "idee": "la firme doit répondre aux intérêts de l'ensemble de ses parties prenantes"
+            },
+            {
+              "sens": "≠",
+              "nom": "Adolf Berle et Gardiner Means (1932)",
+              "idee": "la séparation propriété-contrôle fait de la grande firme une quasi-institution sociale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effets-pervers-protectionnisme",
+      "nom": "Effets pervers du protectionnisme et détournement de trafic",
+      "categorie": "commerce",
+      "type": "Effet",
+      "annee": "2003",
+      "auteur": "Joseph François et Laura Baughman",
+      "accroche": "Une mesure tarifaire destinée à protéger des emplois nationaux peut détruire davantage d'emplois en aval ou détourner les flux vers les pays voisins.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Joseph François et Laura Baughman**, *The Unintended Consequences of US Steel Import Tariffs* (**2003**).",
+            "Après les droits de douane instaurés par l'administration Bush sur l'acier en 2002, les deux économistes évaluent l'impact net de la mesure sur l'ensemble du marché du travail américain, en incluant les industries utilisatrices d'acier."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'État instaure un droit de douane ou une taxe ciblée pour renchérir les importations jugées déloyales ou dangereuses.",
+            "Les entreprises utilisatrices de ces biens (ou les plateformes logistiques et de transport nationales) subissent une hausse de coûts ou une perte de compétitivité.",
+            "Lorsque la taxe est nationale au sein d'un espace ouvert comme l'UE, les opérateurs contournent la frontière en acheminant les marchandises par un État voisin exempt de taxe.",
+            "Au total, l'activité et l'emploi reculent dans les secteurs aval ou sur le territoire taxé sans générer les recettes fiscales espérées."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'étude de François et Baughman montre que les droits de douane de 2002 ont détruit environ **200 000 emplois** dans les secteurs américains consommateurs d'acier, soit davantage que tous les emplois de la sidérurgie américaine. En dissertation, cela permet de critiquer le **protectionnisme unilatéral** : ses bénéfices sont concentrés sur quelques acteurs, mais ses coûts diffus et ses **stratégies de contournement** fragilisent l'économie nationale."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Gary Hufbauer (2012)",
+              "d": "Les droits de douane américains sur les pneus chinois (2009) ont coûté **1,1 milliard de dollars** aux ménages, soit **900 000 dollars** par emploi sauvé."
+            },
+            {
+              "t": "Lionel Fontagné et les CVM",
+              "d": "Dans les **chaînes de valeur mondiales**, les entreprises doivent « importer pour exporter » : taxer les intrants nuit aux exportations."
+            },
+            {
+              "t": "Détournement de trafic (Viner, 1950)",
+              "d": "Une barrière asymétrique déplace les flux logistiques vers les points d'entrée les moins taxés d'une union douanière."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Critiquer les effets pervers d'une taxe nationale mal calibrée ne signifie pas que toute régulation commerciale soit vaine. Une mesure coordonnée au niveau d'un grand marché (comme l'**Union européenne**) ou fondée sur des normes environnementales et sanitaires communes évite le contournement interne."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La taxe française sur les petits colis (2026)",
+              "d": "Instaurée uniquement en France, elle a poussé les transporteurs à dérouter leurs vols vers la Belgique, précipitant le déclin de l'aéroport de Vatry."
+            },
+            {
+              "t": "Les droits de douane sur l'acier (2002 et 2018)",
+              "d": "Hausse du coût des intrants pour l'automobile et l'aéronautique américaines."
+            },
+            {
+              "t": "Le mécanisme d'ajustement carbone (MACF)",
+              "d": "Justifie une taxe aux frontières à l'échelle de toute l'UE plutôt qu'au niveau national pour éviter les contournements."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Gary Hufbauer (2012)",
+              "idee": "le coût pour les consommateurs et l'aval dépasse le gain des emplois protégés"
+            },
+            {
+              "sens": "=",
+              "nom": "Lionel Fontagné",
+              "idee": "dans les chaînes de valeur mondiales, taxer les importations pénalise les exportateurs"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich List (1841)",
+              "idee": "un protectionnisme éducateur ciblé et temporaire peut bâtir une industrie compétitive"
+            },
+            {
+              "sens": "≠",
+              "nom": "Pascal Lamy",
+              "idee": "un libre-échange régulé par des normes collectives (précautionnisme) reste légitime"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accords-de-bale-regulation",
+      "nom": "Accords de Bâle et régulation prudentielle",
+      "categorie": "monnaie",
+      "type": "Notion",
+      "annee": "2010",
+      "auteur": "Comité de Bâle",
+      "accroche": "Les normes prudentielles internationales imposent aux banques des ratios de fonds propres et de liquidité pour prévenir le risque systémique.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Comité de Bâle sur le contrôle bancaire**, hébergé par la Banque des règlements internationaux (BRI) : **Bâle I (1988)**, **Bâle II (2004)**, **Bâle III (2010)** et son achèvement souvent appelé **Bâle IV (2017)**.",
+            "Face à la globalisation financière et aux faillites bancaires (crise de 2008), les régulateurs ont cherché à harmoniser les exigences de solvabilité pour limiter l'**aléa moral** des banques « trop grandes pour faire faillite » (*too big to fail*)."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Chaque banque doit détenir un montant minimal de **fonds propres** de haute qualité (ratio CET1 d'au moins 4,5 %, porté avec les coussins jusqu'à plus de 10 % selon la taille systémique) rapporté à ses actifs pondérés par le risque.",
+            "Bâle III ajoute des **ratios de liquidité** (LCR à court terme, NSFR à long terme) et un ratio de **levier** non pondéré pour limiter l'endettement excessif.",
+            "La réforme dite Bâle IV encadre strictement les modèles internes utilisés par les banques pour calculer les risques (plancher dit *output floor*), ce qui accroît le capital exigé pour certains crédits peu risqués en apparence, comme l'immobilier à taux fixe.",
+            "En contrepartie, les banques deviennent plus résilientes aux chocs, mais peuvent réduire l'offre de crédit ou en augmenter le coût."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Les accords de Bâle illustrent l'arbitrage permanent entre **stabilité financière** et **financement de l'économie** : exiger davantage de fonds propres réduit le risque de crise bancaire et de sauvetage public, mais peut renchérir le crédit (notamment en Europe, économie d'endettement) et pousser les risques vers le **shadow banking** moins régulé."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le shadow banking (Couppey-Soubeyran)",
+              "d": "Durcir la régulation bancaire déplace une partie de l'intermédiation vers les fonds d'investissement et la finance de l'ombre."
+            },
+            {
+              "t": "L'asymétrie Europe / États-Unis",
+              "d": "Les banques européennes financent environ deux tiers de l'économie contre un tiers aux États-Unis, où la titrisation et les marchés dominent."
+            },
+            {
+              "t": "La crise SVB (2023)",
+              "d": "L'assouplissement des règles prudentielles américaines pour les banques régionales a fragilisé la gestion du risque de taux."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les ratios pondérés par le risque dépendent d'évaluations qui peuvent sous-estimer des risques systémiques nouveaux (crise souveraine, risque climatique, cyberattaques). De plus, une application divergente entre juridictions (États-Unis vs Union européenne) crée des distorsions de **compétitivité bancaire**."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les crédits immobiliers à taux fixe en France (2026)",
+              "d": "La mise en œuvre de Bâle IV fait craindre aux banques européennes une perte de rentabilité sur les prêts longs à taux fixe."
+            },
+            {
+              "t": "La faillite de Silicon Valley Bank (2023)",
+              "d": "Rappelle la nécessité de soumettre toutes les banques significatives aux ratios de liquidité et de risque de taux."
+            },
+            {
+              "t": "Le financement de la transition écologique",
+              "d": "Débat sur un éventuel « green supporting factor » allégeant les fonds propres pour les crédits verts."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Paul Krugman (2009)",
+              "idee": "une banque fortement réglementée et séparée des activités spéculatives protège l'économie"
+            },
+            {
+              "sens": "=",
+              "nom": "Charles Kindleberger (1988)",
+              "idee": "la stabilité financière est un bien public mondial nécessitant des règles coordonnées"
+            },
+            {
+              "sens": "≠",
+              "nom": "Michel Aglietta (2009)",
+              "idee": "les règles prudentielles influencées par le lobby bancaire ont parfois encouragé l'effet de levier"
+            },
+            {
+              "sens": "≠",
+              "nom": "Jézabel Couppey-Soubeyran",
+              "idee": "la régulation des seules banques déplace le risque vers le shadow banking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theorie-justice-rawls",
+      "nom": "Théorie de la justice sociale",
+      "categorie": "societe",
+      "type": "Théorie",
+      "annee": "1971",
+      "auteur": "John Rawls",
+      "accroche": "Une société juste garantit les libertés de base et n'accepte les inégalités que si elles assurent l'égalité des chances et améliorent le sort des plus défavorisés.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**John Rawls**, philosophe américain, publie en **1971** *Théorie de la justice* (*A Theory of Justice*) pour renouveler la tradition du **contrat social** face à l'utilitarisme dominant.",
+            "L'utilitarisme accepte de sacrifier une minorité si le bien-être total augmente. Rawls imagine au contraire des individus placés sous un « **voile d'ignorance** » : ignorant leur future place sociale, leurs talents et leur richesse, quels principes de justice choisiraient-ils rationnellement ?"
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Sous le voile d'ignorance, chacun adopte la règle du **maximin** : maximiser la situation du groupe le plus défavorisé au cas où l'on s'y retrouverait.",
+            "Premier principe (prioritaire) : chaque personne a un droit égal au système le plus étendu de **libertés fondamentales**.",
+            "Second principe, volet A (**égalité équitable des chances**) : les positions sociales doivent être ouvertes à tous à talents et efforts égaux, indépendamment de l'origine sociale.",
+            "Second principe, volet B (**principe de différence**) : les inégalités économiques et sociales ne sont justes que si elles procurent le plus grand bénéfice aux membres les plus défavorisés de la société."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Rawls offre le critère normatif central de la **justice sociale** contemporaine : l'inégalité n'est ni bonne ni mauvaise en soi, elle doit être jugée à l'aune de l'égalité des chances et du sort des plus vulnérables. En dissertation, il permet d'évaluer une politique publique (bourse, dotation en capital, impôt, aide sociale) : un dispositif complexe qui laisse de côté les ménages modestes par **non-recours** échoue au critère rawlsien."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Amartya Sen et les capabilités (1985)",
+              "d": "Au-delà des « biens premiers » de Rawls, il faut garantir la liberté réelle de convertir ces ressources en réalisations."
+            },
+            {
+              "t": "Thomas Piketty et la dotation universelle",
+              "d": "Propose un héritage pour tous à 25 ans afin de concrétiser l'égalité des chances patrimoniale."
+            },
+            {
+              "t": "Le non-recours aux droits sociaux",
+              "d": "Quand des démarches complexes excluent les plus pauvres d'une aide, le principe de différence est vidé de sa portée."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les libertariens comme **Robert Nozick** (*Anarchie, État et utopie*, 1974) reprochent à Rawls de sacrifier la liberté de propriété acquise légitimement à la redistribution. À l'inverse, **Amartya Sen** estime que la liste des biens premiers reste trop abstraite et néglige les différences individuelles (handicap, santé, capital culturel)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'échec d'activation des « Trump Accounts » (2026)",
+              "d": "Plus de 90 % des comptes dotés de 1 000 dollars pour les nouveau-nés restent non réclamés faute d'information et de simplicité."
+            },
+            {
+              "t": "La réforme des bourses ou de l'accès aux grandes écoles",
+              "d": "Illustration directe du principe d'égalité équitable des chances."
+            },
+            {
+              "t": "La progressivité de l'impôt et les minima sociaux",
+              "d": "Justifiés s'ils améliorent durablement la situation du décile le plus pauvre sans briser les incitations."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Amartya Sen (1985)",
+              "idee": "prolonge Rawls par l'approche des capabilités et des libertés réelles"
+            },
+            {
+              "sens": "=",
+              "nom": "Thomas Piketty (2019)",
+              "idee": "défend une dotation universelle en capital pour réduire l'inégalité des chances"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Nozick (1974)",
+              "idee": "seule compte la justice des acquisitions et transferts, pas la redistribution"
+            },
+            {
+              "sens": "≠",
+              "nom": "Arthur Okun (1975)",
+              "idee": "souligne l'arbitrage pratique entre égalité et efficacité économique"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
