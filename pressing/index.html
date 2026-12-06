@@ -1584,6 +1584,7 @@ details.ar-mois[open] .ar-plus { display: none; }
 
 /* Page article (lecture) */
 :root { --hl: #f3e4e7; --orange: #c24a00; }
+.surl { background: linear-gradient(transparent 58%, var(--hl) 58%); border-radius: 2px; }
 :root[data-theme="dark"] { --hl: rgba(160, 40, 64, 0.5); --orange: #ff8a3d; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --hl: rgba(160, 40, 64, 0.5); --orange: #ff8a3d; } }
 .art { padding-bottom: 20px; }
@@ -3581,10 +3582,24 @@ a.rail-box:hover .t { color: var(--accent); }
     const el = e.target.closest("[data-k]");
     if (el) { const k = el.dataset.k, v = el.innerHTML.trim(); if (!el.textContent.trim()) edits[k] = "__SUPPR__"; else edits[k] = v; persist("Modifie un texte"); }
   });
-  // raccourcis de mise en forme en mode « Modifier » : ⌘/Ctrl + B gras, U souligné, I italique
+  // ⌘/Ctrl + E : surligne la sélection en bordeaux léger (comme les mots importants du site) ; refait sur un passage surligné, ça l'enlève
+  function surligner(ed) {
+    const sel = getSelection(); if (!ed || !sel.rangeCount || sel.isCollapsed) return;
+    const r = sel.getRangeAt(0);
+    const dans = [...ed.querySelectorAll(".surl")].filter(x => r.intersectsNode(x));
+    const anc = (r.commonAncestorContainer.nodeType === 3 ? r.commonAncestorContainer.parentElement : r.commonAncestorContainer).closest(".surl");
+    if (anc && !dans.includes(anc)) dans.push(anc);
+    if (dans.length) { dans.forEach(sp => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); sp.remove(); p.normalize(); }); return; }
+    try { document.execCommand("styleWithCSS", false, true); } catch (_) {}
+    document.execCommand("hiliteColor", false, "rgb(1, 2, 3)");
+    ed.querySelectorAll("[style*='rgb(1, 2, 3)']").forEach(sp => { sp.style.backgroundColor = ""; if (!sp.getAttribute("style")) sp.removeAttribute("style"); sp.classList.add("surl"); });
+    try { document.execCommand("styleWithCSS", false, false); } catch (_) {}
+  }
+  // raccourcis de mise en forme en mode « Modifier » : ⌘/Ctrl + B gras, U souligné, I italique, E surligné
   document.addEventListener("keydown", e => {
     if (!editOn() || !(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey) return;
     if (!e.target.closest || !e.target.closest("[contenteditable=true]")) return;
+    if (e.key.toLowerCase() === "e") { e.preventDefault(); surligner(e.target.closest("[contenteditable=true]")); return; }
     const cmd = { b: "bold", u: "underline", i: "italic" }[e.key.toLowerCase()];
     if (!cmd) return;
     e.preventDefault();
