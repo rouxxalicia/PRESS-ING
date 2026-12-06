@@ -3421,7 +3421,17 @@ a.rail-box:hover .t { color: var(--accent); }
       mid.parentNode.insertBefore(sp, mid); sp.appendChild(mid);
     });
   }
-  function comActions(id, c) { return (c.nom === comNom() || EDIT()) ? '<span class="com-act"><button type="button" class="label" data-com-mod="' + id + '">Modifier</button><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span>' : ""; }
+  // ⌘/Ctrl + ⇧ + X : active (ou coupe) sur cet appareil le droit de modifier et supprimer TOUS les commentaires, ceux d'Aaron compris
+  const comAdmin = () => EDIT() || !!load("pressing:comAdmin", false);
+  document.addEventListener("keydown", e => {
+    if (!(e.metaKey || e.ctrlKey) || !e.shiftKey || e.altKey || e.key.toLowerCase() !== "x") return;
+    if (e.target.closest && e.target.closest("input, textarea, [contenteditable=true]")) return;
+    e.preventDefault();
+    const on = !load("pressing:comAdmin", false); save("pressing:comAdmin", on);
+    toast(on ? "Tu peux supprimer tous les commentaires" : "Suppression limitée à tes commentaires");
+    if (comPret) comRefaire();
+  });
+  function comActions(id, c) { return (c.nom === comNom() || comAdmin()) ? '<span class="com-act"><button type="button" class="label" data-com-mod="' + id + '">Modifier</button><button type="button" class="label" data-com-del="' + id + '">Supprimer</button></span>' : ""; }
   function comRefaire() {
     comVoir.hidden = true;
     app.querySelectorAll(".com-hl").forEach(sp => { const p = sp.parentNode; while (sp.firstChild) p.insertBefore(sp.firstChild, sp); sp.remove(); p.normalize(); });
