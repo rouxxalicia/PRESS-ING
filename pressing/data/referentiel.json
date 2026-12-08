@@ -13867,6 +13867,610 @@
           ]
         }
       ]
+    },
+    {
+      "id": "courbe-du-sourire-shih",
+      "nom": "La courbe du sourire",
+      "categorie": "commerce",
+      "type": "Modèle",
+      "annee": "1992",
+      "auteur": "Stan Shih",
+      "accroche": "Dans les chaînes de valeur mondiales, la valeur ajoutée se concentre en amont (R&D, conception) et en aval (marque, services), tandis que l'assemblage au centre en capte très peu.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Stan Shih**, fondateur du constructeur informatique taïwanais Acer, formule la **courbe du sourire** en **1992** à partir de l'observation concrète de la filière électronique mondiale.",
+            "Alors que l'analyse classique des **avantages comparatifs** raisonne en produits finis échangés entre nations, la fragmentation productive contemporaine oblige à regarder quelles **tâches** de la chaîne de valeur créent réellement de la richesse."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**L'amont (R&D, brevets, conception)** concentre une forte **valeur ajoutée** grâce aux barrières à l'entrée technologiques et au capital humain qualifié.",
+            "**Le centre (fabrication, assemblage)** est soumis à une vive **concurrence par les coûts** et dégage des marges faibles : il est donc délocalisé ou sous-traité vers des pays à coûts salariaux plus bas.",
+            "**L'aval (marketing, marque, distribution, services après-vente)** capte à nouveau une part élevée de la valeur grâce à la différenciation et à la proximité avec le client final."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Un pays peut afficher un **excédent commercial** ou des volumes d'exportation spectaculaires sur des biens technologiques sans capter l'essentiel de la richesse créée, s'il reste cantonné à l'assemblage. Inversement, les économies avancées qui délocalisent la fabrication peuvent conserver l'essentiel des profits et des emplois très qualifiés tant qu'elles maîtrisent l'amont et l'aval."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Suzanne Berger (*Made in Monde*, 2006)",
+              "d": "Décrit la logique **modulaire** des firmes qui découpent la production en tâches confiées aux sous-traitants les plus efficaces."
+            },
+            {
+              "t": "Lionel Fontagné (2014)",
+              "d": "Distingue l'**industrie au sens strict** (fabrication) de l'**activité industrielle** (conception, marque, pilotage) pour nuancer le diagnostic de désindustrialisation."
+            },
+            {
+              "t": "L'effet « iPhone » (Xing et Detert, 2010)",
+              "d": "Montre que l'assemblage en Chine ne représente qu'une infime fraction de la valeur d'un smartphone comptabilisée dans les exportations chinoises."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La courbe du sourire n'est pas figée : l'apprentissage industriel permet à certains pays d'assemblage, comme la Chine dans les batteries ou les véhicules électriques, de **remonter la chaîne de valeur** vers la R&D. À l'inverse, abandonner totalement la fabrication expose un pays à perdre progressivement ses savoir-faire productifs et sa **souveraineté industrielle** en cas de choc géopolitique."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les serveurs d'IA assemblés au Mexique",
+              "d": "Le Mexique devient le premier fournisseur des États-Unis par le volume, mais la conception des puces et les logiciels restent américains."
+            },
+            {
+              "t": "La désindustrialisation française",
+              "d": "La France garde de grandes marques (luxe, aéronautique) mais perd des segments de fabrication intermédiaire."
+            },
+            {
+              "t": "Les droits de douane américains",
+              "d": "Taxer les produits assemblés à l'étranger renchérit les intrants importés utilisés par les firmes nationales."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Suzanne Berger (2006)",
+              "idee": "fragmentation modulaire en tâches spécialisées"
+            },
+            {
+              "sens": "=",
+              "nom": "Lionel Fontagné (2014)",
+              "idee": "séparation entre fabrication et activité industrielle à haute valeur"
+            },
+            {
+              "sens": "≠",
+              "nom": "David Ricardo (1817)",
+              "idee": "raisonne sur des biens finis nationaux plutôt que sur des tâches fragmentées"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich List (1841)",
+              "idee": "la perte de la base manufacturière menace la capacité productive future"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "firmes-reseaux-andreff",
+      "nom": "Firmes globales et externalisation",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "2003",
+      "auteur": "Wladimir Andreff",
+      "accroche": "Sous la pression de la gouvernance actionnariale, les firmes multinationales deviennent des firmes-réseaux qui arbitrent à l'échelle mondiale et externalisent la fabrication.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Wladimir Andreff**, *Les Multinationales globales* (**2003**).",
+            "L'économiste retrace l'évolution historique des **firmes multinationales (FMN)** depuis les années 1960 et montre comment la **financiarisation** du capitalisme transforme leur organisation spatiale et productive."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La firme **internationale** ou **multinationale** classique réplique des filiales à l'étranger pour contourner les barrières douanières ou desservir des marchés locaux.",
+            "La **firme globale** optimise désormais ses coûts, sa fiscalité et ses rendements à l'échelle planétaire sans attachement privilégié à son territoire d'origine.",
+            "Devenue une **firme-réseau**, elle conserve les actifs immatériels rentables (R&D, brevets, finance, marque) et **externalise** la fabrication vers des sous-traitants internationaux pour maximiser la rentabilité des capitaux."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une filière industrielle nationale peut afficher de solides résultats financiers consolidés tout en voyant sa production se délocaliser : les intérêts de la **firme globale** ne coïncident plus automatiquement avec ceux de l'emploi et des territoires nationaux. Ce cadre éclaire le dilemme des politiques d'attractivité fiscale face à des groupes devenus très mobiles."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "John Dunning (paradigme OLI, 1981)",
+              "d": "L'entreprise arbitre entre exportation, **IDE** et sous-traitance selon ses avantages spécifiques, de localisation et d'internalisation."
+            },
+            {
+              "t": "Robert Reich (*L'Économie mondialisée*, 1991)",
+              "d": "Les grands groupes perdent leur identité nationale : la richesse d'un pays dépend avant tout des compétences de sa main-d'œuvre."
+            },
+            {
+              "t": "Rapport de l'OMC sur les CVM (2017)",
+              "d": "Consacre la « **firme-réseau** » des chaînes de valeur mondiales comme troisième âge de la multinationalisation."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'externalisation globale crée des **vulnérabilités logistiques** majeures : une crise géopolitique, une rupture d'approvisionnement ou une hausse des droits de douane peut paralyser la chaîne entière. De plus, certaines industries stratégiques (aéronautique, défense, nucléaire) restent fortement liées aux commandes publiques et aux écosystèmes locaux de compétences."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La supply chain aéronautique en France",
+              "d": "Des sous-traitants rentables externalisent une part croissante de leur production hors de France face au poids de la fiscalité."
+            },
+            {
+              "t": "Les relocalisations post-Covid",
+              "d": "Le retour à une logique de résilience freine la fragmentation extrême des chaînes de valeur."
+            },
+            {
+              "t": "L'attractivité fiscale en Europe",
+              "d": "Les États rivalisent par les baisses d'impôts de production pour retenir les sites industriels."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Suzanne Berger (2006)",
+              "idee": "modularisation et externalisation des segments productifs"
+            },
+            {
+              "sens": "=",
+              "nom": "Milton Friedman (1970)",
+              "idee": "la primauté actionnariale guide la recherche de rentabilité"
+            },
+            {
+              "sens": "≠",
+              "nom": "Ronald Coase (1937)",
+              "idee": "les coûts de transaction peuvent justifier de garder la production en interne"
+            },
+            {
+              "sens": "≠",
+              "nom": "Élie Cohen et Jean-Hervé Lorenzi (2000)",
+              "idee": "l'État doit défendre l'ancrage industriel par une politique ciblée"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concurrence-innovation-u-inverse",
+      "nom": "Relation en U inversé entre concurrence et innovation",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "2005",
+      "auteur": "Philippe Aghion, Nick Bloom, Richard Blundell, Rachel Griffith et Peter Howitt",
+      "accroche": "Ni le monopole absolu ni la concurrence atomistique ne maximisent l'innovation : un degré intermédiaire de concurrence stimule le plus l'effort de recherche.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Philippe Aghion**, **Nick Bloom**, **Richard Blundell**, **Rachel Griffith** et **Peter Howitt**, *« Competition and Innovation: An Inverted-U Relationship »* (2005).",
+            "Cet article arbitre un débat classique entre **Kenneth Arrow** (1962), pour qui la concurrence incite à innover car un monopoleur craint de cannibaliser sa rente, et **Joseph Schumpeter** (1942), pour qui seules les grandes firmes dotées de rentes de monopole peuvent financer la R&D."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Lorsque la concurrence est très faible (situation proche du monopole), les firmes installées vivent sur leur rente et innovent peu : accroître la concurrence déclenche un effet **« échapper à la concurrence »** (*escape competition*), poussant les entreprises cols-à-cols à innover pour devancer leurs rivales.",
+            "À mesure que la concurrence s'intensifie dans des secteurs technologiquement hétérogènes, les firmes en retard voient leurs marges anticipées s'effondrer et renoncent à investir en R&D : c'est l'**effet schumpétérien** de découragement.",
+            "La combinaison de ces deux effets opposés produit une courbe en **U inversé** : l'innovation atteint son sommet pour un niveau intermédiaire de concentration et d'intensité concurrentielle."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une politique de la **concurrence** dogmatique qui interdit toute concentration peut freiner l'innovation autant qu'un laissez-faire qui tolère les monopoles. Ce modèle justifie une approche différenciée des **fusions-acquisitions**, notamment en Europe : autoriser une consolidation entre acteurs fragmentés pour atteindre une taille critique en R&D peut stimuler l'innovation, à condition de préserver une pression concurrentielle réelle."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Distance à la frontière technologique (Aghion et Howitt, 2005)",
+              "d": "Dans les économies proches de la **frontière technologique**, la concurrence et la recherche fondamentale dominent ; en phase de rattrapage, les grands conglomérats et l'imitation sont plus efficaces."
+            },
+            {
+              "t": "Le compromis concurrence-efficacité (Williamson, 1968)",
+              "d": "Les économies d'échelle issues d'une fusion peuvent compenser la perte de bien-être liée au pouvoir de marché."
+            },
+            {
+              "t": "Le rapport Draghi sur la compétitivité européenne",
+              "d": "Il appelle à adapter le droit européen des concentrations dans les télécoms ou l'industrie pour financer des investissements massifs."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Dans l'économie numérique, les **effets de réseau** et le contrôle des données créent des situations de *winner-takes-all* où le leader verrouille l'entrée des concurrents par des rachats prédateurs (*killer acquisitions*), rendant le niveau optimal de concentration difficile à calibrer pour les autorités antitrust."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La réforme européenne des fusions (décembre 2026)",
+              "d": "Bruxelles intègre désormais l'innovation, la résilience et la compétitivité mondiale dans le contrôle des concentrations."
+            },
+            {
+              "t": "La consolidation des télécoms en Europe",
+              "d": "Le passage de quatre à trois opérateurs nationaux est débattu entre risque de hausse des prix et capacité d'investissement dans la 5G et la fibre."
+            },
+            {
+              "t": "Le rejet du rachat d'Alstom par Siemens (2019)",
+              "d": "L'illustration historique de l'arbitrage entre protection du consommateur européen et émergence d'un champion mondial face au chinois CRRC."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Oliver Williamson (1968)",
+              "idee": "une concentration peut être souhaitable si les gains d'efficacité dépassent le pouvoir de marché"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joseph Schumpeter (1942)",
+              "idee": "la grande firme monopolistique reste le moteur principal du progrès technique"
+            },
+            {
+              "sens": "≠",
+              "nom": "Kenneth Arrow (1962)",
+              "idee": "la concurrence pure incite davantage à innover que le monopole"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analyse-economique-fecondite-becker",
+      "nom": "Analyse économique de la fécondité",
+      "categorie": "societe",
+      "type": "Théorie",
+      "annee": "1960",
+      "auteur": "Gary Becker",
+      "accroche": "Faire un enfant obéit à un arbitrage économique entre le coût d'opportunité du temps des parents et l'investissement consacré à l'éducation de chaque enfant.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Gary Becker**, *« An Economic Analysis of Fertility »* (1960), prolongé dans *Traité sur la famille* (1981).",
+            "Fondateur de l'approche économique des comportements familiaux (prix Nobel d'économie en 1992), Becker applique la microéconomie néoclassique aux choix de **fécondité** : l'enfant est analysé comme un bien durable procurant une utilité aux parents, mais générant des coûts directs et indirects."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Lorsque le niveau d'éducation et les salaires progressent, notamment ceux des femmes, le **coût d'opportunité** du temps consacré à élever des enfants augmente fortement.",
+            "Plutôt que d'avoir beaucoup d'enfants, les ménages arbitrent en faveur de la **qualité** (investissement en santé, crèches, études longues) au détriment de la **quantité**.",
+            "Si le coût net de la garde ou du logement grimpe, la demande d'enfants baisse ; inversement, des modes de garde accessibles et abordables réduisent ce coût implicite et soutiennent à la fois l'activité féminine et la natalité."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La chute de la **natalité** dans les pays développés ne s'explique pas seulement par des facteurs culturels, mais par une hausse du coût d'opportunité parental et du coût d'éducation. En dissertation, Becker permet de montrer pourquoi de simples aides ponctuelles échouent à relancer les naissances si les infrastructures d'**accueil de la petite enfance** (crèches) et la conciliation emploi-famille font défaut."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La théorie du capital humain (Becker, 1964)",
+              "d": "Les dépenses d'éducation et de santé pour chaque enfant constituent un investissement productif de long terme."
+            },
+            {
+              "t": "La capillarité sociale (Arsène Dumont, 1890)",
+              "d": "L'ambition d'ascension sociale conduit les familles à limiter le nombre d'enfants pour concentrer leurs ressources."
+            },
+            {
+              "t": "Le modèle nordique et français de politique familiale",
+              "d": "Les pays combinant crèches subventionnées et emploi féminin élevé résistent mieux que ceux reposant sur des transferts monétaires sans offre de garde."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Réduire la parentalité à un calcul coût-bénéfice rationnel néglige le poids des **normes sociales**, des inégalités de partage des tâches domestiques et de l'anxiété face à l'avenir (climat, précarité professionnelle des jeunes), qui pèsent fortement sur les intentions de fécondité."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le déclin démographique en France et en Europe",
+              "d": "La Caisse nationale des allocations familiales appelle à maintenir les investissements dans les crèches pour lever le frein de la garde d'enfants."
+            },
+            {
+              "t": "L'échec des primes natalistes au Japon et en Corée du Sud",
+              "d": "Malgré des milliards d'euros d'aides financières, la fécondité reste au plus bas faute de sécurité d'emploi et d'équilibre vie pro-vie perso."
+            },
+            {
+              "t": "La soutenabilité des retraites par répartition",
+              "d": "La baisse du ratio actifs/retraités rend l'investissement dans l'accueil du jeune enfant décisif pour l'offre de travail présente et future."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Arsène Dumont (1890)",
+              "idee": "les familles réduisent le nombre d'enfants pour concentrer leurs ressources sur l'ascension sociale"
+            },
+            {
+              "sens": "≠",
+              "nom": "Thomas Robert Malthus (1798)",
+              "idee": "la hausse du revenu stimule la natalité et piège la population dans la misère"
+            },
+            {
+              "sens": "≠",
+              "nom": "Richard Easterlin (1961)",
+              "idee": "la fécondité suit des cycles liés au revenu relatif des jeunes cohortes sur le marché du travail"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "population-puissance-bodin",
+      "nom": "Démographie et puissance de l'État",
+      "categorie": "fondamentaux",
+      "type": "Théorie",
+      "annee": "1576",
+      "auteur": "Jean Bodin",
+      "accroche": "« Il n'est de richesse ni de force que d'hommes » : la population active constitue le socle de la puissance économique, fiscale et politique d'une nation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Jean Bodin**, *Les Six Livres de la République* (1576), penseur majeur du courant **mercantiliste** français.",
+            "À une époque où la richesse d'un royaume se mesure à ses réserves de métaux précieux et à sa capacité militaire, Bodin affirme que la ressource fondamentale d'un État demeure sa **population** : sans travailleurs, ni production, ni impôts, ni armée."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Une **population nombreuse et active** élargit la force de travail disponible, abaisse les coûts de production et stimule la demande intérieure.",
+            "La croissance démographique élargit l'assiette fiscale et permet à l'État de financer les infrastructures, la protection sociale et la défense.",
+            "À l'inverse, le vieillissement et la baisse des naissances réduisent la **croissance potentielle** et accentuent les tensions sur le marché du travail et les finances publiques."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Loin d'être une variable neutre, la **démographie** conditionne la croissance de long terme, la soutenabilité de l'État-providence et le poids géopolitique d'un pays. Cette référence est idéale pour introduire ou structurer un devoir sur la dénatalité européenne, le rôle économique de l'immigration ou l'investissement dans la petite enfance."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Alfred Sauvy et le vieillissement",
+              "d": "Au XXe siècle, le démographe alerte sur le coût économique et le conservatisme social d'une société vieillissante."
+            },
+            {
+              "t": "Le dividende démographique",
+              "d": "La croissance accélérée des pays émergents (Asie de l'Est) lorsqu'une large cohorte d'actifs arrive sur le marché du travail."
+            },
+            {
+              "t": "La stagnation séculaire (Alvin Hansen, Lawrence Summers)",
+              "d": "Le ralentissement démographique pèse sur la demande d'investissement et tire les taux d'intérêt d'équilibre vers le bas."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le nombre d'habitants ne suffit pas à créer la richesse : sans **capital humain** (éducation, santé), sans institutions stables et sans accumulation de capital productif, une forte croissance démographique peut au contraire enfermer un pays dans le sous-développement."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le déficit des crèches et la baisse des naissances en France",
+              "d": "Maintenir l'offre d'accueil de la petite enfance devient un enjeu macroéconomique pour préserver la population active future."
+            },
+            {
+              "t": "Le décrochage démographique de l'Asie de l'Est",
+              "d": "La Chine, le Japon et la Corée du Sud voient leur population active reculer, freinant leur croissance potentielle."
+            },
+            {
+              "t": "Le débat européen sur l'immigration de travail",
+              "d": "Face au vieillissement, les économies européennes arbitrent entre hausse du taux d'emploi des seniors, automatisation et recours à l'immigration."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Adam Smith (1776)",
+              "idee": "une population nombreuse élargit la taille du marché et approfondit la division du travail"
+            },
+            {
+              "sens": "≠",
+              "nom": "Thomas Robert Malthus (1798)",
+              "idee": "la croissance de la population finit par dépasser celle des subsistances et engendre la pauvreté"
+            },
+            {
+              "sens": "≠",
+              "nom": "Gary Becker (1960)",
+              "idee": "la qualité du capital humain prime sur le simple nombre d'enfants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regionalisme-chaines-valeur-baldwin",
+      "nom": "Régionalisme du XXIe siècle et chaînes de valeur",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "2011",
+      "auteur": "Richard Baldwin",
+      "accroche": "Les accords commerciaux modernes ne visent plus seulement à baisser les droits de douane sur les biens finis, mais à sécuriser des chaînes de production fragmentées à l'échelle régionale.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Richard Baldwin**, *« 21st Century Regionalism: Filling the Gap between 21st Century Trade and 20th Century Trade Rules »* (OMC, 2011).",
+            "Baldwin observe que le commerce mondial a basculé d'un échange de produits finis fabriqués dans un seul pays vers des **chaînes de valeur mondiales** (*« trade-investment-services nexus »*), où les firmes multinationales délocalisent des étapes de production et exportent leur savoir-faire technologique."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'abaissement des coûts de transport et des télécommunications permet le **« deuxième dégroupage »** (*second unbundling*) : la séparation géographique des tâches industrielles.",
+            "Pour faire fonctionner des usines intégrées dans plusieurs pays voisins, les firmes ont besoin de garanties dépassant les seuls tarifs douaniers : protection des **investissements directs à l'étranger**, règles d'origine, normes techniques, circulation des capitaux et propriété intellectuelle.",
+            "Faute de progrès multilatéraux à l'OMC, ces règles « profondes » sont négociées dans des **accords commerciaux régionaux** (UE, ACEUM en Amérique du Nord, RCEP en Asie), favorisant le *nearshoring*."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La **régionalisation** contemporaine ne s'oppose pas nécessairement au commerce international : elle répond au besoin des multinationales de sécuriser des chaînes d'approvisionnement proches et fiables. Elle permet d'expliquer le boom du **nearshoring** au Mexique (lié au marché américain et à l'ACEUM) comme les recompositions industrielles en Europe centrale."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le modèle centre-périphérie et la géographie économique (Krugman)",
+              "d": "La proximité géographique réduit les coûts de coordination et favorise l'agglomération industrielle le long des frontières (maquiladoras)."
+            },
+            {
+              "t": "La fragmentation des chaînes de valeur (Robert Reich)",
+              "d": "La valeur ajoutée d'un bien industriel se répartit entre de multiples pays, rendant floue sa « nationalité » économique."
+            },
+            {
+              "t": "Du nearshoring au friend-shoring",
+              "d": "Avec les tensions sino-américaines, la sécurité géopolitique devient un critère d'implantation des usines."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Cette intégration régionale reste vulnérable aux **chocs politiques** (menaces tarifaires, renégociation des traités) et peut enfermer le pays partenaire périphérique dans des tâches d'assemblage à moindre valeur ajoutée ou très dépendantes de l'énergie et des intrants importés."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'essor des exportations mexicaines liées à l'IA vers les États-Unis",
+              "d": "Les industriels installés au Mexique fournissent serveurs et connecteurs aux data centers américains grâce à la proximité et à l'ACEUM."
+            },
+            {
+              "t": "Le rôle de l'Europe centrale dans l'industrie allemande",
+              "d": "L'intégration de la Pologne, de la Tchéquie et de la Slovaquie dans les chaînes de valeur automobiles allemandes."
+            },
+            {
+              "t": "Les accords régionaux asiatiques (RCEP)",
+              "d": "L'harmonisation des règles d'origine consolide l'usine asiatique autour de la Chine, du Japon et de l'ASEAN."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Douglass North (1990)",
+              "idee": "des règles et institutions stables réduisent les coûts de transaction et permettent l'intégration productive"
+            },
+            {
+              "sens": "=",
+              "nom": "Bela Balassa (1961)",
+              "idee": "l'intégration régionale progresse par étapes de la zone de libre-échange à l'union économique"
+            },
+            {
+              "sens": "≠",
+              "nom": "Jacob Viner (1950)",
+              "idee": "les accords régionaux risquent de provoquer des détournements de trafic au détriment du libre-échange mondial"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
