@@ -5755,6 +5755,18 @@
    "cours": true
   },
   {
+   "id": "miserables",
+   "rub": "litterature",
+   "titre": "Les Misérables",
+   "sous": "Victor Hugo · 1862",
+   "enjeux": [
+    "t6",
+    "t5",
+    "t4"
+   ],
+   "cours": true
+  },
+  {
    "id": "ballade-des-pendus",
    "rub": "poemes",
    "titre": "Ballade des pendus",
@@ -7348,6 +7360,101 @@
        "sens": "≠",
        "nom": "Descartes, Discours de la méthode (1637)",
        "idee": "se rendre « comme maître et possesseur de la nature »"
+      }
+     ]
+    }
+   ]
+  },
+  "miserables": {
+   "lieu": "Roman en cinq parties · la vie de Jean Valjean, du bagne à sa mort, dans la France de 1815 à 1833",
+   "idee": "**La société peut déshumaniser l'homme.** L'individu est façonné, parfois jusqu'à l'écrasement, par des structures collectives qui ne sont pas neutres : quand elles s'organisent autour de l'**exclusion**, elles dépouillent certaines existences de ce qui fait ordinairement l'humanité. Hugo montre que la déshumanisation est le **résultat ordinaire d'un système qui oublie l'homme**, et qu'un seul geste d'humanité peut la défaire.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Victor Hugo**, *Les Misérables* (**1862**), écrit en grande partie pendant son exil à Guernesey. Le roman suit **Jean Valjean**, ancien forçat, et autour de lui Fantine, Cosette, Javert et les Thénardier.",
+      "La préface annonce le projet : tant qu'existera une « damnation sociale » qui crée « en pleine civilisation » des enfers, des livres comme celui-ci ne seront pas inutiles. Hugo nomme trois problèmes du siècle : « la dégradation de l'homme par le prolétariat, la déchéance de la femme par la faim, l'atrophie de l'enfant par la nuit »."
+     ]
+    },
+    {
+     "titre": "Les scènes à savoir raconter",
+     "type": "etapes",
+     "items": [
+      "**Le pain** : Jean Valjean, émondeur pauvre, vole un pain pour nourrir les enfants affamés de sa sœur. Condamné à cinq ans de bagne, il voit sa peine allongée par ses tentatives d'évasion : il y passe **dix-neuf ans**.",
+      "**Le numéro** : au bagne de Toulon, il n'est plus qu'un matricule, le **24601**. Hugo décrit un homme qui entre « sanglotant et frémissant » et ressort endurci, plein de haine contre la société.",
+      "**Le passeport jaune** : libéré en 1815, il doit montrer un passeport jaune qui le désigne comme ancien forçat. À Digne, toutes les auberges le chassent ; même une niche de chien le rejette.",
+      "**Monseigneur Myriel** : seul l'évêque de Digne l'accueille, le fait manger à sa table et l'appelle « monsieur ». Valjean lui vole son argenterie ; repris par les gendarmes, il est sauvé par Myriel, qui affirme les lui avoir donnés et y ajoute les deux chandeliers.",
+      "**Fantine** : ouvrière renvoyée parce qu'elle a une enfant sans être mariée, elle vend ses cheveux, puis ses dents, puis se prostitue pour payer la pension de Cosette chez les Thénardier.",
+      "**Javert** : l'inspecteur incarne la loi sans pitié. Gracié par Valjean, il ne peut concilier sa dette et son devoir, et se jette dans la Seine."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**La peine démesurée fabrique le criminel qu'elle prétend corriger.** Dix-neuf ans pour un pain : la société ne punit pas une faute, elle détruit un homme. Réduit à un numéro, Valjean cesse d'être une personne pour devenir un **forçat** ; Hugo montre que le bagne produit la haine qu'il devait guérir.",
+      "**La déshumanisation continue après la peine, sous forme d'exclusion.** Le passeport jaune fait de Valjean un **étranger à ses semblables** partout où il se présente. La société, en prétendant le corriger, a fait bien plus que le punir : elle l'a retranché de la communauté humaine. L'inhumain n'est pas ici une violence spectaculaire, mais une **structure ordinaire** (papiers, règlements, regards).",
+      "**Les structures sociales distribuent inégalement l'humanité.** Fantine perd pièce par pièce son corps (cheveux, dents) puis sa dignité : la misère retire à certains ce que d'autres possèdent sans y penser. C'est le sens du titre : les « misérables » sont à la fois les pauvres et ceux que la société rend misérables.",
+      "**Un geste gratuit peut rendre l'humanité.** Myriel traite Valjean en homme avant qu'il le redevienne : il lui donne un nom (« monsieur »), une place à table, puis le pardon. Ce **don sans contrepartie** brise la logique d'exclusion. Valjean se reconstruit **malgré la société**, grâce à un homme. Face à lui, Javert montre une loi qui ne connaît que la faute et pas la personne."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "Peut-on perdre son humanité ?",
+       "d": "Le 24601 et le passeport jaune : la société retire l'humanité sans tuer, par la peine et l'exclusion."
+      },
+      {
+       "t": "La société humanise-t-elle l'homme ?",
+       "d": "Pas toujours : quand elle s'organise autour de l'exclusion, elle déshumanise. Valjean se refait malgré elle."
+      },
+      {
+       "t": "L'humanité est-elle une ?",
+       "d": "Les « misérables » sont exclus de la communauté humaine par la pauvreté et les papiers : l'unité du genre humain est niée en pratique."
+      },
+      {
+       "t": "Qu'est-ce qui fonde la dignité humaine ?",
+       "d": "Myriel appelle le forçat « monsieur » : la dignité commence par la reconnaissance d'autrui."
+      },
+      {
+       "t": "Le criminel est-il encore un homme ?",
+       "d": "Valjean vole un pain pour des enfants ; la loi le réduit à un matricule. Javert, lui, ne voit que la faute."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "La reconstruction de Valjean repose sur **un seul homme exceptionnel**, Myriel : comme Lorenzo chez Levi, le salut vient d'un individu, pas d'une société réformée. Le roman montre le mal social mais confie le remède à la bonté personnelle. Et Valjean garde une **liberté** : il choisit de devenir honnête. La société écrase, mais elle ne détermine pas tout."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Levi, Si c'est un homme (1947)",
+       "idee": "le matricule remplace le nom ; un geste gratuit (Lorenzo) rend l'humanité"
+      },
+      {
+       "sens": "=",
+       "nom": "Rousseau, Discours sur l'origine de l'inégalité (1755)",
+       "idee": "c'est la société qui rend l'homme méchant"
+      },
+      {
+       "sens": "=",
+       "nom": "Truffaut, L'Enfant sauvage (1970)",
+       "idee": "la relation humanise, l'abandon laisse l'homme hors de l'humanité"
+      },
+      {
+       "sens": "≠",
+       "nom": "Kant, Fondements de la métaphysique des mœurs (1785)",
+       "idee": "une dignité inconditionnelle, qu'aucune peine ne peut retirer"
       }
      ]
     }
