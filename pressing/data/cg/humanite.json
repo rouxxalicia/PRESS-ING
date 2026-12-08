@@ -5755,6 +5755,78 @@
    "cours": true
   },
   {
+   "id": "ballade-des-pendus",
+   "rub": "poemes",
+   "titre": "Ballade des pendus",
+   "sous": "François Villon · vers 1462",
+   "enjeux": [
+    "t5",
+    "t6",
+    "t8"
+   ],
+   "cours": true
+  },
+  {
+   "id": "choeur-antigone",
+   "rub": "poemes",
+   "titre": "Le chœur d'Antigone sur l'homme",
+   "sous": "Sophocle · vers 441 av. J.-C.",
+   "enjeux": [
+    "t7",
+    "t1",
+    "t3",
+    "t8"
+   ],
+   "cours": true
+  },
+  {
+   "id": "ozymandias",
+   "rub": "poemes",
+   "titre": "Ozymandias",
+   "sous": "Percy Bysshe Shelley · 1818",
+   "enjeux": [
+    "t8",
+    "t7",
+    "t6"
+   ],
+   "cours": true
+  },
+  {
+   "id": "mort-du-loup",
+   "rub": "poemes",
+   "titre": "La Mort du loup",
+   "sous": "Alfred de Vigny · 1843",
+   "enjeux": [
+    "t2",
+    "t6"
+   ],
+   "cours": true
+  },
+  {
+   "id": "chanson-de-moi-meme",
+   "rub": "poemes",
+   "titre": "Chanson de moi-même",
+   "sous": "Walt Whitman · 1855",
+   "enjeux": [
+    "t5",
+    "t2",
+    "t3"
+   ],
+   "cours": true
+  },
+  {
+   "id": "homme-et-la-mer",
+   "rub": "poemes",
+   "titre": "L'Homme et la Mer",
+   "sous": "Charles Baudelaire · 1857",
+   "enjeux": [
+    "t3",
+    "t1",
+    "t6"
+   ],
+   "cours": true
+  },
+  {
    "id": "galate",
    "rub": "art",
    "titre": "Le Galate mourant",
@@ -6778,6 +6850,504 @@
        "sens": "=",
        "nom": "Levinas, Humanisme de l'autre homme (1972)",
        "idee": "le visage d'autrui fonde la morale : Levi montre ce qu'on devient quand il n'est plus regardé"
+      }
+     ]
+    }
+   ]
+  },
+  "ballade-des-pendus": {
+   "lieu": "Ballade de trois huitains et un envoi · Villon, condamné à la pendaison, fait parler les pendus au gibet",
+   "idee": "Les morts se balancent au gibet et s'adressent aux vivants : « **Frères humains** ». Le poème fonde la fraternité non sur la vertu mais sur la **condition commune** : tous mortels, tous faillibles. Il demande la **pitié** et refuse qu'on rie de ceux qui ont chuté, car personne n'a « bon sens » tout le temps.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**François Villon**, « Ballade des pendus » (titre ancien : « L'Épitaphe Villon »), écrite vers **1462-1463**, alors que Villon, condamné à être pendu, attend son sort (la peine sera commuée en dix ans de bannissement).",
+      "Ce sont les **pendus eux-mêmes** qui parlent, cinq ou six accrochés au gibet. Ils ne se défendent pas : ils reconnaissent leurs fautes et demandent seulement qu'on ne se moque pas d'eux et qu'on prie pour eux."
+     ]
+    },
+    {
+     "titre": "Les vers à connaître",
+     "type": "etapes",
+     "items": [
+      "**L'appel** : « Frères humains qui après nous vivez, / N'ayez les cœurs contre nous endurcis ». Le mot « frères » vise tous les vivants, y compris ceux qui les ont condamnés.",
+      "**Le corps défait** : « La pluie nous a débués et lavés, / Et le soleil desséchés et noircis ; / Pies, corbeaux nous ont les yeux cavés ». Le corps humain est livré aux éléments et aux bêtes, comme une chose.",
+      "**L'argument** : les pendus rappellent que « tous hommes n'ont pas bon sens rassis » : tout homme peut faillir. Ce qui leur est arrivé pourrait arriver au lecteur.",
+      "**Le refrain** : « Mais priez Dieu que tous nous veuille absoudre ! » Le « tous » englobe les pendus et ceux qui les regardent."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**La fraternité vient de la condition commune, pas du mérite.** Villon ne demande pas qu'on admire les pendus : il rappelle que vivants et morts partagent la même nature mortelle et faillible. L'humanité est ici un **genre** qui inclut le criminel : être homme, c'est pouvoir tomber.",
+      "**Le corps exposé dit la fragilité de tous.** La pluie, le soleil, les oiseaux défont les corps : l'homme mort retourne à la nature, comme n'importe quel être. Mais il **garde la parole** : même pendus, ils s'adressent à leurs frères. Leur humanité tient à cette adresse.",
+      "**La pitié est le vrai lien humain.** Le poème demande de ne pas endurcir son cœur et de ne pas rire. Refuser la pitié au condamné, ce serait le sortir de l'humanité ; la lui accorder, c'est reconnaître qu'on aurait pu être à sa place."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "Sommes-nous tous frères ?",
+       "d": "« Frères humains » : la fraternité vient de la mort et de la faute partagées, pas d'une vertu commune."
+      },
+      {
+       "t": "Le criminel est-il encore un homme ?",
+       "d": "Les pendus demandent pitié et reconnaissance : la faute ne fait pas sortir de l'humanité."
+      },
+      {
+       "t": "Qu'est-ce qui fonde la dignité humaine ?",
+       "d": "Le corps est défait, livré aux corbeaux, mais la parole reste : la dignité tient à pouvoir s'adresser à d'autres hommes."
+      },
+      {
+       "t": "L'humanité est-elle une ?",
+       "d": "Le « tous » du refrain réunit coupables et juges, vivants et morts, dans une même condition."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "La fraternité de Villon passe par une **prière** : elle suppose un horizon religieux (le pardon de Dieu) que la dissertation ne peut pas prendre comme fondement. Elle reste aussi une fraternité **dans la misère** : elle rapproche les hommes par ce qu'ils ont de faible, pas par ce qu'ils peuvent construire ensemble."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Rousseau, Discours sur l'origine de l'inégalité (1755)",
+       "idee": "la pitié, sentiment naturel qui relie l'homme à son semblable souffrant"
+      },
+      {
+       "sens": "=",
+       "nom": "Térence, Heautontimoroumenos",
+       "idee": "« je suis homme, et rien de ce qui est humain ne m'est étranger »"
+      },
+      {
+       "sens": "=",
+       "nom": "Levi, Si c'est un homme (1947)",
+       "idee": "le corps défait jusqu'à la chose, et l'appel au lecteur pour qu'il reconnaisse un homme"
+      }
+     ]
+    }
+   ]
+  },
+  "choeur-antigone": {
+   "lieu": "Premier stasimon de la tragédie Antigone · le chœur des vieillards thébains chante l'homme",
+   "idee": "« Il est bien des merveilles en ce monde, aucune ne l'est plus que l'homme. » Le mot grec ***deinos*** veut dire à la fois **merveilleux et terrible** : la puissance technique de l'homme le rend capable du meilleur comme du pire. Une seule chose lui résiste : **la mort**. Et sa grandeur dépend du respect des **lois**.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Sophocle**, *Antigone* (vers **441 av. J.-C.**). Créon interdit d'enterrer Polynice ; on vient d'apprendre que quelqu'un a bravé l'interdit. Le **chœur** chante alors l'homme (*polla ta deina*, v. 332 et suivants).",
+      "Le chant énumère les conquêtes humaines, puis bascule : l'ingéniosité qui fait la grandeur de l'homme peut le conduire au mal. Il annonce toute la tragédie, où chacun (Créon, Antigone) va au bout de sa démesure."
+     ]
+    },
+    {
+     "titre": "Les vers à connaître",
+     "type": "etapes",
+     "items": [
+      "**Le mot *deinos*** : l'homme est la plus *deinos* des choses, à la fois admirable et effrayante. Tout le chant joue sur ce double sens.",
+      "**Les conquêtes** : l'homme traverse la mer en hiver, laboure la Terre, la plus ancienne des déesses, capture oiseaux, bêtes sauvages et poissons, dompte le cheval et le taureau.",
+      "**La culture** : il s'est appris lui-même la parole, la pensée rapide et les mœurs qui fondent les cités ; il sait s'abriter du gel et de la pluie.",
+      "**La limite** : il a trouvé des remèdes à presque tout, mais il n'échappera pas à **Hadès**, la mort.",
+      "**Le partage** : avec ce savoir-faire, il va tantôt vers le mal, tantôt vers le bien. S'il respecte les lois de la cité et la justice des dieux, il est grand dans sa cité (*hypsipolis*) ; s'il ose le mal, il est sans cité (*apolis*)."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**La puissance de l'homme est ambivalente par nature.** *Deinos* ne choisit pas entre merveille et terreur : le même pouvoir de maîtriser la nature peut détruire. Le chœur pose dès l'Antiquité ce que la modernité redécouvre avec la technique : **le progrès ne garantit pas le bien**.",
+      "**L'homme se fait lui-même par la culture.** Langage, pensée, institutions : rien de cela ne lui est donné, il se l'est « enseigné ». L'humanité est une conquête sur la nature, comme chez Prométhée.",
+      "**La mort est la limite indépassable.** Tout cède à l'homme sauf Hadès : c'est ce qui le définit comme **mortel** (*thnêtos*) face aux dieux. Vouloir abolir cette limite, c'est sortir de la condition humaine.",
+      "**L'humanité dépend du rapport à la loi.** *Hypsipolis* ou *apolis* : l'homme n'est grand que dans la cité, en respectant des lois qui le dépassent. Sans elles, sa puissance le rend monstrueux, ce que la pièce montre avec Créon."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "La technique rend-elle l'homme moins humain ?",
+       "d": "*Deinos* : la même ingéniosité mène au bien ou au mal ; seul le respect des lois décide."
+      },
+      {
+       "t": "L'homme est-il dans la nature ou hors d'elle ?",
+       "d": "Il laboure la Terre et dompte les bêtes : il s'arrache à la nature, mais reste soumis à la mort."
+      },
+      {
+       "t": "Définir l'homme, est-ce le louer ?",
+       "d": "Le chœur admire et s'effraie à la fois : toute définition de l'homme est ambivalente."
+      },
+      {
+       "t": "L'humanité peut-elle disparaître ?",
+       "d": "Une puissance sans mesure rend *apolis* : l'homme peut se détruire par ce qui fait sa grandeur."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "Le chant reste dans un cadre grec : la mesure est fixée par **la cité et les dieux**. Il ne dit pas ce qui arrive quand les lois de la cité sont elles-mêmes injustes, et c'est justement le conflit de la pièce entre Créon et Antigone."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Platon, Protagoras",
+       "idee": "la technique fait survivre, la pudeur et la justice font vivre ensemble"
+      },
+      {
+       "sens": "=",
+       "nom": "Aristote, Politique",
+       "idee": "hors de la cité, on est bête ou dieu"
+      },
+      {
+       "sens": "=",
+       "nom": "Rabelais, Pantagruel (1532)",
+       "idee": "« science sans conscience n'est que ruine de l'âme »"
+      },
+      {
+       "sens": "≠",
+       "nom": "Le transhumanisme",
+       "idee": "vouloir abolir la mort, la seule limite que le chœur juge indépassable"
+      }
+     ]
+    }
+   ]
+  },
+  "ozymandias": {
+   "lieu": "Sonnet romantique anglais · un voyageur décrit la statue brisée d'un roi dans le désert",
+   "idee": "Le roi qui se proclamait « **roi des rois** » n'a laissé qu'une statue brisée au milieu du sable. Le sonnet montre que **la puissance humaine est mortelle** : l'orgueil de dominer se retourne en ironie. Seule l'œuvre du **sculpteur**, qui a su lire la cruauté du tyran, survit.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Percy Bysshe Shelley**, « Ozymandias », sonnet publié en **1818** dans *The Examiner*. Ozymandias est le nom grec du pharaon **Ramsès II**. Shelley l'écrit en concours amical avec son ami Horace Smith, sur le même sujet.",
+      "Le poème est raconté de seconde main : le « je » rapporte ce que lui a dit un voyageur venu d'une « terre antique ». Cette distance redouble l'effet de ruine."
+     ]
+    },
+    {
+     "titre": "Les vers à connaître",
+     "type": "etapes",
+     "items": [
+      "**La ruine** : « Two vast and trunkless legs of stone / Stand in the desert » : deux immenses jambes sans tronc, et près d'elles un visage brisé à moitié enfoui.",
+      "**Le sculpteur** : le visage garde un « sneer of cold command », un rictus de froid commandement. Le sculpteur a bien lu les passions du roi : elles survivent, gravées dans la pierre, à la main qui les a imitées.",
+      "**L'inscription** : « My name is Ozymandias, King of Kings; / Look on my Works, ye Mighty, and despair! » : regardez mes œuvres, puissants, et désespérez.",
+      "**La chute** : « Nothing beside remains » : rien d'autre ne reste. Autour du colossal débris, « the lone and level sands stretch far away » : le sable seul, plat, à perte de vue."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**Les civilisations sont mortelles.** L'empire de Ramsès II a disparu, et il n'en reste qu'un débris. Le sonnet anticipe Valéry : la puissance humaine, si grande soit-elle, est emportée par le temps.",
+      "**L'orgueil se retourne en ironie.** L'inscription voulait faire désespérer les puissants devant la grandeur du roi ; elle les fait désespérer devant sa disparition. C'est l'***hybris*** : vouloir s'égaler à l'éternité, c'est oublier qu'on est un homme.",
+      "**L'art survit au pouvoir.** Ce qui dure, ce n'est pas l'empire mais le regard du sculpteur, qui a figé le mépris du tyran. Le poème critique la **tyrannie** : le pouvoir qui écrase les hommes ne laisse que du sable, la création humaine laisse une trace."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "L'humanité peut-elle disparaître ?",
+       "d": "« Nothing beside remains » : ce que l'homme bâtit pour l'éternité retourne au désert."
+      },
+      {
+       "t": "La technique rend-elle l'homme tout-puissant ?",
+       "d": "Le colosse devait défier le temps : la démesure de l'œuvre souligne la fragilité de son auteur."
+      },
+      {
+       "t": "Le pouvoir déshumanise-t-il ?",
+       "d": "Le « froid commandement » du tyran est ce que le sculpteur a retenu de lui."
+      },
+      {
+       "t": "Que reste-t-il de l'homme ?",
+       "d": "Pas sa puissance, mais l'œuvre de l'artiste : l'art est la vraie mémoire humaine."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "Le sonnet raisonne à l'échelle d'**un tyran** et d'un empire : la ruine punit l'orgueil d'un seul. Il ne dit rien de l'humanité entière, qui, elle, continue (le voyageur, le poète, le lecteur sont là pour voir la ruine)."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Valéry, La Crise de l'esprit (1919)",
+       "idee": "« nous autres, civilisations, nous savons maintenant que nous sommes mortelles »"
+      },
+      {
+       "sens": "=",
+       "nom": "Homère, L'Odyssée",
+       "idee": "l'hybris : oublier qu'on est un mortel"
+      },
+      {
+       "sens": "≠",
+       "nom": "Le transhumanisme",
+       "idee": "le rêve de durer sans fin, que le sable dément"
+      }
+     ]
+    }
+   ]
+  },
+  "mort-du-loup": {
+   "lieu": "Poème romantique en trois parties (recueil Les Destinées) · une chasse au loup de nuit, dans les Landes",
+   "idee": "Encerclé par les chasseurs, le loup meurt **sans un cri**, après avoir protégé la fuite de la louve et des louveteaux. Le poète en a **honte pour l'homme** : c'est la bête qui donne la leçon de dignité. Le poème **renverse la hiérarchie** entre l'homme et l'animal.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Alfred de Vigny**, « La Mort du loup », publié en **1843** dans la *Revue des Deux Mondes*, puis dans le recueil posthume *Les Destinées* (1864).",
+      "Le narrateur fait partie des chasseurs. Il raconte la traque, puis la mort du loup, puis tire la leçon dans une troisième partie méditative."
+     ]
+    },
+    {
+     "titre": "Les vers à connaître",
+     "type": "etapes",
+     "items": [
+      "**La famille** : les chasseurs surprennent le loup, la louve et deux louveteaux qui jouent sous la lune. Le loup se dresse pour couvrir leur fuite.",
+      "**La mort** : il saisit un chien à la gorge et ne le lâche pas ; transpercé par les couteaux, il meurt « sans jeter un cri ».",
+      "**La honte** : « Hélas ! ai-je pensé, malgré ce grand nom d'Hommes, / Que j'ai honte de nous, débiles que nous sommes ! »",
+      "**La leçon** : « Gémir, pleurer, prier est également lâche. / Fais énergiquement ta longue et lourde tâche / Dans la voie où le Sort a voulu t'appeler, / Puis après, comme moi, souffre et meurs sans parler. »",
+      "**Le silence** : « Seul le silence est grand ; tout le reste est faiblesse. »"
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**L'animal peut être plus digne que l'homme.** Le loup meurt en protégeant les siens, dans le silence ; les hommes sont des chasseurs nombreux, armés, qui tuent par plaisir. Le « grand nom d'Hommes » est démenti par leur conduite : la supériorité humaine n'est pas un fait, c'est une prétention.",
+      "**La dignité est une attitude face à la souffrance.** Le loup enseigne un **stoïcisme** : accepter son destin, faire sa tâche, mourir sans se plaindre. La grandeur ne tient pas à la raison ni à la parole, mais à la manière de se tenir devant la mort.",
+      "**L'homme se juge à travers l'animal.** Le regard porté sur la bête renvoie l'homme à sa propre faiblesse : c'est en regardant l'animal qu'il découvre ce qu'il devrait être."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "L'homme est-il supérieur à l'animal ?",
+       "d": "Le loup meurt mieux que l'homme ne vit : le poète a « honte de nous »."
+      },
+      {
+       "t": "Qu'est-ce qui fonde la dignité ?",
+       "d": "Pas la pensée mais la tenue : souffrir et mourir sans parler."
+      },
+      {
+       "t": "Avons-nous des devoirs envers les animaux ?",
+       "d": "La chasse cruelle fait voir dans l'animal une valeur que l'homme ne respecte pas."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "Vigny **projette sur le loup** une morale humaine (le stoïcisme, l'héroïsme du père) : la bête devient un symbole plus qu'un animal réel. Et sa leçon du silence peut sembler résignée : se taire devant le sort, c'est aussi renoncer à le changer."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Montaigne, Apologie de Raymond Sebond (1580)",
+       "idee": "la supériorité humaine n'est que « suffisance »"
+      },
+      {
+       "sens": "=",
+       "nom": "Camus, Le Premier Homme (1994)",
+       "idee": "la grandeur tient à la retenue"
+      },
+      {
+       "sens": "≠",
+       "nom": "Descartes, Discours de la méthode (1637)",
+       "idee": "l'animal-machine, sans pensée ni dignité propre"
+      }
+     ]
+    }
+   ]
+  },
+  "chanson-de-moi-meme": {
+   "lieu": "Long poème en vers libres, ouverture des Feuilles d'herbe (Leaves of Grass) · le « je » du poète embrasse tous les hommes",
+   "idee": "Whitman chante un « **je** » qui contient **tous les autres** : chaque atome de lui appartient aussi au lecteur. Contre les hiérarchies, il fait entrer dans le poème l'esclave, la prostituée, l'ouvrier, et même les **animaux** et **l'herbe**. L'humanité y est une **égalité démocratique** et une continuité avec la nature.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Walt Whitman**, « Song of Myself » (« Chanson de moi-même »), poème d'ouverture de *Leaves of Grass*, publié en **1855** (le titre définitif date de 1881). C'est une rupture : **vers libres**, langue familière, énumérations immenses.",
+      "Le poème célèbre l'Amérique démocratique et le corps autant que l'âme. Le « je » n'est pas un individu fermé : c'est une voix qui parle pour tous."
+     ]
+    },
+    {
+     "titre": "Les vers à connaître",
+     "type": "etapes",
+     "items": [
+      "**L'ouverture** : « I celebrate myself, and sing myself, / And what I assume you shall assume, / For every atom belonging to me as good belongs to you. »",
+      "**L'herbe** : un enfant demande « What is the grass? » ; le poète ne sait pas répondre, mais y voit le signe d'une vie qui pousse partout, chez les riches comme chez les pauvres, et qui naît aussi des morts.",
+      "**Les animaux** : « I think I could turn and live with animals, they are so placid and self-contain'd » : ils ne gémissent pas sur leur condition, ne s'agenouillent devant personne, ne possèdent rien.",
+      "**Les contradictions** : « Do I contradict myself? / Very well then I contradict myself, / (I am large, I contain multitudes.) »",
+      "**La fin** : le poète se lègue à la terre pour repousser dans l'herbe qu'il aime : qui le cherche le trouvera sous ses semelles."
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**L'humanité est une égalité.** Ce que le poète affirme de lui vaut pour chacun : aucun homme n'est en dessous d'un autre. Les longues listes mettent côte à côte le président et l'esclave en fuite. C'est une humanité **démocratique**, où chacun contient tous les autres.",
+      "**L'homme contient des multitudes.** L'identité n'est pas une essence fixe et cohérente : elle est vaste et contradictoire. Le « je » est un lieu où tous les hommes se retrouvent.",
+      "**L'homme est continu avec l'animal et la nature.** Whitman admire chez les bêtes ce que les hommes ont perdu (le calme, l'absence de servilité) et fait de l'herbe le symbole d'une vie commune à tous, y compris aux morts. L'homme n'est pas hors de la nature : il y retourne."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "L'humanité est-elle une ?",
+       "d": "« Every atom belonging to me as good belongs to you » : l'égalité de tous dans un même « je »."
+      },
+      {
+       "t": "L'homme est-il supérieur à l'animal ?",
+       "d": "Whitman voudrait vivre avec les animaux, qui ne se plaignent ni ne s'agenouillent."
+      },
+      {
+       "t": "L'homme est-il dans la nature ?",
+       "d": "L'herbe pousse de tous, et le poète se lègue à la terre : continuité du vivant."
+      },
+      {
+       "t": "Peut-on définir l'homme ?",
+       "d": "« I contain multitudes » : l'homme échappe à toute définition fermée."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "L'universalité de Whitman passe par **un seul « je »** qui parle à la place de tous : l'esclave est nommé, mais il ne parle pas lui-même. Et l'optimisme de l'unité peut effacer les conflits réels (l'Amérique de 1855 est à la veille de la guerre de Sécession)."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Térence, Heautontimoroumenos",
+       "idee": "rien de ce qui est humain ne m'est étranger"
+      },
+      {
+       "sens": "=",
+       "nom": "Descola, Par-delà nature et culture (2005)",
+       "idee": "sortir du partage entre l'homme et la nature"
+      },
+      {
+       "sens": "≠",
+       "nom": "Rousseau, Émile (1762)",
+       "idee": "se méfier de ceux qui aiment l'humanité à distance plutôt que leurs voisins"
+      }
+     ]
+    }
+   ]
+  },
+  "homme-et-la-mer": {
+   "lieu": "Poème des Fleurs du mal (section « Spleen et Idéal ») · quatre quatrains d'alexandrins",
+   "idee": "La mer est le **miroir** de l'homme : même immensité, mêmes **abîmes** que personne n'a sondés. Mais les deux frères se combattent depuis toujours, par amour du « **carnage et de la mort** ». Baudelaire fait de l'homme un être **insondable**, libre et violent, uni à la nature par une rivalité.",
+   "blocs": [
+    {
+     "titre": "L'œuvre",
+     "type": "texte",
+     "paras": [
+      "**Charles Baudelaire**, « L'Homme et la Mer », dans *Les Fleurs du mal* (**1857**), section « Spleen et Idéal ».",
+      "Le poète tutoie l'homme, puis s'adresse aux deux à la fois. Le poème avance du **reflet** (l'homme se contemple dans la mer) à la **ressemblance** (même mystère), puis à la **lutte** (frères ennemis)."
+     ]
+    },
+    {
+     "titre": "Les vers à connaître",
+     "type": "etapes",
+     "items": [
+      "**Le miroir** : « Homme libre, toujours tu chériras la mer ! / La mer est ton miroir ; tu contemples ton âme / Dans le déroulement infini de sa lame ».",
+      "**Les abîmes** : « Vous êtes tous les deux ténébreux et discrets : / Homme, nul n'a sondé le fond de tes abîmes ; / Ô mer, nul ne connaît tes richesses intimes ».",
+      "**La lutte** : « Et cependant voilà des siècles innombrables / Que vous vous combattez sans pitié ni remords, / Tellement vous aimez le carnage et la mort, / Ô lutteurs éternels, ô frères implacables ! »"
+     ]
+    },
+    {
+     "titre": "Ce que ça montre",
+     "type": "texte",
+     "paras": [
+      "**L'homme est insondable.** Comme la mer, il a des profondeurs que personne ne connaît : on ne peut pas définir l'homme une fois pour toutes, car il reste un **mystère** pour lui-même.",
+      "**L'homme se reconnaît dans la nature.** Il ne la domine pas seulement : il s'y contemple. La mer lui renvoie son âme, son infini, son agitation. L'homme et la nature sont **frères**, non pas maître et objet.",
+      "**La violence fait partie de l'homme.** Les deux frères s'aiment et se battent, par goût du « carnage et de la mort ». Baudelaire voit dans l'homme un être **attiré par la destruction**, ce que confirme toute la vision des *Fleurs du mal* : l'homme est double, tiré vers l'idéal et vers le mal."
+     ]
+    },
+    {
+     "titre": "Usages",
+     "type": "cartes",
+     "items": [
+      {
+       "t": "Peut-on définir l'homme ?",
+       "d": "« Nul n'a sondé le fond de tes abîmes » : l'homme est un mystère, comme la mer."
+      },
+      {
+       "t": "L'homme est-il dans la nature ou hors d'elle ?",
+       "d": "Ni maître ni étranger : frère et rival de la mer."
+      },
+      {
+       "t": "L'homme est-il naturellement violent ?",
+       "d": "Homme et mer aiment « le carnage et la mort » : la violence est un penchant profond."
+      }
+     ]
+    },
+    {
+     "titre": "Limite",
+     "type": "texte",
+     "paras": [
+      "Le poème donne une **image**, pas une thèse : l'homme y est vu à travers une analogie poétique, qui suggère plus qu'elle ne démontre. Il faut l'appuyer sur un auteur (Freud pour la pulsion de mort, Pascal pour les abîmes de l'homme)."
+     ]
+    },
+    {
+     "titre": "Liens",
+     "type": "liens",
+     "items": [
+      {
+       "sens": "=",
+       "nom": "Pascal, Pensées (1670)",
+       "idee": "l'homme, abîme et énigme pour lui-même"
+      },
+      {
+       "sens": "=",
+       "nom": "Freud, Malaise dans la culture (1930)",
+       "idee": "la pulsion d'agression et de mort est en l'homme"
+      },
+      {
+       "sens": "≠",
+       "nom": "Descartes, Discours de la méthode (1637)",
+       "idee": "se rendre « comme maître et possesseur de la nature »"
       }
      ]
     }
