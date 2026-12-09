@@ -14471,6 +14471,423 @@
           ]
         }
       ]
+    },
+    {
+      "id": "effet-hawthorne-mayo",
+      "nom": "Effet Hawthorne et école des relations humaines",
+      "categorie": "societe",
+      "type": "Effet",
+      "annee": "1933",
+      "auteur": "Elton Mayo",
+      "accroche": "L'attention portée aux travailleurs et la cohésion du groupe social améliorent la productivité bien au-delà des seules incitations matérielles.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Elton Mayo** (1880-1949), psychologue et sociologue d'origine australienne professeur à Harvard, dirige entre **1924 et 1932** les célèbres enquêtes des usines **Hawthorne** de la Western Electric à Chicago, synthétisées dans *The Human Problems of an Industrial Civilization* (1933).",
+            "À l'époque, l'**organisation scientifique du travail** (**OST**) de **Frederick Taylor** (1911) conçoit l'ouvrier comme un individu isolé uniquement motivé par le salaire à la pièce. Les expériences de Hawthorne bouleversent cette vision mécanique."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Dans un atelier test, les chercheurs modifient l'éclairage et les pauses pour mesurer l'effet sur le rendement : la productivité augmente même lorsque l'éclairage revient à son niveau initial.",
+            "Mayo montre que les ouvrières se sentent **reconnues** et écoutées par la direction et les observateurs : cette attention transforme leur motivation.",
+            "Au sein de l'atelier, les salariés constituent une **organisation informelle** dotée de normes collectives qui régulent l'effort bien plus efficacement que la hiérarchie formelle."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'entreprise n'est pas qu'un assemblage de contrats individuels ou de postes techniques : c'est une **organisation sociale** où la reconnaissance du travail, le climat de confiance et la qualité du **dialogue social** déterminent l'engagement et la productivité."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Abraham Maslow (1943)",
+              "d": "La **pyramide des besoins** place l'appartenance, l'estime et l'accomplissement au-dessus de la seule sécurité matérielle."
+            },
+            {
+              "t": "Frederick Herzberg (1959)",
+              "d": "Distingue les facteurs d'**hygiène** (salaire, conditions) qui évitent l'insatisfaction des facteurs **moteurs** (reconnaissance, autonomie) qui créent la motivation."
+            },
+            {
+              "t": "George Akerlof et Janet Yellen (1990)",
+              "d": "La théorie du **don / contre-don** : un traitement perçu comme juste incite le salarié à fournir un effort supérieur."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les critiques soulignent que l'école des relations humaines peut servir à **psychologiser les conflits du travail** en négligeant les rapports de pouvoir, le partage de la valeur ajoutée et le rôle des syndicats. L'attention managériale ne compense pas durablement des salaires insuffisants ou une perte de sens."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Reconnaissance des élus du personnel",
+              "d": "Valoriser les mandats syndicaux comme des compétences managériales renforce la coopération plutôt que la conflictualité."
+            },
+            {
+              "t": "Crise du sens et télétravail",
+              "d": "La perte de collectif informel à distance peut fragiliser l'adhésion et la productivité."
+            },
+            {
+              "t": "Limites du néo-taylorisme numérique",
+              "d": "Dans les entrepôts ou les plateformes, le contrôle algorithmique permanent reproduit les impasses de l'OST."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "≠",
+              "nom": "Frederick Taylor (1911)",
+              "idee": "sépare conception et exécution et réduit la motivation au seul salaire"
+            },
+            {
+              "sens": "=",
+              "nom": "George Akerlof (1982)",
+              "idee": "le lien social dans l'entreprise fonctionne sur le don et la réciprocité"
+            },
+            {
+              "sens": "=",
+              "nom": "Blanche Segrestin et Armand Hatchuel (2012)",
+              "idee": "reconnaître les parties prenantes et le collectif de travail dans la gouvernance"
+            },
+            {
+              "sens": "≠",
+              "nom": "Karl Marx (1867)",
+              "idee": "le conflit capital-travail est structurel et ne se résout pas par le management"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tragedie-horizon-carney",
+      "nom": "La tragédie de l'horizon",
+      "categorie": "croissance",
+      "type": "Notion",
+      "annee": "2015",
+      "auteur": "Mark Carney",
+      "accroche": "Les acteurs financiers raisonnent sur des cycles de quelques années alors que les dommages climatiques majeurs se déploient sur plusieurs décennies, d'où un sous-investissement massif dans la transition.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Mark Carney**, alors gouverneur de la Banque d'Angleterre et président du Conseil de stabilité financière, prononce en septembre **2015** devant les assureurs de la Lloyd's à Londres le discours *Breaking the Tragedy of the Horizon*.",
+            "Il transpose à la finance la « tragédie des biens communs » : chaque acteur cherche un rendement rapide à court terme et néglige un **risque climatique** qui ne se matérialisera pleinement qu'après l'horizon de décision des dirigeants financiers et politiques."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'horizon des **marchés financiers** et des mandats politiques est court (2 à 5 ans pour les gérants d'actifs, 4 à 10 ans pour le cycle du crédit et les mandats électoraux).",
+            "Les coûts catastrophiques du **réchauffement climatique** (risques physiques, dépréciation d'actifs fossiles) surviennent à un horizon de **20 à 50 ans**.",
+            "En l'absence de prix du carbone ou de transparence obligatoire, la finance continue de financer les énergies fossiles et sous-évalue les **actifs échoués** (*stranded assets*).",
+            "Quand le choc de transition survient brutalement (changement réglementaire ou technologique), la réévaluation des actifs menace l'ensemble de la **stabilité financière**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La notion démontre pourquoi le **marché financier libre** ne peut pas, à lui seul, orienter les capitaux vers la décarbonation : la **myopie des marchés** empêche l'internalisation des externalités climatiques futures.",
+            "Même les investisseurs institutionnels de long terme (fonds de pension, fonds souverains) restent soumis à des critères de **rentabilité immédiate** et peinent à transformer leurs portefeuilles sans contrainte publique ni taxonomie claire."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les trois risques climatiques de Carney",
+              "d": "Il distingue les **risques physiques** (catastrophes), les **risques de transition** (politiques vertes dévalorisant le carbone) et les **risques de responsabilité** (procès contre les pollueurs)."
+            },
+            {
+              "t": "La création du NGFS (2017)",
+              "d": "Le Réseau pour le verdissement du système financier réunit les **banques centrales** pour intégrer des tests de résistance (*stress tests*) climatiques dans la supervision."
+            },
+            {
+              "t": "Les actifs échoués",
+              "d": "Réserves d'hydrocarbures ou centrales thermiques condamnées à perdre leur valeur avant la fin de leur durée de vie comptable."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La simple transparence d'information (reporting extra-financier, labels ESG) ne suffit pas si la rentabilité relative des énergies fossiles ou de secteurs comme la défense reste supérieure. De plus, les critères ESG manquent parfois de cohérence et peuvent servir d'affichage (*greenwashing*) sans modifier l'allocation réelle des flux de capitaux."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La finance durable et les fonds souverains",
+              "d": "Pourquoi même un fonds souverain réputé éthique comme celui de la Norvège garde une part verte modeste et reste exposé aux géants technologiques ou pétroliers."
+            },
+            {
+              "t": "Le rôle des banques centrales face au climat",
+              "d": "Débat sur le verdissement de la politique monétaire de la BCE face à la neutralité de marché."
+            },
+            {
+              "t": "Le financement de la transition énergétique",
+              "d": "Justifier la garantie publique, le prix du carbone ou la fiscalité verte face à l'insuffisance de l'investissement privé."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Nicholas Stern (2006)",
+              "idee": "le faible taux d'actualisation impose d'investir massivement dès aujourd'hui pour éviter un coût futur bien supérieur"
+            },
+            {
+              "sens": "=",
+              "nom": "Arthur Cecil Pigou (1920)",
+              "idee": "les externalités négatives exigent une intervention publique pour corriger le signal-prix"
+            },
+            {
+              "sens": "≠",
+              "nom": "Eugene Fama (1970)",
+              "idee": "l'efficience des marchés suppose que les prix intègrent déjà toute l'information disponible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desinflation-competitive-fitoussi",
+      "nom": "Désinflation compétitive et coût de la rigueur",
+      "categorie": "politiques",
+      "type": "Théorie",
+      "annee": "1993",
+      "auteur": "Jean-Paul Fitoussi, Olivier Blanchard, Robert Solow et al.",
+      "accroche": "Chercher à gagner des parts de marché par la modération salariale et la rigueur budgétaire détruit la demande intérieure et crée un chômage durable avant que la compétitivité ne se rétablisse, surtout si tous les voisins font de même.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Jean-Paul Fitoussi**, **Olivier Blanchard**, **Robert Solow** et plusieurs économistes de l'OFCE publient en **1993** *La Désinflation compétitive, le mark et les politiques budgétaires en Europe*.",
+            "L'ouvrage critique la stratégie menée en France depuis le tournant de la rigueur de 1983 (ancrage au mark allemand et désindexation des salaires), censée restaurer les marges des entreprises et les exportations au prix d'une austérité prolongée."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Pour abaisser les coûts de production sous ceux des concurrents, les salaires et la demande publique sont comprimés (ou la durée du travail allongée sans hausse de paie).",
+            "À court terme, la baisse du revenu disponible freine la **demande intérieure** et fait monter le **chômage**.",
+            "Les entreprises utilisent souvent l'allègement des coûts pour reconstituer leurs **marges** plutôt que pour baisser leurs prix à l'exportation.",
+            "Le chômage prolongé dégrade les qualifications des travailleurs (**effet d'hystérèse**), rendant le coût social de l'ajustement très élevé et durable."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La thèse révèle un **sophisme de composition** : si plusieurs économies européennes pratiquent simultanément la modération salariale (comme l'Allemagne dans les années 2000 puis l'Europe du Sud après 2010), personne ne gagne d'avantage relatif mais la **demande globale** du continent s'effondre.",
+            "Elle sert à nuancer les stratégies purement fondées sur la **compétitivité-prix** et l'abaissement du coût du travail en rappelant leur impact récessif sur la consommation et l'emploi."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les lois Hartz en Allemagne (2003-2005)",
+              "d": "L'Allemagne a regagné de la compétitivité-prix par la modération salariale et les mini-jobs, mais au prix d'un excédent commercial déséquilibrant la zone euro."
+            },
+            {
+              "t": "L'hystérèse du chômage (Blanchard et Summers, 1986)",
+              "d": "Un chômage conjoncturel causé par une politique restrictive finit par relever durablement le chômage structurel."
+            },
+            {
+              "t": "La compétitivité hors-prix (Porter)",
+              "d": "L'alternative consiste à monter en gamme par l'innovation et la qualité plutôt que de comprimer les coûts salariaux."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Dans une union monétaire sans dévaluation possible du taux de change, une dérive salariale persistante expose néanmoins les usines nationales aux délocalisations ou aux fermetures. La critique de Fitoussi porte sur la stratégie systématique et non coordonnée, pas sur l'intérêt ponctuel d'un compromis négocié pour sauver un site industriel."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les accords de compétitivité dans l'industrie",
+              "d": "L'accord entre Mercedes-Benz et IG Metall prolongeant le temps de travail de 35 à 37,5 heures sans hausse de salaire contre le maintien des usines."
+            },
+            {
+              "t": "Les politiques d'austérité en zone euro (2011-2014)",
+              "d": "La « dévaluation interne » imposée à l'Espagne ou à la Grèce a contracté le PIB avant de redresser les exportations."
+            },
+            {
+              "t": "Le débat français sur le coût du travail",
+              "d": "Arbitrage entre allègements de cotisations sociales (CICE) et montée en gamme technologique."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "la baisse des salaires nominaux contracte la demande effective et aggrave la récession"
+            },
+            {
+              "sens": "=",
+              "nom": "Michael Porter (1990)",
+              "idee": "la compétitivité durable vient de la différenciation et de l'innovation plutôt que des bas coûts"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1968)",
+              "idee": "flexibiliser les salaires et les marchés permet de ramener l'emploi à son niveau naturel"
+            },
+            {
+              "sens": "≠",
+              "nom": "Gerhard Schröder / lois Hartz (2003)",
+              "idee": "la modération salariale restaure l'attractivité industrielle et la croissance exportatrice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie-monde-wallerstein",
+      "nom": "Économie-monde et division centre-périphérie",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "1980",
+      "auteur": "Immanuel Wallerstein",
+      "accroche": "Le capitalisme mondial s'organise historiquement en un système hiérarchisé où un « centre » capte les activités à forte valeur ajoutée tandis que la « périphérie » fournit les matières premières et le travail bon marché.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "Le sociologue et historien **Immanuel Wallerstein** développe sa théorie du système-monde dans *Le Système du monde du XVe siècle à nos jours*, et la synthétise dans *Capitalisme et économie-monde* (**1980**).",
+            "S'inspirant de l'historien Fernand Braudel et des théoriciens de la dépendance, il critique la vision classique d'un commerce international mutuellement avantageux entre nations égales."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'**économie-monde** forme une division internationale du travail intégrée, sans pouvoir politique mondial unique.",
+            "Le **centre** (puissances industrielles et financières) concentre les monopoles technologiques, les places de négoce et les biens manufacturés ou financiers.",
+            "La **périphérie** est spécialisée dans l'exportation de **matières premières** agricoles, énergétiques ou minières à faible contenu technologique.",
+            "Une **semi-périphérie** (pays émergents industrialisés) sert de relais intermédiaire, permettant au centre de transférer une partie du surplus via l'échange inégal."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le modèle explique pourquoi les gains du **commerce mondial** restent très asymétriques : la volatilité des cours profite avant tout aux grands négociants et aux places financières du centre (Genève, Londres, New York) plutôt qu'aux pays producteurs de matières premières.",
+            "Il met en lumière la persistance des **rapports de force géopolitiques** dans l'accès aux ressources stratégiques (pétrole, cuivre, terres rares)."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La thèse Prebisch-Singer (1950)",
+              "d": "La **dégradation des termes de l'échange** enferme les exportateurs primaires lorsque les prix industriels croissent plus vite que ceux des produits bruts."
+            },
+            {
+              "t": "La géographie des négociants de matières premières",
+              "d": "Quelques multinationales européennes ou suisses (Trafigura, Glencore, Vitol) réalisent des profits records en arbitrant la volatilité entre zones productrices et consommatrices."
+            },
+            {
+              "t": "La « reprimarisation » des émergents (Pierre Salama)",
+              "d": "Le retour vers les exportations minières ou agricoles fragilise la croissance à long terme de pays comme le Brésil."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La hiérarchie centre-périphérie n'est pas figée : plusieurs pays asiatiques (Corée du Sud, Taïwan, puis Chine) ont réussi à remonter les chaînes de valeur grâce à l'éducation et à des politiques industrielles actives. De plus, les pays producteurs de ressources stratégiques comme les métaux critiques disposent aujourd'hui d'un pouvoir de marché inédit."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les profits records du négoce mondial",
+              "d": "Les maisons de négoce (Trafigura, Glencore) captent des milliards de dollars grâce à la volatilité du pétrole et du cuivre."
+            },
+            {
+              "t": "La compétition pour les métaux critiques",
+              "d": "La dépendance des industries occidentales aux minerais raffinés et aux terres rares."
+            },
+            {
+              "t": "L'industrialisation par substitution aux importations",
+              "d": "Comprendre les stratégies d'émancipation économique des pays du Sud."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Raúl Prebisch (1950)",
+              "idee": "le commerce centre-périphérie dégrade les termes de l'échange des pays primaires"
+            },
+            {
+              "sens": "=",
+              "nom": "Karl Marx (1867)",
+              "idee": "le commerce extérieur et les matières premières bon marché soutiennent le taux de profit du capital"
+            },
+            {
+              "sens": "≠",
+              "nom": "David Ricardo (1817)",
+              "idee": "la spécialisation selon les avantages comparatifs profite à tous les pays qui échangent"
+            },
+            {
+              "sens": "≠",
+              "nom": "Adam Smith (1776)",
+              "idee": "le libre-échange et la division internationale du travail enrichissent l'ensemble des nations"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
