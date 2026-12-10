@@ -14888,6 +14888,313 @@
           ]
         }
       ]
+    },
+    {
+      "id": "monnaie-souverainete-aglietta-orlean",
+      "nom": "La monnaie, institution sociale et souveraineté",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1982",
+      "auteur": "Michel Aglietta et André Orléan",
+      "accroche": "La monnaie n'est pas un simple voile technique facilitant le troc : c'est une institution sociale fondée sur la confiance qui incarne la souveraineté d'une communauté de paiement.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Michel Aglietta et André Orléan**, *La Violence de la monnaie* (1982), puis *La Monnaie entre violence et confiance* (2002).",
+            "Contre la tradition néoclassique qui réduit la monnaie à un instrument neutre inventé pour surmonter les coûts du **troc**, les deux économistes de l'école de la **régulation** s'appuient sur l'anthropologie (René Girard, Marcel Mauss) pour montrer que la monnaie est première : elle fonde l'échange marchand en canalisant la rivalité mimétique autour d'un étalon commun accepté par tous."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Désir mimétique et crise potentielle** : sans règle commune, les agents se disputent la richesse et la liquidité, ce qui menace la cohésion de la société marchande.",
+            "**L'élection d'une unité de compte légitime** : la collectivité reconnaît une monnaie commune garantie par une autorité souveraine (État, banque centrale), qui transforme les dettes privées en créances sociales acceptées.",
+            "**Le triptyque de la confiance** : cette légitimité repose sur trois piliers — la confiance **méthodique** (les paiements fonctionnent au quotidien), **hiérarchique** (la banque centrale garantit la liquidité et la convertibilité) et **éthique** (la monnaie respecte les valeurs et l'intérêt général de la communauté)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La monnaie est un attribut de **souveraineté politique et géopolitique**, jamais une simple marchandise privée. Abandonner ses infrastructures de paiement ou sa monnaie à des acteurs privés ou étrangers (réseaux de cartes américains, stablecoins, dollarisation) fragilise l'autonomie d'un espace politique, tandis qu'une monnaie publique numérique garantit l'accès de tous à la monnaie centrale."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La monnaie comme créance sociale (Ruffini)",
+              "d": "Toute monnaie moderne repose sur une **chaîne de confiance** : les dépôts bancaires valent par la promesse de convertibilité en monnaie centrale."
+            },
+            {
+              "t": "L'euro, « monnaie sans État » (Eichengreen)",
+              "d": "Sans **union budgétaire** ni souveraineté politique pleine, la monnaie unique reste vulnérable en temps de crise face au dollar."
+            },
+            {
+              "t": "La géopolitique des paiements",
+              "d": "Le contrôle des réseaux (SWIFT, Visa, Mastercard) et des **MNBC** (euro numérique, e-yuan) devient un levier de puissance internationale."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'approche institutionnaliste explique mal les déterminants de court terme de l'inflation ou de la création de crédit bancaire. Elle sous-estime parfois le dynamisme de l'innovation privée lorsque les services publics de paiement tardent à répondre aux nouveaux usages numériques."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le projet d'euro numérique de la BCE",
+              "d": "Créer une monnaie centrale accessible au grand public pour réduire la dépendance aux réseaux privés américains (Visa, Mastercard)."
+            },
+            {
+              "t": "La dollarisation en Amérique latine",
+              "d": "Adopter le dollar (Équateur, Salvador) stabilise parfois les prix à court terme mais prive l'État de sa souveraineté monétaire."
+            },
+            {
+              "t": "L'essor des cryptomonnaies et stablecoins",
+              "d": "Des actifs privés qui prétendent contourner les banques centrales mais restent exposés aux crises de confiance faute de prêteur en dernier ressort."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Pierre-Bruno Ruffini (1996)",
+              "idee": "la monnaie moderne est une monnaie de crédit fondée sur la confiance institutionnelle"
+            },
+            {
+              "sens": "=",
+              "nom": "Karl Polanyi (1944)",
+              "idee": "la monnaie est une marchandise fictive qui doit être encastrée dans des institutions publiques"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1976)",
+              "idee": "supprimer le monopole public et mettre les monnaies privées en concurrence"
+            },
+            {
+              "sens": "≠",
+              "nom": "Carl Menger (1892)",
+              "idee": "la monnaie émerge spontanément du marché pour réduire les coûts de transaction, sans État"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "souverainete-monetaire-aglietta-orlean",
+      "nom": "Monnaie, confiance et souveraineté",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1982",
+      "auteur": "Michel Aglietta et André Orléan",
+      "accroche": "La monnaie n'est pas un simple voile technique facilitant le troc : c'est une institution politique fondée sur la confiance et la souveraineté collective.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Michel Aglietta et André Orléan**, *La Violence de la monnaie* (1982), prolongé par *La Monnaie souveraine* (1998, dir.) et *La Monnaie. Entre violence et confiance* (2002).",
+            "À l'encontre de l'approche **fonctionnaliste** néoclassique, qui fait naître la monnaie du troc pour réduire les coûts de transaction, Aglietta et Orléan proposent une approche **institutionnaliste** : la monnaie précède le marché et permet de canaliser la rivalité mimétique entre individus en fondant une **communauté de paiement**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Dans une société marchande décentralisée, la concurrence pour la richesse engendre une **rivalité mimétique** et un risque de crise permanente.",
+            "L'émergence d'une **monnaie commune**, garantie par une autorité souveraine (l'État et sa banque centrale), fixe une **unité de compte** reconnue par tous et pacifie les échanges.",
+            "La valeur de la monnaie repose alors sur trois formes de **confiance** : méthodique (habitude des paiements quotidiens), hiérarchique (garantie de la banque centrale comme prêteur en dernier ressort) et éthique (adhésion aux valeurs politiques de la communauté)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une monnaie ne tient jamais par sa seule utilité technique : elle incarne la **souveraineté** du groupe qui l'émet et se fragilise dès que la **confiance hiérarchique ou éthique** se fissure (hyperinflation, dollarisation, crise des dettes souveraines). Cela explique pourquoi le contrôle des **infrastructures de paiement** (comme le lancement d'un **euro numérique** face aux réseaux privés américains) et le lien entre monnaie et État restent des enjeux géopolitiques majeurs."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Confiance méthodique, hiérarchique et éthique",
+              "d": "Dans *La Monnaie. Entre violence et confiance* (2002), les deux auteurs distinguent la routine des paiements, la tutelle de la banque centrale et la légitimité politique."
+            },
+            {
+              "t": "La monnaie comme bien public",
+              "d": "Contrairement aux cryptoactifs ou aux monnaies privées concurrentes, la monnaie officielle assure l'**unicité de l'unité de compte** et l'inclusion de tous les agents."
+            },
+            {
+              "t": "Crise monétaire et perte de souveraineté",
+              "d": "Lorsque la confiance éthique disparaît, les agents fuient vers une devise étrangère (**dollarisation** en Amérique latine) et l'État perd son instrument de politique économique."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'approche institutionnaliste explique mal à elle seule les arbitrages quantitatifs de **politique monétaire** au quotidien (niveau des taux directeurs, cible d'inflation). De plus, l'histoire montre que des **monnaies privées ou marchandes** (lettres de change médiévales, systèmes de paiement numériques) peuvent coexister durablement avec la monnaie publique tant que la convertibilité au pair reste assurée."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'euro numérique et la souveraineté européenne",
+              "d": "Créer une monnaie numérique de banque centrale pour ne pas abandonner les paiements quotidiens aux réseaux privés américains (Visa, Mastercard)."
+            },
+            {
+              "t": "La crise de la zone euro (2010-2012)",
+              "d": "L'euro est une « monnaie sans État » dont la confiance hiérarchique a vacillé jusqu'à l'intervention de la BCE (« Whatever it takes »)."
+            },
+            {
+              "t": "L'essor du bitcoin et des stablecoins",
+              "d": "Illustration des limites d'actifs dépourvus de garantie souveraine et d'ancrage politique pour devenir une véritable monnaie."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Karl Polanyi (1944)",
+              "idee": "la monnaie est une institution sociale encastrée dans la société, pas une simple marchandise"
+            },
+            {
+              "sens": "=",
+              "nom": "Barry Eichengreen (2011)",
+              "idee": "sans État ni union budgétaire, une monnaie internationale reste vulnérable"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1976)",
+              "idee": "défend au contraire la dénationalisation et la concurrence des monnaies privées"
+            },
+            {
+              "sens": "≠",
+              "nom": "Aristote",
+              "idee": "définit la monnaie par ses trois fonctions instrumentales (compte, échange, réserve)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biais-mesure-ipc-boskin",
+      "nom": "Biais de mesure de l'inflation (rapport Boskin)",
+      "categorie": "monnaie",
+      "type": "Effet",
+      "annee": "1996",
+      "auteur": "Michael Boskin",
+      "accroche": "L'indice des prix à la consommation (IPC) repose sur des conventions statistiques qui peuvent surestimer l'inflation officielle par rapport à l'évolution réelle du coût de la vie.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Michael Boskin** (dir.), *Toward a More Accurate Measure of the Cost of Living* (**Rapport Boskin** au Sénat américain, 1996).",
+            "Chargée d'évaluer la fiabilité de l'indice des prix à la consommation (IPC) servant à indexer les retraites et les barèmes fiscaux aux États-Unis, la commission présidée par l'économiste de Stanford estime que l'IPC surestime l'inflation réelle d'environ **1,1 point par an**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Biais de substitution** : lorsque le prix d'un bien augmente, les ménages le remplacent par un substitut moins cher, mais un panier fixe à pondérations figées ignore cet ajustement.",
+            "**Biais de circuits de distribution et d'effet qualité** : l'indice capte tardivement le passage vers des enseignes moins chères (hard-discount, commerce en ligne) et peine à déduire les gains de **qualité** (ordinateurs, voitures, santé) de la hausse des prix affichés.",
+            "**Biais des nouveaux produits** : les innovations mettent du temps à entrer dans le panier de référence alors que leur prix baisse fortement au début de leur diffusion."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La mesure du **pouvoir d'achat** et de l'**inflation** n'est pas une donnée brute neutre : elle dépend de conventions statistiques (panier représentatif, effet qualité, prise en compte ou non des loyers fictifs). En dissertation, le rapport Boskin permet de montrer que les instituts statistiques tendent à intégrer des améliorations qualitatives invisibles pour les ménages, creusant ainsi l'écart entre **inflation mesurée** et **inflation ressentie**."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'indexation des dépenses publiques",
+              "d": "Aux États-Unis, surestimer l'IPC de 1 point gonfle mécaniquement les pensions publiques indexées et creuse le déficit budgétaire."
+            },
+            {
+              "t": "L'effet qualité et les prix hédoniques",
+              "d": "Les statisticiens ajustent le prix des biens technologiques selon leurs performances : un smartphone vendu plus cher peut apparaître en baisse de prix réel."
+            },
+            {
+              "t": "L'inflation ressentie et les achats fréquents",
+              "d": "Les ménages jugent l'inflation sur les dépenses visibles et récurrentes (alimentation, carburant) et non sur le panier moyen pondéré."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "À l'inverse, de nombreux économistes soulignent que l'IPC et la comptabilité nationale peuvent **sous-estimer** la perte de pouvoir d'achat ressentie par les classes moyennes et populaires. L'inclusion des **loyers fictifs** des propriétaires dans le revenu disponible ou la faible prise en compte de la hausse des **dépenses pré-engagées** (loyers, énergie, assurances) masquent les difficultés budgétaires des ménages les plus contraints."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le débat français sur le pouvoir d'achat",
+              "d": "Expliquer pourquoi le niveau de vie mesuré par l'Insee progresse sur longue période alors qu'une majorité de ménages déclare perdre du pouvoir d'achat."
+            },
+            {
+              "t": "La désindexation des salaires et retraites",
+              "d": "Montrer les enjeux budgétaires et sociaux du choix de l'indice d'indexation (IPC hors tabac, indice des prix des ménages modestes)."
+            },
+            {
+              "t": "La comparaison internationale des niveaux de vie",
+              "d": "Rappeler les limites méthodologiques des comparaisons de PIB réel lorsque la structure des services publics gratuits diffère."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "≠",
+              "nom": "Régis Bigot (2008)",
+              "idee": "met en avant les « dépenses contraintes » qui étranglent le pouvoir d'achat réel malgré la hausse statistique du niveau de vie"
+            },
+            {
+              "sens": "=",
+              "nom": "Ernst Engel (1857)",
+              "idee": "montre que la structure du panier de consommation varie fortement selon le revenu"
+            },
+            {
+              "sens": "=",
+              "nom": "Joseph Stiglitz, Amartya Sen et Jean-Paul Fitoussi (2009)",
+              "idee": "critiquent les limites des indicateurs agrégés (PIB, moyennes) pour mesurer le bien-être ressenti"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

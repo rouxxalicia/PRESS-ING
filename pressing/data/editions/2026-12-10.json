@@ -1,0 +1,1157 @@
+{
+ "date": "2026-12-10",
+ "cards": [
+  {
+   "id": "2026-12-10-esh-1",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/la-fed-va-de-nouveau-a-l-encontre-de-donald-trump-en-augmentant-ses-taux-d-interet-d-un-quart-de-point-20261209",
+   "minutes": 3,
+   "titre": "La Fed relève ses taux face à l'inflation et défie Donald Trump",
+   "dossier": "politique-monetaire-fed-warsh",
+   "suite": "La Réserve fédérale relève ses taux directeurs d'un quart de point, entre 4 % et 4,25 %, malgré les pressions de Donald Trump.",
+   "faits": "Le 9 décembre 2026, la Réserve fédérale américaine (Fed) a relevé ses taux directeurs d'un quart de point de pourcentage, les portant dans une fourchette de 4 % à 4,25 %. Cette décision, prise à l'unanimité des douze membres votants sous la présidence de Kevin Warsh, constitue la deuxième hausse de l'année après celle de septembre. La banque centrale entend contenir une inflation annualisée de 4,3 %, toujours très supérieure à sa cible de 2 %, et a laissé entendre que d'autres hausses pourraient suivre en 2027. Cette hausse des prix tient notamment à des chocs d'offre liés aux droits de douane américains, au renchérissement de l'énergie provoqué par la guerre au Moyen-Orient et aux investissements massifs dans l'intelligence artificielle. Donald Trump a vivement attaqué l'institution sur Truth Social, l'accusant de vouloir « tuer l'économie » et réclamant des taux nettement plus bas.",
+   "enjeux": "Ce bras de fer illustre directement la question de l'**indépendance des banques centrales** face au pouvoir politique. Alors que le cycle électoral incite l'exécutif à privilégier la croissance à court terme et à alléger la charge de la dette publique, la Fed défend sa **crédibilité anti-inflationniste** pour éviter le désancrage des anticipations. L'épisode montre aussi la difficulté d'une **politique monétaire restrictive** face à une **inflation importée** ou par les coûts, sur laquelle les taux d'intérêt n'agissent qu'indirectement en freinant la demande globale. Ce durcissement monétaire aux États-Unis risque enfin d'attirer les capitaux internationaux, d'apprécier le dollar et de contraindre les autres banques centrales, dont la BCE.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/orig/2026/12/09/ded872bb9113eb0b2c6a1cd591a477e1d8669318c09156cc1ac72e1dabf528e3.JPG",
+    "alt": "Façade du siège de la Réserve fédérale américaine à Washington",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/conjoncture/la-fed-va-de-nouveau-a-l-encontre-de-donald-trump-en-augmentant-ses-taux-d-interet-d-un-quart-de-point-20261209"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Finn Kydland et Edward Prescott",
+     "ouvrage": "« Les règles plutôt que la discrétion »",
+     "annee": "1977",
+     "ref": "incoherence-temporelle",
+     "cours": "1A-hpe",
+     "texte": "Kydland et Prescott montrent que les politiques discrétionnaires souffrent d'**incohérence temporelle** : si un gouvernement contrôle la monnaie, les agents anticipent qu'il cédera à la tentation inflationniste, ce qui détruit sa crédibilité sans gain durable d'emploi. Il faut donc confier la politique monétaire à une **banque centrale indépendante** guidée par des règles stables. Sur cette actu, cette théorie justifie le choix unanime de la Fed de relever ses taux malgré les pressions de Donald Trump, et peut être mobilisée sur tout sujet portant sur le statut des banques centrales."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "preference-liquidite-keynes",
+     "cours": "1A-monnaie",
+     "texte": "Keynes montre que la monnaie peut être demandée pour elle-même (**préférence pour la liquidité**) et que le **taux d'intérêt** fixe le coût du capital, qui commande à son tour l'**investissement** et l'emploi : la monnaie n'est donc pas neutre. En relevant ses taux à 4 %-4,25 % face à une inflation d'origine en partie exogène, la Fed prend le risque de freiner l'accumulation productive et l'activité réelle. À mobiliser pour nuancer une politique monétaire trop restrictive lorsque la hausse des prix vient de chocs d'offre."
+    }
+   ],
+   "notions": [
+    [
+     "Indépendance de la banque centrale",
+     "Autonomie institutionnelle et opérationnelle garantissant que les décisions monétaires échappent aux pressions électorales de l'exécutif."
+    ],
+    [
+     "Incohérence temporelle",
+     "Décalage entre une politique annoncée comme anti-inflationniste et l'incitation ultérieure d'un pouvoir politique à relancer par l'inflation surprise."
+    ],
+    [
+     "Taux directeur",
+     "Taux d'intérêt fixé par la banque centrale auquel les banques commerciales se refinancent, qui influence l'ensemble des conditions de crédit."
+    ],
+    [
+     "Inflation par les coûts",
+     "Hausse générale des prix déclenchée par le renchérissement des intrants (énergie, droits de douane) plutôt que par un excès de demande."
+    ]
+   ],
+   "sujets": [
+    "L'indépendance des banques centrales est-elle toujours souhaitable ?",
+    "La politique monétaire suffit-elle à juguler une inflation d'origine exogène ?"
+   ],
+   "anki": [
+    {
+     "q": "Niveau des taux directeurs de la Fed après la hausse de décembre 2026 et taux d'inflation visé",
+     "r": "Fourchette de C{4 % à 4,25 %} (hausse de C{0,25 point}) pour contrer une inflation à C{4,3 %}, contre une cible de C{2 %}.\n→ Accroche pour un sujet sur l'indépendance de la banque centrale : A{Kydland et Prescott}, O{« Les règles plutôt que la discrétion »} (D{1977}) montrent qu'une banque centrale autonome garantit la B{crédibilité} face aux pressions politiques."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-esh-2",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/economie/5206618453387/face-a-visa-et-mastercard-leurope-degaine-son-euro-numerique",
+   "minutes": 3,
+   "titre": "Euro numérique : accord européen pour bâtir une alternative à Visa et Mastercard",
+   "dossier": "euro-numerique",
+   "faits": "Dans la nuit du 9 au 10 décembre 2026, le Parlement européen et les États membres de l'Union européenne ont conclu un accord politique sur le cadre législatif de l'euro numérique. Ce projet porté par la Banque centrale européenne (BCE) prévoit une phase de tests dès 2027 avant un lancement visé pour 2029. Cette forme électronique de la monnaie unique aura exactement la même valeur que les pièces et billets et permettra de payer en ligne, en magasin ou entre particuliers, y compris hors ligne. L'accord protège parallèlement l'usage des espèces et prévoit un plafond de détention afin d'éviter une fuite des dépôts des banques commerciales. Pour Christine Lagarde, l'objectif est de réduire la dépendance de la zone euro aux réseaux privés américains comme Visa, Mastercard, PayPal ou Apple Pay.",
+   "enjeux": "L'euro numérique illustre le passage d'une approche purement technique des paiements à une logique de **souveraineté monétaire** et géopolitique. En créant une **monnaie numérique de banque centrale** (MNBC) de détail accessible gratuitement pour les services de base, la BCE veut éviter que les données et les infrastructures transactionnelles européennes restent captées par un duopole privé étranger. L'équilibre financier est toutefois délicat : une substitution massive de dépôts bancaires vers la monnaie centrale réduirait la capacité d'intermédiation et de crédit des banques commerciales en temps de crise, ce qui justifie l'instauration de **plafonds de détention**. Le projet pose enfin la question de l'acceptation citoyenne face aux craintes pour la vie privée et au maintien du cash.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/12/10/a-euro-logo-sculpture-stands-in-front-the-headquarters-of-the-european-central-bank-ecb-in-frankfurt-1796887857_467869c45a1b65a7869c45a1b4e786v_.jpg",
+    "alt": "Sculpture du symbole de l'euro devant le siège de la Banque centrale européenne à Francfort",
+    "credit": "La Tribune",
+    "source": "https://www.latribune.fr/article/economie/5206618453387/face-a-visa-et-mastercard-leurope-degaine-son-euro-numerique"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Michel Aglietta et André Orléan",
+     "ouvrage": "La Violence de la monnaie",
+     "annee": "1982",
+     "ref": "souverainete-monetaire-aglietta-orlean",
+     "cours": "1A-monnaie",
+     "texte": "Aglietta et Orléan montrent que la monnaie est une institution qui pacifie la rivalité entre individus et fonde une **communauté de paiement** : elle incarne la **souveraineté** du groupe qui l'émet. Sur cette actu, cet ancrage institutionnel explique pourquoi l'UE ne peut déléguer durablement l'infrastructure des paiements quotidiens à des opérateurs privés américains sans affaiblir sa souveraineté politique. À mobiliser dans tout sujet sur la nature politique de la monnaie, les MNBC ou la concurrence des cryptoactifs."
+    },
+    {
+     "nom": "Barry Eichengreen",
+     "ouvrage": "Un privilège exorbitant. Le déclin du dollar et l'avenir du système monétaire international",
+     "annee": "2011",
+     "ref": "privilege-exorbitant-eichengreen",
+     "cours": "2A-05-smi-change",
+     "texte": "Eichengreen rappelle que l'euro demeure une « **monnaie sans État** » : sans union budgétaire ni marché unifié de dette sûre, il ne peut rivaliser pleinement avec le **privilège exorbitant** du dollar. L'accord sur l'euro numérique renforce l'autonomie des paiements internes de détail, mais il ne corrige pas à lui seul les faiblesses structurelles de la gouvernance budgétaire européenne. À mobiliser pour nuancer la portée internationale d'une réforme purement technique des moyens de paiement."
+    }
+   ],
+   "notions": [
+    [
+     "Monnaie numérique de banque centrale (MNBC)",
+     "Monnaie émise directement sous forme électronique par la banque centrale, constituant une créance sûre sur l'institut d'émission."
+    ],
+    [
+     "Souveraineté monétaire",
+     "Capacité d'un État ou d'une union monétaire à maîtriser l'émission, l'unité de compte et les infrastructures de paiement sur son territoire."
+    ],
+    [
+     "Désintermédiation bancaire",
+     "Contournement des banques commerciales lorsque les agents placent leurs liquidités ou empruntent directement hors du bilan bancaire."
+    ]
+   ],
+   "sujets": [
+    "La monnaie est-elle avant tout un instrument technique ou un attribut de souveraineté ?",
+    "L'euro numérique peut-il renforcer le rôle international de la monnaie unique ?"
+   ],
+   "anki": [
+    {
+     "q": "Calendrier prévu de l'euro numérique après l'accord européen de décembre 2026",
+     "r": "Tests à partir de D{2027} et lancement visé en D{2029}, avec plafond de détention pour protéger les banques.\n→ Illustre la souveraineté monétaire européenne face à Visa et Mastercard : A{Aglietta et Orléan}, O{La Violence de la monnaie} (D{1982}) montrent que la monnaie fonde une B{communauté de paiement} politique."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-esh-3",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/economie/droits-de-douane-quotas-fermeture-de-son-marche-l-europe-sort-l-artillerie-lourde-contre-la-concurrence-chinoise-deloyale-20261209",
+   "minutes": 3,
+   "titre": "L'UE dévoile un arsenal commercial rapide contre la concurrence chinoise",
+   "dossier": "defense-commerciale-ue-chine",
+   "faits": "Le 9 décembre 2026, les commissaires européens Stéphane Séjourné et Maroš Šefčovič ont présenté un nouveau train de mesures commerciales baptisé « DiversifyEU » pour contrer les pratiques jugées déloyales et les surcapacités chinoises. Ce dispositif prévoit un mécanisme d'urgence permettant d'imposer rapidement des droits de douane, des quotas ou des restrictions de marché sans attendre de longues enquêtes. Bruxelles vise en priorité les secteurs où les dépendances européennes envers Pékin sont critiques, comme les aimants permanents, les batteries au lithium, les onduleurs ou les semi-conducteurs. La Commission pointe également les risques sécuritaires liés aux véhicules connectés chinois, après la découverte en Norvège de données d'itinéraires militaires enregistrées par des voitures Deepal louées à des soldats. Pékin a dénoncé ces projets et promis de défendre ses intérêts commerciaux.",
+   "enjeux": "Ce tournant confirme l'abandon progressif de la naïveté libre-échangiste européenne au profit d'un **protectionnisme stratégique** et sécuritaire. Face aux subventions massives de l'État chinois et à la montée en gamme technologique de Pékin, l'UE cherche à préserver sa **base industrielle** et à réduire ses **vulnérabilités géopolitiques** sur des intrants clés de la transition écologique et numérique. Toutefois, ce durcissement expose les industriels européens en aval à un renchérissement de leurs composants importés et à des mesures de **rétorsion commerciale** de Pékin. L'efficacité de cet arsenal dépend aussi de la capacité des Vingt-Sept à surmonter leurs intérêts divergents entre pays exportateurs et partisans d'une préférence européenne.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/2d944b2299c666a935d837fa33fd6a3aced3ebda7a7538f20fd4063de551fade.jpg",
+    "alt": "Stéphane Séjourné et Maroš Šefčovič lors de la présentation du plan commercial européen à Bruxelles",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/economie/droits-de-douane-quotas-fermeture-de-son-marche-l-europe-sort-l-artillerie-lourde-contre-la-concurrence-chinoise-deloyale-20261209"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "Friedrich List",
+     "ouvrage": "Système national d'économie politique",
+     "annee": "1841",
+     "ref": "protectionnisme-educateur",
+     "cours": "1A-inegalites-developpement",
+     "texte": "List défend le **protectionnisme éducateur**, qui consiste à protéger temporairement les industries stratégiques et naissantes face à un concurrent plus avancé jusqu'à ce qu'elles deviennent compétitives. Sur cette actu, son cadre légitime la mise en place d'outils européens rapides pour empêcher les surcapacités subventionnées chinoises d'étouffer les filières européennes des batteries ou des aimants permanents. À mobiliser pour justifier une politique industrielle ciblée, tout en rappelant que la protection doit rester temporaire."
+    },
+    {
+     "nom": "Joseph François et Laura Baughman",
+     "ouvrage": "The Unintended Consequences of US Steel Import Tariffs",
+     "annee": "2003",
+     "ref": "effets-pervers-protectionnisme",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "François et Baughman montrent que les droits de douane américains sur l'acier en 2002 ont détruit environ 200 000 emplois dans les industries utilisatrices d'acier, soit davantage que l'ensemble des effectifs de la sidérurgie protégée. Sur le plan DiversifyEU, ce résultat alerte sur le coût caché d'une fermeture rapide du marché aux **intrants intermédiaires** chinois (aimants, onduleurs, semi-conducteurs), qui renchérit la production européenne en aval. À mobiliser pour nuancer les effets nets du protectionnisme sur la compétitivité et l'emploi."
+    }
+   ],
+   "notions": [
+    [
+     "Protectionnisme stratégique",
+     "Recours ciblé aux barrières tarifaires, quotas ou subventions pour capter ou défendre des secteurs à rendements croissants et enjeux de souveraineté."
+    ],
+    [
+     "Dumping",
+     "Pratique consistant à exporter un bien en dessous de son coût de production ou de son prix domestique, souvent grâce à des subventions publiques."
+    ],
+    [
+     "Intrant intermédiaire",
+     "Bien ou composant importé utilisé par une entreprise nationale dans son propre processus de fabrication."
+    ],
+    [
+     "Dépendance stratégique",
+     "Situation dans laquelle une économie ne peut se passer d'un fournisseur étranger concentrant l'offre d'un bien critique."
+    ]
+   ],
+   "sujets": [
+    "L'Union européenne doit-elle renoncer au libre-échange face aux subventions chinoises ?",
+    "Le protectionnisme protège-t-il vraiment l'industrie nationale ?"
+   ],
+   "anki": [
+    {
+     "q": "Effet chiffré des droits de douane américains sur l'acier de 2002 selon François et Baughman (2003)",
+     "r": "Environ C{200 000} emplois détruits dans les industries utilisatrices d'acier, plus que l'effectif total de la sidérurgie américaine.\n→ Montre le coût caché du protectionnisme sur les intrants dans le débat sur le plan DiversifyEU : A{François et Baughman}, O{The Unintended Consequences of US Steel Import Tariffs} (D{2003}) alertent contre le renchérissement des B{chaînes de valeur} en aval."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-esh-4",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html",
+   "minutes": 3,
+   "titre": "Les catastrophes naturelles atteignent un coût record de 7,3 milliards d'euros en France en 2026",
+   "dossier": "cout-climatique-france",
+   "faits": "Selon les estimations publiées le 9 décembre 2026 par le ministère de l'Économie et la Caisse centrale de réassurance, le coût des catastrophes naturelles en France atteint un record historique d'environ 7,3 milliards d'euros en 2026, près du double du précédent pic de 2022. La sécheresse représente l'essentiel de cette facture, entre 5,9 et 6,7 milliards d'euros (environ 6 milliards selon Bercy), en raison du phénomène de retrait-gonflement des argiles qui fissure durablement les maisons individuelles. Les inondations pèsent pour leur part près de 1,3 milliard d'euros sur l'année. Face à l'ampleur exceptionnelle des sinistres, le régime français d'indemnisation des catastrophes naturelles (CatNat) a dû faire appel à la garantie financière de l'État, une première depuis 1999.",
+   "enjeux": "Cette facture record matérialise le passage du risque climatique du long terme au **coût macroéconomique immédiat** et budgétaire. L'activation de la garantie de l'État révèle les limites des mécanismes privés et mutualisés d'assurance lorsque les sinistres deviennent systémiques et récurrents, faisant peser sur les **finances publiques** une dette écologique implicite. Au-delà de l'indemnisation, le phénomène met en évidence l'insuffisance des investissements d'**adaptation** et de prévention par rapport au coût de la réparation. Il pose aussi un défi d'équité territoriale et sociale face à la hausse inévitable des primes d'assurance et au risque d'inassurabilité de certaines zones.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/09/644/0/5574/2787/644/322/60/0/a758b1e_upload-1-x8jwi1qz0vae-afp-20260223-98mb8rh-v1-highres-franceweatherflood.jpg",
+    "alt": "Zone inondée en France illustrant l'ampleur des dégâts climatiques en 2026",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Arthur Cecil Pigou",
+     "ouvrage": "L'Économie du bien-être",
+     "annee": "1920",
+     "ref": "externalites-pigou",
+     "cours": "2A-03-gouvernance",
+     "texte": "Pigou montre que les **défaillances de marché**, notamment les **externalités négatives** liées aux émissions et la sous-fourniture d'assurance face aux risques collectifs, justifient l'intervention de l'État. Ici, l'activation de la garantie publique sur le régime CatNat prouve que le marché assurantiel seul ne peut absorber des dommages climatiques systémiques, tandis que l'absence d'internalisation complète du coût carbone alourdit la facture future. À mobiliser pour articuler régulation climatique, taxe pigouvienne et rôle de l'État assureur en dernier ressort."
+    },
+    {
+     "nom": "Nicholas Stern",
+     "ouvrage": "Rapport Stern sur l'économie du changement climatique",
+     "annee": "2006",
+     "ref": "cout-inaction-climatique-stern",
+     "texte": "Stern démontre que le **coût de l'inaction climatique** excède très largement celui d'une action préventive précoce, à condition d'adopter un **taux d'actualisation** faible accordant du poids aux générations futures. Les 7,3 milliards d'euros de dommages enregistrés en France en 2026 illustrent concrètement cette perte de richesse et de capital physique lorsque l'atténuation et l'adaptation tardent. À mobiliser comme exemple chiffré dans toute dissertation sur la soutenabilité et l'arbitrage intertemporel."
+    }
+   ],
+   "notions": [
+    [
+     "Externalité négative",
+     "Effet néfaste d'une activité économique sur le bien-être d'autres agents ou l'environnement sans compensation monétaire par le marché."
+    ],
+    [
+     "État assureur en dernier ressort",
+     "Intervention financière de la puissance publique pour couvrir des risques catastrophiques ou systémiques que le secteur privé ne peut assumer."
+    ],
+    [
+     "Coût de l'inaction",
+     "Ensemble des pertes économiques, matérielles et humaines provoquées par le report des politiques d'atténuation et d'adaptation climatiques."
+    ]
+   ],
+   "sujets": [
+    "Le changement climatique remet-il en cause le rôle économique de l'État ?",
+    "L'adaptation au changement climatique est-elle soutenable financièrement ?"
+   ],
+   "anki": [
+    {
+     "q": "Coût record des catastrophes naturelles en France en 2026 et part liée à la sécheresse",
+     "r": "C{7,3 Md€} au total (dont C{5,9 à 6,7 Md€} pour la sécheresse des sols argileux et C{1,3 Md€} pour les inondations), déclenchant la garantie de l'État pour la première fois depuis D{1999}.\n→ Accroche pour un sujet sur le climat ou l'État : A{Nicholas Stern}, O{Rapport Stern} (D{2006}) montre que le B{coût de l'inaction} dépasse celui de la prévention."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-esh-5",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/le-pouvoir-d-achat-est-il-bien-mesure_09-12-2026",
+   "minutes": 3,
+   "titre": "Mesure du pouvoir d'achat : pourquoi les chiffres officiels diffèrent du ressenti",
+   "dossier": "mesure-pouvoir-achat",
+   "faits": "Dans une analyse publiée le 9 décembre 2026, Alternatives économiques décrypte les conventions statistiques qui expliquent l'écart persistant entre les données officielles de pouvoir d'achat et le sentiment des ménages. La comptabilité nationale intègre notamment dans le revenu disponible des propriétaires occupants un « loyer fictif » qu'ils n'ont pas à verser, mais qui reste invisible dans leur budget quotidien. À l'inverse, elle capte mal les transferts privés d'entraide familiale, pourtant déterminants dans les inégalités. L'Insee divise en outre les revenus du foyer par des unités de consommation (1 pour le premier adulte, 0,5 par personne de plus de 14 ans, 0,3 par enfant) qui supposent un partage égalitaire des ressources au sein du ménage. Enfin, les services publics en nature et l'effet qualité dans l'indice des prix brouillent la perception concrète du niveau de vie.",
+   "enjeux": "Ce débat méthodologique éclaire un enjeu central des économies développées : la crise de confiance envers la **statistique publique** et le sentiment de déclassement. Lorsque les indicateurs agrégés affichent une progression moyenne du pouvoir d'achat alors que les **dépenses contraintes** (logement, énergie) et les achats fréquents pèsent sur le reste à vivre, un fossé politique se creuse. L'article rappelle également l'importance du **salaire socialisé** et des **services publics gratuits** (santé, éducation) dans le niveau de vie réel : leur dégradation dégrade le bien-être des ménages modestes sans apparaître dans les chiffres d'inflation. La mesure économique n'est donc jamais neutre ; elle reflète des choix de conventions sur ce qui compte dans la richesse.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/GettyImages-520791243.jpg.webp?itok=YP8izhKW",
+    "alt": "Personne consultant ses comptes et tickets de caisse pour évaluer son pouvoir d'achat",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/le-pouvoir-d-achat-est-il-bien-mesure_09-12-2026"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Régis Bigot",
+     "ouvrage": "Les Classes moyennes sous pression",
+     "annee": "2008",
+     "ref": "depenses-contraintes-bigot",
+     "cours": "1A-transformations-sociales",
+     "texte": "Bigot montre que malgré une hausse statistique du niveau de vie, les **dépenses pré-engagées** ou contraintes (logement, énergie, assurances, télécoms) étranglent le budget des classes moyennes inférieures et réduisent leur revenu arbitrable. Sur cette actu, ce concept explique pourquoi l'indicateur macroéconomique de pouvoir d'achat ne reflète pas le sentiment d'asphyxie financière ressenti au quotidien. À mobiliser dans tout sujet sur les inégalités, le pouvoir d'achat ou les limites du PIB par habitant."
+    },
+    {
+     "nom": "Michael Boskin",
+     "ouvrage": "Rapport Boskin",
+     "annee": "1996",
+     "ref": "biais-mesure-ipc-boskin",
+     "cours": "1A-inflation",
+     "texte": "Boskin montre à l'inverse que l'indice des prix à la consommation (IPC) tend à surestimer l'inflation d'environ 1,1 point par an en raison de quatre **biais de mesure** : substitution entre biens, nouveaux circuits de distribution, nouveaux produits et **effet qualité**. Cette analyse complète l'article en montrant que la comptabilité des prix corrige déjà des gains technologiques que les consommateurs ne perçoivent pas comme une baisse de leur facture. À mobiliser pour confronter inflation mesurée et inflation ressentie."
+    }
+   ],
+   "notions": [
+    [
+     "Pouvoir d'achat du revenu disponible",
+     "Quantité de biens et services qu'un ménage peut acquérir compte tenu de l'évolution de son revenu disponible net et du niveau général des prix."
+    ],
+    [
+     "Dépenses pré-engagées",
+     "Dépenses liées à des contrats difficilement renégociables à court terme (loyer, énergie, assurances), réduisant la marge de manœuvre budgétaire."
+    ],
+    [
+     "Unité de consommation",
+     "Coefficient attribué aux membres d'un ménage (1 ; 0,5 ; 0,3) afin de tenir compte des économies d'échelle dans la mesure du niveau de vie."
+    ],
+    [
+     "Loyer fictif",
+     "Loyer théorique imputé dans les comptes nationaux aux ménages propriétaires occupants comme s'ils se louaient leur propre logement."
+    ]
+   ],
+   "sujets": [
+    "Les indicateurs statistiques permettent-ils de rendre compte fidèlement du niveau de vie ?",
+    "Pourquoi le pouvoir d'achat ressenti diverge-t-il souvent des chiffres officiels ?"
+   ],
+   "anki": [
+    {
+     "q": "Conventions statistiques expliquant l'écart entre pouvoir d'achat mesuré et ressenti en France",
+     "r": "L'Insee inclut les B{loyers fictifs} des propriétaires et divise les revenus par unités de consommation (C{1}, C{0,5}, C{0,3}), sans capter pleinement le poids des dépenses contraintes.\n→ Permet de nuancer les statistiques officielles : A{Régis Bigot}, O{Les Classes moyennes sous pression} (D{2008}) souligne le poids des B{dépenses pré-engagées}, tandis que A{Michael Boskin} (D{1996}) rappelle les biais inverses de l'IPC."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-esh-6",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-mediateur-national-de-l-energie-alerte-sur-une-transition-a-deux-vitesses-au-detriment-des-menages-les-plus-modestes_6820288_3234.html",
+   "minutes": 3,
+   "titre": "Transition énergétique à deux vitesses : l'alerte du médiateur de l'énergie",
+   "dossier": "precarite-energetique-france",
+   "faits": "À l'occasion des vingt ans de son institution, le médiateur national de l'énergie Bernard Doroszczuk a averti le 10 décembre 2026 du risque d'une « transition à deux vitesses » pénalisant les ménages les plus modestes. Cette autorité publique indépendante appelle le gouvernement à maintenir et cibler les aides à l'efficacité énergétique pour les foyers précaires, alors que les contraintes budgétaires réduisent plusieurs dispositifs publics. Les foyers aisés peuvent financer l'isolation, les pompes à chaleur ou les panneaux solaires et captent une large part des subventions comme les Certificats d'économies d'énergie (CEE), dont le coût est pourtant répercuté sur les factures d'énergie de l'ensemble des consommateurs. Les ménages modestes, souvent locataires de passoires thermiques, restent captifs d'énergies coûteuses tout en subissant de nouveaux litiges sur la qualité de la fourniture électrique.",
+   "enjeux": "Cette alerte pose au cœur du débat la dimension distributive et sociale de la **transition écologique** : loin d'être spontanément juste, la décarbonation peut agir comme un **mécanisme anti-redistributif** lorsqu'elle est financée par des prélèvements proportionnels ou forfaitaires sur les factures d'énergie. Les ménages à faible revenu supportent une part plus élevée de dépenses énergétiques contraintes dans leur budget et n'ont ni l'épargne ni l'accès au crédit nécessaires pour réaliser l'investissement initial de rénovation. Sans compensation ciblée ni réforme du financement des aides, l'écologie punitive ou inégalitaire alimente le sentiment d'injustice fiscale et compromet l'**acceptabilité politique** de la décarbonation.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/07/0/0/4760/2380/644/322/60/0/4b0be76_upload-1-0x51s2my83w0-afp-20190129-1cs8zu-v1-highres-franceenergynuclearasn.jpg",
+    "alt": "Installations et compteurs électriques illustrant les coûts de la transition énergétique en France",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/10/le-mediateur-national-de-l-energie-alerte-sur-une-transition-a-deux-vitesses-au-detriment-des-menages-les-plus-modestes_6820288_3234.html"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Christian Gollier",
+     "ouvrage": "Le climat après la fin du mois",
+     "annee": "2019",
+     "ref": "double-dividende-gollier",
+     "cours": "1A-soutenabilite",
+     "texte": "Gollier oppose la « **fin du monde** » à la « **fin du mois** » : la transition écologique heureuse et indolore est une utopie, car la tarification ou les normes environnementales pèsent d'abord sur le pouvoir d'achat des plus modestes. Pour assurer son acceptabilité sociale, il faut instaurer un **double dividende** redistribuant les recettes climatiques aux ménages précaires ou réduisant la fiscalité sur le travail. Cette actu confirme l'urgence de corriger les effets régressifs des aides type CEE."
+    },
+    {
+     "nom": "John Rawls",
+     "ouvrage": "Théorie de la justice",
+     "annee": "1971",
+     "ref": "theorie-justice-rawls",
+     "cours": "1A-inegalites-developpement",
+     "texte": "Selon le **principe de différence** de Rawls, des inégalités économiques et sociales ne sont justes que si elles améliorent le sort des membres les plus défavorisés de la société. Or une transition énergétique dont les subventions bénéficient principalement aux propriétaires aisés tout en étant financées par la facture d'énergie de tous viole ce critère d'équité. À mobiliser dans tout sujet sur la justice sociale et les politiques environnementales."
+    }
+   ],
+   "notions": [
+    [
+     "Précarité énergétique",
+     "Situation d'un ménage éprouvant des difficultés particulières à disposer de l'énergie nécessaire à ses besoins élémentaires en raison de ses faibles revenus ou de la mauvaise isolation du logement."
+    ],
+    [
+     "Prélèvement régressif",
+     "Contribution ou taxe dont le poids rapporté au revenu diminue à mesure que le revenu augmente, pesant proportionnellement plus sur les ménages modestes."
+    ],
+    [
+     "Double dividende",
+     "Gain simultané d'une politique environnementale qui réduit les émissions tout en utilisant les recettes prélevées pour soutenir l'emploi ou les ménages vulnérables."
+    ]
+   ],
+   "sujets": [
+    "La transition écologique est-elle compatible avec la réduction des inégalités sociales ?",
+    "Comment assurer l'acceptabilité sociale des politiques climatiques ?"
+   ],
+   "anki": [
+    {
+     "q": "Mécanisme anti-redistributif dénoncé par le médiateur de l'énergie sur les aides à la transition",
+     "r": "Des dispositifs comme les B{CEE} sont payés par tous sur les factures d'énergie, mais captés surtout par les ménages aisés capables d'investir.\n→ Accroche pour un sujet sur transition et justice sociale : A{Christian Gollier}, O{Le climat après la fin du mois} (D{2019}) montre qu'il faut compenser la « fin du mois » par une redistribution ciblée."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-anglais-1",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+   "minutes": 3,
+   "titre": "États-Unis : les importations de puces d'IA font bondir le déficit commercial à 120,3 milliards de dollars",
+   "dossier": "deficit-commercial-puces-ia-us",
+   "faits": "Selon les chiffres officiels publiés début décembre 2026, le déficit commercial américain s'est fortement creusé en octobre pour atteindre 120,3 milliards de dollars, soit une hausse de 15 % par rapport à septembre et un record sur dix-neuf mois depuis mars 2025. Bien que les exportations américaines aient atteint un sommet à 331,4 milliards de dollars, les importations ont progressé plus de deux fois plus vite, culminant à 451,6 milliards de dollars. Ce dérapage s'explique principalement par le boom des investissements dans les centres de données d'intelligence artificielle, qui pousse les géants technologiques américains à importer massivement des puces de pointe, des semi-conducteurs et des équipements télécoms (+14,5 milliards de dollars pour les biens d'équipement). Ces achats creusent notamment des déficits bilatéraux records avec Taïwan et le Vietnam.",
+   "enjeux": "Ce rebond du déficit commercial met à nu une contradiction centrale de la politique économique de Donald Trump : malgré le relèvement des droits de douane censés réduire les déséquilibres extérieurs, la réindustrialisation numérique dépend des chaînes d'approvisionnement asiatiques. La construction rapide d'infrastructures d'IA crée une demande inélastique de **semi-conducteurs avancés** que les fonderies américaines ne peuvent encore satisfaire seules à court terme. En termes macroéconomiques, ce déficit traduit aussi un **déséquilibre épargne-investissement** : la frénésie d'investissement privé et le déficit budgétaire américain aspirent l'épargne et les biens du reste du monde, au risque d'alimenter de nouvelles tensions tarifaires avec les partenaires asiatiques.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Semiconductor_Wafer_of_Microelectronics.jpg/1280px-Semiconductor_Wafer_of_Microelectronics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Plaquette de silicium utilisée dans la fabrication de semi-conducteurs et de puces électroniques",
+    "credit": "DrHughManning / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+   },
+   "vo": {
+    "titre": "U.S. trade deficit jumps to $120.3bn on surge in AI chip imports",
+    "faits": "Official figures released in early December 2026 show that the U.S. trade deficit widened by 15% in October to $120.3 billion, its highest monthly level since March 2025. Although U.S. exports hit a record $331.4 billion, imports grew more than twice as fast to reach $451.6 billion. The surge was driven chiefly by tech giants importing vast quantities of advanced AI chips, semiconductors and telecommunications hardware to equip new data centres, pushing capital goods imports up by $14.5 billion. As a result, Washington recorded all-time high bilateral trade deficits with key Asian manufacturing hubs such as Taiwan and Vietnam.",
+    "enjeux": "This widening gap highlights a striking paradox in Donald Trump's economic agenda: sweeping tariffs have failed to shrink the trade deficit because America's AI infrastructure boom remains deeply reliant on Asian supply chains. Demand from hyperscalers for **cutting-edge semiconductors** is largely price-inelastic in the short run, as domestic foundry capacity cannot yet replace Taiwanese production. More broadly, the figures reflect a persistent **savings-investment imbalance**, whereby booming corporate capital expenditure and large federal deficits draw in foreign goods, raising the likelihood of fresh trade friction across the Pacific."
+   },
+   "vocab": [
+    [
+     "to widen sharply",
+     "se creuser fortement (un déficit)",
+     "The monthly trade gap widened sharply despite higher import duties."
+    ],
+    [
+     "capital goods",
+     "les biens d'équipement",
+     "Spending on capital goods soared as tech firms expanded their data centres."
+    ],
+    [
+     "a bilateral deficit",
+     "un déficit bilatéral",
+     "Washington posted a record bilateral deficit with major Asian chip suppliers."
+    ],
+    [
+     "supply-chain reliance",
+     "la dépendance aux chaînes d'approvisionnement",
+     "The AI boom has exposed U.S. supply-chain reliance on Taiwanese foundries."
+    ],
+    [
+     "foundry capacity",
+     "les capacités de fonderie (de puces)",
+     "Building new domestic foundry capacity takes several years and massive subsidies."
+    ],
+    [
+     "price-inelastic demand",
+     "une demande inélastique au prix",
+     "Hyperscalers show price-inelastic demand when racing to secure scarce AI processors."
+    ]
+   ],
+   "sujets": [
+    "Can tariffs eliminate a structural trade deficit in a high-tech economy?",
+    "Is the AI infrastructure boom strengthening or undermining U.S. economic sovereignty?"
+   ],
+   "anki": [
+    {
+     "q": "U.S. monthly trade deficit in October 2026 and main driver",
+     "r": "Widened by C{15 %} to C{$120.3bn} (imports C{$451.6bn} vs exports C{$331.4bn}), driven by B{AI chip} and capital goods imports (+C{$14.5bn}).\n→ Shows why tariffs fail to curb deficits when domestic investment depends on foreign B{semiconductor supply chains} (useful for U.S. trade & industrial policy essays)."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-anglais-2",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+   "minutes": 3,
+   "titre": "Royaume-Uni : 500 millions de livres d'investissements annoncés avec l'Inde malgré le blocage sur le whisky",
+   "dossier": "investissements-inde-royaume-uni",
+   "faits": "En déplacement à New Delhi le 10 décembre 2026 pour un dialogue économique et financier avec son homologue indienne Nirmala Sitharaman, le chancelier de l'Échiquier John Healey a annoncé environ 500 millions de livres d'échanges et d'investissements bilatéraux. Selon Londres, ces accords doivent créer plus de 2 600 emplois au Royaume-Uni, notamment à Liverpool, en Irlande du Nord et à Londres, grâce aux projets de groupes indiens dans la R&D et la formation par l'IA, ainsi qu'à l'expansion en Inde d'enseignes britanniques comme Coffee King (350 cafés). Le ministre britannique a invoqué les liens historiques du Commonwealth pour promouvoir la croissance britannique. Des tensions commerciales persistent toutefois : New Delhi maintient un droit de douane de 150 % sur les importations en vrac de scotch whisky et n'a pas encore confirmé la libération de 50 millions de livres de stocks bloqués.",
+   "enjeux": "Cette mission illustre le pragmatisme post-Brexit de Londres, qui cherche à compenser les frictions commerciales avec l'Union européenne en misant sur les grandes économies émergentes du **Commonwealth** et sur les investissements directs étrangers dans la technologie et les services. Pour l'Inde, le Royaume-Uni représente un débouché de choix pour ses entreprises d'éducation numérique et de recherche, tout en servant de levier pour négocier des visas et des facilités d'accès. Mais l'impasse persistante sur les **droits de douane prohibitifs** frappant le whisky écossais rappelle combien le protectionnisme indien reste tenace, rendant la conclusion d'accords commerciaux complets très asymétrique.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/cba5775fd310a480d296e009dcea40eba1e1eb52/374_0_3736_2989/master/3736.jpg?width=700&quality=85&auto=format&fit=max&s=dffce0729e9d8bc1ab03593074c40807",
+    "alt": "Le chancelier de l'Échiquier britannique John Healey rencontre la ministre indienne des Finances Nirmala Sitharaman à New Delhi",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip"
+   },
+   "vo": {
+    "titre": "UK unveils £500m in India investment deals amid Scotch whisky tariff row",
+    "faits": "During an economic and financial dialogue in New Delhi on 10 December 2026 with Indian Finance Minister Nirmala Sitharaman, Chancellor John Healey announced around £500m in bilateral trade and investment deals. Downing Street expects Indian corporate expansions in R&D and AI-driven upskilling to generate more than 2,600 jobs across London, Liverpool and Northern Ireland, alongside UK retail franchises such as Coffee King opening 350 cafes in India. Healey stressed generational Commonwealth ties as a catalyst for domestic growth. Yet major friction remains over India's 150% tariff on bulk Scotch whisky imports and £50m worth of impounded stock yet to be released.",
+    "enjeux": "The visit underscores Britain's post-Brexit search for growth beyond the European single market by courting fast-growing **Commonwealth** partners and inward **foreign direct investment** in knowledge-intensive services. While India welcomes British capital and seeks easier business mobility in return, London faces the hard reality of **asymmetrical trade bargaining**: New Delhi fiercely shields sensitive domestic sectors with steep tariffs. Highlighting the 150% levy on Scotch whisky shows that bilateral investment announcements cannot quickly substitute for a comprehensive free-trade agreement."
+   },
+   "vocab": [
+    [
+     "inward investment",
+     "les investissements étrangers entrants",
+     "Regional cities rely heavily on inward investment to create skilled jobs."
+    ],
+    [
+     "a tariff row",
+     "un différend sur les droits de douane",
+     "A lingering tariff row over whisky overshadowed the ministers' joint press briefing."
+    ],
+    [
+     "bulk imports",
+     "les importations en vrac",
+     "High duties on bulk imports continue to penalise Scottish distillers."
+    ],
+    [
+     "impounded goods",
+     "des marchandises saisies / bloquées en douane",
+     "Exporters are still waiting for customs officials to release the impounded goods."
+    ],
+    [
+     "upskilling",
+     "la montée en compétences / formation continue",
+     "Employers are investing in AI upskilling to address acute labour shortages."
+    ],
+    [
+     "Commonwealth ties",
+     "les liens du Commonwealth",
+     "British ministers frequently invoke Commonwealth ties when pitching overseas trade deals."
+    ]
+   ],
+   "sujets": [
+    "Can Commonwealth partnerships compensate Britain for post-Brexit trade frictions with Europe?",
+    "How far can bilateral investment deals replace comprehensive free-trade agreements?"
+   ],
+   "anki": [
+    {
+     "q": "UK-India trade trip deals announced in Dec 2026 and main tariff obstacle",
+     "r": "C{£500m} in trade/investment (C{2,600+} UK jobs), overshadowed by India's C{150 %} tariff on bulk Scotch whisky.\n→ Illustrates the limits of post-Brexit B{Global Britain} pivots toward emerging Commonwealth powers."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-anglais-3",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+   "minutes": 3,
+   "titre": "Angleterre : Londres lance un plan de 70 millions de livres pour réformer les maternités du NHS",
+   "dossier": "reforme-maternites-nhs",
+   "faits": "Le 10 décembre 2026, le gouvernement britannique a annoncé une refonte des services de maternité en Angleterre dotée de 70 millions de livres, à la suite de plusieurs scandales marqués par des décès et blessures évitables. Chaque femme enceinte devra désormais se voir attribuer une sage-femme et une équipe dédiées durant la grossesse et après l'accouchement, avec la mise à l'essai d'un service d'urgence permettant une prise en charge en moins de quinze minutes. La ministre de la Santé Yvette Cooper a fixé des objectifs à cinq ans pour réduire les décès et lésions néonatales, en ciblant particulièrement les inégalités raciales et sociales : les mères noires courent près de trois fois plus de risques de mourir pendant la grossesse ou l'accouchement. Tous les organismes du NHS devront achever un programme de formation contre le racisme et les discriminations d'ici mars 2028. L'association Maternity Safety Alliance juge toutefois le plan insuffisant face aux manques de personnel.",
+   "enjeux": "Cette réforme met en lumière la crise structurelle du **National Health Service (NHS)**, pilier de l'État-providence britannique confronté depuis une décennie au sous-investissement et à la pénurie de soignants. Elle rappelle que le principe de gratuité universelle ne garantit pas l'**égalité réelle d'accès aux soins**, comme l'illustre l'écart dramatique de mortalité maternelle selon l'origine ethnique et le niveau de pauvreté. Par ailleurs, la promesse d'une sage-femme attitrée avait déjà été formulée dès 1993 sans jamais être pleinement appliquée faute de moyens : l'enveloppe de 70 millions de livres risque donc de se heurter aux limites des **effectifs hospitaliers**.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/37fd/live/6f61fbd0-f466-11f1-a177-cdd300155b36.jpg",
+    "alt": "La ministre britannique de la Santé Yvette Cooper présente la réforme des maternités du NHS",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
+   },
+   "vo": {
+    "titre": "England unveils £70m NHS maternity overhaul to tackle care inequalities",
+    "faits": "On 10 December 2026, the UK government unveiled a £70m overhaul of maternity care in England following a string of NHS scandals involving avoidable baby deaths and injuries. Every expectant mother is to be offered a named midwife and dedicated team throughout pregnancy and postnatal care, alongside a trial emergency service promising assessment within 15 minutes. Health Secretary Yvette Cooper set five-year targets to halve complications and address stark disparities, noting that Black mothers remain nearly three times more likely to die in pregnancy or childbirth. All NHS trusts must also complete an anti-racism and anti-discrimination programme by March 2028, though campaigners warn the plan recycles a 1993 pledge that previously stalled over staffing shortages.",
+    "enjeux": "The announcement underscores the strain on the **National Health Service**, where chronic understaffing threatens both clinical safety and public trust in Britain's universal healthcare model. While formal access to care is free at the point of use, persistent racial and socio-economic gaps reveal deep **health inequalities** in outcomes across deprived areas. Ultimately, critics argue that £70m in earmarked funding cannot deliver genuine continuity of care unless ministers solve the underlying **workforce retention crisis** across NHS hospitals."
+   },
+   "vocab": [
+    [
+     "continuity of care",
+     "la continuité des soins / du suivi",
+     "Patients recover faster when hospitals guarantee genuine continuity of care."
+    ],
+    [
+     "avoidable harm",
+     "des préjudices évitables",
+     "Independent inquiries have repeatedly flagged cases of avoidable harm in maternity wards."
+    ],
+    [
+     "stark disparities",
+     "des disparités criantes",
+     "Official health statistics continue to expose stark disparities between wealthy and deprived regions."
+    ],
+    [
+     "to overhaul a service",
+     "refondre / réformer en profondeur un service",
+     "Ministers promised to overhaul emergency care before the next winter pressure peaks."
+    ],
+    [
+     "staffing shortages",
+     "les pénuries de personnel",
+     "Persistent staffing shortages prevent many trusts from meeting safe ward ratios."
+    ],
+    [
+     "free at the point of use",
+     "gratuit au moment du recours aux soins",
+     "The NHS remains cherished for providing healthcare free at the point of use."
+    ]
+   ],
+   "sujets": [
+    "Does universal free healthcare guarantee equal outcomes in contemporary Britain?",
+    "Is the NHS crisis primarily a funding issue or a workforce and management problem?"
+   ],
+   "anki": [
+    {
+     "q": "Racial disparity cited in the Dec 2026 NHS maternity overhaul (£70m)",
+     "r": "Black mothers in England are nearly C{3 times} more likely to die during pregnancy or childbirth; a named midwife pledge first made in D{1993} was never fully implemented.\n→ Powerful evidence of B{health inequalities} and institutional strain in the UK welfare state."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-anglais-4",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html",
+   "minutes": 3,
+   "titre": "États-Unis : la politique migratoire de Donald Trump au cœur de la session de la Cour suprême",
+   "dossier": "cour-supreme-immigration-us",
+   "faits": "À l'occasion de sa session actuelle, examinée par le New York Times le 9 décembre 2026, la Cour suprême des États-Unis doit trancher au moins trois affaires majeures portant sur la politique migratoire de l'administration Trump : les expulsions vers des pays tiers, les détentions prolongées et les restrictions au droit d'asile à la frontière sud. La Maison-Blanche défend notamment son programme d'éloignement vers des États tiers avec lesquels les migrants n'ont aucun lien, afin d'accélérer les expulsions massives lorsque les pays d'origine refusent de reprendre leurs ressortissants. Des organisations de défense des droits civiques contestent ces mesures en invoquant les garanties constitutionnelles du procès équitable (due process). Ces dossiers placent la haute juridiction au centre d'un bras de fer institutionnel entre le pouvoir exécutif et les tribunaux fédéraux inférieurs, qui ont déjà bloqué plusieurs décrets sur le statut de protection temporaire.",
+   "enjeux": "Cette séquence judiciaire illustre le rôle pivot de la **Cour suprême** comme arbitre suprême de la **séparation des pouvoirs** aux États-Unis. Bien que sa majorité conservatrice ait souvent élargi les prérogatives présidentielles, les juges doivent arbitrer entre l'autorité de l'exécutif sur la sécurité nationale et le respect des garanties légales prévues par le Congrès et la Constitution. Sur le plan sociopolitique, la validation ou l'annulation des expulsions vers des pays tiers et du durcissement de l'asile redéfinira durablement la **gouvernance migratoire** américaine et l'équilibre économique de secteurs dépendant de la main-d'œuvre étrangère.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/09/multimedia/09scotus-deport-immig-wphb/09scotus-deport-immig-wphb-mediumSquareAt3X.jpg",
+    "alt": "Bâtiment de la Cour suprême des États-Unis à Washington",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html"
+   },
+   "vo": {
+    "titre": "Trump's immigration agenda takes centre stage in Supreme Court term",
+    "faits": "The U.S. Supreme Court's current term, examined by The New York Times on 9 December 2026, features at least three landmark cases testing the legality of President Trump's immigration crackdown, covering deportations, detention powers and southern border asylum curbs. Central to the docket is the administration's controversial practice of removing migrants to third countries with which they have no ties when their home nations refuse repatriation. Civil rights groups argue that such transfers and sweeping asylum bans violate statutory protections and constitutional due process. The hearings follow repeated clashes between the White House and federal lower courts over attempts to curtail temporary legal protections.",
+    "enjeux": "These rulings will test the boundaries of **executive authority** and the **separation of powers** at a moment when the presidency increasingly relies on emergency procedures to reshape national policy. Even for a conservative-leaning bench, balancing broad presidential discretion over border security against congressional statutes and **due process** guarantees remains politically fraught. Beyond constitutional law, the outcome will decisively shape America's immigration regime and labour supply in agriculture, construction and services."
+   },
+   "vocab": [
+    [
+     "due process",
+     "les garanties d'une procédure équitable",
+     "Legal scholars warned that fast-track removals risk eroding constitutional due process."
+    ],
+    [
+     "third-country deportations",
+     "les expulsions vers des pays tiers",
+     "Third-country deportations have sparked fierce litigation across federal appeals courts."
+    ],
+    [
+     "asylum claims",
+     "les demandes d'asile",
+     "New border rules impose strict eligibility hurdles on incoming asylum claims."
+    ],
+    [
+     "the Court's docket",
+     "le rôle / le calendrier des affaires de la Cour",
+     "Immigration and regulatory disputes dominate the Supreme Court's autumn docket."
+    ],
+    [
+     "checks and balances",
+     "l'équilibre et le contrôle mutuel des pouvoirs",
+     "Lower court injunctions are a vital test of constitutional checks and balances."
+    ],
+    [
+     "executive overreach",
+     "l'abus de pouvoir de l'exécutif",
+     "Opponents routinely accuse the administration of executive overreach on border policy."
+    ]
+   ],
+   "sujets": [
+    "To what extent does the Supreme Court still act as an effective check on presidential power in the U.S.?",
+    "How is the immigration debate reshaping American constitutional law?"
+   ],
+   "anki": [
+    {
+     "q": "Number of major Trump immigration cases on the US Supreme Court docket (Dec 2026)",
+     "r": "At least C{3} cases (deportations to third countries, detentions, and asylum limits).\n→ Key example of the tension between B{executive power} and judicial B{checks and balances} in U.S. institutions."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-anglais-5",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+   "minutes": 3,
+   "titre": "Australie : une vague de cyberattaques frappe au moins 15 entreprises et perturbe la distribution",
+   "dossier": "cyberattaques-entreprises-australie",
+   "faits": "Au 10 décembre 2026, au moins quinze entreprises australiennes et un ministère de l'État du Queensland ont signalé avoir été touchés par une série de cyberattaques entraînant la compromission des données de millions de clients. Le groupe de bricolage Bunnings (filiale de Wesfarmers) a reconnu l'accès illicite à 70 000 dossiers de clients et fournisseurs, tandis que l'enseigne Boost Juice a admis la fuite de 15 000 profils et que 4WD Supacentre redoute le vol de coordonnées bancaires. Parallèlement, le site et l'application du géant des supermarchés Woolworths restaient hors service pour le troisième jour consécutif, exposant le groupe à une menace d'action collective. Face à cette crise, le ministre fédéral de la Cybersécurité Tony Burke a averti que le pays entrait dans une ère d'attaques constantes et exhorté les entreprises à réduire la collecte de données superflues.",
+   "enjeux": "Cette vague d'attaques révèle la vulnérabilité des **infrastructures commerciales numériques** dans une économie très concentrée comme celle de l'Australie, où le duopole de la grande distribution fragilise l'approvisionnement en cas de panne. Elle relance le débat sur la **responsabilité des entreprises privées** qui accumulent massivement les données personnelles de leurs clients via les programmes de fidélité sans investir à la hauteur dans la **cybersécurité**. Au-delà du coût immédiat d'indemnisation et des menaces de recours collectifs, l'épisode pousse les pouvoirs publics à durcir les obligations de minimisation des données et de résilience des réseaux.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/2a97f735d6e90e45fd0c7ff8e12a4ea850373cac/110_0_4336_3471/master/4336.jpg?width=700&quality=85&auto=format&fit=max&s=777891c1c8db9da2f688d7a00b78a1b0",
+    "alt": "Façade d'un magasin Bunnings Warehouse en Australie, touché par une fuite de données",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+   },
+   "vo": {
+    "titre": "Australia reels from wave of cyber-attacks hitting 15 firms and Woolworths",
+    "faits": "By 10 December 2026, at least 15 Australian companies and a Queensland state department had reported cyber-attacks compromising millions of customer records. Hardware giant Bunnings disclosed that 70,000 customer and supplier files were accessed, Boost Juice confirmed a breach of 15,000 loyalty profiles and outdoor retailer 4WD Supacentre warned payment details may have been stolen. Meanwhile, supermarket leader Woolworths saw its website and app remain offline for a third day, prompting threats of a class action lawsuit. Cybersecurity minister Tony Burke warned of a new era of constant breaches and urged companies to stop hoarding unnecessary consumer data.",
+    "enjeux": "The crisis highlights the fragility of **digital retail infrastructure** in Australia's highly concentrated consumer markets, where outages at dominant chains quickly disrupt daily commerce. It also sharpens scrutiny of **corporate data governance**: loyalty schemes encourage firms to collect vast personal databases that become lucrative targets when cybersecurity lags behind. Facing class-action risks and government pressure, Australian businesses now confront tougher expectations around **data minimisation** and operational resilience."
+   },
+   "vocab": [
+    [
+     "a data breach",
+     "une fuite / violation de données",
+     "Companies face steep fines when they fail to report a major data breach promptly."
+    ],
+    [
+     "an outage",
+     "une panne / interruption de service",
+     "A three-day online outage disrupted grocery deliveries across major Australian cities."
+    ],
+    [
+     "a class action",
+     "un recours collectif / une action de groupe",
+     "Consumer advocates threatened a class action over the mishandling of personal records."
+    ],
+    [
+     "data minimisation",
+     "la minimisation de la collecte de données",
+     "Regulators are pressing retailers to adopt strict data minimisation standards."
+    ],
+    [
+     "loyalty programmes",
+     "les programmes de fidélité",
+     "Supermarket loyalty programmes hold sensitive habits and contact details on millions of shoppers."
+    ],
+    [
+     "to reel from",
+     "être ébranlé / sous le choc de",
+     "Small suppliers are still reeling from the sudden collapse of online orders."
+    ]
+   ],
+   "sujets": [
+    "Should governments force companies to limit personal data collection to curb cyber risks?",
+    "How vulnerable are concentrated retail markets to large-scale cyber-attacks?"
+   ],
+   "anki": [
+    {
+     "q": "Scale of the December 2026 Australian corporate cyber-attack wave",
+     "r": "At least C{15} companies hit (including Woolworths offline for C{3} days and C{70,000} Bunnings records breached), prompting calls for data minimisation.\n→ Useful example of B{cybersecurity risk} and corporate data liability in a concentrated Commonwealth economy."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-espagnol-1",
+   "matiere": "espagnol",
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
+   "minutes": 3,
+   "titre": "Espagne : le PIB réel par habitant s'éloigne de la moyenne de l'UE après une décennie perdue",
+   "dossier": "convergence-pib-espagne-ue",
+   "faits": "Selon les données actualisées d'Eurostat analysées par El Mundo le 10 décembre 2026, l'Espagne s'éloigne de la convergence économique avec l'Union européenne en termes de PIB réel par habitant. En 2025, le pays n'atteignait que 82,4 % de la moyenne des Vingt-Sept, contre 83,8 % en 2016. En chiffres absolus, le PIB réel par habitant espagnol s'établit à 28 260 euros contre 34 260 euros en moyenne européenne, creusant l'écart de 4 900 euros en 2016 à 6 000 euros aujourd'hui. Ce décrochage relatif s'explique par la chute plus marquée de l'activité espagnole en 2020 lors de la pandémie, mais surtout par une croissance récente davantage tirée par l'afflux démographique et l'immigration que par les gains de productivité. Au troisième trimestre 2026, la productivité par heure travaillée n'a progressé que de 0,4 % en Espagne contre 1,1 % dans l'UE.",
+   "enjeux": "Ces chiffres nuancent fortement le récit d'un « miracle économique » espagnol souvent célébré pour sa croissance du PIB global supérieure à celle de la zone euro. Ils révèlent que la **croissance extensive** par le volume de travail et la population masque une stagnation du **niveau de vie relatif** et un retard persistant d'innovation et de capital humain. Pour le futur gouvernement espagnol, combler cet écart de **productivité horaire** constitue le défi structurel majeur afin d'assurer une véritable **convergence réelle** avec le cœur de l'Europe et de soutenir les salaires et l'État social à long terme.",
+   "image": {
+    "url": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968394187977.jpg",
+    "alt": "Image d'illustration sur l'évolution du niveau de vie et de l'activité économique en Espagne",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html"
+   },
+   "vo": {
+    "titre": "España se aleja de la convergencia europea en renta real per cápita",
+    "faits": "Según los datos actualizados de Eurostat difundidos en diciembre de 2026, España retrocede en su proceso de convergencia económica con la Unión Europea en términos de PIB real per cápita. Al cierre de 2025, la renta real por habitante se situó en el 82,4 % de la media de los Veintisiete, por debajo del 83,8 % registrado en 2016. En valores absolutos, España alcanza los 28.260 euros frente a los 34.260 euros del promedio comunitario, lo que amplía la brecha de 4.900 a 6.000 euros en una década. El desfase obedece al mayor desplome sufrido durante la pandemia de 2020 y a un crecimiento reciente sustentado en el aumento demográfico y la inmigración más que en mejoras de eficiencia. De hecho, en el tercer trimestre de 2026, la productividad por hora trabajada avanzó apenas un 0,4 % en España frente al 1,1 % de la UE.",
+    "enjeux": "Estas cifras matizan el relato de la bonanza macroeconómica española, al demostrar que un fuerte dinamismo del PIB agregado no garantiza el progreso del **bienestar individual relativo**. El modelo basado en el **crecimiento extensivo** del empleo en sectores de bajo valor añadido choca con un estancamiento de la **productividad horaria**, que frena la subida de los salarios reales. Para el próximo Ejecutivo, el reto decisivo será reorientar la economía hacia el capital tecnológico y la formación para reactivar la **convergencia real** con el centro europeo."
+   },
+   "vocab": [
+    [
+     "la renta real per cápita",
+     "le revenu réel par habitant",
+     "El estancamiento de la renta real per cápita dificulta la mejora del nivel de vida."
+    ],
+    [
+     "la brecha de convergencia",
+     "l'écart de convergence",
+     "Reducir la brecha de convergencia con la eurozona exige reformas estructurales."
+    ],
+    [
+     "la productividad por hora trabajada",
+     "la productivité horaire",
+     "Sin un repunte de la productividad por hora trabajada, los salarios apenas crecen."
+    ],
+    [
+     "el promedio comunitario",
+     "la moyenne européenne / communautaire",
+     "El gasto español en investigación sigue por debajo del promedio comunitario."
+    ],
+    [
+     "el crecimiento extensivo",
+     "la croissance extensive",
+     "El crecimiento extensivo basado en más empleo choca con límites demográficos."
+    ],
+    [
+     "el desplome económico",
+     "l'effondrement économique",
+     "El turismo tardó varios años en compensar el desplome económico de 2020."
+    ]
+   ],
+   "sujets": [
+    "¿Por qué el fuerte crecimiento del PIB español no se traduce en convergencia real con la Unión Europea?",
+    "¿Cómo puede España superar su déficit estructural de productividad?"
+   ],
+   "anki": [
+    {
+     "q": "PIB real por habitante de España respecto a la media de la UE (Eurostat, 2016 vs 2025)",
+     "r": "Baja del C{83,8 %} en D{2016} al C{82,4 %} en D{2025} (C{28 260 €} frente a C{34 260 €}), con productividad horaria de solo C{+0,4 %} (vs C{+1,1 %} UE).\n→ Demuestra la diferencia entre B{crecimiento extensivo} del PIB y B{convergencia real} por habitante."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-espagnol-2",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261210/11704378/generacion-z-prioriza-salario-elegir-empleo.html",
+   "minutes": 3,
+   "titre": "Espagne : la génération Z place le salaire en tête de ses priorités face à la précarité",
+   "dossier": "emploi-salaires-jeunes-espagne",
+   "faits": "Selon la deuxième édition du rapport « Generación Z y empleabilidad » du groupe Eurofirms (2 000 entretiens en Espagne auprès de jeunes nés entre 1997 et 2012), relayée par La Vanguardia le 10 décembre 2026, la rémunération est le premier critère pour choisir un emploi : 73 % des jeunes la citent en priorité, loin devant l'ambiance de travail (52 %), le télétravail (36 %) ou la stabilité (29 %). Pour conserver un poste, le salaire reste également en tête (47 %), suivi du télétravail (36 %), du CDI (35 %) et de la flexibilité horaire (34 %). L'étude nuance le cliché d'une jeunesse volatile : près de la moitié des répondants n'ont pas changé d'emploi depuis trois ans, mais 25 % en cherchent activement un autre, principalement pour gagner davantage (28 %) ou parce que la rémunération promise n'a pas été respectée (23 %). Le rapport alerte surtout sur la précarité : 44 % des jeunes à temps plein perçoivent moins de 1 400 euros nets par mois et 9 % déclarent être payés sous le salaire minimum.",
+   "enjeux": "Cette enquête remet en cause le discours patronal attribuant les difficultés de recrutement à un manque d'engagement ou à une quête de confort de la **génération Z**. Elle montre au contraire que la priorité accordée au **pouvoir d'achat salarial** répond à une contrainte matérielle aiguë : avec des loyers élevés dans les métropoles espagnoles et des rémunérations inférieures à 1 400 euros pour près d'un jeune actif à temps plein sur deux, l'**émancipation résidentielle** reste bloquée. La forte rotation observée dans l'hôtellerie et le commerce traduit donc moins un caprice générationnel que la persistance de bas salaires et d'un sous-emploi structurel.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/03/6b10b06d8c221.jpeg",
+    "alt": "Jeune salarié travaillant dans le secteur de la restauration en Espagne",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261210/11704378/generacion-z-prioriza-salario-elegir-empleo.html"
+   },
+   "vo": {
+    "titre": "La generación Z española prioriza el salario frente a la precariedad laboral",
+    "faits": "Según la segunda edición del estudio Generación Z y empleabilidad de Eurofirms, basado en 2.000 entrevistas en España a jóvenes nacidos entre 1997 y 2012, el sueldo es el primer criterio para elegir trabajo: un 73 % lo sitúa entre sus prioridades, por encima del buen ambiente (52 %), el teletrabajo (36 %) o la estabilidad (29 %). A la hora de permanecer en la empresa, la retribución sigue liderando con un 47 %, seguida de cerca por el trabajo remoto (36 %) y el contrato indefinido (35 %). El informe desmiente la idea de una rotación caprichosa, ya que casi la mitad no ha cambiado de empleo en tres años, aunque un 25 % busca activamente mejorar sus condiciones. Asimismo, alerta de la precariedad persistente: el 44 % de quienes trabajan a jornada completa cobra menos de 1.400 euros netos mensuales y un 9 % denuncia percibir menos del salario mínimo.",
+    "enjeux": "Estos datos desmontan el tópico de una juventud descomprometida y revelan que la primacía del **salario** responde a una necesidad material urgente. Con un parque inmobiliario encarecido, percibir menos de 1.400 euros mensuales impide a miles de jóvenes españoles lograr su **emancipación económica** y consolidar un proyecto de vida. La elevada rotación en sectores como la hostelería o el comercio refleja así la persistencia de la **precariedad juvenil** y exige repensar la calidad retributiva del tejido productivo."
+   },
+   "vocab": [
+    [
+     "la retribución justa",
+     "la rémunération juste",
+     "Los sindicatos reclaman una retribución justa acorde con la subida del coste de la vida."
+    ],
+    [
+     "la jornada completa",
+     "le temps plein",
+     "Muchos jóvenes con jornada completa siguen sin poder alquilar un piso."
+    ],
+    [
+     "la emancipación juvenil",
+     "l'émancipation / l'autonomie des jeunes",
+     "La falta de empleos bien pagados retrasa cada año la emancipación juvenil."
+    ],
+    [
+     "la rotación laboral",
+     "la rotation / le turnover des emplois",
+     "La alta rotación laboral en la hostelería se explica por los bajos sueldos."
+    ],
+    [
+     "el contrato indefinido",
+     "le contrat à durée indéterminée (CDI)",
+     "Tras la reforma laboral aumentó la proporción de contratos indefinidos en España."
+    ],
+    [
+     "desmontar un tópico",
+     "déconstruire un cliché",
+     "Las cifras de empleo ayudan a desmontar un tópico muy extendido sobre los jóvenes."
+    ]
+   ],
+   "sujets": [
+    "¿Responde la movilidad laboral de la generación Z española a nuevas aspiraciones o a la precariedad salarial?",
+    "¿Por qué sigue siendo tan difícil la emancipación económica de los jóvenes en España?"
+   ],
+   "anki": [
+    {
+     "q": "Prioridad salarial y proporción de jóvenes españoles a tiempo completo bajo 1 400 € netos (Eurofirms, 2026)",
+     "r": "El C{73 %} de la generación Z prioriza el salario al elegir empleo, y el C{44 %} a jornada completa gana menos de C{1.400 €} netos (el C{9 %} por debajo del SMI).\n→ Desmiente los tópicos generacionales y explica el bloqueo de la B{emancipación juvenil} en España."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-espagnol-3",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/mexico/2026-12-09/sheinbaum-las-fuerzas-armadas-deben-dejar-las-tareas-de-seguridad-publica-en-2028.html",
+   "minutes": 3,
+   "titre": "Mexique : Claudia Sheinbaum fixe à 2028 le retrait des forces armées de la sécurité publique",
+   "dossier": "securite-forces-armees-mexique",
+   "faits": "Le 9 décembre 2026, lors d'une session des Conseils nationaux de sécurité publique et de protection civile au Palais national, la présidente mexicaine Claudia Sheinbaum a annoncé que les forces armées devraient quitter les missions de sécurité publique en 2028. À cette échéance, l'armée de terre et la marine devront se recentrer exclusivement sur leurs attributions constitutionnelles de sécurité intérieure et de défense nationale. Devant les gouverneurs des trente-deux États fédérés, la cheffe de l'État a souligné que cette transition exige de consolider la Garde nationale mais aussi de professionnaliser et renforcer d'urgence les polices locales et les parquets des États. Elle a toutefois mis en avant une baisse de la moyenne quotidienne d'homicides volontaires et appelé à intensifier la coordination institutionnelle à l'approche de 2027.",
+   "enjeux": "Cette annonce touche à l'un des débats politiques et institutionnels les plus sensibles du Mexique contemporain : la **militarisation de la sécurité publique** enclenchée depuis vingt ans face aux cartels et accentuée sous le mandat d'Andrés Manuel López Obrador. Si le recours à l'armée répondait à l'impuissance et à la corruption de nombreuses polices municipales, il a nourri les critiques d'organisations de défense des droits humains et accru le poids économique et politique des militaires. Fixer un cap à **2028** engage l'exécutif fédéral dans un pari difficile, car la réussite du retrait militaire dépend entièrement de la capacité des États fédérés à bâtir des **forces civiles crédibles** et financées durablement.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Plaza_de_la_Constituci%C3%B3n_-_Z%C3%B3calo_de_la_Ciudad_de_M%C3%A9xico_-_6.jpg/1280px-Plaza_de_la_Constituci%C3%B3n_-_Z%C3%B3calo_de_la_Ciudad_de_M%C3%A9xico_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Vue aérienne du Zócalo et du Palais national à Mexico",
+    "credit": "ProtoplasmaKid / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constituci%C3%B3n_-_Z%C3%B3calo_de_la_Ciudad_de_M%C3%A9xico_-_6.jpg"
+   },
+   "vo": {
+    "titre": "Sheinbaum fija 2028 como horizonte para retirar al Ejército de la seguridad pública en México",
+    "faits": "El 9 de diciembre de 2026, durante la sesión de los Consejos Nacionales de Seguridad Pública y Protección Civil en Palacio Nacional, la presidenta Claudia Sheinbaum declaró que las Fuerzas Armadas deberán dejar las tareas de seguridad pública en 2028. A partir de entonces, el Ejército y la Marina se dedicarán exclusivamente a funciones de seguridad interior y seguridad nacional. Ante los gobernadores de las 32 entidades federativas, la mandataria advirtió que este relevo exige consolidar la Guardia Nacional y obligará a los gobiernos estatales y municipales a dignificar y profesionalizar sus policías y fiscalías locales. Al mismo tiempo, destacó un descenso del promedio diario de homicidios dolosos y pidió reforzar la coordinación institucional con miras a 2027.",
+    "enjeux": "El anuncio aborda uno de los dilemas institucionales más profundos de México: la **militarización de la seguridad ciudadana** iniciada hace dos décadas frente al poder del narcotráfico. Aunque el despliegue militar buscó suplir la debilidad e infiltración de las policías locales, provocó fuertes críticas por los riesgos sobre los derechos humanos y la creciente influencia castrense en el Estado. Fijar el límite en **2028** supone un desafío de primer orden, ya que la desmilitarización efectiva dependerá de la capacidad real de los estados para reconstruir **corporaciones civiles** sólidas y fiables."
+   },
+   "vocab": [
+    [
+     "las Fuerzas Armadas",
+     "les Forces armées",
+     "El papel de las Fuerzas Armadas en tareas civiles divide a la clase política mexicana."
+    ],
+    [
+     "la seguridad pública",
+     "la sécurité publique / le maintien de l'ordre",
+     "Los alcaldes reclaman más presupuesto para garantizar la seguridad pública."
+    ],
+    [
+     "el homicidio doloso",
+     "l'homicide volontaire",
+     "La reducción del homicidio doloso sigue siendo el principal indicador de la estrategia estatal."
+    ],
+    [
+     "las fiscalías locales",
+     "les parquets locaux",
+     "Sin fiscalías locales eficaces resulta imposible combatir la impunidad."
+    ],
+    [
+     "el relevo institucional",
+     "la relève institutionnelle",
+     "El relevo institucional entre militares y policías civiles requerirá una transición gradual."
+    ],
+    [
+     "la militarización",
+     "la militarisation",
+     "Organizaciones civiles alertan desde hace años sobre la militarización de la vida pública."
+    ]
+   ],
+   "sujets": [
+    "¿Es viable desmilitarizar la seguridad pública en México antes de 2028?",
+    "¿Por qué ha fracasado hasta ahora el fortalecimiento de las policías civiles en América Latina?"
+   ],
+   "anki": [
+    {
+     "q": "Fecha fijada por Claudia Sheinbaum para la retirada del Ejército de la seguridad pública en México",
+     "r": "El año D{2028}, exigiendo a las D{32} entidades federativas profesionalizar sus policías y fiscalías civiles.\n→ Ilustra el debate clave sobre la B{militarización} de la seguridad y la debilidad institucional en México."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-espagnol-4",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo",
+   "minutes": 3,
+   "titre": "Colombie : la croisade contre les « éléphants blancs », ces 1 970 chantiers publics abandonnés",
+   "dossier": "elefantes-blancos-colombie",
+   "faits": "Dans un portrait publié le 8 décembre 2026, BBC Mundo met en lumière la situation critique des infrastructures publiques en Colombie et le parcours du sénateur Luis Carlos Rúa. Selon un rapport de la Contraloría General de la República cité par le quotidien El Colombiano, le pays compte 1 970 ouvrages financés sur fonds publics — routes, hôpitaux, écoles ou marchés — laissés inachevés, abandonnés ou dans un état critique, représentant un préjudice proche de 20 milliards de dollars pour les finances publiques. Surnommés « éléphants blancs », ces projets sont souvent minés par les retards et les détournements de fonds. Ancien contractuel à la mairie de Pereira, l'ingénieur Luis Carlos Rúa a commencé en 2021 à publier des vidéos sur TikTok déguisé en éléphant blanc afin de dénoncer ces chantiers fantômes tout en protégeant son identité face aux menaces. Passé de 3 000 à plus d'un million de vues, il a révélé son identité trois jours avant les législatives de mars 2026, décroché un siège au Sénat et intégré en octobre le classement Time des « 100 étoiles montantes » de l'année.",
+   "enjeux": "Ce phénomène illustre un mal structurel de la gouvernance publique en Amérique latine : la **corruption** et la faiblesse du contrôle dans l'attribution et le suivi des **marchés publics**, qui détournent des milliards de dollars d'investissements essentiels pour le développement territorial. L'essor politique de Luis Carlos Rúa témoigne parallèlement de la montée des **contre-pouvoirs numériques** : face à la défiance envers les partis traditionnels, les réseaux sociaux servent de caisse de résonance citoyenne pour exiger la reddition de comptes. Reste toutefois à transformer la visibilité virale en réformes institutionnelles durables, dans un contexte où les lanceurs d'alerte restent exposés à de fortes pressions.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c362/live/f40bed30-dee7-11f1-bfc4-b74982a67220.jpg",
+    "alt": "Le sénateur colombien Luis Carlos Rúa dans son costume d'éléphant blanc",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo"
+   },
+   "vo": {
+    "titre": "Colombia: la cruzada contra los «elefantes blancos» que lastran la inversión pública",
+    "faits": "En un reportaje publicado el 8 de diciembre de 2026, BBC Mundo retrata la crisis de las infraestructuras públicas en Colombia a través del senador Luis Carlos Rúa. Según un informe de la Contraloría General de la República, el país acumula 1.970 obras financiadas con dinero público —carreteras, escuelas, hospitales o plazas de mercado— inconclusas, abandonadas o en estado crítico, con un perjuicio cercano a los 20.000 millones de dólares. Conocidos como «elefantes blancos», estos proyectos simbolizan el desvío y la mala gestión de fondos. Ingeniero de formación y antiguo contratista municipal en Pereira, Rúa empezó en 2021 a denunciar obras fantasma en TikTok disfrazado de elefante blanco para proteger su seguridad. Tras superar el millón de reproducciones, reveló su identidad tres días antes de las elecciones legislativas de marzo de 2026, obtuvo un escaño en el Senado y entró en octubre en la lista Time de las «100 estrellas emergentes».",
+    "enjeux": "El caso pone de manifiesto un obstáculo histórico para el desarrollo en América Latina: la corrupción en la contratación pública y la ineficacia institucional privan a las regiones de servicios básicos indispensables. Al mismo tiempo, la trayectoria de Rúa ilustra cómo las redes sociales pueden actuar como herramienta de fiscalización ciudadana y renovar el liderazgo político frente al descrédito de los partidos tradicionales. El desafío reside ahora en convertir esa denuncia viral en controles presupuestarios eficaces y protección real para quienes denuncian irregularidades."
+   },
+   "vocab": [
+    [
+     "un elefante blanco",
+     "un éléphant blanc (projet public ruineux ou abandonné)",
+     "La autopista inacabada se convirtió en el mayor elefante blanco de la región."
+    ],
+    [
+     "el detrimento patrimonial",
+     "le préjudice aux finances publiques",
+     "Los retrasos injustificados causaron un grave detrimento patrimonial al Estado."
+    ],
+    [
+     "la contratación pública",
+     "la commande / les marchés publics",
+     "Urge reforzar la transparencia en la contratación pública para frenar el clientelismo."
+    ],
+    [
+     "un denunciante",
+     "un lanceur d'alerte",
+     "El denunciante optó por ocultar su rostro por temor a represalias."
+    ],
+    [
+     "la rendición de cuentas",
+     "la reddition de comptes",
+     "La ciudadanía exige mayor rendición de cuentas sobre el destino de los impuestos."
+    ],
+    [
+     "las obras inconclusas",
+     "les chantiers inachevés",
+     "Los vecinos reclaman la reanudación de las obras inconclusas del hospital local."
+    ]
+   ],
+   "sujets": [
+    "¿Pueden las redes sociales y la movilización ciudadana frenar la corrupción pública en América Latina?",
+    "Infraestructuras y desarrollo: ¿por qué el gasto público fracasa a menudo en la ejecución local en países como Colombia?"
+   ],
+   "anki": [
+    {
+     "q": "Cifra de «elefantes blancos» en Colombia y perjuicio público estimado según la Contraloría (BBC Mundo, dic. 2026)",
+     "r": "C{1.970} obras públicas inconclusas o abandonadas, por un detrimento cercano a C{20.000 millones de dólares}.\n→ Ejemplo contundente sobre el coste económico de la B{corrupción} y la mala gestión en América Latina."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/america/2026-12-09/un-representante-de-la-onu-el-gobierno-de-ortega-no-colabora-con-nosotros.html",
+   "minutes": 3,
+   "titre": "Nicaragua : l'ONU dénonce le refus de coopération du régime de Daniel Ortega",
+   "dossier": "droits-humains-nicaragua-onu",
+   "faits": "Le 9 décembre 2026, à la veille de la Journée internationale des droits de l'homme, le haut-commissaire des Nations unies aux droits de l'homme, Volker Türk, a dénoncé à Genève le refus total de coopération du régime de Daniel Ortega et Rosario Murillo au Nicaragua. Selon le responsable onusien, Managua ignore systématiquement les demandes de dialogue et interdit l'accès au territoire aux enquêteurs internationaux malgré la gravité des accusations d'atteintes aux libertés fondamentales. Volker Türk a assuré que ses services continuaient néanmoins de documenter rigoureusement les persécutions contre les opposants politiques, les médias indépendants et les communautés religieuses. Cette alerte s'inscrit dans un contexte de démantèlement institutionnel de l'État de droit et de concentration absolue des pouvoirs au sommet de l'exécutif nicaraguayen.",
+   "enjeux": "Cette prise de parole illustre l'isolement diplomatique croissant du **régime autoritaire nicaraguayen**, qui rejette toute supervision internationale au nom d'une souveraineté invoquée pour verrouiller l'espace civique. En Amérique centrale, le cas du Nicaragua incarne la dérive personnelle et familiale d'un pouvoir issu d'une révolution passée vers un contrôle policier et la fermeture des contre-pouvoirs. Il met aussi en évidence l'impuissance relative des **organes onusiens** et des sanctions occidentales à infléchir des régimes prêts à rompre tout canal de communication multilatéral.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/UBB5JQLC6ZHFLPGPAPI42H5CUI.jpg?auth=e9ba248476ac146bfd3a9b6bc8e3f1880dbb73a0c363e67b3895877ed50e5607",
+    "alt": "Le haut-commissaire des Nations unies aux droits de l'homme Volker Türk s'exprimant à Genève",
+    "credit": "El País",
+    "source": "https://elpais.com/america/2026-12-09/un-representante-de-la-onu-el-gobierno-de-ortega-no-colabora-con-nosotros.html"
+   },
+   "vo": {
+    "titre": "La ONU denuncia la falta total de cooperación del régimen de Ortega en Nicaragua",
+    "faits": "El 9 de diciembre de 2026, en Ginebra, el alto comisionado de la ONU para los Derechos Humanos, Volker Türk, denunció que el régimen de Daniel Ortega y Rosario Murillo se niega a responder a las comunicaciones del organismo. Según Türk, las autoridades nicaragüenses rechazan abrir cualquier canal de diálogo o permitir la entrada de observadores internacionales ante las graves denuncias de violaciones a las libertades fundamentales. Pese al bloqueo oficial, la oficina de la ONU aseguró que sigue recopilando pruebas y documentando la persecución contra opositores, periodistas y representantes religiosos. El pronunciamiento confirma el cierre del espacio cívico y la concentración absoluta del poder en Managua.",
+    "enjeux": "La denuncia refleja el creciente aislamiento diplomático del **autoritarismo nicaragüense**, convertido en uno de los regímenes más cerrados de América Latina tras el desmantelamiento progresivo de los contrapesos democráticos. El caso muestra cómo el poder sandinista ha evolucionado hacia una **dictadura dinástica** que utiliza el discurso antiimperialista para eludir todo escrutinio externo. Asimismo, pone de relieve los límites de los mecanismos multilaterales de **defensa de los derechos humanos** cuando un Estado decide ignorar por completo el derecho internacional."
+   },
+   "vocab": [
+    [
+     "el espacio cívico",
+     "l'espace civique",
+     "La persecución contra ONG y medios independientes ha borrado el espacio cívico."
+    ],
+    [
+     "el escrutinio internacional",
+     "le regard / contrôle international",
+     "Varios gobiernos autoritarios rechazan cualquier forma de escrutinio internacional."
+    ],
+    [
+     "el Estado de derecho",
+     "l'État de derecho",
+     "Sin separación de poderes ni justicia independiente desaparece el Estado de derecho."
+    ],
+    [
+     "la concentración de poder",
+     "la concentration des pouvoirs",
+     "Las reformas constitucionales consolidaron la concentración de poder en manos del Ejecutivo."
+    ],
+    [
+     "recopilar pruebas",
+     "recueillir des preuves",
+     "Los organismos internacionales siguen recopilando pruebas desde el exilio de las víctimas."
+    ],
+    [
+     "el aislamiento diplomático",
+     "l'isolement diplomatique",
+     "El rechazo a dialogar con la ONU agrava el aislamiento diplomático del país."
+    ]
+   ],
+   "sujets": [
+    "¿Por qué persisten los regímenes autoritarios en América Central pese a las presiones internacionales?",
+    "¿Qué eficacia tienen los organismos internacionales ante la represión estatal de los derechos humanos?"
+   ],
+   "anki": [
+    {
+     "q": "Postura denunciada por Volker Türk (ONU) frente al régimen de Ortega en Nicaragua (dic. 2026)",
+     "r": "El régimen de B{Daniel Ortega y Rosario Murillo} rechaza toda comunicación y acceso a observadores, pese al cierre total del B{espacio cívico}.\n→ Ejemplo clave de deriva autoritaria y límites del multilateralismo en América Central."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/cultura/2026/12/09/6b19ccd2fc6c83550f8b459b.html",
+   "minutes": 3,
+   "titre": "Culture : la Galice lance le Xacobeo 2027 et vise le cap historique du million de pèlerins",
+   "dossier": "xacobeo-camino-santiago-2027",
+   "faits": "Le 9 décembre 2026, à vingt-deux jours de l'ouverture de la Porte Sainte de la cathédrale de Saint-Jacques-de-Compostelle, le président de la Xunta de Galice Alfonso Rueda a présenté au Museo Gaiás de la Ciudad de la Cultura la programmation de l'Année sainte compostellane, le Xacobeo 2027. L'événement prévoit plus de 300 projets (+66 % par rapport à l'édition précédente) et 9 000 activités réparties sur le territoire, soutenus par plus de 200 millions d'euros investis dans l'entretien des chemins et des auberges ainsi que par le programme d'aides locales « O teu Xacobeo ». La Galice s'appuie sur un bilan déjà historique : plus de 570 000 pèlerins ont obtenu la « compostela » en 2026 (pour plus de 800 000 marcheurs estimés), et l'objectif est de franchir le seuil du million en 2027, premier Xacobeo célébré sans restriction sanitaire depuis 2010.",
+   "enjeux": "Le Xacobeo dépasse largement la dimension religieuse pour incarner un marqueur essentiel de l'identité galicienne et de la projection culturelle de l'Espagne en Europe. Depuis le Moyen Âge, le **Camino de Santiago** a structuré les échanges artistiques, architecturaux et linguistiques du continent, ce qui lui a valu d'être reconnu premier itinéraire culturel européen et inscrit au patrimoine mondial de l'Unesco. Aujourd'hui, le succès massif du pèlerinage illustre un enjeu majeur de **politique culturelle et touristique** : comment irriguer l'Espagne rurale (« España vaciada ») grâce aux retombées économiques du patrimoine tout en évitant la saturation de Saint-Jacques et la perte de sens spirituel ou culturel du voyage.",
+   "image": {
+    "url": "https://e01-phantom-elmundo.uecdn.es/c827c47449b8afa167a0a8e666ef2da1/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/09/17968528684291.jpg",
+    "alt": "Présentation officielle du Xacobeo 2027 en Galice avec Alfonso Rueda et Alberto Núñez Feijóo",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/cultura/2026/12/09/6b19ccd2fc6c83550f8b459b.html"
+   },
+   "vo": {
+    "titre": "Galicia presenta el Xacobeo 2027 con el objetivo de superar el millón de peregrinos",
+    "faits": "El 9 de diciembre de 2026, a veintidós días de la apertura de la Puerta Santa de la Catedral de Santiago, el presidente de la Xunta de Galicia, Alfonso Rueda, presentó en la Ciudad de la Cultura la programación del Año Santo Xacobeo 2027. La agenda incluye más de 300 proyectos —un 66 % más que en la edición anterior— y 9.000 actividades, tras más de 200 millones de euros invertidos en la conservación de rutas y albergues. Galicia parte de un récord reciente de más de 570.000 compostelas entregadas en 2026 (más de 800.000 caminantes reales) y aspira a superar el millón de peregrinos en el primer Xacobeo plenamente normalizado desde 2010, apostando por diversificar itinerarios y meses de afluencia.",
+    "enjeux": "Más allá de su raíz religiosa, el **Camino de Santiago** constituye un eje vertebrador de la identidad gallega y del diálogo cultural de España con Europa desde la Edad Media. Su auge actual refleja tanto la fuerza del **patrimonio inmaterial** como el desafío económico de desestacionalizar y repartir los flujos turísticos para revitalizar el medio rural. Al mismo tiempo, la meta del millón de visitantes reabre el debate sobre cómo preservar la autenticidad de la ruta frente al riesgo de masificación turística."
+   },
+   "vocab": [
+    [
+     "el Año Santo Compostelano",
+     "l'Année sainte compostellane",
+     "El Año Santo Compostelano se celebra cada vez que el 25 de julio cae en domingo."
+    ],
+    [
+     "la compostela",
+     "le certificat du pèlerin",
+     "Para recibir la compostela hay que recorrer al menos cien kilómetros a pie."
+    ],
+    [
+     "la Puerta Santa",
+     "la Porte Sainte",
+     "La apertura de la Puerta Santa marca simbólicamente el inicio del jubileo en Santiago."
+    ],
+    [
+     "la masificación turística",
+     "le surtourisme / tourisme de masse",
+     "Repartir a los caminantes por varias rutas ayuda a frenar la masificación turística."
+    ],
+    [
+     "el albergue de peregrinos",
+     "l'auberge / le gîte de pèlerins",
+     "La red pública de albergues de peregrinos sostiene la economía de las aldeas rurales."
+    ],
+    [
+     "desestacionalizar los flujos",
+     "désaisonnaliser les flux",
+     "El sector busca desestacionalizar los flujos turísticos más allá de los meses de verano."
+    ]
+   ],
+   "reperes": [
+    [
+     "L'Année sainte (Año Santo Xacobeo)",
+     "Elle n'a lieu que lorsque la fête de saint Jacques, le 25 juillet, tombe un dimanche (rythme irrégulier de 6, 5, 6 puis 11 ans) ; la Porte Sainte de la cathédrale reste alors ouverte toute l'année."
+    ],
+    [
+     "Premier itinéraire culturel européen (1987)",
+     "Le Conseil de l'Europe a désigné les chemins de Compostelle comme le tout premier itinéraire culturel européen, en hommage au rôle de cette route médiévale dans la circulation de l'art roman et des idées."
+    ],
+    [
+     "Le Codex Calixtinus et le Pórtico de la Gloria",
+     "Guide du XIIe siècle attribué à Aymeric Picaud décrivant les étapes du pèlerinage, qui culmine devant le chef-d'œuvre sculpté de Maître Mateo à la cathédrale de Saint-Jacques."
+    ],
+    [
+     "Patrimoine rural contre tourisme de masse",
+     "À la différence du tourisme balnéaire méditerranéen, le Camino irrigue des villages ruraux de Castille, de Navarre ou de Galice (« España vaciada ») grâce au Camino Francés, au Camino del Norte ou à la Vía de la Plata."
+    ]
+   ],
+   "entretien": "En entretien, tu peux amener ce sujet en parlant de ton goût pour les voyages en Espagne ou de la manière dont l'Espagne valorise un tourisme culturel lent face aux excès du modèle balnéaire : « Je suis fascinée par la façon dont le Camino de Santiago, que ce soit le Camino Francés ou les routes du Nord, transforme un héritage médiéval en levier vivant pour les villages ruraux, bien au-delà de l'aspect religieux. » Défends un avis nuancé : le Xacobeo 2027 montre qu'un grand événement patrimonial peut soutenir l'économie locale (plus de 200 M€ d'investissements et des aides aux petites entreprises), mais passer le cap du million de marcheurs impose de mieux répartir les flux sur l'année pour ne pas transformer une expérience de rencontre et de lenteur en produit standardisé. Si le jury te relance sur le contraste avec le surtourisme à Barcelone ou aux Baléares, réponds que le pèlerinage illustre justement l'alternative d'un tourisme itinérant et désaisonnalisé, même si ses derniers cent kilomètres subissent eux aussi une forte concentration estivale.",
+   "sujets": [
+    "¿Puede el turismo cultural y patrimonial convertirse en un motor sostenible para la España rural?",
+    "¿Cómo conciliar el éxito mundial del Camino de Santiago con la preservación de su autenticidad?"
+   ],
+   "anki": [
+    {
+     "q": "Récord de compostelas en 2026 y meta de peregrinos para el Xacobeo 2027",
+     "r": "Más de C{570.000} compostelas (y más de C{800.000} caminantes) en D{2026}, con la meta de superar C{1 millón} en el Año Santo D{2027}.\n→ Ejemplo clave de cómo el patrimonio cultural impulsa la economía rural española frente al riesgo de B{masificación}."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Retraités : comprendre la hausse d'impôts qui met le feu aux poudres en quatre questions",
+   "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/retraites-comprendre-la-hausse-dimpots-qui-met-le-feu-aux-poudres-en-quatre-questions-2267155",
+   "pourquoi": "Cet article éclaire les arbitrages budgétaires autour du **plafonnement de l'abattement fiscal de 10 %** des retraités et les tensions d'équité intergénérationnelle dans le financement du modèle social."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "« Made in Europe » : le Parlement européen tient sa copie, reste à convaincre les Vingt-Sept",
+   "url": "https://www.lesechos.fr/industrie-services/automobile/made-in-europe-le-parlement-europeen-tient-sa-copie-reste-a-convaincre-les-vingt-sept-2266926",
+   "pourquoi": "Une analyse précise des négociations sur la **préférence européenne** dans la commande publique et des clivages entre États membres face à la réindustrialisation."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "« Le rachat de SFR ne suffira pas » : les opérateurs télécoms alertent sur un modèle économique à bout de souffle",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/le-rachat-de-sfr-ne-suffira-pas-les-operateurs-telecoms-alertent-sur-un-modele-economique-a-bout-de-souffle-2267136",
+   "pourquoi": "Un cas concret d'**oligopole** et de régulation concurrentielle montrant comment la guerre des prix dans les télécoms pèse sur la rentabilité et le financement des infrastructures futures."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« La baisse de la natalité va peser lourdement sur les choix économiques des années à venir »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/10/la-baisse-de-la-natalite-va-peser-lourdement-sur-les-choix-economiques-des-annees-a-venir_6820297_3232.html",
+   "pourquoi": "Cette chronique relie le **déclin démographique** à la croissance potentielle, au marché du travail et à la soutenabilité à long terme de la protection sociale."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« Doit-on se reposer sur la générosité de quelques individus pour financer l’école, l’université, l’hôpital ou la transition énergétique ? »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/09/doit-on-se-reposer-sur-la-generosite-de-quelques-individus-pour-financer-l-ecole-l-universite-l-hopital-ou-la-transition-energetique_6819831_3232.html",
+   "pourquoi": "L'économiste Sébastien Laffitte interroge la légitimité de la **philanthropie défiscalisée** des grandes fortunes face à l'impôt consenti pour financer les biens publics."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« L’Hubris des dirigeants » : pourquoi la « réflexion managériale » s’éloigne de plus en plus de la réalité du terrain",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/10/l-hubris-des-dirigeants-pourquoi-la-reflexion-manageriale-s-eloigne-de-plus-de-la-realite-du-terrain_6820213_6768900.html",
+   "pourquoi": "Une recension utile pour la sociologie des organisations (Erhard Friedberg) montrant pourquoi la **bureaucratisation** et le déni des marges d'autonomie des travailleurs font échouer les réformes managériales."
+  }
+ ]
+}
