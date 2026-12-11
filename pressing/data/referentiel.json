@@ -15195,6 +15195,214 @@
           ]
         }
       ]
+    },
+    {
+      "id": "gouvernance-omc-emergents",
+      "nom": "Crise de l'OMC et montée des émergents",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "2019",
+      "auteur": "Sébastien Jean",
+      "accroche": "L'essor de grandes économies émergentes aux modèles étatiques, au premier rang desquelles la Chine, rend les règles multilatérales de l'OMC obsolètes aux yeux des pays avancés.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Sébastien Jean**, *L'Économie mondiale 2020* (2019) et *La Lettre du CEPII* (2020), dans la lignée des travaux du **CEPII** sur la fragmentation du commerce international.",
+            "Lors de l'entrée de la Chine à l'**Organisation mondiale du commerce (OMC)** en **2001**, les pays occidentaux espéraient que son intégration commerciale la ferait converger vers une économie de marché ouverte. Vingt-cinq ans plus tard, la persistance d'un capitalisme d'État puissant bouleverse l'équilibre du système multilatéral."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La Chine conserve à l'OMC son statut autodéclaré de **pays en développement (PED)**, lui permettant de bénéficier d'un traitement spécial et de maintenir des droits de douane et subventions plus élevés.",
+            "Les **entreprises d'État** et les aides publiques massives faussent la concurrence dans les secteurs industriels et technologiques, ce que les règles actuelles de l'OMC ne permettent pas de sanctionner efficacement.",
+            "Les pays avancés, États-Unis en tête, estiment que la Chine agit en **passager clandestin** du libre-échange et bloquent l'Organe d'appel de l'OMC depuis **2019**, privilégiant des mesures unilatérales ou des accords bilatéraux."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La crise du multilatéralisme commercial ne vient pas d'un simple caprice protectionniste, mais d'un **désajustement institutionnel** : des règles conçues pour des économies de marché libérales ne parviennent plus à encadrer la concurrence d'un géant hybride mêlant ouverture extérieure et interventionnisme d'État. Une réforme réaliste suppose soit de durcir les disciplines sur les **subventions industrielles**, soit de passer par des **accords plurilatéraux** adoptés à la majorité plutôt qu'à l'unanimité."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'erreur de parallaxe (Pascal Lamy)",
+              "d": "L'ancien directeur général de l'OMC reconnaît que les négociateurs de 2001 n'ont pas suffisamment verrouillé les règles sur les **subventions publiques**."
+            },
+            {
+              "t": "Le « choc chinois » (Autor, Dorn, Hanson, 2013)",
+              "d": "La concurrence des importations chinoises a détruit des millions d'emplois industriels locaux aux États-Unis et alimenté la demande de **protectionnisme**."
+            },
+            {
+              "t": "Les instruments de défense commerciale",
+              "d": "Faute d'arbitrage à l'OMC, l'UE et les États-Unis multiplient droits antisubventions, clauses de sauvegarde et mécanismes comme le **MACF**."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La paralysie de l'OMC ne signifie pas la fin du commerce international : selon **Andrew Rose** (2004), l'essor des échanges tient d'abord aux coûts de transport et aux chaînes de valeur technologiques. De plus, le repli bilatéral et la **fragmentation géoéconomique** font courir aux pays émergents les plus pauvres le risque d'être marginalisés hors des grands blocs commerciaux."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les 25 ans de la Chine à l'OMC (2001-2026)",
+              "d": "Bilan contrasté : sortie de la pauvreté de centaines de millions de Chinois, mais surcapacités industrielles et tensions commerciales."
+            },
+            {
+              "t": "Les surtaxes sur les véhicules électriques",
+              "d": "Droits compensateurs européens et américains face aux subventions publiques chinoises dans les technologies vertes."
+            },
+            {
+              "t": "La réforme des règles multilatérales",
+              "d": "Débat entre le maintien d'un cadre universel bloqué par la règle du consensus et l'essor d'accords plurilatéraux."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Stephen Krasner (1983)",
+              "idee": "une grande puissance paralyse un régime international dès qu'il ne sert plus ses intérêts"
+            },
+            {
+              "sens": "=",
+              "nom": "Michel Aglietta et Guo Bai (2012)",
+              "idee": "le capitalisme d'État chinois repose sur le pilotage public des investissements stratégiques"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich List (1841)",
+              "idee": "le protectionnisme éducateur justifie temporairement les aides aux industries naissantes"
+            },
+            {
+              "sens": "≠",
+              "nom": "Andrew Rose (2004)",
+              "idee": "l'appartenance à l'OMC compte moins pour le volume du commerce que les facteurs structurels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parite-pouvoir-achat-cassel",
+      "nom": "Parité de pouvoir d'achat (PPA)",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1916",
+      "auteur": "Gustav Cassel",
+      "accroche": "À long terme, le taux de change entre deux monnaies s'ajuste pour égaliser le pouvoir d'achat de chaque devise et compenser les écarts d'inflation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Gustav Cassel**, *« The Present Situation of the Foreign Exchanges »* (1916), puis *Money and Foreign Exchange After 1914* (1922), formulé au moment où la Première Guerre mondiale fait voler en éclats l'étalon-or et crée de forts écarts d'inflation entre pays.",
+            "L'intuition remonte à l'École de Salamanque au XVIe siècle et à **David Ricardo** au début du XIXe siècle, mais Cassel en fait une théorie opérationnelle du taux de change d'équilibre fondée sur la **loi du prix unique** : en l'absence de coûts de transport et d'entraves aux échanges, un même panier de biens doit avoir le même prix partout une fois converti dans une même monnaie."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un pays connaît une **inflation** plus rapide que ses partenaires commerciaux (par exemple à cause d'une création monétaire excessive ou d'un choc d'offre).",
+            "Ses biens deviennent relativement plus chers en devise nationale : les importations augmentent et les exportations reculent, ce qui creuse le **déficit courant**.",
+            "La demande pour la monnaie nationale diminue sur le marché des changes tandis que l'offre augmente : la devise se **déprécie** (PPA relative) d'un pourcentage égal au différentiel d'inflation, jusqu'à restaurer la compétitivité-prix."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La PPA fournit une **boussole de long terme** pour évaluer si une devise est surévaluée ou sous-évaluée et montre qu'une **inflation chronique** détruit mécaniquement la valeur externe d'une monnaie. Elle est indispensable en dissertation sur le SMI et les changes pour expliquer les crises monétaires des pays à forte inflation (Iran, Argentine, Turquie) ou justifier pourquoi on mesure les PIB en **dollars PPA** plutôt qu'au taux de change courant afin de comparer réellement les niveaux de vie."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'effet Balassa-Samuelson (1964)",
+              "d": "Les pays en rattrapage connaissent une hausse plus rapide des prix des biens non échangeables (services) : leur monnaie semble **sous-évaluée** en PPA sans déséquilibre."
+            },
+            {
+              "t": "Le surajustement de Dornbusch (1976)",
+              "d": "À court terme, les prix des biens étant rigides, un choc monétaire fait **surréagir** le taux de change bien au-delà de sa cible de PPA."
+            },
+            {
+              "t": "L'indice Big Mac",
+              "d": "Créé par *The Economist* en 1986, cet indicateur pédagogique compare le prix d'un même burger dans différents pays pour illustrer la **PPA absolue**."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La PPA échoue à expliquer les mouvements de change à **court et moyen terme**, car les marchés des changes sont dominés par les **flux de capitaux**, les écarts de taux d'intérêt et les anticipations financières plutôt que par le seul commerce de biens. De plus, tous les biens et services ne sont pas échangeables internationalement, et les barrières douanières, la fiscalité ou les sanctions empêchent l'arbitrage des prix."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Effondrement du rial iranien (2026)",
+              "d": "Avec une inflation proche de 86 %, la perte de pouvoir d'achat interne s'accompagne d'une chute brutale du taux de change."
+            },
+            {
+              "t": "Sous-évaluation du yuan dans les années 2000",
+              "d": "Les États-Unis dénonçaient une devise maintenue sous son niveau PPA pour soutenir les exportations chinoises."
+            },
+            {
+              "t": "Comparaison des PIB Chine / États-Unis",
+              "d": "En PPA, la Chine dépasse les États-Unis depuis les années 2010, alors qu'elle reste derrière en dollars courants."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Irving Fisher (1911)",
+              "idee": "la théorie quantitative relie masse monétaire et niveau des prix, point de départ de la dérive PPA"
+            },
+            {
+              "sens": "=",
+              "nom": "Paul Krugman, Robert Flood et Peter Garber (1979)",
+              "idee": "un déficit monétisé finit par faire sauter le taux de change fixe"
+            },
+            {
+              "sens": "≠",
+              "nom": "Rudiger Dornbusch (1976)",
+              "idee": "à court terme, la mobilité des capitaux éloigne le change de la PPA (overshooting)"
+            },
+            {
+              "sens": "≠",
+              "nom": "Béla Balassa et Paul Samuelson (1964)",
+              "idee": "les écarts de productivité entre secteurs expliquent des écarts durables à la PPA"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
