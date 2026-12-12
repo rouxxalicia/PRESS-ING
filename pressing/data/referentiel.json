@@ -15403,6 +15403,210 @@
           ]
         }
       ]
+    },
+    {
+      "id": "regimes-internationaux-krasner",
+      "nom": "Régimes internationaux et hégémonie",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "1983",
+      "auteur": "Stephen Krasner",
+      "accroche": "Une grande puissance ne respecte les règles d'une institution internationale que tant qu'elles servent ses intérêts : lorsque les émergents contestent son avantage, elle la paralyse ou la contourne.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Stephen Krasner**, *International Regimes* (1983), ouvrage collectif fondateur de l'économie politique internationale.",
+            "Krasner définit un **régime international** comme l'ensemble des principes, normes, règles et procédures de décision autour desquels convergent les attentes des États dans un domaine donné (le commerce avec le GATT puis l'OMC, la monnaie avec Bretton Woods). Contrairement à l'idée que le droit international s'impose par lui-même, il montre que ces régimes reflètent d'abord les rapports de puissance."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Une **puissance hégémonique** (les États-Unis après 1945) crée un régime international dont les règles ouvertes servent ses intérêts économiques et stratégiques.",
+            "Les autres États y adhèrent car le régime offre des **gains de coopération** et réduit l'incertitude des échanges.",
+            "Avec le temps, la diffusion industrielle et technologique profite à des pays concurrents (Japon, Europe, puis Chine) qui utilisent les règles communes à leur avantage.",
+            "Lorsque le coût du régime dépasse ses bénéfices pour l'hégémon, celui-ci **cesse de respecter les règles**, bloque les arbitrages multilatéraux ou revient au bilatéralisme."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La théorie des régimes explique pourquoi la gouvernance économique mondiale n'est pas neutre ni irréversible : la paralysie actuelle de l'**OMC** (blocage américain de l'organe d'appel depuis 2019) ou le retour des droits de douane unilatéraux ne sont pas de simples accidents politiques, mais le symptôme d'un **basculement hégémonique** face à la montée de la Chine."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Stabilité hégémonique (Kindleberger, 1973)",
+              "d": "L'économie mondiale a besoin d'un **stabilisateur** capable d'ouvrir son marché et de fournir les biens publics mondiaux ; sans lui, comme en 1929, le système s'effondre."
+            },
+            {
+              "t": "Robert Keohane, After Hegemony (1984)",
+              "d": "Les régimes internationaux peuvent **survivre** au déclin de l'hégémon car les institutions réduisent les coûts de transaction et facilitent l'information entre États."
+            },
+            {
+              "t": "Sébastien Jean (2019)",
+              "d": "La montée des émergents (et les subventions chinoises) rend les règles multilatérales de l'OMC défavorables aux économies avancées, appelant des accords **plurilatéraux**."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Une lecture purement réaliste sous-estime la résilience des **règles techniques** et des chaînes de valeur privées : même lorsque les sommets politiques échouent, les firmes multinationales, les standards industriels et les accords régionaux (UE, ACEUM) continuent de structurer la majorité des échanges."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La crise de l'OMC face à la Chine",
+              "d": "Vingt-cinq ans après l'entrée de Pékin à l'OMC (2001), Washington paralyse l'organe d'appel et contourne le multilatéralisme par des droits de douane."
+            },
+            {
+              "t": "La fin de Bretton Woods (1971)",
+              "d": "Les États-Unis suspendent la convertibilité du dollar en or dès que les règles monétaires de 1944 contraignent leur politique intérieure."
+            },
+            {
+              "t": "L'échec des négociations climatiques ou fiscales",
+              "d": "Sans adhésion des grandes puissances, un accord mondial peine à empêcher les stratégies de passager clandestin."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Charles Kindleberger (1973)",
+              "idee": "le leadership d'une puissance est indispensable à la stabilité des échanges"
+            },
+            {
+              "sens": "=",
+              "nom": "Sébastien Jean (2019)",
+              "idee": "le poids des émergents pousse les pays avancés à rejeter les règles de l'OMC"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Keohane (1984)",
+              "idee": "les institutions peuvent perdurer au-delà du déclin de l'hégémon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malediction-des-ressources-auty",
+      "nom": "Malédiction des ressources naturelles",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1993",
+      "auteur": "Richard Auty",
+      "accroche": "Une forte dotation en matières premières tend paradoxalement à freiner la croissance durable et à fragiliser les institutions d'un pays.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Richard Auty**, *Sustaining Development in Mineral Economies: The Resource Curse Thesis* (1993).",
+            "Selon la théorie classique des dotations factorielles (**HOS**), un pays riche en pétrole, en gaz ou en minerais dispose d'un avantage majeur pour accumuler du capital et accélérer son décollage. Or, Auty observe dès les années 1970-1990 que de nombreux pays exportateurs de ressources naturelles connaissent une croissance plus faible et plus instable que des économies dépourvues de matières premières, comme les **dragons asiatiques**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'afflux massif de devises issues des exportations de matières premières apprécie le **taux de change réel** et renchérit les salaires locaux, ce qui étouffe la compétitivité de l'industrie et de l'agriculture (**syndrome hollandais**).",
+            "L'économie se spécialise dans une **rente** peu diversifiée, exposant le budget de l'État à la volatilité des cours mondiaux et aux chocs géopolitiques.",
+            "La manne des ressources incite les dirigeants à financer des dépenses publiques clientélistes plutôt qu'à lever l'impôt ou à investir dans le **capital humain** et les **institutions inclusives**, favorisant la corruption et la recherche de rente."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La richesse naturelle ne suffit pas au **développement** : sans **diversification productive** ni règles budgétaires strictes, elle crée une dépendance financière qui rend l'État vulnérable dès que les exportations s'interrompent ou que les prix chutent. Dans une dissertation sur les stratégies de développement ou les matières premières, cette théorie explique pourquoi l'absence de transformation structurelle transforme une aubaine commerciale en fragilité macroéconomique et budgétaire."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Syndrome hollandais (The Economist, 1977)",
+              "d": "Modélisé par **Max Corden et Peter Neary** (1982) : le boom d'un secteur extractif déclenche une **désindustrialisation** via l'appréciation du change réel."
+            },
+            {
+              "t": "Sachs et Warner (1995)",
+              "d": "Étude empirique confirmant une corrélation négative entre part des ressources primaires dans le PIB et taux de croissance entre 1970 et 1989."
+            },
+            {
+              "t": "Le modèle norvégien",
+              "d": "La **Norvège** contourne la malédiction en stérilisant ses recettes pétrolières dans un **fonds souverain** investi à l'étranger et en maintenant des institutions transparentes."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La malédiction n'est pas une fatalité géologique : **Mehlum, Moene et Torvik** (2006) montrent que la malédiction ne frappe que les pays dotés d'**institutions faibles** (« attrape-tout »). Quand l'État de droit protège les droits de propriété et encadre la rente (Norvège, Botswana, Chili), les ressources naturelles soutiennent durablement la croissance."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le Qatar bloqué par le détroit d'Ormuz (2026)",
+              "d": "La dépendance aux exportations de GNL provoque une chute de moitié du secteur des hydrocarbures et un déficit budgétaire record dès que la voie maritime est fermée."
+            },
+            {
+              "t": "Le Venezuela et le pétrole",
+              "d": "L'effondrement de la production pétrolière et des cours plonge un État rentier dans une crise budgétaire et hyperinflationniste durable."
+            },
+            {
+              "t": "La Norvège face à ses choix",
+              "d": "L'épargne de la rente pétrolière dans un fonds souverain de plus de 1 500 milliards de dollars finance les retraites sans apprécier excessivement la couronne."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Raúl Prebisch (1950)",
+              "idee": "une spécialisation dans les produits primaires enferme la périphérie dans la dépendance et la volatilité"
+            },
+            {
+              "sens": "=",
+              "nom": "Daron Acemoglu et James Robinson (2012)",
+              "idee": "les institutions extractives transforment les rentes en frein à la croissance"
+            },
+            {
+              "sens": "≠",
+              "nom": "Heckscher-Ohlin-Samuelson (HOS)",
+              "idee": "un pays doit se spécialiser selon ses dotations factorielles abondantes"
+            },
+            {
+              "sens": "≠",
+              "nom": "Mehlum, Moene et Torvik (2006)",
+              "idee": "avec des institutions inclusives, les ressources naturelles deviennent un atout"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

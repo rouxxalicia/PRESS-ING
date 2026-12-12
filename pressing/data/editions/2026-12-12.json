@@ -1,0 +1,1175 @@
+{
+ "date": "2026-12-12",
+ "cards": [
+  {
+   "id": "2026-12-12-esh-1",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/entreprises-finance/23863864794103/ue-les-negociations-pour-la-reforme-du-marche-du-carbone-ont-echoue",
+   "minutes": 3,
+   "titre": "Union européenne : l'échec des négociations sur la réforme du marché du carbone",
+   "dossier": "marche-carbone-europe",
+   "faits": "Dans la nuit du 11 au 12 décembre, les vingt-sept États membres de l'Union européenne ne sont pas parvenus à s'accorder sur la réforme du marché européen des quotas d'émissions de CO2 (ETS), qui applique depuis plus de vingt ans le principe du pollueur-payeur aux industries énergivores. Pour apaiser les critiques sur le coût de la décarbonation, la Commission européenne avait pourtant proposé en juillet d'assouplir la trajectoire imposée aux entreprises en leur permettant d'émettre davantage de carbone plus longtemps et à moindre coût. Malgré ce recul, plusieurs pays dont la Pologne, l'Italie et la République tchèque ont bloqué le compromis en dénonçant l'impact de la tarification du carbone sur leur industrie. Au Parlement européen, le texte suscite les mêmes divisions, jusque dans les rangs de la droite du PPE, certains élus comme François-Xavier Bellamy estimant que 3,7 millions d'emplois industriels sont menacés en Europe. Le ministre irlandais du Climat Darragh O'Brien, dont le pays assure la présidence tournante du Conseil, a jugé l'issue très décevante et annoncé le report des négociations à 2027.",
+   "enjeux": "Cet échec illustre l'arbitrage de plus en plus tendu en Europe entre **transition écologique** et **compétitivité industrielle**. Créé pour internaliser l'**externalité négative** des émissions de gaz à effet de serre par un mécanisme de prix, le marché des quotas carbone se heurte au risque de **fuite de carbone** : si le coût de la tonne de CO2 renchérit les coûts de production européens par rapport aux concurrents américains ou asiatiques, les industriels risquent de délocaliser leurs usines. L'opposition de pays fortement dépendants du charbon ou de l'industrie lourde révèle aussi les difficultés de l'**action collective** à vingt-sept face à des coûts asymétriques. Le report à 2027 prolonge l'incertitude réglementaire, au risque de freiner les investissements industriels de long terme dans la décarbonation.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/12/12/la-centrale-de-belchatow-en-pologne-1797067289_8fd393911d1b663e393911d1b37e39v_.jpg",
+    "alt": "La centrale thermique au charbon de Bełchatów en Pologne, symbole de l'industrie énergivore européenne",
+    "credit": "latribune.fr",
+    "source": "https://www.latribune.fr/article/entreprises-finance/23863864794103/ue-les-negociations-pour-la-reforme-du-marche-du-carbone-ont-echoue"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Thomas Crocker et John Harkness Dales",
+     "ouvrage": "Pollution, Property and Prices",
+     "annee": "1968",
+     "ref": "marche-permis-crocker-dales",
+     "cours": "1A-soutenabilite",
+     "texte": "Crocker et Dales montrent qu'un plafond d'émissions associé à des **permis d'émission négociables** (cap-and-trade) permet d'atteindre un objectif écologique au moindre coût économique en laissant le marché fixer le prix du carbone. C'est le fondement théorique du marché européen ETS aujourd'hui bloqué par les Vingt-Sept. À mobiliser dans une dissertation sur les instruments des politiques climatiques pour montrer que l'efficacité théorique d'un marché de droits à polluer suppose un **consensus politique** sur le plafond retenu."
+    },
+    {
+     "nom": "William Nordhaus",
+     "ouvrage": "Le Casino climatique",
+     "annee": "2013",
+     "ref": "club-climatique-nordhaus",
+     "cours": "1A-soutenabilite",
+     "texte": "Nordhaus analyse le réchauffement climatique comme un problème de **passager clandestin** international : les pays qui tarifient le carbone perdent en compétitivité si leurs partenaires ne le font pas, ce qui justifie un « **club climatique** » sanctionnant les non-membres aux frontières. Cette analyse éclaire les craintes de délocalisation avancées par la Pologne, l'Italie et les eurodéputés pour bloquer la réforme de l'ETS. À mobiliser pour montrer pourquoi un prix du carbone européen exige des mécanismes d'ajustement aux frontières crédibles."
+    }
+   ],
+   "notions": [
+    [
+     "Marché de permis négociables",
+     "Dispositif fixant un plafond global d'émissions et attribuant aux entreprises des quotas échangeables sur un marché, afin d'internaliser les externalités au moindre coût."
+    ],
+    [
+     "Fuite de carbone",
+     "Délocalisation d'activités polluantes vers des pays aux normes environnementales moins strictes pour échapper au coût du carbone."
+    ],
+    [
+     "Principe pollueur-payeur",
+     "Principe selon lequel les coûts résultant des mesures de prévention et de réduction de la pollution doivent être supportés par le pollueur."
+    ],
+    [
+     "Externalité négative",
+     "Effet défavorable d'une activité économique sur le bien-être d'autres agents, non pris en compte par les prix de marché."
+    ]
+   ],
+   "sujets": [
+    "Le marché des quotas d'émissions est-il un instrument efficace de lutte contre le réchauffement climatique ?",
+    "La transition écologique est-elle compatible avec la réindustrialisation de l'Europe ?"
+   ],
+   "anki": [
+    {
+     "q": "Emplois industriels jugés menacés en Europe lors du blocage de la réforme ETS (décembre 2026)",
+     "r": "C{3,7 millions} d'emplois industriels invoqués au Parlement européen, reportant la réforme à D{2027}.\n→ Illustre l'arbitrage entre tarification du carbone et B{compétitivité industrielle} ; A{William Nordhaus}, O{Le Casino climatique} (D{2013}) montre que sans « club climatique », les coûts asymétriques alimentent la crainte de fuite de carbone."
+    },
+    {
+     "q": "Fondement du marché européen des quotas carbone (EU ETS) face à l'échec de décembre 2026",
+     "r": "Système de B{cap-and-trade} bloqué par la Pologne, l'Italie et la République tchèque malgré l'assouplissement proposé en juillet.\n→ A{Thomas Crocker et John Harkness Dales}, O{Pollution, Property and Prices} (D{1968}) : les permis négociables minimisent le coût de la décarbonation, mais leur calibrage reste vulnérable aux conflits d'intérêts politiques."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-esh-2",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/la-hausse-du-cout-du-travail-sur-les-bas-salaires-va-t-elle-vraiment-detruire-125-000-emplois_11-12",
+   "minutes": 3,
+   "titre": "Coût du travail et bas salaires : le rapport du groupe d'experts sur le SMIC au cœur d'une bataille d'économistes",
+   "dossier": "salaires-france",
+   "faits": "Remis le 27 novembre 2026, le rapport annuel du groupe d'experts sur le SMIC estime que la hausse du coût du travail sur les bas salaires décidée par le gouvernement pourrait détruire 125 000 emplois sur un an. Les cinq experts pointent deux facteurs : d'abord le relèvement du SMIC de 1,6 % anticipé au 1er décembre (dont 1 % d'indexation et 0,6 % de coup de pouce, une première depuis quatorze ans), et surtout le gel du barème des allégements de cotisations sociales sur les bas salaires, qui expliquerait à lui seul 110 000 destructions de postes. Avec les deux hausses de juin et décembre, le SMIC brut a progressé de 4,08 % en 2026. Plusieurs économistes contestent toutefois ce chiffrage : Eric Heyer, à l'Institut français d'économie (IFE), rappelle que la hausse liée à l'inflation est neutre pour les employeurs dont les prix ont aussi augmenté, et estime que l'effet sur la demande des ménages modestes réduit de moitié l'impact sur l'emploi. Le professeur Clément Carbonnier souligne pour sa part que le groupe d'experts retient une élasticité élevée de l'emploi au coût du travail (0,8), tirée d'une seule étude sur les allégements de 1996-1997 alors que d'autres travaux concluent à un effet nul.",
+   "enjeux": "Cette controverse résume l'opposition entre **politique de l'offre** et **politique de la demande** sur le marché du travail. D'un côté, l'approche néoclassique considère que si le **coût du travail** dépasse la **productivité marginale** des travailleurs peu qualifiés, les entreprises réduisent leurs embauches ou substituent du capital au travail, ce qui justifie les allégements de cotisations sociales depuis les années 1990. De l'autre, l'analyse keynésienne met en avant la forte **propension marginale à consommer** des ménages payés au salaire minimum : toute hausse de leur revenu soutient la demande adressée aux entreprises, notamment dans le commerce et les services. Le débat met aussi en lumière le coût budgétaire croissant des exonérations de charges, qui pèse sur les finances publiques et fragilise leur acceptabilité.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/REA12033500.jpg.webp?itok=p7TjLWQ2",
+    "alt": "Des salariés travaillant dans le secteur du commerce et de la logistique en France",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/la-hausse-du-cout-du-travail-sur-les-bas-salaires-va-t-elle-vraiment-detruire-125-000-emplois_11-12"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "George Stigler, David Card et Alan Krueger",
+     "ouvrage": "The Economics of Minimum Wage Legislation / Myth and Measurement",
+     "annee": "1946 · 1994",
+     "ref": "salaire-minimum-emploi",
+     "texte": "Stigler soutient qu'en concurrence parfaite, un **salaire minimum** supérieur au salaire d'équilibre crée du chômage en évinçant les travailleurs dont la productivité est inférieure au coût salarial, thèse reprise par le groupe d'experts sur le SMIC. À l'inverse, Card et Krueger ont montré empiriquement sur le secteur de la restauration rapide qu'une hausse du salaire minimum n'entraîne pas nécessairement de destructions d'emplois en raison du **pouvoir de monopsone** des employeurs. À mobiliser pour nuancer toute relation mécanique entre hausse du coût du travail et chômage."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "demande-effective-keynes",
+     "cours": "1A-hpe",
+     "texte": "Keynes démontre que le niveau d'emploi dépend de la **demande effective** anticipée par les entreprises et non d'une baisse des salaires, qui risque au contraire de contracter la consommation. Cet argument rejoint les simulations de l'IFE soulignant que les ménages au SMIC consomment la quasi-totalité de leurs revenus supplémentaires, amortissant les éventuelles pertes d'emplois. À mobiliser pour opposer le rôle du salaire comme soutien à la demande à sa seule vision comme coût de production."
+    }
+   ],
+   "notions": [
+    [
+     "Coût du travail",
+     "Ensemble des dépenses supportées par l'employeur pour l'emploi d'un salarié, incluant le salaire brut et les cotisations sociales patronales."
+    ],
+    [
+     "Élasticité de l'emploi au coût du travail",
+     "Sensibilité de la demande de travail des entreprises à une variation de 1 % du coût salarial."
+    ],
+    [
+     "Propension marginale à consommer",
+     "Part d'un revenu supplémentaire consacrée par les ménages à la consommation plutôt qu'à l'épargne."
+    ],
+    [
+     "Allégements de cotisations sociales",
+     "Exonérations ciblées sur les bas salaires visant à abaisser le coût du travail pour stimuler l'emploi peu qualifié."
+    ]
+   ],
+   "sujets": [
+    "La baisse du coût du travail est-elle le principal levier de lutte contre le chômage ?",
+    "Faut-il augmenter le salaire minimum en période d'inflation et de faible croissance ?"
+   ],
+   "anki": [
+    {
+     "q": "Estimation du groupe d'experts sur le SMIC concernant l'effet du gel des allégements et de la hausse du SMIC (novembre 2026)",
+     "r": "C{125 000} emplois potentiellement détruits sur un an, dont C{110 000} liés au gel du barème des allégements (avec une élasticité retenue de C{0,8}).\n→ Chiffrage contesté par l'IFE via l'effet demande ; A{John Maynard Keynes}, O{Théorie générale de l'emploi, de l'intérêt et de la monnaie} (D{1936}) montre que la hausse des bas salaires soutient la B{demande effective}."
+    },
+    {
+     "q": "Hausse cumulée du SMIC brut en France sur l'année 2026",
+     "r": "C{+4,08 %} entre janvier et décembre D{2026}, dont C{1,6 %} au 1er décembre (avec C{0,6 %} de coup de pouce).\n→ Illustre l'opposition entre B{coût salarial} et B{pouvoir d'achat} ; A{George Stigler, David Card et Alan Krueger} (D{1946 · 1994}) montrent que l'effet du salaire minimum dépend de la structure du marché du travail."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-esh-3",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211",
+   "minutes": 3,
+   "titre": "Protection sociale : le débat sur la mise en concurrence de la Sécurité sociale avec les complémentaires santé",
+   "dossier": "concurrence-securite-sociale-sante",
+   "faits": "Invité de l'émission « L'Heure de vérité » sur France Télévisions le 10 décembre, le candidat à la présidentielle de 2027 David Lisnard a proposé de mettre la Sécurité sociale en concurrence avec les assureurs et complémentaires santé dès le premier euro. Selon ce projet, chaque assuré pourrait choisir de conserver la caisse nationale ou de souscrire directement auprès d'un organisme privé pour l'ensemble de ses remboursements, y compris les affections de longue durée. Le maire de Cannes s'inspire partiellement du modèle néerlandais instauré en 2006, où l'État définit un panier de soins obligatoire et supervise le système, tandis que des assureurs privés se chargent de la gestion et du remboursement sans pouvoir refuser un assuré ni moduler les tarifs selon son état de santé. Il affirme que cette concurrence réduirait les frais de gestion et améliorerait l'efficience du système face aux déficits sociaux. La proposition a suscité une vive opposition politique, de François Bayrou à Édouard Philippe et Bruno Retailleau, qui l'accusent de remettre en cause le modèle social français issu de 1945.",
+   "enjeux": "Ce débat interroge la place respective de l'**État social** et du **marché** dans la couverture du risque maladie. Le système français combine une logique **bismarckienne** de cotisations professionnelles et une logique **beveridgienne** d'universalité, permettant une large **mutualisation des risques** entre bien-portants et malades. Introduire une concurrence entre assureurs pose un problème classique d'**asymétrie d'information** et de **sélection adverse** : sans péréquation financière stricte entre caisses, les acteurs privés sont incités à attirer les assurés jeunes et peu coûteux (« écrémage ») et à laisser les risques lourds à la caisse publique. Par ailleurs, la comparaison entre les deux modèles pose la question de l'efficacité administrative et du poids des frais de gestion des organismes privés face à un payeur public unique.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/11/d64c5a4d30e841ebe4fd64f47222685684dd52ed723ce16e597cc81e67cb993b.jpg",
+    "alt": "Façade et panneau d'une caisse d'assurance maladie en France",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "William Beveridge",
+     "ouvrage": "Rapport Beveridge",
+     "annee": "1942",
+     "ref": "modele-beveridgien",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Beveridge conçoit un modèle de protection sociale **universelle**, uniforme et gérée par l'État afin de garantir à tous l'accès aux soins et de libérer les citoyens du besoin sans logique lucrative. Cette logique d'universalité et de solidarité nationale sert de fondement aux critiques visant le projet de mise en concurrence de la Sécurité sociale, jugé contraire à l'esprit de 1945. À mobiliser dans une dissertation sur l'État-providence pour comparer système public unifié et systèmes assurantiels concurrentiels."
+    },
+    {
+     "nom": "George Akerlof",
+     "ouvrage": "The Market for Lemons",
+     "annee": "1970",
+     "ref": "asymetrie-d-information-akerlof",
+     "texte": "Akerlof démontre que les **asymétries d'information** provoquent un phénomène de **sélection adverse** sur les marchés d'assurance : les individus les plus exposés au risque s'assurent davantage, poussant les assureurs à sélectionner les bons risques ou à relever leurs primes. Cela explique pourquoi le modèle néerlandais exige un panier de soins imposé par l'État et une compensation des risques très encadrée pour éviter l'exclusion des malades chroniques. À mobiliser pour montrer pourquoi la santé constitue une défaillance de marché justifiant une régulation publique."
+    }
+   ],
+   "notions": [
+    [
+     "Sélection adverse",
+     "Dysfonctionnement d'un marché en situation d'asymétrie d'information conduisant à attirer les mauvais risques ou à évincer les profils les plus fragiles."
+    ],
+    [
+     "Mutualisation des risques",
+     "Mise en commun des cotisations de l'ensemble des assurés afin de répartir le coût financier de la maladie ou d'autres aléas sociaux."
+    ],
+    [
+     "Modèle beveridgien",
+     "Système de protection sociale universel, financé par l'impôt et géré par l'État pour couvrir l'ensemble de la population."
+    ],
+    [
+     "Défaillance de marché",
+     "Situation dans laquelle la concurrence ne permet pas une allocation optimale des ressources, justifiant une intervention publique."
+    ]
+   ],
+   "sujets": [
+    "L'État doit-il conserver le monopole de la protection sociale de base ?",
+    "La concurrence permet-elle d'améliorer l'efficacité des systèmes de santé ?"
+   ],
+   "anki": [
+    {
+     "q": "Référence étrangère invoquée en France pour mettre la Sécurité sociale en concurrence avec les complémentaires (décembre 2026)",
+     "r": "Le modèle néerlandais (réforme de D{2006}) : l'État fixe un panier de soins obligatoire et interdit l'exclusion des malades, géré par des assureurs concurrents.\n→ A{George Akerlof}, O{The Market for Lemons} (D{1970}) montre que sans régulation stricte, la B{sélection adverse} détruit la mutualisation du risque santé."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-esh-4",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html",
+   "minutes": 3,
+   "titre": "Union européenne : comment orienter l'épargne des ménages vers les entreprises européennes ?",
+   "dossier": "epargne-marches-capitaux-europe",
+   "faits": "Le ministère français de l'Économie et des Finances a annoncé le lancement, au 1er janvier 2027, du label « Finance Europe », conçu pour identifier les placements qui financent directement les entreprises européennes. Cette initiative intervient alors que le taux d'épargne des ménages français reste élevé, autour de 17,4 % du revenu disponible brut, et que l'Union européenne cherche à mieux mobiliser une épargne privée abondante, supérieure à 35 000 milliards d'euros à l'échelle européenne. Selon la Commission et la Banque centrale européenne, une trop grande part de cette épargne dort sur des produits sans risque ou s'investit hors d'Europe, notamment aux États-Unis, au détriment de l'innovation européenne. Toutefois, l'unification des marchés de capitaux reste freinée : le récent rejet d'un projet de réglementation européenne visant à mieux protéger les investisseurs particuliers souligne la difficulté des Vingt-Sept à harmoniser les règles de commercialisation financière.",
+   "enjeux": "Ce dossier touche au cœur du **financement de l'économie** européenne et du projet d'« **union de l'épargne et des investissements** ». Historiquement, l'Europe continentale repose davantage sur le crédit bancaire que sur les **marchés de capitaux**, ce qui limite le financement en fonds propres des start-up et des transitions technologique et écologique. Orienter l'épargne abondante des ménages européens vers des actions et obligations d'entreprises du continent suppose à la fois de créer des produits attractifs et de renforcer la confiance des épargnants par une régulation protectrice. L'échec de l'harmonisation sur la protection des petits investisseurs illustre la fragmentation persistante des marchés financiers européens, qui empêche l'Europe de rivaliser avec la profondeur financière de Wall Street.",
+   "image": {
+    "url": "https://img.lemde.fr/2023/04/17/269/0/3000/1500/644/322/60/0/587d710_1681719505161-argent-04.jpg",
+    "alt": "Illustration économique sur l'épargne et les placements financiers des ménages européens",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.2 – La dynamique de la mondialisation financière : constitution et fonctionnement du marché international des capitaux"
+   },
+   "auteurs": [
+    {
+     "nom": "John Hicks",
+     "ouvrage": "The Crisis in Keynesian Economics",
+     "annee": "1974",
+     "ref": "economie-endettement-marches-hicks",
+     "cours": "1A-monnaie",
+     "texte": "Hicks distingue l'**économie d'endettement**, où les entreprises se financent principalement par le crédit bancaire, et l'**économie de marchés de capitaux**, fondée sur l'émission de titres financiers. Le lancement du label « Finance Europe » traduit la volonté européenne de basculer vers un financement de marché plus profond pour financer l'innovation sans alourdir le bilan des banques. À mobiliser dans tout sujet comparant les modèles de financement européen et américain."
+    },
+    {
+     "nom": "Martin Feldstein et Charles Horioka",
+     "ouvrage": "Domestic Saving and International Capital Flows",
+     "annee": "1980",
+     "ref": "paradoxe-feldstein-horioka",
+     "cours": "2A-06-globalisation-financiere",
+     "texte": "Feldstein et Horioka montrent que malgré la libre circulation des capitaux, l'**épargne nationale** reste fortement corrélée à l'investissement national en raison d'un **biais domestique** et de frictions réglementaires. Si une part importante de l'épargne européenne s'oriente vers les actifs américains plus rentables, la fragmentation des protections juridiques freine en revanche les flux transfrontaliers au sein même de l'Union européenne. À mobiliser pour nuancer l'idée d'un marché financier européen unifié."
+    }
+   ],
+   "notions": [
+    [
+     "Économie de marchés de capitaux",
+     "Système financier dans lequel les entreprises se financent principalement par l'émission directe d'actions et d'obligations auprès des épargnants."
+    ],
+    [
+     "Union des marchés de capitaux",
+     "Projet européen visant à intégrer les marchés financiers des États membres pour faciliter l'allocation transfrontalière de l'épargne vers l'investissement productif."
+    ],
+    [
+     "Taux d'épargne des ménages",
+     "Part du revenu disponible brut des ménages qui n'est pas consommée."
+    ],
+    [
+     "Allocation de l'épargne",
+     "Orientation des capitaux disponibles vers différents actifs financiers ou réels selon leur rendement, leur risque et leur liquidité."
+    ]
+   ],
+   "sujets": [
+    "L'Europe souffre-t-elle d'un manque d'épargne ou d'une mauvaise allocation de son épargne ?",
+    "Le financement par les marchés de capitaux est-il préférable au financement bancaire pour soutenir l'innovation ?"
+   ],
+   "anki": [
+    {
+     "q": "Date de lancement du label « Finance Europe » et taux d'épargne des ménages français (décembre 2026)",
+     "r": "Label lancé le D{1er janvier 2027} pour orienter l'épargne (environ C{17,4 %} du revenu en France, plus de C{35 000 Md€} dans l'UE) vers les entreprises européennes.\n→ A{John Hicks}, O{The Crisis in Keynesian Economics} (D{1974}) : l'Europe cherche à passer d'une B{économie d'endettement} à une B{économie de marchés de capitaux}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-esh-5",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261211-la-guerre-au-moyen-orient-plonge-le-qatar-dans-une-crise-budg%C3%A9taire-historique",
+   "minutes": 3,
+   "titre": "Moyen-Orient : le blocage du détroit d'Ormuz plonge le Qatar dans une crise budgétaire historique",
+   "dossier": "crise-budgetaire-qatar-ormuz",
+   "faits": "Selon les chiffres présentés en décembre 2026 par le ministre qatari des Finances Ali al-Kuwari, le déficit budgétaire du Qatar a atteint 54,3 milliards de riyals (environ 13,7 milliards d'euros) sur les neuf premiers mois de l'année, soit 7,3 % du PIB et plus du double du montant initialement prévu pour l'ensemble de 2026. Cette dégradation brutale résulte directement du conflit entre les États-Unis et l'Iran déclenché fin février 2026 et du verrouillage du détroit d'Ormuz par Téhéran. Dépourvu d'autre voie maritime pour exporter son gaz naturel liquéfié (GNL), l'émirat a subi un arrêt quasi total de ses livraisons énergétiques ainsi que des dommages sur des infrastructures stratégiques comme le site de Ras Laffan. Au deuxième trimestre 2026, le secteur des hydrocarbures du pays s'est ainsi contracté de 50,7 %. Pour le reste du monde, la perturbation prolongée d'Ormuz alimente de fortes tensions sur les prix mondiaux de l'énergie.",
+   "enjeux": "Cette crise illustre doublement les vulnérabilités liées aux **matières premières**. À l'échelle nationale, elle montre les limites d'une économie rentière hyper-spécialisée : lorsque les recettes publiques dépendent presque entièrement de la vente d'une ressource naturelle, tout **choc géopolitique** bloquant les voies d'exportation provoque un effondrement simultané du PIB et des finances publiques. À l'échelle internationale, le blocage d'un point de passage stratégique comme le détroit d'Ormuz déclenche un **choc d'offre négatif** sur le marché mondial de l'énergie : la hausse des coûts de transport et du gaz renchérit les coûts de production, ravive l'**inflation** importée et place les banques centrales occidentales devant un dilemme de **stagflation**.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/42199acc-24f9-11f0-877a-005056bf30b7/w:1024/p:16x9/000_43HQ9CH.jpg",
+    "alt": "Vue du quartier financier de Doha au Qatar",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/%C3%A9conomie/20261211-la-guerre-au-moyen-orient-plonge-le-qatar-dans-une-crise-budg%C3%A9taire-historique"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Iain Macleod",
+     "ouvrage": "Discours à la Chambre des communes",
+     "annee": "1965",
+     "ref": "stagflation-macleod",
+     "cours": "1A-inflation",
+     "texte": "Macleod forge le terme de **stagflation** pour décrire la coexistence d'une croissance atone, d'une hausse du chômage et d'une forte inflation. Le verrouillage du détroit d'Ormuz provoque un **choc d'offre** énergétique mondial qui contraint à la fois la croissance et les prix, exactement comme lors des chocs pétroliers des années 1970. À mobiliser pour montrer pourquoi les banques centrales peinent à arbitrer entre lutte contre l'inflation et soutien à l'activité lors d'une crise géopolitique."
+    },
+    {
+     "nom": "Richard Auty",
+     "ouvrage": "Sustaining Development in Mineral Economies: The Resource Curse Thesis",
+     "annee": "1993",
+     "ref": "malediction-des-ressources-auty",
+     "texte": "Auty montre qu'une forte dotation en **ressources naturelles** peut freiner le développement durable lorsqu'elle décourage la **diversification productive** et rend l'État dépendant d'une rente volatile. Le Qatar, dont le secteur des hydrocarbures chute de moitié dès que ses exportations de GNL sont bloquées, illustre cette vulnérabilité structurelle des économies rentières. À mobiliser dans un sujet sur la spécialisation internationale ou la fragilité des modèles de développement fondés sur les matières premières."
+    }
+   ],
+   "notions": [
+    [
+     "Choc d'offre négatif",
+     "Perturbation brutale des conditions de production (hausse des prix de l'énergie, rupture d'approvisionnement) qui réduit l'activité tout en poussant les prix à la hausse."
+    ],
+    [
+     "Stagflation",
+     "Situation macroéconomique combinant stagnation de la croissance, chômage élevé et forte inflation."
+    ],
+    [
+     "Malédiction des ressources naturelles",
+     "Paradoxe selon lequel les pays abondamment dotés en matières premières connaissent souvent une croissance plus instable et des finances publiques vulnérables."
+    ],
+    [
+     "Économie rentière",
+     "Économie dont les revenus publics et les devises proviennent majoritairement de l'exportation d'une ressource naturelle plutôt que d'une base productive diversifiée."
+    ]
+   ],
+   "sujets": [
+    "Les chocs géopolitiques remettent-ils en cause la maîtrise de l'inflation par les banques centrales ?",
+    "La dotation en ressources naturelles est-elle un atout ou une vulnérabilité pour le développement économique ?"
+   ],
+   "anki": [
+    {
+     "q": "Déficit budgétaire et contraction des hydrocarbures au Qatar suite au blocage d'Ormuz (2026)",
+     "r": "Déficit de C{7,3 %} du PIB (C{54,3 Md de riyals}, soit C{13,7 Md€} sur 9 mois) et recul de C{50,7 %} du secteur hydrocarbures au T2 D{2026}.\n→ Illustre la fragilité d'une B{économie rentière} face au risque géopolitique ; A{Richard Auty}, O{Sustaining Development in Mineral Economies} (D{1993}) montre le danger d'une faible diversification productive."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-esh-6",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-les-impots-au-plus-haut-depuis-2022-2267590",
+   "minutes": 3,
+   "titre": "Budget 2027 : les prélèvements obligatoires remontent à 44,4 % du PIB et la dette atteint 122 %",
+   "dossier": "budget-france-2027",
+   "faits": "Selon la copie finale du projet de loi de finances 2027 sur laquelle le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouvernement par l'article 49.3 le 11 décembre, le taux de prélèvements obligatoires en France atteindra 44,4 % du PIB l'an prochain. Ce niveau est le plus élevé depuis 2022 et progresse de 0,5 point par rapport à 2026 (et de 0,2 point par rapport au projet initial d'octobre). Parallèlement, la dette publique grimpera à 122 % du PIB en 2027. Pour contenir le déficit public autour de 5 % du PIB malgré le rejet parlementaire d'autres économies, l'exécutif a notamment relevé le rendement de la surtaxe exceptionnelle sur les bénéfices des grandes entreprises de 5,2 milliards à 6,25 milliards d'euros. Ce budget acte ainsi un net retournement fiscal après plusieurs années de baisses d'impôts de production et de suppression de taxes locales.",
+   "enjeux": "Cette trajectoire illustre le **dilemme budgétaire** français : réduire un déficit excessif sans casser la croissance alors que la dépense publique demeure rigide et élevée. Pour les économistes de l'offre, porter les **prélèvements obligatoires** à 44,4 % du PIB et alourdir l'impôt sur les grandes entreprises pénalise la **compétitivité** et réduit l'incitation à investir en France. À l'inverse, différer l'ajustement laisse filer la **dette publique** à 122 % du PIB, alourdissant la charge des intérêts dans un contexte de taux durablement plus élevés et exposant le pays au risque d'un **effet boule de neige** et d'une défiance des marchés obligataires.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Palacio_Borb%C3%B3n%2C_Par%C3%ADs%2C_Francia%2C_2026-04-04%2C_DD_82-84_HDR.jpg/1280px-Palacio_Borb%C3%B3n%2C_Par%C3%ADs%2C_Francia%2C_2026-04-04%2C_DD_82-84_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Façade du Palais Bourbon, siège de l'Assemblée nationale à Paris",
+    "credit": "Diego Delso / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_Borb%C3%B3n,_Par%C3%ADs,_Francia,_2026-04-04,_DD_82-84_HDR.jpg"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Arthur Laffer",
+     "ouvrage": "Courbe de Laffer",
+     "annee": "1974",
+     "ref": "courbe-de-laffer",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Laffer soutient qu'au-delà d'un certain seuil, la hausse des taux d'imposition décourage le travail, l'épargne et l'investissement, au point de réduire l'assiette fiscale et les recettes (« trop d'impôt tue l'impôt »). Avec des prélèvements obligatoires à 44,4 % du PIB et une surtaxe alourdie sur les grandes entreprises, cette analyse met en garde contre un **effet désincitatif** sur l'activité française. À mobiliser dans une dissertation sur la consolidation budgétaire par les impôts plutôt que par la dépense."
+    },
+    {
+     "nom": "Robert Barro",
+     "ouvrage": "Les obligations d'État sont-elles une richesse nette ?",
+     "annee": "1974",
+     "ref": "equivalence-ricardienne",
+     "cours": "1A-hpe",
+     "texte": "Barro formule l'**équivalence ricardienne** : lorsque l'État accumule de la dette publique, les agents économiques rationnels anticipent des hausses d'impôts futures pour la rembourser et augmentent leur épargne de précaution, annulant les effets d'une relance. La montée de la dette à 122 % du PIB et le recours final à de nouvelles hausses d'impôts illustrent ce lien intertemporel entre dette aujourd'hui et fiscalité demain. À mobiliser pour expliquer le maintien d'un taux d'épargne élevé en France."
+    }
+   ],
+   "notions": [
+    [
+     "Prélèvements obligatoires",
+     "Somme des impôts et des cotisations sociales effectives perçus par les administrations publiques, exprimée en pourcentage du PIB."
+    ],
+    [
+     "Équivalence ricardienne",
+     "Théorie selon laquelle le financement d'une dépense publique par la dette équivaut à son financement par l'impôt, car les agents épargnent en prévision des hausses d'impôts futures."
+    ],
+    [
+     "Courbe de Laffer",
+     "Relation en cloche entre taux d'imposition et recettes fiscales montrant qu'une pression fiscale excessive peut réduire les rentrées de l'État."
+    ],
+    [
+     "Consolidation budgétaire",
+     "Politique visant à réduire le déficit public et stabiliser le ratio de dette publique par une baisse des dépenses ou une hausse des recettes."
+    ]
+   ],
+   "sujets": [
+    "Faut-il réduire le déficit public en augmentant les impôts ou en baissant les dépenses ?",
+    "Un niveau élevé de prélèvements obligatoires est-il un frein majeur à la croissance ?"
+   ],
+   "anki": [
+    {
+     "q": "Taux de prélèvements obligatoires et dette publique prévus en France dans le PLF 2027 (décembre 2026)",
+     "r": "Prélèvements à C{44,4 %} du PIB (plus haut depuis D{2022}), dette à C{122 %} du PIB, surtaxe grandes entreprises portée à C{6,25 Md€}.\n→ Illustre le dilemme entre maîtrise du déficit et compétitivité ; A{Arthur Laffer}, O{Courbe de Laffer} (D{1974}) alerte sur le risque désincitatif d'une pression fiscale déjà record."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-anglais-1",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+   "minutes": 3,
+   "titre": "Royaume-Uni : la croissance cale à 0 % en octobre face au choc énergétique, malgré l'essor de l'IA",
+   "dossier": "croissance-royaume-uni-inflation",
+   "faits": "Selon les chiffres publiés le 11 décembre par l'Office for National Statistics (ONS), le PIB mensuel du Royaume-Uni a stagné à 0 % en octobre 2026, après une hausse de 0,2 % en septembre, décevant la prévision de +0,1 % attendue par la City. Le secteur dominant des services a reculé de 0,1 %, pénalisé par une chute des ventes et de la production automobiles ainsi que par le ralentissement de l'immobilier, tandis que les ménages subissent la hausse des coûts de l'énergie liée au conflit au Moyen-Orient. À l'inverse, l'ONS estime pour la première fois que les services liés à l'intelligence artificielle ont progressé de 2,2 % sur le mois et de près de 11 % sur un an, amortissant le choc. Sur le trimestre clos fin octobre, la croissance reste positive à +0,6 % et le PIB dépasse de 2,2 % son niveau d'octobre 2025. Ce coup d'arrêt complique la décision de la Banque d'Angleterre la semaine prochaine, les marchés ramenant de 90 % à 78 % la probabilité d'un deuxième relèvement consécutif des taux face à l'inflation énergétique.",
+   "enjeux": "Cette publication met en lumière le **dilemme monétaire** classique entre lutte contre l'**inflation importée** et soutien à une **croissance** fragilisée. Si la Banque d'Angleterre relève son taux directeur malgré une croissance mensuelle nulle pour éviter l'ancrage des anticipations d'inflation, elle risque d'accentuer le ralentissement de l'immobilier et de la consommation ; si elle fait une pause, la hausse des prix de l'énergie risque de se diffuser à l'ensemble de l'économie. L'étude de l'ONS illustre aussi une économie britannique à **deux vitesses** : la contraction des secteurs traditionnels sensibles au pouvoir d'achat contraste avec la dynamique d'investissement et de services portée par l'**intelligence artificielle**.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/6d7fabdc1e534f27e695f1c3721f1889a11237a6/818_0_2710_2169/master/2710.jpg?width=700&quality=85&auto=format&fit=max&s=3722ab445af34cc035044ea0ce14796c",
+    "alt": "Acheteurs dans une rue commerçante au Royaume-Uni face à la hausse des prix de l'énergie",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs"
+   },
+   "vo": {
+    "titre": "UK economy stalls at 0% in October amid energy shock despite AI boom",
+    "faits": "Figures released on 11 December by the Office for National Statistics (ONS) show that UK monthly GDP stalled at 0% in October 2026, down from 0.2% growth in September and below City forecasts of 0.1%. Britain's dominant services sector slipped by 0.1%, weighed down by sharp drops in car sales and manufacturing as well as a sluggish property market, as households faced rising energy costs triggered by the war in the Middle East. By contrast, in its first estimate of AI's contribution, the ONS reported that AI-related services grew by 2.2% on the month and nearly 11% year-on-year, cushioning the downturn. Over the three months to October, GDP still expanded by 0.6% and stood 2.2% higher than a year earlier. The unexpected slowdown complicates the Bank of England's upcoming rate decision, prompting markets to trim the odds of a second consecutive rate hike from 90% to 78%.",
+    "enjeux": "These figures highlight the classic **monetary policy dilemma** between curbing **imported inflation** and supporting weakening **economic growth**. Raising interest rates despite zero monthly growth would risk deepening the slump in housing and consumer spending, whereas pausing could allow energy-driven price pressures to become entrenched. The ONS data also expose a **two-speed economy**, where traditional consumer-facing and manufacturing industries are squeezed by energy bills while AI investment and digital services remain a powerful engine of expansion."
+   },
+   "vocab": [
+    [
+     "to stall",
+     "caler / marquer le pas",
+     "The economy unexpectedly stalled in the autumn as energy bills climbed."
+    ],
+    [
+     "imported inflation",
+     "l'inflation importée",
+     "Soaring global oil and gas prices have fuelled imported inflation across Europe."
+    ],
+    [
+     "borrowing costs",
+     "le coût de l'emprunt / les taux d'intérêt",
+     "Higher borrowing costs tend to cool down both housing demand and corporate investment."
+    ],
+    [
+     "to become entrenched",
+     "s'ancrer durablement (en parlant de l'inflation)",
+     "Central bankers fear that temporary price shocks could become entrenched in wages."
+    ],
+    [
+     "rate setters",
+     "les membres du comité de politique monétaire",
+     "Rate setters face a delicate trade-off between price stability and growth."
+    ],
+    [
+     "to cushion a downturn",
+     "amortir un ralentissement",
+     "Strong digital exports helped cushion the downturn in traditional manufacturing."
+    ]
+   ],
+   "sujets": [
+    "Should central banks raise interest rates when inflation is driven by an external energy shock?",
+    "Can rapid growth in AI services compensate for the weakness of traditional British industries?"
+   ],
+   "anki": [
+    {
+     "q": "UK monthly GDP growth in October 2026 vs AI-related services growth (ONS)",
+     "r": "Monthly GDP stalled at C{0%} (services C{-0.1%}), while AI-related services rose C{2.2%} on the month and nearly C{11%} year-on-year.\n→ Shows a two-speed UK economy and complicates the Bank of England's trade-off between energy B{inflation} and slowing B{growth}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-anglais-2",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+   "minutes": 3,
+   "titre": "États-Unis : le Congrès transfère à la Maison-Blanche le contrôle du Bureau du droit d'auteur sur fond d'essor de l'IA",
+   "dossier": "droit-auteur-ia-etats-unis",
+   "faits": "Dans le texte budgétaire adopté par le Congrès américain le 11 décembre, une disposition introduite par les élus républicains transfère du pouvoir législatif au pouvoir exécutif la nomination du directeur du U.S. Copyright Office (Register of Copyrights). Jusqu'ici nommé et supervisé par le bibliothécaire du Congrès, ce responsable sera désormais désigné par le président des États-Unis avec confirmation du Sénat. Cette réforme met fin à un long bras de fer entre l'administration Trump et la directrice en place Shira Perlmutter, dont l'agence avait publié un rapport estimant que l'entraînement de modèles d'intelligence artificielle générative sur des œuvres protégées sans autorisation ni rémunération ne relevait pas nécessairement du « fair use ». Les partisans du texte estiment que le bureau exerce de fait des missions exécutives, tandis que les démocrates dénoncent une mainmise politique destinée à favoriser les grandes entreprises d'IA au détriment des créateurs.",
+   "enjeux": "Cette décision touche à deux enjeux majeurs aux États-Unis : la **séparation des pouvoirs** et la régulation de la **propriété intellectuelle** à l'ère de l'intelligence artificielle. En retirant le Copyright Office du giron du Congrès pour le placer sous autorité présidentielle, la réforme accroît le poids de l'exécutif sur des agences techniques historiquement indépendantes. Sur le plan économique, l'enjeu est colossal : déterminer si les géants technologiques doivent payer des licences aux auteurs, médias et artistes pour entraîner leurs modèles d'IA, ou bénéficier d'une interprétation large du « **fair use** » afin de préserver la compétitivité américaine face à la Chine.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/07/07/multimedia/00dc-library-gthw/00dc-library-gthw-mediumSquareAt3X.jpg",
+    "alt": "Façade de la Bibliothèque du Congrès à Washington, qui abrite le Bureau américain du droit d'auteur",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html"
+   },
+   "vo": {
+    "titre": "US Congress grants White House control over Copyright Office amid AI tensions",
+    "faits": "In the federal spending package passed by the US Congress on 11 December, a Republican-backed provision shifts authority over the appointment of the Register of Copyrights from the legislative branch to the executive branch. Previously selected and overseen by the Librarian of Congress, the head of the U.S. Copyright Office will now be nominated by the president, subject to Senate confirmation. The change settles a prolonged standoff between the Trump administration and Register Shira Perlmutter, whose office had suggested that training generative AI models on copyrighted works without permission or payment might not qualify as fair use. Supporters argue that the agency performs executive-like functions, whereas Democrats warn the move will enable the White House to install industry-friendly leadership at the expense of authors and creators.",
+    "enjeux": "The reform intersects two major American debates: the **separation of powers** and the future of **intellectual property** in the age of artificial intelligence. Moving the Copyright Office out of Congress's oversight strengthens presidential control over regulatory bodies that were designed to remain insulated from partisan pressure. Economically, the stakes are immense: deciding whether AI firms must pay licensing fees to publishers, artists and media outlets, or rely on a broad interpretation of **fair use** to sustain US technological leadership."
+   },
+   "vocab": [
+    [
+     "copyrighted material",
+     "des contenus protégés par le droit d'auteur",
+     "Publishers argue that tech firms should pay to train models on copyrighted material."
+    ],
+    [
+     "the executive branch",
+     "le pouvoir exécutif",
+     "Critics fear the provision concentrates too much regulatory power in the executive branch."
+    ],
+    [
+     "Senate confirmation",
+     "la confirmation par le Sénat",
+     "Cabinet nominees and agency heads must undergo Senate confirmation before taking office."
+    ],
+    [
+     "to settle a standoff",
+     "mettre fin à un bras de fer",
+     "Last-minute compromises were needed to settle the standoff between lawmakers and regulators."
+    ],
+    [
+     "intellectual property",
+     "la propriété intellectuelle",
+     "Strong intellectual property rights are seen as essential to rewarding creative work."
+    ],
+    [
+     "at the expense of",
+     "au détriment de",
+     "Deregulation must not bolster corporate profits at the expense of artists' livelihoods."
+    ]
+   ],
+   "sujets": [
+    "Should copyright law be relaxed to accelerate the development of artificial intelligence?",
+    "Does the growing concentration of regulatory power in the US executive branch threaten institutional checks and balances?"
+   ],
+   "anki": [
+    {
+     "q": "Institutional shift decided by the US Congress regarding the Copyright Office (December 2026)",
+     "r": "Appointment of the Register of Copyrights moved from the Library of Congress to presidential nomination with Senate confirmation.\n→ Settles a conflict over AI training and B{fair use}, raising key questions about the B{separation of powers} and creators' B{intellectual property}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-anglais-3",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
+   "minutes": 3,
+   "titre": "Canada et Inde : Mark Carney et Narendra Modi scellent leur réconciliation autour d'un accord commercial",
+   "dossier": "relations-canada-inde",
+   "faits": "Le Premier ministre indien Narendra Modi a entamé le 11 décembre sa première visite officielle au Canada depuis 2015, marquant un spectaculaire dégel diplomatique avec le gouvernement de Mark Carney. Les relations entre Ottawa et New Delhi étaient gelées depuis plus de deux ans, après les accusations canadiennes en 2023 impliquant des agents indiens dans l'assassinat d'un dirigeant séparatiste sikh en Colombie-Britannique, qui avaient entraîné l'expulsion de diplomates et la suspension des négociations commerciales. Depuis la visite de Mark Carney en Inde en mars 2026, les deux gouvernements ont choisi de privilégier leurs intérêts économiques communs, qualifiant désormais l'Inde de « partenaire de confiance ». Réunis à Ottawa le samedi 12 décembre, les deux dirigeants doivent faire avancer un accord de partenariat économique visant à doubler les échanges bilatéraux pour atteindre 70 milliards de dollars par an d'ici 2030. Face aux droits de douane américains de Donald Trump, le Canada cherche à diversifier ses débouchés hors des États-Unis, tandis que l'Inde sécurise ses approvisionnements en uranium et en technologies.",
+   "enjeux": "Ce rapprochement illustre le retour du **pragmatisme géopolitique** dans le **commerce international** des puissances moyennes. Frappé par le protectionnisme de Washington, dont il dépend historiquement pour la majorité de ses exportations, le Canada accélère sa stratégie de **diversification commerciale** en dépit de désaccords politiques sensibles. Pour l'Inde, ce partenariat sécurise l'accès aux matières premières énergétiques stratégiques, notamment l'uranium canadien, tout en confortant son statut de pôle incontournable d'un monde multipolaire. L'épisode montre comment la fragmentation commerciale américaine pousse les autres économies à tisser de nouvelles alliances bilatérales.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
+    "alt": "Le Premier ministre indien Narendra Modi lors de sa visite officielle au Canada",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
+   },
+   "vo": {
+    "titre": "Canada's Carney and India's Modi mend diplomatic ties around trade ambitions",
+    "faits": "On 11 December, Indian Prime Minister Narendra Modi began his first official visit to Canada since 2015, sealing a rapid diplomatic reset with Prime Minister Mark Carney's government. Bilateral relations had been frozen for over two years following 2023 allegations linking Indian agents to the killing of a Sikh separatist leader on Canadian soil, which prompted mutual diplomat expulsions and stalled trade negotiations. Since Carney's trip to India in March 2026, both capitals have opted to put economic interests first, with Canadian officials now calling India a \"trusted partner\". Meeting in Ottawa on Saturday 12 December, the two leaders are pushing for an economic partnership agreement aimed at doubling bilateral trade to $70bn annually by 2030. Facing Donald Trump's tariffs, Canada is eager to diversify exports away from the US, while India seeks reliable supplies of Canadian uranium and advanced technology.",
+    "enjeux": "This thaw underscores the rise of **economic pragmatism** in an era of **trade fragmentation**. Confronted with US protectionism after decades of deep reliance on the American market, Canada is actively pursuing **trade diversification** even at the cost of sidelining sensitive political disputes. For India, the reset strengthens energy security and deepens ties with a G7 resource powerhouse, illustrating how US tariff policies are reshaping global commercial alliances outside Washington's orbit."
+   },
+   "vocab": [
+    [
+     "to mend ruptured ties",
+     "réparer des relations rompues / renouer le dialogue",
+     "Both governments are working pragmatically to mend ruptured diplomatic ties."
+    ],
+    [
+     "a diplomatic rift",
+     "une fracture / brouille diplomatique",
+     "Trade talks were suspended for two years during the diplomatic rift."
+    ],
+    [
+     "to blunt the impact of",
+     "atténuer l'impact de",
+     "Ottawa is signing new bilateral deals to blunt the impact of US tariffs."
+    ],
+    [
+     "to diversify trade away from",
+     "diversifier ses échanges pour réduire sa dépendance à",
+     "Middle powers increasingly seek to diversify trade away from a single dominant partner."
+    ],
+    [
+     "energy security",
+     "la sécurité énergétique",
+     "Access to Canadian uranium enhances India's long-term energy security."
+    ],
+    [
+     "mutually beneficial",
+     "mutuellement avantageux",
+     "Leaders framed the economic partnership as a mutually beneficial reset."
+    ]
+   ],
+   "sujets": [
+    "Are economic interests overriding human rights and diplomatic disputes in today's trade agreements?",
+    "How are US tariffs reshaping the trade strategies of Commonwealth countries such as Canada and India?"
+   ],
+   "anki": [
+    {
+     "q": "Canada–India bilateral trade target announced during Modi's December 2026 visit",
+     "r": "Goal to double bilateral trade to C{$70bn} annually by D{2030}, ending a two-year diplomatic freeze.\n→ Illustrates Canada's B{trade diversification} away from US tariffs and India's push for B{energy security} (uranium)."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-anglais-4",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/11/women-finance-struggle-for-equal-standing-in-the-city",
+   "minutes": 3,
+   "titre": "Royaume-Uni : dix ans après la charte pour la parité, la progression des femmes dans la City reste lente",
+   "dossier": "egalite-femmes-finance-uk",
+   "faits": "Dix ans après le lancement de la « Women in Finance Charter » britannique, impulsée en 2016 avec le soutien de l'ancienne dirigeante de Virgin Money Jayne-Anne Gadhia et du gouvernement, un bilan publié cet été montre des avancées limitées dans la City de Londres. Bien que quelque 400 entreprises financières aient signé la charte, la part des postes de direction occupés par des femmes dans les grands groupes n'est passée que de 29 % en 2016 à 37 % en 2025. Par ailleurs, seules 78 % des sociétés signataires ont atteint leurs propres objectifs au moins une fois sur la décennie, et la proportion liant la rémunération des dirigeants à ces objectifs de parité a chuté de 90 % en 2021 à 70 % l'an dernier. Contrairement à la Norvège qui avait imposé un quota légal de 40 % dans les conseils d'administration sous peine de sanctions, Londres avait opté pour une approche incitative et volontaire. Dans un contexte de remise en cause des politiques de diversité depuis la Maison-Blanche, les promotrices de la charte s'inquiètent d'un recul de la mobilisation.",
+   "enjeux": "Ce bilan alimente le débat sur l'efficacité des **chartes volontaires** face aux **quotas contraignants** pour briser le **plafond de verre**. Malgré des études montrant qu'une gouvernance plus mixte favorise la performance des entreprises, les normes informelles et la culture persistante d'« old boys' club » dans la finance freinent l'accès des femmes aux fonctions exécutives les mieux rémunérées, maintenant l'un des écarts salariaux les plus élevés du Royaume-Uni. Le recul des bonus indexés sur la diversité montre aussi que la responsabilité sociale des entreprises tend à s'éroder dès que la pression politique ou réglementaire diminue.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f912f71102257a0757edb93e22a8fb3b44f86151/419_0_5913_4730/master/5913.jpg?width=700&quality=85&auto=format&fit=max&s=a90270b531809c03e533ae5f43788dd6",
+    "alt": "Jayne-Anne Gadhia, promotrice de la charte pour les femmes dans la finance à Londres",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/business/2026/dec/11/women-finance-struggle-for-equal-standing-in-the-city"
+   },
+   "vo": {
+    "titre": "Ten years after the Women in Finance Charter, gender equality stalls in the City",
+    "faits": "A decade after the launch of the UK's Women in Finance Charter in 2016, spearheaded by former Virgin Money chief executive Jayne-Anne Gadhia and government ministers, a progress report shows slower-than-hoped change in the City of London. Although around 400 financial firms signed up, the share of senior roles held by women in large companies rose only from 29% in 2016 to 37% last year. Only 78% of signatories met their self-set targets at least once over the decade, and the proportion linking executive pay to gender diversity goals dropped from 90% in 2021 to 70% last year. Unlike Norway, which enforced a mandatory 40% boardroom quota backed by tough penalties, Britain chose a lighter-touch voluntary approach. Amid a broader pushback against diversity policies led by the White House, campaigners fear momentum is weakening.",
+    "enjeux": "The findings reopen the debate between **voluntary corporate charters** and **binding gender quotas** as tools to shatter the **glass ceiling**. Even though business studies link diverse leadership to stronger profits, entrenched workplace culture and an \"old boys' club\" ethos continue to restrict women's progression into top-paying executive posts, preserving one of Britain's widest gender pay gaps. The declining use of pay-linked diversity targets suggests that self-regulation loses force whenever political pressure subsides."
+   },
+   "vocab": [
+    [
+     "to shift the dial",
+     "faire bouger les lignes / produire un réel changement",
+     "Voluntary pledges alone have failed to significantly shift the dial on boardroom diversity."
+    ],
+    [
+     "the glass ceiling",
+     "le plafond de verre",
+     "Despite higher graduation rates, women still hit a glass ceiling in investment banking."
+    ],
+    [
+     "the gender pay gap",
+     "l'écart salarial femmes-hommes",
+     "Promoting more women into executive teams is key to narrowing the gender pay gap."
+    ],
+    [
+     "a light-touch approach",
+     "une approche souple / peu contraignante",
+     "Regulators favoured a light-touch approach rather than imposing statutory quotas."
+    ],
+    [
+     "executive pay",
+     "la rémunération des dirigeants",
+     "Fewer banks now tie executive pay to diversity and inclusion targets."
+    ],
+    [
+     "to falter",
+     "marquer le pas / fléchir",
+     "Corporate commitment to equality initiatives appears to falter under political pushback."
+    ]
+   ],
+   "sujets": [
+    "Are mandatory quotas necessary to achieve gender equality in corporate leadership?",
+    "Can voluntary corporate charters overcome entrenched workplace cultures in the financial sector?"
+   ],
+   "anki": [
+    {
+     "q": "Share of senior roles held by women in large UK financial firms (2016 vs 2025)",
+     "r": "Rose from C{29%} in D{2016} to C{37%} in D{2025}; firms linking executive pay to diversity targets fell from C{90%} (D{2021}) to C{70%}.\n→ Key evidence in the debate between voluntary B{charters} and mandatory B{quotas} to break the glass ceiling."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-anglais-5",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "minutes": 3,
+   "titre": "États-Unis : le Sénat adopte in extremis une loi de financement provisoire et évite le shutdown",
+   "dossier": "ultimatum-shutdown-aide-ukraine",
+   "suite": "Le Sénat américain adopte finalement le texte budgétaire par 82 voix contre 14, évitant de justesse un shutdown fédéral jusqu'au 19 mars.",
+   "faits": "À quelques heures de l'échéance de minuit le vendredi 11 décembre, le Sénat américain a adopté par 82 voix contre 14 une loi de financement provisoire déjà votée par la Chambre des représentants, évitant une paralysie de l'État fédéral avant les fêtes. Le texte, qui doit être promulgué par Donald Trump, finance la plupart des agences fédérales jusqu'au 19 mars 2027 et couvre les anciens combattants, la construction militaire et le Congrès jusqu'au 30 septembre. Les sénateurs ont dû renoncer la veille à un projet plus vaste (« mega bill ») incluant la loi agricole ou des crédits aériens, faute de majorité procédurale. Par ailleurs, la proposition des sénateurs démocrates visant à interdire l'utilisation de fonds du Pentagone pour des frappes contre l'Iran n'a pas été retenue. Le chef démocrate Adam Schiff s'est félicité d'éviter le shutdown tout en regrettant l'absence de limite sur le conflit iranien avant la prise de contrôle démocrate du Congrès le 3 janvier.",
+   "enjeux": "Ce vote de dernière minute illustre le fonctionnement de plus en plus conflictuel du **système institutionnel américain** fondé sur les **poids et contrepoids** (checks and balances). Le recours répété aux lois de financement à court terme (« continuing resolutions ») traduit la difficulté du Congrès et de la Maison-Blanche à négocier un budget annuel complet dans un climat de polarisation. L'échéance du 19 mars prépare déjà un nouvel affrontement budgétaire dès le début de la nouvelle législature démocrate en janvier, notamment sur le financement militaire et la politique étrangère face à l'Iran et aux engagements internationaux des États-Unis.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+    "alt": "Le Capitole des États-Unis à Washington après le vote du Sénat évitant le shutdown",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+   },
+   "vo": {
+    "titre": "US Senate passes stopgap funding bill to avert pre-holiday government shutdown",
+    "faits": "Hours before a midnight deadline on Friday 11 December, the US Senate voted 82-14 to pass a stopgap spending bill already approved by the House of Representatives, averting a federal government shutdown before the holidays. Expected to be signed by President Donald Trump, the legislation funds most federal agencies until 19 March 2027, while securing full-year funding until 30 September for veterans' programmes, military construction and the legislative branch. Senate Republican leader John Thune pivoted to the narrower House measure after a broader \"mega bill\" covering farm policy and aviation failed a procedural vote on Thursday. Senate Democrats also failed to include restrictions barring Pentagon funds from being used for military strikes against Iran. Democratic Senator Adam Schiff welcomed avoiding a shutdown ahead of his party taking control of Congress on 3 January, while voicing frustration over yet another short-term patch.",
+    "enjeux": "This eleventh-hour vote highlights the chronic brinkmanship shaping the US **constitutional system of checks and balances**. Relying repeatedly on short-term **stopgap funding bills** reflects deep partisan gridlock between Congress and the White House over spending priorities and foreign policy. Rather than settling long-term fiscal policy, the 19 March deadline sets the stage for another major budget showdown once the incoming Democratic-led Congress takes office in early January."
+   },
+   "vocab": [
+    [
+     "to avert a government shutdown",
+     "éviter une paralysie de l'État fédéral",
+     "Lawmakers reached an eleventh-hour deal to avert a costly government shutdown."
+    ],
+    [
+     "a stopgap spending bill",
+     "une loi de financement provisoire",
+     "Congress has increasingly relied on stopgap spending bills instead of passing full budgets."
+    ],
+    [
+     "checks and balances",
+     "l'équilibre des pouvoirs / les contre-pouvoirs",
+     "Budget battles reflect the friction built into America's system of checks and balances."
+    ],
+    [
+     "partisan gridlock",
+     "le blocage partisan",
+     "Partisan gridlock often delays major legislative agreements until the final deadline."
+    ],
+    [
+     "the fiscal year",
+     "l'exercice budgétaire",
+     "Certain military programmes received full funding until the end of the fiscal year."
+    ],
+    [
+     "brinkmanship",
+     "la politique du bord du gouffre",
+     "Fiscal brinkmanship undermines confidence in US public administration."
+    ]
+   ],
+   "sujets": [
+    "Does repeated budget brinkmanship weaken the effectiveness of American democracy?",
+    "How will divided government reshape US fiscal and foreign policy after January 2027?"
+   ],
+   "anki": [
+    {
+     "q": "US Senate vote margin and new federal funding deadline (December 2026)",
+     "r": "Passed C{82-14} on D{11 December 2026}, extending agency funding until D{19 March 2027}.\n→ Averts a shutdown before holidays, but confirms chronic fiscal B{brinkmanship} ahead of the new Democratic Congress on D{3 January}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-espagnol-1",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html",
+   "minutes": 3,
+   "titre": "Espagne : première grève nationale des livreurs à Noël et au Nouvel An contre la précarité persistante",
+   "dossier": "huelga-riders-espana",
+   "faits": "Le syndicat espagnol CCOO a annoncé le 11 décembre la convocation de la toute première grève nationale des livreurs de repas à domicile (« riders ») pour les journées de Noël (25 décembre) et du Nouvel An (1er janvier). Cet appel concerne entre 45 000 et 50 000 travailleurs employés par Glovo, Uber Eats, Just Eat et une trentaine de flottes sous-traitantes. Le syndicat dénonce la précarité qui persiste malgré la salarisation récente des livreurs — achevée après que la Loi Rider a mis fin au recours généralisé aux faux indépendants et qu'Uber Eats a intégré ses coursiers fin novembre via des sous-traitants. Faute d'accord dans les négociations, CCOO pointe l'application d'une convention collective obsolète datant de 2006. Les grévistes réclament le paiement réel du kilométrage (0,26 €/km dès l'attribution de la commande), des primes de nuit et d'usage du téléphone personnel, ainsi que la transparence algorithmique et la fin des sanctions automatisées.",
+   "enjeux": "Cette mobilisation met en lumière les limites de la **« salarisation »** dans l'**économie des plateformes**. Bien que l'Espagne ait été pionnière en Europe avec la **Loi Rider** en imposant le statut de salarié aux livreurs pour lutter contre le salariat déguisé, la sous-traitance en cascade et le management par les **algorithmes** maintiennent des conditions de travail précaires. Le conflit illustre l'émergence d'une nouvelle conflictualité sociale autour de la **transparence algorithmique** et de l'adaptation des conventions collectives au travail numérique. CCOO appelle également les consommateurs à boycotter les livraisons ces deux jours pour poser la question du coût social de la commodité urbaine.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/c0615a51-9092-4563-87cc-be9dfcede133_facebook-aspect-ratio-1200-675_default_0_x3336y1932.jpg",
+    "alt": "Un livreur à vélo travaillant sous la pluie en Espagne",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html"
+   },
+   "vo": {
+    "titre": "Primera huelga nacional de repartidores en España por Navidad y Año Nuevo contra la precariedad",
+    "faits": "El sindicato CCOO anunció el 11 de diciembre la convocatoria de la primera huelga general de repartidores de comida a domicilio en toda España para los días 25 de diciembre y 1 de enero. El paro afecta a entre 45.000 y 50.000 trabajadores de Glovo, Uber Eats, Just Eat y una treintena de flotas subcontratadas. El sindicato denuncia que la precariedad laboral persiste tras la reciente laboralización de las plantillas, culminada después de que la Ley Rider obligara a abandonar la figura de los falsos autónomos y de que Uber Eats integrara a su flota mediante subcontratas a finales de noviembre. Ante el bloqueo de la negociación colectiva, CCOO critica que se siga aplicando un convenio caducado de 2006. Entre sus demandas figuran el pago real del kilometraje (0,26 euros por kilómetro desde la asignación del pedido), pluses de nocturnidad y uso de medios propios, así como mayor transparencia algorítmica y el fin de las sanciones automatizadas.",
+    "enjeux": "Esta movilización revela los límites de la **laboralización** en la **economía de plataformas**. Aunque España fue pionera en Europa al imponer la contratación asalariada con la **Ley Rider**, el recurso intensivo a la subcontratación y a la gestión mediante **algoritmos** perpetúa formas de precariedad y falta de garantías disciplinarias. El conflicto pone sobre la mesa el reto de actualizar el diálogo social y los convenios colectivos frente a la digitalización del empleo, apelando además a la responsabilidad ética de los consumidores durante las fiestas."
+   },
+   "vocab": [
+    [
+     "los falsos autónomos",
+     "les faux travailleurs indépendants",
+     "La Ley Rider buscó erradicar el fraude de los falsos autónomos en el reparto."
+    ],
+    [
+     "la laboralización de las plantillas",
+     "la salarisation des effectifs",
+     "La laboralización de las plantillas no ha bastado para eliminar la precariedad."
+    ],
+    [
+     "la transparencia algorítmica",
+     "la transparence algorithmique",
+     "Los sindicatos exigen transparencia algorítmica para evitar sanciones arbitrarias."
+    ],
+    [
+     "el convenio colectivo",
+     "la convention collective",
+     "Los trabajadores reclaman actualizar un convenio colectivo que lleva veinte años caducado."
+    ],
+    [
+     "la subcontratación",
+     "la sous-traitance",
+     "La subcontratación de flotas dificulta la negociación directa con las plataformas."
+    ],
+    [
+     "el paro / la huelga",
+     "la grève / le débrayage",
+     "El sindicato ha convocado un paro de ámbito nacional en fechas clave del consumo."
+    ]
+   ],
+   "sujets": [
+    "¿Basta la salarización para garantizar condiciones laborales dignas en la economía de plataformas?",
+    "¿Cómo deben regularse los algoritmos en el mundo del trabajo?"
+   ],
+   "anki": [
+    {
+     "q": "Primera huelga nacional de riders en España: fechas, sindicato y efectivos (diciembre 2026)",
+     "r": "Convocada por CCOO para el D{25 de diciembre} y el D{1 de enero}, afectando a entre C{45.000 y 50.000} repartidores.\n→ Muestra que tras la laboralización (Ley Rider), la subcontratación y la opacidad B{algorítmica} mantienen la precariedad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-espagnol-2",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261210/11705105/espana-isla-inmobiliario-inversion-repunta-14-retrocede-resto-europa.html",
+   "minutes": 3,
+   "titre": "Espagne : l'investissement immobilier bondit de 14 % malgré le recul européen, sur fond de crise du logement",
+   "dossier": "logement-espagne",
+   "faits": "Selon un rapport publié le 10 décembre par l'Urban Land Institute (ULI) et le cabinet PwC à partir d'entretiens avec plus de cent professionnels, l'investissement immobilier en Espagne a progressé de 14 % sur un an, atteignant 19 milliards d'euros jusqu'en octobre 2026. Ce dynamisme contraste avec le repli observé dans les autres grands marchés européens, pénalisés par les taux d'intérêt élevés et l'inflation liée au conflit en Iran (-1 % en France, -14 % en Italie et -17 % en Allemagne). Portée par sa croissance démographique et économique, l'Espagne s'impose comme le quatrième marché européen : Madrid devient la deuxième ville la plus attractive du continent derrière Londres et devant Paris, tandis que Barcelone grimpe au huitième rang avec +50 % d'investissements. Paradoxalement, les dirigeants du secteur jugent que la crise d'accès au logement abordable, préoccupation majeure pour 53 % d'entre eux contre 34 % un an plus tôt, nécessitera au moins dix ans pour être résolue.",
+   "enjeux": "Ce paradoxe révèle la dualité du **modèle économique espagnol** : si l'attractivité internationale des métropoles et la croissance démographique attirent massivement les capitaux étrangers, le déficit d'**offre de logement abordable** s'aggrave. Le secteur résidentiel ne représente qu'un peu plus d'un tiers des investissements immobiliers totaux, loin des besoins des ménages locaux dont le pouvoir d'achat est comprimé. Comme le souligne le rapport, la pénurie de logements menace à terme la **compétitivité** même de Madrid et Barcelone en freinant l'installation des travailleurs et des talents.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/image_1920_1080/uploads/2026/10/08/6ac6c290706c8.jpeg",
+    "alt": "Immeubles résidentiels et grues de construction en Espagne",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261210/11705105/espana-isla-inmobiliario-inversion-repunta-14-retrocede-resto-europa.html"
+   },
+   "vo": {
+    "titre": "España se consolida como isla inmobiliaria con un alza del 14 % en plena crisis de la vivienda",
+    "faits": "Según un informe presentado el 10 de diciembre por el Urban Land Institute (ULI) y PwC a partir de entrevistas a más de cien directivos del sector, la inversión inmobiliaria en España aumentó un 14 % interanual hasta alcanzar los 19.000 millones de euros hasta octubre de 2026. Este dinamismo contrasta con el retroceso de los principales mercados europeos, lastrados por los tipos de interés altos y el encarecimiento de la financiación derivado del conflicto en Irán (-1 % en Francia, -14 % en Italia y -17 % en Alemania). Impulsada por su crecimiento demográfico, España ya es el cuarto mercado europeo: Madrid se consolida como la segunda ciudad más atractiva tras Londres y por delante de París, mientras Barcelona asciende al octavo puesto tras crecer un 50 %. Sin embargo, la preocupación por el acceso a la vivienda asequible se ha disparado del 34 % al 53 % entre los expertos, que estiman que la crisis tardará al menos una década en revertirse.",
+    "enjeux": "Esta brecha ilustra la dualidad del **modelo económico español**: mientras las grandes urbes atraen capital internacional gracias al dinamismo demográfico y logístico, la escasez de **vivienda asequible** agrava las tensiones sociales. Dado que el segmento residencial apenas supera un tercio de la inversión total, los flujos financieros no bastan para aliviar la presión sobre los precios y alquileres. Los propios analistas advierten de que la crisis habitacional puede convertirse en un freno para la **competitividad** de las ciudades españolas si expulsa a los trabajadores."
+   },
+   "vocab": [
+    [
+     "la vivienda asequible",
+     "le logement abordable",
+     "La falta de vivienda asequible dificulta la emancipación de los jóvenes en Madrid."
+    ],
+    [
+     "un arma de doble filo",
+     "une arme à double tranchant",
+     "La llegada masiva de capital extranjero es un arma de doble filo para los barrios céntricos."
+    ],
+    [
+     "el crecimiento interanual",
+     "la croissance en glissement annuel",
+     "La inversión inmobiliaria registró un crecimiento interanual del catorce por ciento."
+    ],
+    [
+     "lastrar la competitividad",
+     "peser sur la compétitivité",
+     "El encarecimiento de los alquileres amenaza con lastrar la competitividad de las grandes urbes."
+    ],
+    [
+     "la escasez de oferta",
+     "la pénurie d'offre",
+     "La escasez de oferta residencial empuja los precios al alza en las áreas metropolitanas."
+    ],
+    [
+     "los costes de financiación",
+     "les coûts de financement",
+     "La subida de los costes de financiación ha enfriado el mercado inmobiliario alemán."
+    ]
+   ],
+   "sujets": [
+    "¿Es compatible el atractivo inmobiliario internacional de España con el derecho a una vivienda asequible?",
+    "¿Puede la crisis de la vivienda frenar el dinamismo económico de las grandes metrópolis españolas?"
+   ],
+   "anki": [
+    {
+     "q": "Inversión inmobiliaria en España vs principales países europeos hasta octubre de 2026 (ULI-PwC)",
+     "r": "España crece C{+14%} (C{19.000 M€}), frente a caídas del C{-1%} en Francia, C{-14%} en Italia y C{-17%} en Alemania; Madrid es 2.ª en atractivo.\n→ Contrasta el dinamismo de capitales con la crisis de B{vivienda asequible}, que tardará al menos C{10 años} en resolverse."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-espagnol-3",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro",
+   "minutes": 3,
+   "titre": "Mexique : l'opération « Enjambre » contre la narcopolitique locale totalise 138 fonctionnaires arrêtés",
+   "dossier": "narcopolitica-operacion-enjambre",
+   "faits": "L'opération « Enjambre », lancée il y a deux ans et relancée début décembre par le gouvernement de Claudia Sheinbaum et son secrétaire à la Sécurité Omar García Harfuch, a déjà conduit à l'arrestation de 138 fonctionnaires locaux au Mexique, dont 27 maires élus. L'offensive vise à briser les liens d'extorsion, de corruption et de protection entre les autorités municipales et les cartels dans sept États du pays. Ces derniers jours, les arrestations ont touché plusieurs édiles de l'État de Mexico, dont la maire de Valle de Bravo — surnommé « les Hamptons mexicains » — accusée de tolérer les extorsions de La Familia Michoacana. Fait notable, au moins six des maires arrêtés appartiennent au parti présidentiel Morena, et un tiers des personnes interpellées ont déjà été condamnées, un taux élevé dans un pays marqué par environ 90 % d'impunité. Des analystes saluent le ciblage de l'échelon municipal tout en regrettant l'absence d'arrestations similaires dans des foyers de violence comme le Michoacán.",
+   "enjeux": "Cette opération marque un tournant stratégique dans la **lutte contre le crime organisé** au Mexique. Alors que l'ancien président Andrés Manuel López Obrador privilégiait le slogan « abrazos, no balazos », Claudia Sheinbaum s'attaque directement à la **narcopolitique** et à la capture des institutions locales, y compris au sein de sa propre coalition. En ciblant les maires, les chefs de police et les trésoriers municipaux, l'exécutif cherche à assécher l'impunité et les complicités administratives dont dépendent les cartels pour extorquer l'économie légale. Le succès à long terme de cette stratégie suppose toutefois de surmonter la fragilité structurelle de la justice mexicaine et l'influence du narcotrafic à des échelons plus élevés de l'État.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/eb35/live/07774590-f572-11f1-9d6e-911d62292df9.jpg",
+    "alt": "Dispositif des forces de sécurité mexicaines lors d'opérations contre la corruption municipale",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro"
+   },
+   "vo": {
+    "titre": "Operación Enjambre: la ofensiva de Sheinbaum contra la narcopolítica suma ya 138 funcionarios detenidos",
+    "faits": "La llamada Operación Enjambre, iniciada hace dos años y reforzada a comienzos de diciembre por el Gobierno de Claudia Sheinbaum y el secretario de Seguridad Omar García Harfuch, acumula ya 138 funcionarios detenidos en México, incluidos 27 alcaldes electos. Esta ofensiva busca desmantelar los vínculos de corrupción, extorsión y protección entre autoridades municipales y grupos del crimen organizado en siete estados del país. Entre los arrestos recientes destaca el de la alcaldesa de Valle de Bravo, en el Estado de México, tras denuncias por extorsiones atribuidas a La Familia Michoacana. Significativamente, al menos seis de los ediles detenidos militan en Morena, el partido oficialista, y cerca de un tercio de los arrestados ya ha recibido condena en un país con tasas de impunidad cercanas al 90 %. Pese a valorar la estrategia contra los gobiernos locales, varios expertos cuestionan que no alcance aún a estados muy golpeados como Michoacán.",
+    "enjeux": "La operación refleja un giro de calado en la política de seguridad de México frente al **narcotráfico** y la **corrupción institucional**. A diferencia del enfoque de «abrazos, no balazos» de su predecesor, Sheinbaum prioriza desarticular la **narcopolítica** desde el ámbito municipal, el nivel administrativo más cercano a la población y más cooptado por los cárteles para controlar la economía local. Sin embargo, consolidar el **Estado de derecho** exigirá extender estas investigaciones a esferas políticas superiores y reducir de forma duradera la impunidad judicial."
+   },
+   "vocab": [
+    [
+     "la narcopolítica",
+     "la narcopolitique / l'infiltration politique des cartels",
+     "La operación intenta romper los lazos de la narcopolítica en los municipios."
+    ],
+    [
+     "el cobro de piso / la extorsión",
+     "le racket / l'extorsion",
+     "Muchos comerciantes sufren el cobro de piso impuesto por grupos armados locales."
+    ],
+    [
+     "la impunidad",
+     "l'impunité",
+     "Reducir la impunidad judicial es clave para recuperar la confianza ciudadana."
+    ],
+    [
+     "el orden de gobierno",
+     "l'échelon administratif / niveau de gouvernement",
+     "El municipio es el orden de gobierno más vulnerable a la presión del crimen."
+    ],
+    [
+     "desmantelar una red",
+     "démanteler un réseau",
+     "Las fuerzas federales colaboran para desmantelar las redes de protección ilícita."
+    ],
+    [
+     "el Estado de derecho",
+     "l'État de droit",
+     "La cooptación de alcaldes debilita gravemente el Estado de derecho en México."
+    ]
+   ],
+   "sujets": [
+    "¿Supone la estrategia de Claudia Sheinbaum una ruptura real frente al crimen organizado en México?",
+    "¿Por qué la corrupción municipal es un pilar fundamental del poder de los cárteles en América Latina?"
+   ],
+   "anki": [
+    {
+     "q": "Balance de la Operación Enjambre contra la narcopolítica en México (diciembre de 2026)",
+     "r": "C{138} funcionarios detenidos en siete estados, incluidos C{27} alcaldes (varios de Morena), con un tercio ya condenados.\n→ Marca un giro de Sheinbaum al atacar la cooptación municipal frente a una B{impunidad} cercana al C{90%}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/argentina/2026-12-11/organizaciones-civiles-denuncian-una-ola-de-cancelacion-del-disenso-en-argentina.html",
+   "minutes": 3,
+   "titre": "Argentine : treize ONG dénoncent une « vague de suppression du dissentiment » sous Javier Milei",
+   "dossier": "libertad-expresion-argentina",
+   "faits": "À l'occasion de la Journée internationale des droits humains, du 43e anniversaire du retour de la démocratie et des trois ans de mandat de Javier Milei, treize organisations de la société civile argentine — dont Amnistía Internacional, le Foro de Periodismo Argentino (FOPEA), Poder Ciudadano et Greenpeace Argentina — ont publié le 11 décembre une déclaration commune alertant sur une « vague de suppression du dissentiment ». Elles dénoncent la banalisation des insultes, de la stigmatisation et des discours de haine émanant des plus hautes autorités contre les journalistes, les universitaires et les voix critiques. Les ONG pointent également l'abrogation du Statut du journaliste professionnel (datant de 1946), prévue pour entrer en vigueur le 1er janvier 2027 dans le cadre de la loi de modernisation du travail, ainsi que les entraves à l'accès aux informations publiques et aux accréditations à la Casa Rosada.",
+   "enjeux": "Cette prise de position relance le débat sur la qualité de la **démocratie** et la protection de l'**espace civique** en Argentine. Au-delà des réformes économiques libérales, les associations estiment que la confrontation verbale permanente du pouvoir exécutif et la suppression des garanties statutaires de la presse affaiblissent les **contre-pouvoirs** indispensables au pluralisme. L'abrogation prochaine du statut protégeant l'indépendance des journalistes illustre la manière dont les réformes de déréglementation du travail peuvent également rejaillir sur la **liberté de la presse** et le droit des citoyens à une information indépendante.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/BFM6PH6N5RCFXKPRIS7KYIQZIQ.jpg?auth=db62096d40cd37830fba4495ae7a3c498058b39306211432c491552c367faf57",
+    "alt": "Manifestation de défense des droits humains et de la liberté d'expression en Argentine",
+    "credit": "El País",
+    "source": "https://elpais.com/argentina/2026-12-11/organizaciones-civiles-denuncian-una-ola-de-cancelacion-del-disenso-en-argentina.html"
+   },
+   "vo": {
+    "titre": "Trece organizaciones civiles denuncian una «ola de cancelación del disenso» en Argentina",
+    "faits": "Coincidiendo con el Día Internacional de los Derechos Humanos, el 43º aniversario de la restauración democrática y los tres años de mandato de Javier Milei, trece organizaciones civiles argentinas —entre ellas Amnistía Internacional, FOPEA, Poder Ciudadano y Greenpeace— alertaron el 11 de diciembre sobre una «ola de cancelación del disenso». El manifiesto denuncia la normalización de ataques verbales, estigmatización y discursos de odio desde las más altas esferas del Estado hacia periodistas, académicos y críticos. Las entidades advierten además del impacto de la derogación del histórico Estatuto del Periodista Profesional de 1946, incluida en la ley de modernización laboral que entrará en vigor el 1 de enero de 2027, así como de las trabas para acceder a la información pública y cubrir actos en la Casa Rosada.",
+    "enjeux": "El pronunciamiento reabre el debate sobre la salud de la **democracia** y el deterioro del **espacio cívico** en Argentina. Más allá del programa de ajuste económico, la sociedad civil sostiene que el hostigamiento oficial contra la crítica y la eliminación de salvaguardas laborales para los reporteros debilitan los **contrapesos institucionales**. La supresión del estatuto profesional de la prensa muestra cómo las políticas de desregulación pueden erosionar también la **libertad de expresión** y el pluralismo informativo."
+   },
+   "vocab": [
+    [
+     "el disenso",
+     "le dissentiment / la divergence d'opinion",
+     "Una democracia sólida protege el disenso y el debate público plural."
+    ],
+    [
+     "la libertad de expresión",
+     "la liberté d'expression",
+     "Las organizaciones alertan sobre el retroceso de la libertad de expresión en el país."
+    ],
+    [
+     "el espacio cívico",
+     "l'espace civique",
+     "La criminalización de la protesta social contribuye al achicamiento del espacio cívico."
+    ],
+    [
+     "los contrapesos institucionales",
+     "les contre-pouvoirs institutionnels",
+     "La prensa independiente constituye uno de los principales contrapesos institucionales."
+    ],
+    [
+     "derogar una ley",
+     "abroger une loi",
+     "El Parlamento aprobó derogar el antiguo estatuto laboral del sector periodístico."
+    ],
+    [
+     "la estigmatización",
+     "la stigmatisation",
+     "Los comunicadores rechazan la estigmatización promovida desde las cuentas oficiales."
+    ]
+   ],
+   "sujets": [
+    "¿Está en riesgo la libertad de prensa en América Latina ante la polarización política?",
+    "¿Pueden coexistir reformas económicas liberales con el debilitamiento del espacio cívico?"
+   ],
+   "anki": [
+    {
+     "q": "Alerta de 13 ONG en Argentina y medida que entra en vigor el 1 de enero de 2027",
+     "r": "Denuncian una «ola de cancelación del disenso» tras la derogación del Estatuto del Periodista (de D{1946}) prevista para el D{1 de enero de 2027}.\n→ Muestra cómo la desregulación laboral y la retórica oficial pueden debilitar la B{libertad de prensa} y los contrapesos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
+   "minutes": 3,
+   "titre": "Espagne : le bras de fer entre Vox et le patronat relance le débat sur les postes vacants, salaires ou immigration",
+   "dossier": "vacantes-empleo-espana",
+   "faits": "Un affrontement public oppose en décembre 2026 le parti Vox et l'organisation patronale espagnole CEOE autour de l'immigration et des besoins du marché du travail. Alors que le patronat présidé par Antonio Garamendi réclame une immigration légale et encadrée pour combler les pénuries de main-d'œuvre dans la construction, l'hôtellerie et l'agriculture — quatre entreprises sur dix déclarant des difficultés de recrutement —, Vox affirme que l'Espagne, avec un taux de chômage proche de 10 %, n'a pas besoin de travailleurs étrangers et accuse les employeurs de freiner la hausse des salaires. Les statistiques officielles de l'INE tempèrent toutefois l'ampleur quantitative du phénomène en ne recensant qu'environ 152 000 postes vacants dans le pays. Ce paradoxe met en lumière le décalage entre l'offre et la demande d'emploi, marqué par un chômage de longue durée élevé et des conditions jugées peu attractives dans certains métiers.",
+   "enjeux": "Cette controverse reflète deux fractures économiques et politiques centrales en Espagne, à l'heure des négociations gouvernementales entre la droite et Vox. Sur le plan économique, elle pose la question des **désajustements du marché du travail** : la coexistence d'un chômage structurel élevé et de difficultés de recrutement renvoie autant à l'inadéquation des qualifications qu'au niveau des **salaires** et des conditions de travail. Politiquement, la divergence entre le patronat, pragmatique face au vieillissement démographique et à la croissance, et l'extrême droite illustre les tensions autour du **modèle migratoire** espagnol.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/PCTS3VXUWRONTF6PDWM7N7HVDU.jpg?auth=307816f02b6157b9ca4a621ce43ba805043452f548bd53b5bd29e2aa2ec9ab13",
+    "alt": "Travailleurs en Espagne au cœur du débat sur les postes vacants, les salaires et l'immigration",
+    "credit": "El País",
+    "source": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html"
+   },
+   "vo": {
+    "titre": "El choque entre Vox y la CEOE reabre el debate sobre las vacantes: ¿faltan trabajadores o mejores salarios?",
+    "faits": "Un duro enfrentamiento público opone en diciembre de 2026 al partido Vox y a la patronal CEOE sobre el papel de la inmigración en el mercado laboral español. Mientras la organización empresarial encabezada por Antonio Garamendi defiende una inmigración legal y ordenada para cubrir la escasez de mano de obra en la construcción, la hostelería o el campo —donde cuatro de cada diez empresas dicen tener problemas para contratar—, Vox rechaza la llegada de más trabajadores extranjeros alegando una tasa de paro cercana al 10 % y acusa a los empresarios de buscar mano de obra barata. Sin embargo, los datos oficiales del INE sitúan las vacantes sin cubrir en torno a unas 152.000, una cifra moderada que revela las contradicciones del empleo en España entre parados de larga duración y puestos con bajos salarios.",
+    "enjeux": "La polémica expone una doble fractura económica y política en España en plena configuración del nuevo escenario gubernamental. En el plano laboral, evidencia los **desajustes estructurales** entre la oferta y la demanda de trabajo: la persistencia del desempleo junto a sectores con dificultades de contratación obliga a discutir tanto la formación profesional como la mejora de los **salarios** y condiciones. Al mismo tiempo, la brecha entre las necesidades demográficas de las empresas y el discurso antiinmigración de Vox anticipa posibles tensiones sobre el **modelo migratorio** español."
+   },
+   "vocab": [
+    [
+     "las vacantes de empleo",
+     "les postes vacants / emplois non pourvus",
+     "El número oficial de vacantes de empleo sigue siendo moderado según el INE."
+    ],
+    [
+     "la escasez de mano de obra",
+     "la pénurie de main-d'œuvre",
+     "La hostelería y la construcción denuncian una creciente escasez de mano de obra."
+    ],
+    [
+     "la patronal",
+     "le patronat / l'organisation patronale",
+     "La patronal reclama vías de inmigración ordenada para sostener el crecimiento."
+    ],
+    [
+     "el paro de larga duración",
+     "le chômage de longue durée",
+     "El paro de larga duración dificulta la reinserción laboral de miles de trabajadores."
+    ],
+    [
+     "los desajustes del mercado laboral",
+     "les désajustements du marché du travail",
+     "La falta de formación adecuada explica buena parte de los desajustes del mercado laboral."
+    ],
+    [
+     "las condiciones laborales",
+     "les conditions de travail",
+     "Mejorar los salarios y las condiciones laborales ayudaría a cubrir los puestos difíciles."
+    ]
+   ],
+   "sujets": [
+    "¿Necesita España más inmigración laboral para sostener su crecimiento o mejores salarios para movilizar a sus parados?",
+    "¿Cómo explicar la coexistencia de un desempleo elevado y dificultades de contratación en Europa?"
+   ],
+   "anki": [
+    {
+     "q": "Debate laboral en España (diciembre de 2026): tasa de paro y vacantes oficiales del INE",
+     "r": "Paro en torno al C{10%} y unas C{152.000} vacantes registradas, mientras 4 de cada 10 empresas alegan problemas para contratar.\n→ Alimenta el choque entre la CEOE (inmigración ordenada) y Vox (subir salarios antes que importar mano de obra)."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El País",
+   "url": "https://elpais.com/cultura/2026-12-09/el-consejo-de-ministros-apoya-a-urtasun-y-llevara-ante-el-constitucional-el-veto-ideologico-de-castilla-y-leon-en-las-ayudas-al-cine.html",
+   "minutes": 3,
+   "titre": "Culture : le gouvernement espagnol attaque devant le Tribunal constitutionnel le veto idéologique aux aides au cinéma en Castille-et-León",
+   "dossier": "ayudas-cine-castilla-leon",
+   "faits": "Le Conseil des ministres espagnol a approuvé le 9 décembre, à l'initiative du ministre de la Culture Ernest Urtasun, le dépôt d'un recours devant le Tribunal constitutionnel contre les conditions imposées par le gouvernement régional de Castille-et-León pour l'attribution des aides publiques au cinéma. La Consejería de Cultura de la région, dirigée dans le cadre de la gestion conservatrice et de Vox, avait introduit dans ses appels à subventions pour longs et courts métrages des clauses excluant tout projet accusé d'« endoctrinement idéologique ou de propagande partisane ». Après un rappel à l'ordre resté sans réponse de la part de la Junta, l'exécutif central estime que ces critères violent la liberté de création artistique, la liberté d'expression et l'interdiction de l'arbitraire inscrites dans la Constitution espagnole de 1978. L'admission du recours entraîne la suspension automatique des dispositions litigieuses pendant au moins cinq mois.",
+   "enjeux": "Cette affaire révèle les tensions profondes autour de la **politique culturelle** dans une Espagne décentralisée où culture et financement public deviennent des terrains d'affrontement idéologique. Le modèle espagnol des **subventions cinématographiques** repose depuis la Transition démocratique sur la neutralité artistique et la protection de la création indépendante contre toute censure politique, en rupture avec le contrôle franquiste. En portant ce litige devant la juridiction constitutionnelle, l'État réaffirme que l'autonomie des communautés autonomes ne peut restreindre les **droits fondamentaux** ni réintroduire un filtrage politique des œuvres.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cine-Dore-Madrid-April-2024.jpg/1280px-Cine-Dore-Madrid-April-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Façade historique du Cine Doré, siège de la Filmoteca Española à Madrid",
+    "credit": "Acediscovery / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Cine-Dore-Madrid-April-2024.jpg"
+   },
+   "vo": {
+    "titre": "El Gobierno español lleva ante el Constitucional el veto ideológico a las ayudas al cine en Castilla y León",
+    "faits": "El Consejo de Ministros aprobó el 9 de diciembre, a propuesta del ministro de Cultura Ernest Urtasun, recurrir ante el Tribunal Constitucional las bases de las ayudas al cine de la Junta de Castilla y León. La Consejería de Cultura autonómica había incluido en sus convocatorias para largometrajes y cortometrajes cláusulas que vetaban las subvenciones a proyectos vinculados a «adoctrinamiento ideológico o propaganda partidista». Tras un requerimiento previo desatendido por el Ejecutivo regional, el Gobierno central argumenta que dichas condiciones vulneran la libertad de creación artística, la libertad de expresión, la igualdad y la seguridad jurídica recogidas en la Constitución de 1978. La admisión del recurso supone la suspensión cautelar automática de la norma durante cinco meses.",
+    "enjeux": "El conflicto pone de relieve las fuertes tensiones sobre la **política cultural** en la España de las autonomías, donde la gestión de las ayudas públicas se convierte en campo de batalla ideológico. Desde la Transición, el apoyo institucional al **cine español** se sustenta en la neutralidad estética y la tutela de la libertad de expresión como ruptura frente a la censura del franquismo. Al acudir al Constitucional, el Estado reafirma que la descentralización cultural no puede amparar filtros ideológicos contrarios a los **derechos fundamentales**."
+   },
+   "vocab": [
+    [
+     "la libertad de creación artística",
+     "la liberté de création artistique",
+     "La Constitución española protege expresamente la libertad de creación artística y literaria."
+    ],
+    [
+     "el veto ideológico",
+     "le veto idéologique",
+     "Los cineastas denunciaron el veto ideológico introducido en las bases de las subvenciones."
+    ],
+    [
+     "las ayudas públicas al cine",
+     "les aides publiques au cinéma",
+     "Las ayudas públicas al cine han permitido mantener una industria diversa en España."
+    ],
+    [
+     "la censura previa",
+     "la censure préalable",
+     "La Transición democrática suprimió la censura previa sobre libros y películas."
+    ],
+    [
+     "el recurso de inconstitucionalidad",
+     "le recours d'inconstitutionnalité",
+     "El Ejecutivo presentó un recurso ante el Tribunal Constitucional para suspender la norma."
+    ],
+    [
+     "el adoctrinamiento",
+     "l'endoctrinement",
+     "El tribunal deberá dirimir si la cláusula contra el adoctrinamiento resulta arbitraria."
+    ]
+   ],
+   "reperes": [
+    [
+     "La Constitution espagnole de 1978 (article 20)",
+     "Elle garantit la liberté d'expression et la liberté de production et création littéraire, artistique et scientifique, en rompant explicitement avec la censure du franquisme (1939-1975)."
+    ],
+    [
+     "La loi Miró et le soutien au cinéma (1983)",
+     "Portée sous le gouvernement socialiste de Felipe González par Pilar Miró, elle a structuré le financement public du cinéma d'auteur espagnol, permettant l'émergence de figures comme Pedro Almodóvar."
+    ],
+    [
+     "La Seminci de Valladolid",
+     "Fondée en 1956 en Castille-et-León, la Semaine internationale du cinéma de Valladolid est l'un des festivals de cinéma d'auteur les plus prestigieux d'Espagne, ce qui rend le conflit régional particulièrement symbolique."
+    ],
+    [
+     "L'État des autonomies (Estado de las autonomías)",
+     "Depuis 1978, les 17 communautés autonomes disposent de larges compétences culturelles, ce qui multiplie aujourd'hui les frictions entre exécutifs régionaux et État central."
+    ]
+   ],
+   "entretien": "En entretien de personnalité, je peux introduire ce sujet en évoquant la place majeure du cinéma espagnol dans ma découverte de l'Espagne — notamment lors de mes séjours culturels entre Madrid et les régions espagnoles — et rappeler que la vitalité du cinéma ibérique (d'Almodóvar à Sorogoyen ou Carla Simón) repose sur un équilibre fragile entre financements publics et liberté absolue de création. Je défendrais l'idée que l'argent public doit soutenir la diversité culturelle selon des critères artistiques et techniques objectifs, jamais selon des filtres partisans qui rappellent les dérives de la censure. Ce sujet permet aussi de montrer une connaissance fine de la décentralisation espagnole et du rôle symbolique du festival de Valladolid (la Seminci), en Castille-et-León même. Si le jury me relance en demandant si les contribuables doivent financer des films très engagés politiquement, je répondrais que la neutralité de l'État consiste justement à garantir le pluralisme des œuvres via des commissions indépendantes, à l'image de ce qui existe en France avec le CNC.",
+   "sujets": [
+    "¿Debe el Estado proteger la libertad de creación frente a los filtros ideológicos de los gobiernos regionales?",
+    "¿Cómo ha contribuido el modelo de subvenciones públicas a la proyección internacional del cine español?"
+   ],
+   "anki": [
+    {
+     "q": "Artículo de la Constitución de 1978 y festival clave de Castilla y León en el debate sobre el cine",
+     "r": "Artículo C{20} (libertad de creación artística) y la B{Seminci} de Valladolid (fundada en D{1956}).\n→ Permite defender en entrevista que la autonomía regional en España no puede restringir la B{libertad de expresión} ni el pluralismo cultural."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Intelligence artificielle : la souveraineté par la recherche",
+   "url": "https://www.lesechos.fr/idees-debats/editos-analyses/intelligence-artificielle-la-souverainete-par-la-recherche-2267552",
+   "pourquoi": "Anne Bouverot explique pourquoi l'Europe doit mutualiser ses efforts via l'European Future AI Initiative pour éviter une **dépendance technologique** face aux modèles de pointe américains et chinois."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Délocalisations, IA : BNP Paribas revoit l'organisation de sa banque de financement et d'investissement en France",
+   "url": "https://www.lesechos.fr/finance-marches/banque-assurances/delocalisations-ia-bnp-paribas-lance-la-reorganisation-de-sa-banque-de-financement-et-dinvestissement-en-france-2267526",
+   "pourquoi": "Un cas concret de **restructuration bancaire** mêlant automatisation par l'IA, mutualisation en hubs internationaux et réallocation de l'emploi qualifié."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Superbrut, brut, net, avant ou après impôt : pourquoi personne ne comprend plus rien à son salaire ?",
+   "url": "https://www.lesechos.fr/patrimoine/mon-budget/superbrut-brut-net-avant-ou-apres-impot-pourquoi-personne-ne-comprend-plus-rien-a-son-salaire-2267586",
+   "pourquoi": "Un décryptage chiffré du **coin socio-fiscal** français, montrant l'écart entre coût employeur (« superbrut ») et salaire net perçu après cotisations et prélèvement à la source."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
+   "pourquoi": "Une analyse du **financement de la transition écologique** à l'aune des programmes de 2027, soulignant les écarts d'investissement public nécessaires pour atteindre la neutralité carbone."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "L’insertion professionnelle après les études, enjeu déterminant pour lutter contre le chômage des jeunes",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/l-insertion-professionnelle-apres-les-etudes-enjeu-determinant-pour-lutter-contre-le-chomage-des-jeunes_6820702_823448.html",
+   "pourquoi": "À partir des travaux du Haut-Commissariat et de l'Unédic, cet article éclaire les freins structurels à l'**insertion professionnelle** des 15-24 ans, dont le taux de chômage atteint 21 %."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+   "pourquoi": "L'enquête de l'OCDE illustre un nouveau **paradoxe de Solow** : seuls 6 % des actifs utilisent l'IA quotidiennement au travail malgré une forte adoption personnelle, limitant encore les gains de **productivité**."
+  }
+ ]
+}
