@@ -1234,6 +1234,7 @@ body.fd-dragging, body.fd-dragging * { cursor: grabbing !important; }
 .fd-drop-chip.fd-over { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); outline: 0; }
 .fd-glwrap { position: relative; isolation: isolate; margin-top: 10px; }
 .fd-glwrap-s { margin: 4px 0 44px; }
+@media (max-width: 599px) { .fd-page { overflow-x: clip; } }
 .fd-blobs { position: absolute; inset: -30px -10px; z-index: -1; pointer-events: none; }
 .fd-blobs i { display: none; }
 .fd-blobs { inset: -60px -40px !important; background: radial-gradient(26% 46% at 27% 50%, rgba(140,135,128,.24), transparent), radial-gradient(26% 46% at 73% 50%, rgba(160,153,145,.22), transparent), radial-gradient(22% 40% at 50% 45%, rgba(185,178,170,.16), transparent); }
@@ -1858,7 +1859,7 @@ a.rail-box:hover .t { color: var(--accent); }
   async function referentiel() { if (!state.ref) state.ref = await getJSON("data/referentiel.json"); return state.ref; }
 
   function photo(c, cls) { const i = c.image; if (!i || !/^https:\/\//.test(i.url || "")) return ""; return '<figure class="ph' + (cls ? " " + cls : "") + '"><img src="' + esc(i.url) + '" alt="' + esc(i.alt || "") + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()"></figure>'; }
-  function thumb(c, n) { if (c.image && c.image.url) return photo(c); return '<div class="thumb" data-m="' + c.matiere + '" aria-hidden="true"><span class="n">N°' + String(n).padStart(2, "0") + '</span><span class="m">' + NOM[c.matiere] + '</span></div>'; }
+  function thumb(c, n) { const ph = '<div class="thumb" data-m="' + c.matiere + '" aria-hidden="true"><span class="n">N°' + String(n).padStart(2, "0") + '</span><span class="m">' + NOM[c.matiere] + '</span></div>'; const f = photo(c); return f ? f.replace("onerror=\"this.closest('figure').remove()\"", 'data-ph="' + esc(ph) + '" onerror="this.closest(\'figure\').outerHTML=this.dataset.ph"') : ph; }
   function row(c, n) {
     return '<a class="row" href="#' + c.id + '">' + thumb(c, n) +
       '<div class="row-body"><span class="label muted">' + esc(c.source) + ' · ' + c.minutes + ' min' + (lues[c.id] ? ' · <span class="lue">Lue</span>' : '') + '</span>' +
@@ -1918,7 +1919,7 @@ a.rail-box:hover .t { color: var(--accent); }
     fdClose(); const w = document.createElement("div"); w.className = "fd-sheet-bg";
     w.innerHTML = '<div class="fd-sheet" role="dialog" aria-label="Proposer un article"><span class="label muted">Proposer un article</span>' +
       '<input class="search" type="url" placeholder="Colle le lien de l\'article" data-prop-url>' +
-      '<div class="seg label prop-mats" role="group" aria-label="Matière">' + MATS.map(m => '<button type="button" data-prop-mat="' + m + '" aria-pressed="' + (m === "esh") + '">' + NOM[m] + '</button>').join("") + '</div>' +
+      '<div class="seg label prop-mats" role="group" aria-label="Matière">' + MATS.filter(m => m !== "allemand").map(m => '<button type="button" data-prop-mat="' + m + '" aria-pressed="' + (m === "esh") + '">' + NOM[m] + '</button>').join("") + '</div>' +
       '<textarea class="note-area" rows="5" placeholder="Seulement si l\'article est payant (Les Échos, Le Monde…) : colle ici son texte" data-prop-texte></textarea>' +
       '<button type="button" class="btn label fd-ok" data-prop-ok>Ajouter à la file</button></div>';
     document.body.appendChild(w); w.addEventListener("click", e => { if (e.target === w) fdClose(); });
@@ -1949,7 +1950,7 @@ a.rail-box:hover .t { color: var(--accent); }
   async function viewMatiere(m) {
     const ed = await edition(state.date);
     const all = ed.cards.map((c, i) => Object.assign({ n: i + 1 }, c));
-    let html = latestNote() + '<nav class="subtabs label narrow" aria-label="Matières">' + ["tout"].concat(MATS).map(x => '<a href="#' + x + '"' + (x === m ? ' aria-current="page"' : '') + '>' + NOM[x] + '</a>').join("") + '</nav>';
+    let html = latestNote() + '<nav class="subtabs label narrow" aria-label="Matières">' + ["tout"].concat(MATS.filter(x => x !== "allemand" || x === m)).map(x => '<a href="#' + x + '"' + (x === m ? ' aria-current="page"' : '') + '>' + NOM[x] + '</a>').join("") + '</nav>';
     html += '<div class="narrow"><div class="page-head"><span class="label muted">' + cap(dLong(state.date)) + '</span><h1>' + (m === "tout" ? "L'édition complète" : NOM[m]) + '</h1></div>';
     if (m === "tout") {
       html += MATS.map(x => { const cs = all.filter(c => c.matiere === x); return cs.length ? '<h2 class="label group-title">' + NOM[x] + '</h2><div>' + cs.map(c => row(c, c.n)).join("") + '</div>' : ""; }).join("");
