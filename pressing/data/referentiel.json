@@ -15607,6 +15607,426 @@
           ]
         }
       ]
+    },
+    {
+      "id": "dilemme-de-triffin",
+      "nom": "Dilemme de Triffin",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1960",
+      "auteur": "Robert Triffin",
+      "accroche": "Une monnaie nationale ne peut pas servir durablement de monnaie internationale sans saper la confiance en sa propre valeur.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert Triffin**, *L'or et la crise du dollar* (*Gold and the Dollar Crisis*, 1960). Dès la fin des années 1950, l'économiste belgo-américain observe une contradiction structurelle dans le système monétaire international issu des accords de **Bretton Woods** (1944).",
+            "Dans ce système de changes fixes (Gold Exchange Standard), le **dollar** est la seule devise convertible en or (35 dollars l'once) et sert de liquidité internationale pour financer la croissance du commerce mondial."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Pour fournir au reste du monde les **liquidités** nécessaires aux échanges internationaux, le pays émetteur (les États-Unis) doit accumuler des **déficits de sa balance des paiements**.",
+            "Mais plus ces déficits grossissent, plus la quantité de dollars détenue à l'étranger dépasse les réserves d'or américaines.",
+            "La **confiance** dans la convertibilité du dollar s'érode alors : si les banques centrales étrangères demandent le remboursement en or, le système s'effondre ; si les États-Unis suppriment leur déficit, le commerce mondial manque de liquidités et entre en déflation."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une devise nationale utilisée comme **monnaie internationale** porte une contradiction indépassable entre l'offre de liquidité mondiale et le maintien de sa crédibilité. Le dilemme annonce dès 1960 la fin de la convertibilité-or du dollar décidée par Richard Nixon en **1971**.",
+            "En dissertation, il permet aussi d'expliquer pourquoi les grands pays émergents cherchent à diversifier leurs financements et leurs réserves (euro, yuan, droits de tirage spéciaux) pour réduire leur dépendance à la politique monétaire et aux déficits américains."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La création des DTS (1969)",
+              "d": "Le FMI crée les **droits de tirage spéciaux**, un actif de réserve supranational inspiré de l'idée de Triffin et du bancor de Keynes."
+            },
+            {
+              "t": "Le nouveau dilemme de Triffin (Gourinchas, Rey)",
+              "d": "Même en changes flottants, la demande mondiale d'actifs sûrs en dollars pousse les États-Unis à s'endetter davantage, au risque d'une crise de soutenabilité de la **dette américaine**."
+            },
+            {
+              "t": "Bretton Woods III (Aglietta et Coudert)",
+              "d": "L'essor de la Chine et des échanges entre émergents ouvre le débat sur un système **multipolaire** articulé autour du dollar, de l'euro et du yuan."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La fin de la convertibilité en or en 1971 n'a pas entraîné la chute du dollar : il reste la **monnaie-clé** grâce à la profondeur des marchés financiers américains, aux effets de réseau et à l'absence d'alternative pleinement convertible (le yuan reste contrôlé, l'euro manque d'un **Trésor fédéral**)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les émissions de « Panda bonds » en yuans",
+              "d": "Des États émergents comme le Brésil diversifient leur dette hors du dollar pour limiter leur vulnérabilité aux taux américains."
+            },
+            {
+              "t": "Les déficits jumeaux américains",
+              "d": "Le statut de monnaie de réserve permet aux États-Unis de financer durablement leur déficit public et courant à moindre coût."
+            },
+            {
+              "t": "L'essor de l'euro numérique ou du rôle international de l'euro",
+              "d": "L'Europe cherche à renforcer l'autonomie financière de sa monnaie sans reproduire les fragilités d'un endettement incontrôlé."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (plan Keynes, 1944)",
+              "idee": "proposait une monnaie internationale neutre, le bancor, pour éviter l'hégémonie d'une devise nationale"
+            },
+            {
+              "sens": "=",
+              "nom": "Jacques Rueff (1963)",
+              "idee": "dénonçait un « déficit sans pleurs » américain financé par l'émission de dollars"
+            },
+            {
+              "sens": "≠",
+              "nom": "Immanuel Wallerstein (1980)",
+              "idee": "souligne l'inertie de la hiérarchie monétaire : une devise dominante survit longtemps au déclin relatif de son économie"
+            },
+            {
+              "sens": "≠",
+              "nom": "Barry Eichengreen (2011)",
+              "idee": "montre que le « privilège exorbitant » du dollar tient faute de rival crédible (euro « monnaie sans État », yuan non convertible)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paradoxe-d-anderson",
+      "nom": "Paradoxe d'Anderson",
+      "categorie": "societe",
+      "type": "Effet",
+      "annee": "1961",
+      "auteur": "C. Arnold Anderson",
+      "accroche": "La hausse générale du niveau de diplôme ne garantit ni l'ascension sociale ni la protection contre le déclassement, car la structure des emplois évolue moins vite que celle des qualifications.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "En **1961**, le sociologue américain **C. Arnold Anderson** met en évidence un constat contre-intuitif sur les données de mobilité sociale aux États-Unis, en Suède et au Royaume-Uni : être plus diplômé que ses parents ne suffit plus à obtenir une position sociale supérieure à la leur.",
+            "En France, **Raymond Boudon** reprend ce mécanisme dans *L'Inégalité des chances* (**1973**) en montrant comment l'agrégation de choix rationnels individuels (poursuivre ses études pour espérer réussir) produit collectivement une **inflation scolaire** qui dévalorise chaque titre."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Avec la **massification scolaire**, de plus en plus de jeunes accèdent au baccalauréat puis à l'enseignement supérieur.",
+            "La **structure socioprofessionnelle** (le nombre de postes de cadres et de professions intermédiaires) croît beaucoup moins vite que le nombre de diplômés.",
+            "Les employeurs utilisent alors le diplôme comme un filtre relatif dans la **file d'attente** de l'emploi : pour éviter le chômage, chacun doit étudier davantage.",
+            "À niveau de diplôme égal à celui de la génération précédente, l'accès aux mêmes positions devient plus difficile, créant un **déclassement** ressenti."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le paradoxe d'Anderson explique pourquoi la **démocratisation scolaire** ne suffit pas à fluidifier la **mobilité sociale** ni à supprimer les tensions politiques autour de l'école. Même lorsque le diplôme reste indispensable pour limiter le risque de chômage, son rendement en termes de statut social recule, ce qui nourrit la frustration d'une jeunesse contrainte d'investir toujours plus dans les études sans certitude d'ascension."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Raymond Boudon (1973)",
+              "d": "L'**effet pervers** de l'agrégation des demandes d'éducation entraîne une baisse du rendement social du diplôme."
+            },
+            {
+              "t": "Camille Peugny (2009)",
+              "d": "Mesure la montée du **déclassement générationnel** en France pour les cohortes nées après 1960."
+            },
+            {
+              "t": "Théorie du filtre (Arrow, Spence)",
+              "d": "Le diplôme sert surtout de **signal** de productivité relative aux employeurs plutôt que de pure accumulation de compétences."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le paradoxe ne signifie pas que les études sont inutiles : sur le marché du travail, le **taux d'emploi** et le **salaire médian** restent nettement plus favorables aux diplômés qu'aux non-diplômés. Il invite plutôt à distinguer le rendement **absolu** de l'éducation (protection contre la précarité) de son rendement **relatif** (position dans la hiérarchie sociale)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Colère lycéenne et Parcoursup",
+              "d": "Expliquer le désarroi des jeunes face à l'obligation d'obtenir un diplôme au rendement incertain."
+            },
+            {
+              "t": "Déclassement des diplômés",
+              "d": "Éclairer pourquoi 15 % des jeunes en emploi en France s'estiment surqualifiés (Insee)."
+            },
+            {
+              "t": "Égalité des chances à l'école",
+              "d": "Nuancer l'idée que l'allongement de la scolarité garantit à lui seul la méritocratie."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Raymond Boudon (1973)",
+              "idee": "formalise l'inflation des diplômes par l'individualisme méthodologique"
+            },
+            {
+              "sens": "=",
+              "nom": "Camille Peugny (2009)",
+              "idee": "documente le déclassement intergénérationnel des jeunes générations"
+            },
+            {
+              "sens": "≠",
+              "nom": "Gary Becker (1964)",
+              "idee": "le diplôme augmente directement la productivité et le revenu via le capital humain"
+            },
+            {
+              "sens": "≠",
+              "nom": "Pierre Bourdieu et Jean-Claude Passeron (1964)",
+              "idee": "l'école légitime les héritiers par la transmission inégale du capital culturel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercantilisme-findlay-orourke",
+      "nom": "Mercantilisme géopolitique (Power and Plenty)",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "2007",
+      "auteur": "Ronald Findlay et Kevin O'Rourke",
+      "accroche": "Dans l'histoire longue, commerce international et rivalités de puissance sont indissociables : les États utilisent le contrôle des échanges et des routes comme armes stratégiques.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "Dans *Power and Plenty : Trade, War, and the World Economy in the Second Millennium* (**2007**), les économistes et historiens **Ronald Findlay** et **Kevin O'Rourke** retracent mille ans de mondialisation et montrent que l'ouverture commerciale n'a jamais été un processus purement spontané et pacifique.",
+            "À l'encontre de l'approche purement ricardienne centrée sur les gains mutuels, ils soulignent que la **puissance géopolitique** façonne les règles de l'échange et que, de l'époque mercantiliste aux guerres contemporaines, le commerce est souvent perçu comme un **jeu à somme nulle**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les États identifient des **secteurs stratégiques** ou des technologies critiques qui conditionnent leur supériorité militaire et économique.",
+            "Plutôt que de laisser jouer la seule division internationale du travail, ils imposent des **contrôles à l'exportation**, des blocus ou des droits de douane ciblés.",
+            "Les alliances militaires et la maîtrise des routes maritimes ou des chaînes d'approvisionnement deviennent des leviers pour priver les rivaux d'intrants clés.",
+            "En retour, l'économie mondiale se fragmente en **blocs stratégiques** où la sécurité nationale prime sur l'efficience allocative."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette approche permet de comprendre le retour contemporain des **guerres technologiques** et des restrictions commerciales : lorsqu'une technologie (semi-conducteurs, informatique quantique, IA) touche à la défense et au chiffrement, la logique économique du libre-échange s'efface devant l'impératif de **souveraineté**."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Jean-Baptiste Colbert (1665)",
+              "d": "Le **colbertisme** associe déjà puissance du royaume, manufactures protégées et excédent commercial."
+            },
+            {
+              "t": "Albert Hirschman (1945)",
+              "d": "L'asymétrie commerciale crée un **pouvoir de contrainte** des grands États sur leurs partenaires dépendants."
+            },
+            {
+              "t": "Géoéconomie contemporaine",
+              "d": "Recours aux sanctions, licences d'exportation et *friend-shoring* dans les rivalités États-Unis–Chine."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Findlay et O'Rourke montrent que les conflits commerciaux et militaires ont aussi des coûts majeurs : hausse des prix, perte de débouchés et fragmentation des chaînes de valeur. L'histoire économique montre également que les phases de croissance les plus rapides coïncident souvent avec une stabilité hégémonique permettant l'ouverture des échanges."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Contrôles américains sur le quantique et les puces",
+              "d": "Des licences mondiales d'exportation imposées au nom de la sécurité nationale."
+            },
+            {
+              "t": "Détroit d'Ormuz et routes maritimes",
+              "d": "Quand la conflictualité militaire provoque des chocs énergétiques et d'offre mondiaux."
+            },
+            {
+              "t": "Rivalité sino-américaine",
+              "d": "Comprendre la politisation des chaînes de valeur mondiales."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Jean-Baptiste Colbert (1665)",
+              "idee": "le commerce sert la puissance de l'État dans une rivalité entre nations"
+            },
+            {
+              "sens": "=",
+              "nom": "Paul Bairoch (1993)",
+              "idee": "l'histoire montre la récurrence du protectionnisme et des rapports de force"
+            },
+            {
+              "sens": "≠",
+              "nom": "David Ricardo (1817)",
+              "idee": "le libre-échange est un jeu à somme positive bénéfique à tous les participants"
+            },
+            {
+              "sens": "≠",
+              "nom": "Emmanuel Combe (2018)",
+              "idee": "les barrières et contrôles étatiques excessifs pénalisent l'innovation et provoquent des représailles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couts-protectionnisme-combe",
+      "nom": "Coûts économiques du protectionnisme",
+      "categorie": "commerce",
+      "type": "Théorie",
+      "annee": "2018",
+      "auteur": "Emmanuel Combe",
+      "accroche": "Sous couvert de souveraineté, multiplier les barrières commerciales et les contrôles étatiques renchérit les intrants, provoque des représailles et freine l'innovation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "Dans *Résister à la tentation protectionniste* (**2018**), l'économiste français **Emmanuel Combe** examine le renouveau des discours souverainistes et protectionnistes face aux déséquilibres commerciaux et aux rivalités géopolitiques.",
+            "Tout en reconnaissant l'existence d'enjeux stratégiques ciblés, il démontre par l'analyse microéconomique et l'histoire récente que la fermeture commerciale et le contrôle excessif des capitaux ou des technologies produisent des **effets pervers** coûteux pour l'économie nationale."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'État instaure des **droits de douane**, des quotas ou des restrictions d'exportation et d'investissement au nom de la protection stratégique.",
+            "Ces entraves renchérissent le coût des biens intermédiaires et réduisent la taille des marchés accessibles aux firmes domestiques.",
+            "Les partenaires commerciaux répondent par des **mesures de rétorsion** visant les secteurs exportateurs les plus compétitifs du pays.",
+            "En envoyant un signal d'imprévisibilité réglementaire, l'État détourne les capitaux étrangers, affaiblit la concurrence et ralentit la **diffusion de l'innovation**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La thèse d'Emmanuel Combe fournit le contre-argument indispensable dans toute dissertation sur la **démondialisation** ou la **souveraineté technologique** : elle montre que les instruments restrictifs (licences universelles, blocages d'investissements, tarifs) protègent parfois à court terme mais pénalisent les entreprises innovantes qui dépendent de chaînes mondiales ouvertes et de coopérations internationales."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Effet sur les consommateurs et PME",
+              "d": "Le protectionnisme agit comme une taxe régressive sur le pouvoir d'achat et les intrants industriels."
+            },
+            {
+              "t": "Équilibre avec l'antitrust",
+              "d": "Plutôt que fermer les frontières, renforcer la **politique de la concurrence** et la réciprocité."
+            },
+            {
+              "t": "Détournement des chaînes de valeur",
+              "d": "Les firmes contournent les barrières en délocalisant vers des pays tiers."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Cette critique du protectionnisme généralisé ne règle pas les cas où un bien ou une technologie revêt un caractère militaire direct (comme la cryptographie ou l'armement), ni la question de la concurrence déloyale par les subventions massives d'un État rival."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Contrôles à l'exportation dans la tech",
+              "d": "Analyser le coût pour les fournisseurs occidentaux privés de marchés mondiaux ou exposés aux ripostes."
+            },
+            {
+              "t": "Filtrage des investissements étrangers",
+              "d": "Montrer les risques d'un durcissement excessif qui décourage les capitaux productifs."
+            },
+            {
+              "t": "Guerres tarifaires États-Unis–UE–Chine",
+              "d": "Illustrer la spirale des représailles et les pertes de bien-être."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "David Ricardo (1817)",
+              "idee": "la spécialisation ouverte accroît l'efficacité globale des économies"
+            },
+            {
+              "sens": "=",
+              "nom": "Pascal Lamy",
+              "idee": "privilégie un libre-échange régulé par la réciprocité plutôt que le repli"
+            },
+            {
+              "sens": "≠",
+              "nom": "Jacques Sapir (2011)",
+              "idee": "défend un protectionnisme ciblé pour préserver l'emploi et la souveraineté"
+            },
+            {
+              "sens": "≠",
+              "nom": "Ronald Findlay et Kevin O'Rourke (2007)",
+              "idee": "soulignent que les rivalités de puissance prennent régulièrement le pas sur le calcul économique"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

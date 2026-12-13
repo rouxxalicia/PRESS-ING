@@ -1,0 +1,813 @@
+{
+ "date": "2026-12-13",
+ "cards": [
+  {
+   "id": "2026-12-13-esh-1",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211",
+   "minutes": 3,
+   "titre": "France : Bercy divise par deux sa prévision de croissance pour 2027 face au choc énergétique et aux taux élevés",
+   "dossier": "previsions-croissance-france-2027",
+   "faits": "Le ministère de l'Économie a présenté le 11 décembre ses nouvelles prévisions macroéconomiques transmises au Haut Conseil des finances publiques. La croissance française est abaissée de 0,5 % à 0,2 % pour 2026 et divisée par deux pour 2027, passant de 1 % à 0,5 %, après une contraction de 0,2 % du PIB au troisième trimestre. Bercy attribue 0,3 point de cette révision à l'acquis négatif de fin d'année, 0,1 point au renchérissement de l'énergie et 0,1 point au niveau élevé des taux d'intérêt. Le ministère table désormais sur un baril de pétrole à 83 dollars et un gaz à 66 euros par mégawattheure en moyenne en 2027, nettement au-dessus des niveaux antérieurs à la crise du détroit d'Ormuz. L'inflation moyenne est relevée à 2,2 % en 2026 et 2,4 % en 2027, tandis que les taux d'intérêt moyens attendus atteignent 4,7 % en 2027 après avoir culminé à 5 %.",
+   "enjeux": "Cette révision illustre un épisode de **stagflation** rampante : la croissance cale sous l'effet d'un **choc d'offre** énergétique importé pendant que l'inflation repart à la hausse. Le maintien de **taux d'intérêt réels** élevés renchérit le coût du crédit pour les entreprises et freine l'investissement productif comme la consommation des ménages. Pour les finances publiques, l'équation devient critique : une croissance atone réduit mécaniquement les **recettes fiscales**, alors même que Bercy maintient l'objectif de ramener le déficit à 5 % du PIB en 2027. Toute consolidation budgétaire supplémentaire risque alors d'exercer un effet procyclique sur la **demande globale**.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/11/9beb666946cf6b9af4080d7afdcbd57c2b8bfaa2c07dfcef594743a1cdb96ef0.jpg",
+    "alt": "Façade du ministère de l'Économie et des Finances à Bercy, à Paris",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Irving Fisher",
+     "ouvrage": "The Theory of Interest",
+     "annee": "1930",
+     "ref": "relation-de-fisher",
+     "cours": "1A-inflation",
+     "texte": "Selon la **relation de Fisher**, le taux d'intérêt réel est égal au taux nominal diminué de l'inflation anticipée (r = i − πe). Lorsque l'inflation énergétique pousse les banques centrales et les marchés à maintenir des taux nominaux autour de 4,7 % à 5 %, le coût réel du financement reste élevé dès que la hausse des prix reflue. Cette mécanique explique pourquoi la remontée des taux ampute directement la croissance prévue par Bercy de 0,1 point en 2027. À mobiliser dans tout sujet sur l'arbitrage entre lutte contre l'inflation et soutien à l'activité."
+    },
+    {
+     "nom": "Iain Macleod",
+     "ouvrage": "Discours à la Chambre des communes",
+     "annee": "1965",
+     "ref": "stagflation-macleod",
+     "texte": "Iain Macleod forge le terme de **stagflation** pour désigner la coexistence paradoxale d'une croissance quasi nulle et d'une inflation persistante. À la différence d'une inflation par la demande décrite par la courbe de Phillips traditionnelle, le choc pétrolier et gazier du détroit d'Ormuz constitue un **choc d'offre négatif** qui déprime la production tout en poussant les prix à la hausse (2,4 % attendus en 2027). À mobiliser pour montrer les limites des politiques de relance purement keynésiennes face à un choc de coûts énergétiques."
+    }
+   ],
+   "notions": [
+    ["Stagflation", "Situation macroéconomique combinant une croissance faible ou nulle, un chômage élevé et une inflation persistante."],
+    ["Choc d'offre négatif", "Perturbation exogène, telle qu'une hausse brutale du prix de l'énergie, qui augmente les coûts de production et freine l'activité."],
+    ["Acquis de croissance", "Croissance annuelle qui serait enregistrée si le PIB restait au niveau du dernier trimestre de l'année précédente."]
+   ],
+   "sujets": [
+    "Les politiques économiques sont-elles impuissantes face à un choc d'offre énergétique ?",
+    "Peut-on réduire le déficit public lorsque la croissance ralentit durablement ?"
+   ],
+   "anki": [
+    {
+     "q": "Révision des prévisions de croissance de Bercy pour 2026 et 2027",
+     "r": "Croissance ramenée à C{0,2 %} en D{2026} (contre C{0,5 %}) et C{0,5 %} en D{2027} (contre C{1 %}), avec une inflation à C{2,4 %}.\n→ Illustre un risque de B{stagflation} mêlant choc d'offre énergétique et taux élevés (C{4,7 %}) ; A{Macleod} (D{1965}) : un choc de coûts brise l'arbitrage inflation-croissance → accroche pour un sujet sur les limites des politiques conjoncturelles."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-esh-2",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+   "minutes": 3,
+   "titre": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance au dollar",
+   "dossier": "panda-bonds-bresil-yuans",
+   "faits": "En décembre 2026, le Brésil est devenu le premier État souverain d'Amérique latine à émettre des « Panda bonds », des obligations libellées en yuans sur le marché financier intérieur chinois. Le Trésor brésilien a levé 4,5 milliards de yuans (environ 674 millions de dollars) en deux tranches, à trois ans au taux de 2,60 % et à cinq ans au taux de 2,99 %, des coûts nettement inférieurs aux taux en dollars ou en euros. Bien que noté en catégorie spéculative par les agences occidentales, le titre a reçu la note maximale AAA de l'agence chinoise Lianhe Ratings. Le gouvernement de Luiz Inácio Lula da Silva souhaite diversifier sa base d'investisseurs alors que Washington multiplie les pressions commerciales et financières sur les partenaires de Pékin. Toutefois, les fonds levés sont convertis en dollars sur les marchés offshore afin de rembourser la dette extérieure fédérale.",
+   "enjeux": "Cette opération marque une nouvelle étape de l'**internationalisation du renminbi** et de la **fragmentation géofinancière** du système monétaire international. En s'endettant sur le marché obligataire chinois à des taux avantageux, un grand pays émergent contourne partiellement les conditions financières dictées par la Réserve fédérale américaine. L'opération révèle pourtant la persistance de l'**hégémonie du dollar** : la monnaie chinoise reste soumise à un contrôle des capitaux et sert encore d'instrument de financement intermédiaire avant une reconversion en billets verts pour honorer les créances existantes.",
+   "image": {
+    "url": "https://img.lemde.fr/2025/07/14/546/0/5162/2581/644/322/60/0/51ba30f_upload-1-ordybqwkhya6-2025-05-13t130641z-585644480-rc2ygeaavaaa-rtrmadp-3-china-brazil.JPG",
+    "alt": "Drapeaux du Brésil et de la Chine côte à côte",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.2 – La dynamique de la mondialisation financière : balance des paiements, cours de change et SMI"
+   },
+   "auteurs": [
+    {
+     "nom": "Barry Eichengreen et Ricardo Hausmann",
+     "ouvrage": "« Exchange Rates and Financial Fragility »",
+     "annee": "1999",
+     "ref": "peche-originel-eichengreen-hausmann",
+     "cours": "2A-05-smi-change",
+     "texte": "Le concept de **péché originel** désigne l'incapacité des pays émergents à s'endetter dans leur propre monnaie sur les marchés internationaux, ce qui gonfle le poids de leur dette lorsque le dollar s'apprécie ou que les taux américains montent. L'émission de Panda bonds permet au Brésil de diversifier ses créanciers à moindre coût, mais ne le libère pas du risque de change puisque les fonds sont convertis en dollars pour rembourser sa dette. À mobiliser dans un sujet sur la vulnérabilité financière des économies émergentes."
+    },
+    {
+     "nom": "Immanuel Wallerstein",
+     "ouvrage": "Capitalisme et économie-monde",
+     "annee": "1980",
+     "ref": "economie-monde-wallerstein",
+     "cours": "2A-05-smi-change",
+     "texte": "Wallerstein montre que la **hiérarchie monétaire** évolue beaucoup plus lentement que la hiérarchie productive et commerciale : une monnaie-centre conserve son statut bien après le déclin relatif de son économie. Bien que la Chine soit le premier partenaire commercial du Brésil et ouvre son marché obligataire aux souverains étrangers, la conversion finale des yuans en dollars prouve l'inertie de la suprématie du billet vert. À mobiliser pour nuancer les annonces d'une dédollarisation rapide du système monétaire international."
+    }
+   ],
+   "notions": [
+    ["Panda bonds", "Obligations libellées en yuans émises sur le marché financier intérieur chinois par un emprunteur étranger."],
+    ["Péché originel", "Impossibilité pour un État émergent de s'endetter à l'étranger dans sa propre devise, l'exposant au risque de change."],
+    ["Internationalisation monétaire", "Usage d'une devise hors de son pays d'origine comme monnaie de facturation, de réserve et de placement."]
+   ],
+   "sujets": [
+    "Le système monétaire international évolue-t-il vers un ordre multipolaire ?",
+    "L'endettement en devises étrangères reste-t-il une fragilité majeure pour les pays émergents ?"
+   ],
+   "anki": [
+    {
+     "q": "Première émission souveraine de « Panda bonds » par le Brésil (décembre 2026)",
+     "r": "Le Brésil lève C{4,5 Md de yuans} (C{674 M$}) à C{2,60 %–2,99 %}, mais convertit ensuite les fonds en dollars.\n→ Montre la diversification vers Pékin mais aussi la persistance du B{péché originel} ; A{Wallerstein}, O{Capitalisme et économie-monde} (D{1980}) : la hiérarchie monétaire change plus lentement que la hiérarchie commerciale → accroche pour un sujet sur le déclin du dollar."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-esh-3",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/face-a-google-meta-et-l-ia-la-presse-ecrite-mene-une-bataille-tous-azimuts-pour-sa-survie_12-12",
+   "minutes": 3,
+   "titre": "Face aux géants du numérique et à l'IA, la presse écrite tente de préserver son modèle économique",
+   "dossier": "plateformes-ia-presse-ecrite",
+   "faits": "Entre janvier et septembre 2026, les recettes publicitaires de la presse écrite française ont reculé de 5,6 %, alors que le marché publicitaire global progressait de 4 % pour atteindre 13,2 milliards d'euros. Selon une étude des économistes Éric Heyer et Bruno Coquet, Alphabet (Google), Meta et Amazon captent à eux seuls 75 % du marché publicitaire français. L'arrivée en France des aperçus générés par l'intelligence artificielle de Google en juillet 2026 aggrave cette fragilisation en dissuadant les internautes de cliquer vers les sites d'information. Les abonnements numériques ne compensent pas les coûts fixes élevés d'une rédaction professionnelle, multipliant les plans de suppression d'emplois dans les journaux. Pour y remédier, un projet de loi issu des États généraux de l'information propose de flécher une fraction des investissements publicitaires en ligne vers les titres d'information politique et générale.",
+   "enjeux": "Cette crise révèle les distorsions d'un **marché biface** dominé par des **oligopoles numériques** qui captent la rente publicitaire sans financer le coût de production de l'information. L'information fiable et pluraliste présente les caractéristiques d'un **bien collectif** et d'un **bien tutélaire** essentiel à la démocratie : sa production engendre des coûts fixes importants mais sa diffusion marginale est quasi nulle, tandis que l'IA générative agit en **passager clandestin** en synthétisant les articles sans rétribuer les éditeurs. L'intervention publique via une régulation concurrentielle ou une fiscalité ciblée devient alors un enjeu économique autant que démocratique.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/images/AFP__20260331__HL_JMDELAGE_3114976__v1__HighRes__NewspaperKiosksParis.jpg",
+    "alt": "Kiosque à journaux parisien exposant la presse écrite",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/face-a-google-meta-et-l-ia-la-presse-ecrite-mene-une-bataille-tous-azimuts-pour-sa-survie_12-12"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.3 – Entreprise et organisations : les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "Joan Robinson",
+     "ouvrage": "L'Économie de la concurrence imparfaite",
+     "annee": "1933",
+     "ref": "concurrence-imparfaite-robinson",
+     "cours": "1A-entreprise",
+     "texte": "Joan Robinson rompt avec le modèle de concurrence pure et parfaite en montrant comment les entreprises dotées d'un **pouvoir de marché** fixent les prix et captent des rentes au détriment de leurs fournisseurs et concurrents. Dans l'économie numérique, le quasi-monopsone publicitaire d'Alphabet, Meta et Amazon (75 % du marché français) prive les éditeurs de presse des revenus nécessaires à leur survie. À mobiliser pour justifier une politique de la concurrence adaptée aux plateformes bifaces."
+    },
+    {
+     "nom": "Mancur Olson",
+     "ouvrage": "La Logique de l'action collective",
+     "annee": "1965",
+     "ref": "action-collective-olson",
+     "cours": "1A-soutenabilite",
+     "texte": "Mancur Olson montre que lorsqu'un bien est non excluable, chaque acteur rationnel est incité à adopter un comportement de **passager clandestin**, profitant du bien produit par autrui sans contribuer à son financement. En aspirant les articles pour afficher des résumés par IA sans renvoyer d'audience, les moteurs de recherche exploitent gratuitement le coût fixe du journalisme d'enquête, menaçant la sous-production d'information de qualité. À mobiliser dans un sujet sur les défaillances de marché liées aux biens collectifs numériques."
+    }
+   ],
+   "notions": [
+    ["Marché biface", "Plateforme mettant en relation deux groupes d'utilisateurs distincts, comme les lecteurs et les annonceurs, avec des effets de réseau croisés."],
+    ["Passager clandestin", "Agent économique qui bénéficie d'un bien collectif ou d'une ressource produite par d'autres sans en supporter le coût."],
+    ["Pouvoir de marché", "Capacité d'une firme dominante à influencer les prix ou les conditions d'échange au-delà du niveau concurrentiel."]
+   ],
+   "sujets": [
+    "Comment réguler les géants du numérique face aux défaillances de marché de l'économie de l'information ?",
+    "L'intelligence artificielle menace-t-elle la production des biens collectifs immatériels ?"
+   ],
+   "anki": [
+    {
+     "q": "Part des GAFAM dans le marché publicitaire français et recul de la presse (2026)",
+     "r": "Alphabet, Meta et Amazon captent C{75 %} du marché publicitaire français tandis que les recettes presse chutent de C{5,6 %} (janv.–sept. D{2026}).\n→ Illustre l'asymétrie des B{marchés bifaces} et le risque de sous-production d'un bien tutélaire ; A{Robinson}, O{L'Économie de la concurrence imparfaite} (D{1933}) : le pouvoir de marché détruit la concurrence → accroche pour un sujet sur la régulation des plateformes."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-esh-4",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/francois-dubet-la-colere-des-jeunes-cible-le-systeme-scolaire-parce-qu-il-produit-des-vaincus_12-12",
+   "minutes": 3,
+   "titre": "François Dubet : pourquoi les inégalités scolaires et le déclassement nourrissent la colère politique des jeunes",
+   "dossier": "inegalites-scolaires-jeunes-dubet",
+   "faits": "Dans un entretien publié le 12 décembre à la suite des mobilisations lycéennes et étudiantes lancées en septembre 2026, le sociologue François Dubet analyse la crise du modèle méritocratique français. Il souligne une contradiction croissante : le diplôme est devenu indispensable pour se protéger du chômage, mais son rendement sur le marché du travail est de plus en plus incertain. Selon une note de l'Insee citée par la revue, 15 % des jeunes en emploi en France s'estimaient déclassés au regard de leurs compétences en 2024. Avec la massification scolaire, la sélection sur des plateformes comme Parcoursup est vécue comme une épreuve brutale qui classe publiquement les élèves entre vainqueurs et vaincus. Pour Dubet, cette humiliation scolaire se transforme en émotion politique et alimente le ressentiment envers les institutions et le vote populiste.",
+   "enjeux": "Cet entretien relie la sociologie de l'éducation aux transformations de l'économie du travail et du vote. L'**inflation scolaire** modifie le statut du diplôme : jadis passeport vers l'ascension sociale, il devient un bien défensif coûteux, générateur de **déclassement subjectif et objectif**. Lorsque l'école promet l'**égalité des chances** méritocratique mais reproduit ou accentue les écarts sociaux, les individus renvoient la responsabilité de l'échec à eux-mêmes ou se retournent contre le système qui les a triés. Le sentiment d'injustice perçu à l'échelle microsociale devient ainsi un déterminant majeur de la polarisation politique.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/images/Dubet_-_Lyce%CC%81ens_Def.jpg",
+    "alt": "Manifestation de lycéens dans la rue brandissant des pancartes",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/francois-dubet-la-colere-des-jeunes-cible-le-systeme-scolaire-parce-qu-il-produit-des-vaincus_12-12"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.2 – Les transformations des structures économiques, sociales et démographiques depuis le XIXe siècle : mobilité sociale et transformations des structures sociales"
+   },
+   "auteurs": [
+    {
+     "nom": "C. Arnold Anderson",
+     "ouvrage": "« A Skeptical Note on the Relation of Vertical Mobility to Education »",
+     "annee": "1961",
+     "ref": "paradoxe-d-anderson",
+     "cours": "1A-transformations-sociales",
+     "texte": "Le **paradoxe d'Anderson** montre que la hausse générale du niveau d'instruction ne garantit pas une mobilité sociale ascendante, car la structure des emplois qualifiés progresse moins vite que le nombre de diplômés. Il éclaire directement la contradiction soulignée par Dubet et les 15 % de jeunes actifs français qui s'estiment déclassés malgré des études plus longues. À mobiliser dans toute dissertation sur la panne de l'ascenseur social ou le rendement du diplôme."
+    },
+    {
+     "nom": "Alexis de Tocqueville",
+     "ouvrage": "De la démocratie en Amérique",
+     "annee": "1835-1840",
+     "ref": "frustration-relative-tocqueville",
+     "cours": "1A-sociologie",
+     "texte": "Tocqueville explique par la **frustration relative** que plus une société s'approche de l'égalité formelle des conditions, plus les inégalités résiduelles deviennent intolérables et nourrissent la révolte. La massification scolaire crée précisément l'attente d'une égalité des chances méritocratique dont la déception produit l'amertume des « vaincus » décrite par Dubet. À mobiliser pour relier démocratisation scolaire, ressentiment social et vote protestataire."
+    }
+   ],
+   "notions": [
+    ["Paradoxe d'Anderson", "Constat sociologique selon lequel l'élévation du niveau de diplôme ne suffit plus à assurer une mobilité sociale ascendante."],
+    ["Déclassement", "Situation d'un individu occupant une position sociale ou un emploi inférieur à celui de ses parents ou à son niveau de qualification."],
+    ["Méritocratie", "Modèle d'organisation sociale dans lequel les positions reposent sur le talent et l'effort individuels plutôt que sur l'origine sociale."]
+   ],
+   "sujets": [
+    "La massification scolaire a-t-elle tenu sa promesse d'égalité des chances ?",
+    "Comment expliquer la montée du sentiment de déclassement dans les sociétés développées ?"
+   ],
+   "anki": [
+    {
+     "q": "Part des jeunes Français en emploi s'estimant déclassés selon l'Insee (cité en 2026)",
+     "r": "C{15 %} des jeunes actifs s'estiment déclassés au regard de leurs compétences en D{2024}.\n→ Confirme l'inflation scolaire et la déception méritocratique ; A{Anderson} (D{1961}) : le niveau de diplôme monte plus vite que les emplois qualifiés → accroche pour un sujet sur la mobilité sociale."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-esh-5",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/economie/international/45483692642512/belgique-faute-daccord-sur-le-budget-le-premier-ministre-bart-de-wever-jette-leponge",
+   "minutes": 3,
+   "titre": "Belgique : le gouvernement chute faute d'accord sur un plan de rigueur de 10 milliards d'euros",
+   "dossier": "crise-budgetaire-belgique",
+   "faits": "Le 13 décembre 2026, le Premier ministre belge Bart De Wever a remis sa démission au roi Philippe après l'échec des négociations budgétaires de sa coalition « Arizona », formée en février 2025. Les cinq partis alliés de centre-droit et de centre-gauche ne sont pas parvenus à s'accorder sur un effort d'assainissement de 10 milliards d'euros d'ici à 2029 pour réduire un déficit public supérieur à 5 % du PIB. Le blocage a opposé les libéraux francophones du MR, hostiles à toute hausse d'impôts, aux socialistes flamands de Vooruit, qui réclamaient une contribution des hauts revenus et le maintien de l'indexation automatique des salaires. Après une première alerte dès novembre et sous la pression de mobilisations syndicales, le souverain a accepté la démission et chargé le gouvernement d'expédier les affaires courantes. Cette crise ouvre une nouvelle phase d'incertitude institutionnelle en pleine application des règles budgétaires européennes.",
+   "enjeux": "Cette crise illustre la difficulté politique des **consolidations budgétaires** au sein de la zone euro lorsque la dette et le déficit dépassent les seuils du **Pacte de stabilité et de croissance**. D'un point de vue d'**économie politique**, la fragmentation partisane transforme l'ajustement budgétaire en jeu de blocage sur la répartition du fardeau entre baisse des dépenses sociales et hausse de la fiscalité sur le capital. L'incapacité à voter un budget pluriannuel retarde la trajectoire de désendettement et expose le pays à une hausse des **primes de risque obligataires** sur les marchés financiers.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/12/13/le-desormais-ex-premier-ministre-belge-bart-de-wever-a-rome-le-7-septembre-2026-1797152318_608bd21b5e1b6e48bd21b5e1bc88bdv_.jpg",
+    "alt": "Le Premier ministre belge Bart De Wever lors d'un déplacement officiel",
+    "credit": "latribune.fr",
+    "source": "https://www.latribune.fr/article/economie/international/45483692642512/belgique-faute-daccord-sur-le-budget-le-premier-ministre-bart-de-wever-jette-leponge"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "James Buchanan et Gordon Tullock",
+     "ouvrage": "The Calculus of Consent",
+     "annee": "1962",
+     "ref": "theorie-choix-publics",
+     "texte": "Selon la **théorie des choix publics**, les responsables politiques arbitrent en fonction de leurs intérêts électoraux et des coalitions qui les soutiennent plutôt que d'un hypothétique intérêt général abstrait. En Belgique, chaque parti défend sa base (refus de l'impôt pour le MR, refus de désindexation des salaires pour Vooruit), conduisant à la paralysie face à un déficit supérieur à 5 % du PIB. À mobiliser pour expliquer le « biais de déficit » des démocraties contemporaines."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "demande-effective-keynes",
+     "cours": "1A-hpe",
+     "texte": "Keynes montre que les coupes budgétaires massives réduisent la **demande effective** via le **multiplicateur** et que la modération ou baisse généralisée des salaires déprime la consommation au lieu de relancer l'économie. Cette crainte d'un choc récessif explique l'opposition des syndicats et de Vooruit à un plan de rigueur de 10 milliards d'euros touchant le pouvoir d'achat. À mobiliser pour discuter le rythme et la composition sociale d'un ajustement budgétaire."
+    }
+   ],
+   "notions": [
+    ["Consolidation budgétaire", "Politique visant à réduire le déficit et la dette publics par une baisse des dépenses ou une hausse des prélèvements."],
+    ["Biais de déficit", "Tendance structurelle des gouvernements à accumuler des déficits publics pour éviter le coût électoral de la rigueur."],
+    ["Indexation des salaires", "Mécanisme liant automatiquement la progression des rémunérations à l'évolution de l'indice des prix à la consommation."]
+   ],
+   "sujets": [
+    "La réduction des déficits publics est-elle avant tout un problème économique ou politique ?",
+    "Les règles budgétaires européennes sont-elles adaptées aux contraintes politiques des États membres ?"
+   ],
+   "anki": [
+    {
+     "q": "Motif et ampleur de l'impasse budgétaire ayant fait chuter le gouvernement belge (décembre 2026)",
+     "r": "Démission de Bart De Wever (D{13 décembre 2026}) faute d'accord sur C{10 Md€} d'économies d'ici à D{2029} pour résorber un déficit supérieur à C{5 %} du PIB.\n→ Illustre le B{biais de déficit} des coalitions politiques ; A{Buchanan et Tullock}, O{The Calculus of Consent} (D{1962}) : les arbitrages électoraux bloquent l'assainissement → accroche pour un sujet sur la soutenabilité de la dette."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-esh-6",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/monde/etats-unis/les-etats-unis-vont-restreindre-les-exportations-de-technologies-quantiques-2267620",
+   "minutes": 3,
+   "titre": "Les États-Unis imposent des licences mondiales sur l'exportation des technologies quantiques",
+   "dossier": "controles-exportation-quantique-us",
+   "faits": "Le Bureau de l'industrie et de la sécurité (BIS) du département américain du Commerce a publié le 11 décembre 2026 une réglementation intérimaire durcissant les contrôles à l'exportation dans l'informatique quantique et les semi-conducteurs avancés. Applicable dès sa publication au Journal officiel fédéral le 15 décembre, cette règle instaure une obligation de licence à portée mondiale pour quatre goulets d'étranglement technologiques : les systèmes de réfrigération à hélium à grande échelle (1 500 W ou plus à 4,5 kelvins), les logiciels de conception de circuits cryogéniques (Cryo-ECAD), les cavités optiques ultra-stables et les technologies d'alimentation par la face arrière des puces (BSPD). Contrairement aux sanctions ciblant uniquement Pékin, l'autorisation préalable s'applique désormais à toute destination, y compris la plupart des pays alliés, hors exemptions limitées. Washington justifie ce verrouillage par le risque que des ordinateurs quantiques brisent à terme les systèmes de chiffrement militaires et civils.",
+   "enjeux": "Cette décision confirme le basculement de l'ordre commercial vers une **géoéconomie sécuritaire** où l'accès aux technologies de rupture prime sur le libre-échange. En imposant un contrôle extraterritorial et mondial dès le stade des composants cryogéniques, les États-Unis cherchent à conserver un monopole technologique face à la Chine, mais placent également les industriels et laboratoires européens sous dépendance réglementaire américaine. Cette stratégie illustre le dilemme de la **souveraineté technologique** : protéger une avance militaire au risque de fragmenter les chaînes de valeur mondiales de la recherche et d'alimenter des représailles.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cryogenic_Coaxial_Cables_and_Cryogenic_Flex_Cables_with_Dispersive_Background.png/1280px-Cryogenic_Coaxial_Cables_and_Cryogenic_Flex_Cables_with_Dispersive_Background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Câbles coaxiaux cryogéniques utilisés dans les réfrigérateurs à dilution d'ordinateurs quantiques",
+    "credit": "OJB Quantum / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Cryogenic_Coaxial_Cables_and_Cryogenic_Flex_Cables_with_Dispersive_Background.png"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "Ronald Findlay et Kevin O'Rourke",
+     "ouvrage": "Power and Plenty",
+     "annee": "2007",
+     "ref": "mercantilisme-findlay-orourke",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "Findlay et O'Rourke montrent que, dans l'histoire longue, commerce international et souveraineté militaire sont indissociables, ramenant régulièrement une logique **néo-mercantiliste** de jeu à somme nulle. En soumettant les systèmes cryogéniques quantiques à des licences mondiales au nom de la sécurité nationale, Washington utilise le contrôle des échanges comme arme stratégique. À mobiliser dans tout sujet sur la fragmentation géoéconomique et le retour des contrôles commerciaux."
+    },
+    {
+     "nom": "Emmanuel Combe",
+     "ouvrage": "Résister à la tentation protectionniste",
+     "annee": "2018",
+     "ref": "couts-protectionnisme-combe",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "À l'inverse, Emmanuel Combe souligne qu'un contrôle étatique excessif des échanges et des technologies envoie un signal d'imprévisibilité, pénalise les entreprises domestiques privées de débouchés, attire les rétorsions et ralentit l'innovation mondiale. En contraignant jusqu'aux pays alliés par des licences de réfrigération cryogénique, la règle américaine risque d'accélérer le contournement et le développement de filières rivales hors des États-Unis. À mobiliser pour évaluer les effets pervers des restrictions technologiques."
+    }
+   ],
+   "notions": [
+    ["Contrôle à l'exportation", "Réglementation subordonnant l'expédition de biens ou de technologies sensibles à une licence préalable de l'État."],
+    ["Bien à double usage", "Technologie civile susceptible d'applications militaires ou stratégiques, telle que la cryptographie ou l'informatique quantique."],
+    ["Fragmentation géoéconomique", "Morcellement des échanges commerciaux, technologiques et financiers mondiaux selon des alignements géopolitiques."]
+   ],
+   "sujets": [
+    "La souveraineté technologique justifie-t-elle le recul du libre-échange ?",
+    "Les contrôles à l'exportation sont-ils une arme efficace dans la rivalité économique entre grandes puissances ?"
+   ],
+   "anki": [
+    {
+     "q": "Portée des nouvelles restrictions américaines sur le quantique (décembre 2026)",
+     "r": "Le département du Commerce impose dès le D{15 décembre 2026} des licences mondiales d'exportation sur C{4} technologies clés (dont la cryogénie à hélium et les logiciels Cryo-ECAD).\n→ Marque le retour du B{néo-mercantilisme} technologique ; A{Findlay et O'Rourke}, O{Power and Plenty} (D{2007}) : commerce et puissance redeviennent indissociables → accroche pour un sujet sur la fragmentation des échanges."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-anglais-1",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+   "minutes": 3,
+   "titre": "Le boom de l'IA provoque une envolée historique des prix du matériel informatique",
+   "dossier": "inflation-materiel-informatique-ia",
+   "faits": "Selon des données officielles compilées par le Financial Times le 13 décembre, les prix des ordinateurs et équipements informatiques augmentent à un rythme plus de deux fois supérieur à l'inflation générale aux États-Unis, dans la zone euro, au Canada et au Royaume-Uni. En glissement annuel, les prix grimpent de 10,5 % aux États-Unis (leur plus forte hausse en dix ans), de plus de 13 % en zone euro, de 10,8 % au Canada et de près de 8 % au Royaume-Uni. Ce renchérissement inverse des décennies de baisse tendancielle du coût des biens technologiques grand public. En cause, les fabricants de semi-conducteurs et de puces mémoire (DRAM et mémoire flash) réorientent massivement leurs capacités de production vers la mémoire à haute bande passante destinée aux centres de données et serveurs d'intelligence artificielle.",
+   "enjeux": "Cette pénurie révèle un mécanisme d'**éviction industrielle** inédit : l'investissement massif dans les infrastructures d'IA crée des **goulets d'étranglement** sur les composants électroniques standards utilisés dans les ordinateurs portables et les smartphones. Ce retournement de tendance met fin au rôle désinflationniste qu'exerçait historiquement le matériel informatique dans les indices de prix à la consommation. Pour les banques centrales, l'IA cesse d'être un pur facteur de gains de productivité à long terme et devient, à court terme, une source de **tension inflationniste** sur les biens manufacturés.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb2feb207-840a-44a0-93d9-ab263917a8d6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Ordinateur portable et composants informatiques illustrant la hausse des prix du matériel",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1"
+   },
+   "vo": {
+    "titre": "AI boom triggers record surge in computer prices across Western economies",
+    "faits": "According to official figures compiled by the Financial Times on 13 December, computer prices are rising at more than twice the pace of overall inflation across the United States, the eurozone, Canada and the United Kingdom. Year-on-year increases have reached 10.5% in the US — the fastest rate in a decade — over 13% in the eurozone, 10.8% in Canada and nearly 8% in the UK. This sharp rise reverses decades of falling prices for consumer electronics. Semiconductor and memory makers are reallocating factory capacity away from conventional DRAM and flash chips toward high-bandwidth memory destined for artificial intelligence data centres.",
+    "enjeux": "This supply crunch points to an unexpected crowding-out effect within global technology supply chains: massive capital spending on AI infrastructure is creating severe bottlenecks for everyday laptops and smartphones. By turning consumer hardware from a long-standing deflationary anchor into a source of price growth, the AI boom complicates the task of central banks trying to tame core inflation. Far from delivering immediate disinflationary productivity gains, the transition toward generative AI is first generating real-economy scarcity costs for households and businesses."
+   },
+   "vocab": [
+    ["a supply squeeze / crunch", "une pénurie d'offre / un goulet d'étranglement", "Chipmakers' pivot toward AI servers has triggered a severe supply squeeze for consumer electronics."],
+    ["overall / headline inflation", "l'inflation générale / globale", "Hardware prices are now rising twice as fast as headline inflation in major economies."],
+    ["a crowding-out effect", "un effet d'éviction", "Massive data-centre demand creates a crowding-out effect for standard memory chips."],
+    ["year-on-year", "en glissement annuel", "Computer prices climbed by over 13% year-on-year in the eurozone."],
+    ["to reverse a trend", "inverser une tendance", "The AI hardware boom has reversed a decades-long trend of cheaper laptops."],
+    ["core inflation", "l'inflation sous-jacente", "Higher electronics costs add unexpected pressure to core inflation metrics."]
+   ],
+   "sujets": [
+    "Is the artificial intelligence boom creating new inflationary pressures before delivering productivity gains?",
+    "How vulnerable are Western economies to bottlenecks in global semiconductor supply chains?"
+   ],
+   "anki": [
+    {
+     "q": "Annual rise in computer prices in the US and the eurozone (FT, December 2026)",
+     "r": "Computer prices rose C{10.5 %} year-on-year in the US and over C{13 %} in the eurozone (C{10.8 %} in Canada, nearly C{8 %} in the UK).\n→ Shows an AI-driven B{supply crunch} crowding out conventional DRAM/flash chips and reversing decades of tech disinflation → hook for an essay on inflation or AI economics."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-anglais-2",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+   "minutes": 3,
+   "titre": "États-Unis : Donald Trump accueille à Miami un sommet du G20 miné par les divisions",
+   "dossier": "sommet-g20-miami-2026",
+   "faits": "Des dirigeants et représentants d'environ 35 pays se réunissent ce week-end en Floride pour le sommet du G20 organisé les 14 et 15 décembre dans le complexe privé de Donald Trump à Doral, près de Miami, suivi d'un dîner à Mar-a-Lago. Si Xi Jinping, Emmanuel Macron, Friedrich Merz, Narendra Modi et Andy Burnham font le déplacement, Vladimir Poutine et le prince héritier saoudien Mohammed ben Salmane sont absents, tandis que l'Afrique du Sud, pourtant membre du G20, a été écartée par Washington. La Maison-Blanche promet de recentrer l'ordre du jour sur la croissance, la dérégulation et la gouvernance de l'intelligence artificielle. Mais aucun accord commercial majeur n'est attendu avec la Chine, le Canada ou le Mexique, Trump se contentant de rencontres bilatérales brèves, d'un accord avec le Vietnam et d'un projet de corridor de transit dans le Caucase du Sud.",
+   "enjeux": "L'organisation du sommet dans les propriétés privées du président américain symbolise le passage d'un **multilatéralisme institutionnel** fondé sur des règles communes à une **diplomatie transactionnelle** et personnalisée. Affaibli sur le plan intérieur par la perspective d'un Congrès dominé par les démocrates après les élections de mi-mandat, Donald Trump peine à imposer des concessions tarifaires durables à ses partenaires. L'éviction de l'Afrique du Sud et l'absence d'accords avec Pékin ou l'Amérique du Nord illustrent l'érosion de la capacité du **G20** à coordonner les politiques économiques mondiales face aux guerres et au protectionnisme.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6",
+    "alt": "Façade et terrain de golf du complexe Trump National Doral à Miami, hôte du G20",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+   },
+   "vo": {
+    "titre": "Donald Trump hosts fractured Miami G20 summit amid domestic and trade headwinds",
+    "faits": "Leaders and senior officials from around 35 nations are gathering in Florida this weekend for the G20 summit on 14–15 December at Donald Trump's Trump National Doral resort near Miami, followed by a dinner at Mar-a-Lago. While Xi Jinping, Emmanuel Macron, Friedrich Merz, Narendra Modi and Andy Burnham are attending, Russia's Vladimir Putin and Saudi Crown Prince Mohammed bin Salman will stay away, and Washington has snubbed fellow G20 member South Africa. White House officials aim to refocus the agenda on economic growth, deregulation and AI governance. Yet few concrete breakthroughs are expected, with no trade deals slated with China, Canada or Mexico beyond a pact with Vietnam and a South Caucasus transit ceremony.",
+    "enjeux": "Staging the summit at the president's own resorts underscores a shift from rule-based multilateralism toward highly personalised, transactional diplomacy. Politically weakened at home by an incoming Democrat-controlled Congress following the midterms, Trump enters the talks with limited leverage to extract sweeping trade concessions. The exclusion of South Africa and the absence of substantive deals with major trading partners highlight the growing paralysis of the G20 as a forum for global economic coordination amid geopolitical conflicts and tariff disputes."
+   },
+   "vocab": [
+    ["to snub an ally / member", "snober / écarter un partenaire", "Washington chose to snub South Africa ahead of the Miami summit."],
+    ["a diplomatic rift", "une fracture / discorde diplomatique", "Disputes over domestic policy have deepened the diplomatic rift between Washington and Pretoria."],
+    ["transactional diplomacy", "une diplomatie transactionnelle", "Bilateral side deals have increasingly replaced multilateral consensus in transactional diplomacy."],
+    ["embattled", "fragilisé / assiégé politiquement", "An embattled president often looks to foreign summits to project authority."],
+    ["deregulation", "la déréglementation", "The White House wants the G20 communiqué to champion growth and deregulation."],
+    ["on the sidelines", "en marge (d'un sommet)", "Major breakthroughs rarely happen in brief hallway talks on the sidelines of a summit."]
+   ],
+   "sujets": [
+    "Has the G20 lost its capacity to coordinate global economic governance?",
+    "Can transactional bilateralism replace multilateral rules in US foreign policy?"
+   ],
+   "anki": [
+    {
+     "q": "G20 member excluded by Washington from the December 2026 Miami summit",
+     "r": "Donald Trump excluded B{South Africa} from the D{14–15 December 2026} Doral G20 summit, while Putin and Mohammed bin Salman stayed away.\n→ Illustrates the erosion of rule-based B{multilateralism} and the rise of transactional diplomacy → hook for an essay on global governance."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-anglais-3",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
+   "minutes": 3,
+   "titre": "Royaume-Uni : le fiasco de l'externalisation des retraites plonge fonctionnaires et enseignants dans la précarité",
+   "dossier": "externalisation-retraites-public-uk",
+   "faits": "Selon une enquête publiée par The Guardian le 13 décembre, des dizaines d'anciens fonctionnaires et enseignants britanniques se retrouvent privés de revenus, endettés ou menacés d'expulsion à la suite de défaillances graves dans la gestion de leurs régimes de retraite. La gestion du régime de la fonction publique (CSPS, 1,7 million d'adhérents) a été transférée en décembre 2025 au prestataire privé Capita dans le cadre d'un contrat de 239 millions de livres, tandis que les retraites des enseignants sont passées au groupe indien Tata Consultancy Services (TCS) pour 233 millions de livres. Dès janvier 2026, Capita accumulait un retard de 120 000 dossiers, obligeant l'État à verser plus de 22 millions de livres de prêts d'urgence à plus de 3 900 bénéficiaires et à détacher 180 fonctionnaires en renfort. Le gouvernement a depuis retenu 9,9 millions de livres sur les paiements dus à Capita, dont le directeur général a démissionné ce mois-ci.",
+   "enjeux": "Ce scandale relance le débat britannique sur les limites de l'**externalisation des services publics** (*outsourcing*) auprès de grands groupes privés. Bien que la Commission des comptes publics de la Chambre des communes ait averti dès l'an dernier que Capita n'était pas prête pour la transition, le Cabinet Office a maintenu le transfert afin de réduire les coûts administratifs publics. Lorsque l'État confie des fonctions régaliennes ou sociales critiques à des sous-traitants sans capacité opérationnelle ni contrôle suffisant, il reste exposé au **risque moral** : il doit finalement renflouer le service avec des fonctionnaires et des fonds publics d'urgence tout en laissant des ménages vulnérables sans ressources.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/f1c4e132b885a703a3d9aae046cd3ad15d9e7dc4/347_0_3490_2793/master/3490.jpg?width=700&quality=85&auto=format&fit=max&s=82c7df41943b106fd63f7dba148a36e1",
+    "alt": "Portrait du couple de retraités de la fonction publique Roslyn et Tony Lockhart devant leur domicile",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita"
+   },
+   "vo": {
+    "titre": "UK outsourcing crisis leaves retired civil servants and teachers without pension payments",
+    "faits": "An investigation by The Guardian on 13 December reveals that scores of retired British civil servants and teachers have been left without income, driven into debt or facing homelessness after severe breakdowns in pension administration. Management of the 1.7-million-member Civil Service Pension Scheme (CSPS) was transferred in December 2025 to outsourcing firm Capita under a £239m contract, while Teachers' Pensions moved to Indian group Tata Consultancy Services (TCS) in a £233m deal. By January 2026, Capita faced a 120,000-case backlog, forcing the Cabinet Office to issue over £22m in hardship loans to more than 3,900 members and deploy 180 civil servants to assist. Ministers have since withheld £9.9m in fees from Capita, whose chief executive resigned this month.",
+    "enjeux": "The scandal reignites Britain's long-running debate over the limits of outsourcing core public services to private contractors. Even though the Commons public accounts committee warned last year that Capita was unprepared for the migration, Whitehall pressed ahead in pursuit of administrative savings. The fallout exposes a classic accountability failure and moral hazard: when private operators fail to deliver essential welfare payments, the state must still step in with public funds and staff to contain the human cost, undermining trust in both private contractors and government oversight."
+   },
+   "vocab": [
+    ["outsourcing", "l'externalisation / la sous-traitance", "Repeated failures in pension administration have fuelled calls to end the outsourcing of vital public services."],
+    ["a backlog", "un retard accumulé / un arriéré de dossiers", "Thousands of retirees have been waiting months for payments due to a 120,000-case backlog."],
+    ["hardship loans", "des prêts d'urgence (pour détresse financière)", "The government had to issue £22m in hardship loans to prevent pensioners from falling into destitution."],
+    ["civil servants", "les fonctionnaires", "Over 180 civil servants were deployed to help clear the private contractor's delays."],
+    ["to withhold fees", "retenir des honoraires / versements", "The Cabinet Office decided to withhold £9.9m from the contractor over missed targets."],
+    ["public oversight", "le contrôle public / la supervision parlementaire", "Parliamentary committees argued that weak public oversight enabled the transition failure."]
+   ],
+   "sujets": [
+    "Has the outsourcing of public services in Britain reached its limits?",
+    "How can the state guarantee accountability when essential welfare functions are run by private contractors?"
+   ],
+   "anki": [
+    {
+     "q": "Scale of the Capita civil service pension crisis in the UK (December 2026)",
+     "r": "Under a C{£239m} contract for C{1.7m} members, Capita racked up a C{120,000}-case backlog, forcing the state to pay C{£22m+} in hardship loans and withhold C{£9.9m} in fees.\n→ Concrete example of the hidden costs and B{moral hazard} of public-service outsourcing → hook for an essay on the British state or privatisation."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-anglais-4",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "minutes": 3,
+   "titre": "États-Unis : Donald Trump multiplie les nominations politiques dans l'administration fédérale",
+   "dossier": "politisation-fonction-publique-us",
+   "faits": "Selon une analyse de données gouvernementales publiée par le New York Times le 12 décembre, l'administration Trump a nettement accru le recours aux nominations politiques ne nécessitant pas de confirmation par le Sénat durant son second mandat. Des fidèles du président ont été placés à des postes clés au cœur des agences fédérales à une échelle inédite depuis plusieurs décennies. Ce renforcement du contrôle politique s'accompagne d'une contraction historique de la fonction publique civile de carrière, avec le départ ou la mise à l'écart de plus de 500 000 agents fédéraux et experts techniques. Cette recomposition accélère la mise en œuvre de l'agenda présidentiel, qu'il s'agisse de modifier les directives de santé publique, de démanteler l'agence d'aide internationale USAID ou d'assouplir les réglementations fédérales.",
+   "enjeux": "Cette transformation remet en cause le modèle wébérien d'une **administration publique neutre et méritocratique**, hérité du Pendleton Civil Service Reform Act de 1883 qui visait précisément à limiter le « **système des dépouilles** » (*spoils system*). En contournant la **confirmation sénatoriale**, l'exécutif réduit les contrepoids institutionnels prévus par la Constitution américaine alors même que la majorité parlementaire bascule vers les démocrates. À moyen terme, l'éviction massive des experts de carrière risque d'éroder la **capacité administrative de l'État** fédéral et la continuité réglementaire pour les entreprises.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/10/us/dc-appointees-top/dc-appointees-top-mediumSquareAt3X.png",
+    "alt": "Illustration du Capitole et des agences fédérales à Washington",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html"
+   },
+   "vo": {
+    "titre": "Trump reshapes federal agencies with surge in non-confirmed political appointees",
+    "faits": "An analysis of federal personnel data published by The New York Times on 12 December shows that President Trump has sharply expanded the use of political appointees who do not require Senate confirmation during his second term. Presidential loyalists have been installed deep within key federal agencies on a scale unseen in decades. At the same time, the career civil service has shrunk dramatically, with more than 500,000 federal employees and policy experts leaving or being removed from the payroll. This dual shift has enabled the White House to push through sweeping changes swiftly, from revising public health rules to dismantling agencies such as USAID.",
+    "enjeux": "This overhaul challenges the century-old norm of a non-partisan, merit-based federal bureaucracy established to curb the nineteenth-century spoils system. By relying heavily on appointees exempt from Senate scrutiny, the executive branch bypasses a crucial constitutional check just as a newly elected Democratic Congress prepares to take office. Beyond immediate partisan battles, losing hundreds of thousands of experienced civil servants threatens long-term state capacity, institutional memory and regulatory predictability for US markets."
+   },
+   "vocab": [
+    ["political appointees", "les personnalités nommées par le pouvoir politique", "By installing political appointees across agencies, the White House tightens direct control over policy execution."],
+    ["Senate confirmation", "la confirmation par le Sénat", "Many mid-level posts can be filled without Senate confirmation, bypassing legislative oversight."],
+    ["career civil servants", "les hauts fonctionnaires / agents de carrière", "Replacing career civil servants with loyalists weakens institutional continuity."],
+    ["the spoils system", "le système des dépouilles (clientélisme administratif)", "Critics warn that mass political hiring revives the nineteenth-century spoils system."],
+    ["checks and balances", "l'équilibre des pouvoirs / les contre-pouvoirs", "Bypassing congressional approval tests the resilience of American checks and balances."],
+    ["state capacity", "la capacité administrative de l'État", "A sharp loss of technical expertise may erode federal state capacity during future crises."]
+   ],
+   "sujets": [
+    "Does the politicisation of the federal bureaucracy undermine American checks and balances?",
+    "Is a neutral, merit-based civil service essential to long-term economic and institutional stability?"
+   ],
+   "anki": [
+    {
+     "q": "Scale of the US federal civilian workforce reduction during Trump's second term (NYT, Dec 2026)",
+     "r": "More than C{500,000} career federal employees and experts have left or been removed while non-Senate-confirmed political appointees surged.\n→ Illustrates a revival of the B{spoils system} and a test of US B{checks and balances} → hook for an essay on US institutions or state capacity."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-anglais-5",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+   "minutes": 3,
+   "titre": "Le Canada et l'Inde concluent un vaste accord de libre-échange pour contrer les tensions américaines",
+   "dossier": "relations-canada-inde",
+   "suite": "Ottawa et New Delhi annoncent la conclusion d'un accord de libre-échange complet supprimant ou réduisant les droits de douane sur plus de 95 % de leurs échanges bilatéraux.",
+   "faits": "Réunis à Ottawa le 12 décembre 2026, le Premier ministre canadien Mark Carney et son homologue indien Narendra Modi ont annoncé la conclusion d'un accord de partenariat économique global (CEPA). Selon le chef du gouvernement canadien, ce pacte historique supprime ou réduit les droits de douane sur plus de 95 % des échanges bilatéraux. Le Canada obtient notamment l'annulation des droits de douane indiens de plus de 8 % sur sa potasse ainsi qu'un accès élargi pour l'aéronautique, l'énergie et les équipements agricoles. L'Inde préserve ses secteurs agricoles et laitiers sensibles tout en ouvrant de nouveaux débouchés pour ses textiles, ses produits pharmaceutiques, sa joaillerie et son ingénierie. L'accord doit encore passer par un examen juridique et le Parlement canadien en vue d'une signature formelle en 2027.",
+   "enjeux": "Ce revirement spectaculaire met fin à plus de deux ans de gel diplomatique provoqué par la crise de 2023 autour du meurtre d'un militant sikh au Canada. Sur le plan économique, il illustre la stratégie de **diversification commerciale** des puissances moyennes et émergentes face aux **pressions tarifaires américaines** : Ottawa cherche à réduire sa dépendance envers le marché des États-Unis tandis que New Delhi sécurise des intrants agricoles critiques comme la potasse. L'accord confirme aussi le retour de la **bilatéralisation** et des accords régionaux ciblés dans un commerce mondial marqué par l'impuissance de l'OMC.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+    "alt": "Les Premiers ministres canadien Mark Carney et indien Narendra Modi à Ottawa",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+   },
+   "vo": {
+    "titre": "Canada and India strike sweeping free-trade pact to hedge against US tariff pressure",
+    "faits": "Meeting in Ottawa on 12 December 2026, Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi announced a landmark Comprehensive Economic Partnership Agreement (CEPA). Carney stated that the deal removes or lowers tariffs on more than 95% of mutual trade. Canada secured the elimination of India's over-8% tariff on Canadian potash alongside broader market access for aerospace, energy and agricultural machinery. India shielded its sensitive dairy and farm sectors while winning gains for textiles, pharmaceuticals, gems and engineering; the pact still faces legal review and parliamentary debate ahead of formal signing in 2027.",
+    "enjeux": "The agreement seals a striking diplomatic reset after more than two years of frozen ties following the 2023 crisis over the killing of a Sikh separatist leader on Canadian soil. Economically, it underscores how middle powers and major emerging economies are pursuing trade diversification to hedge against US tariff threats: Ottawa is eager to lessen its reliance on the US market, while New Delhi locks in strategic fertiliser and energy supplies. It also highlights how bilateral trade pacts increasingly fill the void left by a paralysed multilateral trading system."
+   },
+   "vocab": [
+    ["a sweeping trade deal", "un accord commercial de grande ampleur", "Ottawa and New Delhi unveiled a sweeping trade deal covering over 95% of goods."],
+    ["trade diversification", "la diversification commerciale", "Facing US tariff threats, Canada has made trade diversification toward Asia a core priority."],
+    ["to hedge against", "se prémunir contre / couvrir un risque", "Middle powers are forging new alliances to hedge against geopolitical volatility."],
+    ["a diplomatic reset", "une relance / remise à plat diplomatique", "Modi's visit to Ottawa marked a decisive diplomatic reset after years of hostility."],
+    ["sensitive domestic sectors", "les secteurs nationaux sensibles", "India insisted on shielding sensitive domestic sectors such as dairy from tariff cuts."],
+    ["to scrap / eliminate tariffs", "supprimer des droits de douane", "The agreement will scrap tariffs on Canadian potash exports to India."]
+   ],
+   "sujets": [
+    "Can middle powers shield their economies from US protectionism through new bilateral trade deals?",
+    "Should economic interests outweigh diplomatic disputes in shaping international trade alliances?"
+   ],
+   "anki": [
+    {
+     "q": "Share of bilateral trade covered by the December 2026 Canada–India CEPA deal",
+     "r": "Tariffs cut or eliminated on over C{95 %} of mutual trade (announced D{12 December 2026} by Carney and Modi; signing slated for D{2027}).\n→ Shows how middle powers use B{trade diversification} to hedge against US tariff pressures despite past diplomatic rifts → hook for an essay on globalisation or US trade policy."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-espagnol-1",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261213/11706923/ia-2031.html",
+   "minutes": 3,
+   "titre": "Espagne : selon une simulation de la Banque d'Espagne, l'IA pourrait ramener la part des salaires sous 50 % du PIB d'ici 2031",
+   "dossier": "partage-valeur-ajoutee-ia-espagne",
+   "faits": "Un exercice prospectif intitulé Spain 2031: Growing apart, présenté début décembre au siège de la Banque d'Espagne avec l'Université de Barcelone et l'IBEI, simule l'impact d'une adoption rapide de l'intelligence artificielle en cinq ans. Dans ce scénario de test de résistance, les gains de productivité dopent l'investissement (jusqu'à 27 % du PIB) et les exportations nettes, alors qu'aujourd'hui plus de 70 % des Espagnols utilisent l'IA au quotidien mais seulement 20 % dans les entreprises selon l'OCDE. En contrepartie, les agents d'IA réduisent dès 2027 les embauches de juniors puis recomposent les emplois intermédiaires, poussant les travailleurs déplacés vers des postes moins bien payés et à temps partiel. La part des salaires dans le PIB espagnol chuterait ainsi de 60 % à 45 % en 2031, entraînant un recul de 5 points du poids de la demande intérieure. Enfin, la dépendance envers des serveurs et services d'IA importés ravive le défi de la souveraineté technologique européenne.",
+   "enjeux": "Cette simulation met en lumière la question centrale du **partage de la valeur ajoutée** entre travail et capital à l'ère de l'automatisation cognitive. Si l'IA accélère la croissance potentielle par l'investissement immatériel et les logiciels, une capture excessive des gains de productivité par le capital risque d'éroder la **demande intérieure**, principal moteur récent de l'économie espagnole. L'alerte sur le recul des embauches de juniors pose aussi un problème de **formation du capital humain** : sans emplois d'entrée qualifiés, l'ascenseur social et le renouvellement des compétences se grippent.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/12/6b1d8b7d4712f.jpeg",
+    "alt": "Représentation du marché du travail espagnol face à l'essor de l'intelligence artificielle",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261213/11706923/ia-2031.html"
+   },
+   "vo": {
+    "titre": "España: el auge de la inteligencia artificial podría reducir el peso de los salarios por debajo del 50 % del PIB en 2031",
+    "faits": "El ejercicio prospectivo Spain 2031: Growing apart, debatido en la sede del Banco de España junto con la Universitat de Barcelona y el IBEI, simula los efectos de una adopción acelerada de la inteligencia artificial en un horizonte de cinco años. En esta prueba de resistencia, el aumento de la productividad eleva la inversión hasta el 27 % del PIB y refuerza las exportaciones netas, en un país donde más del 70 % de la población usa la IA a diario pero solo el 20 % lo hace en el trabajo según la OCDE. Sin embargo, los agentes de IA frenan desde 2027 la contratación de perfiles júnior y desplazan después a trabajadores hacia empleos peor remunerados y a tiempo parcial. Como resultado, las remuneraciones salariales caerían del 60 % actual al 45 % del PIB español, reduciendo en un 5 % el peso de la demanda interna y acentuando la dependencia tecnológica exterior.",
+    "enjeux": "Esta simulación sitúa el reparto de la renta entre capital y trabajo en el centro del debate sobre la transición digital. Aunque la inteligencia artificial impulse la productividad y la inversión en software, una apropiación desigual de sus beneficios debilitaría el consumo privado y la demanda interna, pilares tradicionales del crecimiento español. Además, la caída de las oportunidades para los trabajadores jóvenes amenaza la transmisión de competencias y la movilidad social, al tiempo que la importación de servidores y modelos extranjeros expone la falta de soberanía tecnológica europea."
+   },
+   "vocab": [
+    ["el reparto de la renta", "la répartition des revenus / de la valeur ajoutée", "La automatización reabre el debate sobre el reparto de la renta entre salarios y beneficios."],
+    ["la prueba de resistencia", "le test de résistance (stress test)", "El Banco de España analizó la economía como una prueba de resistencia frente a la IA."],
+    ["la demanda interna", "la demande intérieure", "Si caen las rentas salariales, la demanda interna perderá peso en el PIB español."],
+    ["el ascensor social", "l'ascenseur social", "La reducción de empleos júnior puede bloquear el ascensor social para los recién titulados."],
+    ["desplazado", "évincé / déplacé (du marché du travail)", "Muchos trabajadores desplazados aceptan empleos a tiempo parcial peor remunerados."],
+    ["la soberanía tecnológica", "la souveraineté technologique", "Importar servicios de IA subraya la escasa soberanía tecnológica de la Unión Europea."]
+   ],
+   "sujets": [
+    "¿Puede la inteligencia artificial acelerar el crecimiento económico sin agravar la desigualdad salarial en España?",
+    "¿Cómo debe adaptar España su mercado laboral y su sistema educativo ante el despliegue de los agentes de IA?"
+   ],
+   "anki": [
+    {
+     "q": "Caída proyectada del peso de los salarios en el PIB español en el estudio «Spain 2031» (Banco de España)",
+     "r": "Los salarios pasarían del C{60 %} actual al C{45 %} del PIB en D{2031}, con una caída del C{5 %} de la demanda interna (y un uso laboral actual de la IA del C{20 %} frente al C{70 %} cotidiano).\n→ Ilustra el riesgo de B{polarización laboral} y desplazamiento del factor trabajo hacia el capital en la era de la IA → gancho para un ensayo sobre tecnología y desigualdad."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-espagnol-2",
+   "matiere": "espagnol",
+   "source": "Expansión",
+   "url": "https://www.expansion.com/fiscal/2026/12/11/ue-acuerda-subida-impuestos-minimos-tabaco.html",
+   "minutes": 3,
+   "titre": "L'UE relève les taxes minimales sur le tabac et taxe pour la première fois le vapotage, un choc fiscal pour l'Espagne",
+   "dossier": "fiscalite-tabac-ue-espagne",
+   "faits": "Les ministres des Finances de l'Union européenne ont adopté à l'unanimité le 11 décembre une révision historique des droits d'accise minimaux sur le tabac, inchangés depuis quinze ans. Pour les cigarettes, le seuil minimal européen passera progressivement de 90 euros à 200 euros pour 1 000 unités d'ici à 2036, et la charge fiscale totale devra atteindre au moins 60 % du prix moyen pondéré de vente au détail. Pour la première fois, Bruxelles étend ces accises minimales européennes aux liquides de vapotage (avec ou sans nicotine, à partir de 0,25 euro par millilitre), au tabac chauffé (210 euros par kilo) et aux sachets de nicotine. Les États membres doivent transposer la directive d'ici juin 2028 pour une entrée en application au 1er juillet 2028. L'Espagne, où l'accise moyenne avoisine 150 euros pour 1 000 cigarettes et la charge fiscale totale 48,5 % du prix, devra procéder à une forte hausse fiscale.",
+   "enjeux": "Cette réforme illustre la double logique de la **fiscalité comportementale** (ou pigouvienne) dans l'Union européenne : internaliser les coûts sanitaires du tabagisme tout en luttant contre le report de consommation vers les nouveaux produits de nicotine. L'accord unanime met également fin aux écarts fiscaux qui alimentaient les achats transfrontaliers entre pays voisins, notamment vers l'Espagne où les prix restaient nettement inférieurs à ceux de la France. Pour Madrid, la hausse programmée promet des **recettes fiscales** supplémentaires mais soulève des débats sur le **pouvoir d'achat** des ménages modestes, davantage touchés par les impôts indirects.",
+   "image": {
+    "url": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980241664.jpg",
+    "alt": "Personne allumant une cigarette illustrant la hausse de la fiscalité européenne sur le tabac",
+    "credit": "Expansión",
+    "source": "https://www.expansion.com/fiscal/2026/12/11/ue-acuerda-subida-impuestos-minimos-tabaco.html"
+   },
+   "vo": {
+    "titre": "La UE aprueba una subida histórica de los impuestos al tabaco e incluye por primera vez el vapeo",
+    "faits": "Los ministros de Finanzas de la Unión Europea acordaron por unanimidad el 11 de diciembre actualizar los impuestos mínimos especiales al tabaco, sin cambios desde hacía quince años. Para los cigarrillos, el tipo mínimo europeo pasará gradualmente de 90 euros a 200 euros por cada 1.000 unidades en 2036, con una carga fiscal total de al menos el 60 % del precio medio ponderado de venta. Por primera vez, la normativa incluye los líquidos de vapeo (con o sin nicotina), el tabaco calentado y las bolsas de nicotina, con entrada en vigor el 1 de julio de 2028. En España, donde el tipo medio ronda los 150 euros y la carga fiscal total representa el 48,5 % del precio, el Gobierno deberá aplicar una fuerte subida tributaria.",
+    "enjeux": "Esta directiva refleja la lógica de la fiscalidad correctiva europea: reducir el consumo de productos nocivos para la salud pública y evitar que la industria desplace la demanda hacia alternativas libres de impuestos mínimos. Además, la armonización al alza limita el arbitraje fiscal transfronterizo que beneficiaba a países con precios más bajos como España frente a Francia. Para la economía española, la medida reforzará la recaudación tributaria, aunque reabre el debate sobre el carácter regresivo de los impuestos indirectos en los hogares con menores ingresos."
+   },
+   "vocab": [
+    ["los impuestos especiales", "les droits d'accise / taxes spécifiques", "Bruselas amplió los impuestos especiales mínimos a los cigarrillos electrónicos."],
+    ["la carga fiscal", "la charge / pression fiscale", "En España la carga fiscal total sobre el tabaco pasará del 48,5 % al menos al 60 %."],
+    ["la armonización tributaria", "l'harmonisation fiscale", "La armonización tributaria reduce el contrabando y la competencia fiscal entre vecinos."],
+    ["por unanimidad", "à l'unanimité", "En materia fiscal, el Consejo de la UE debe aprobar las directivas por unanimidad."],
+    ["el periodo transitorio", "la période transitoire", "Los países con precios más bajos contarán con un periodo transitorio hasta 2036."],
+    ["un impuesto regresivo", "un impôt régressif", "Los críticos señalan que el alza de los impuestos al consumo funciona como un impuesto regresivo."]
+   ],
+   "sujets": [
+    "¿Es eficaz la armonización fiscal europea para conciliar salud pública y lucha contra el fraude?",
+    "¿Deben los Estados europeos priorizar los impuestos indirectos sobre el consumo para financiar la sanidad pública?"
+   ],
+   "anki": [
+    {
+     "q": "Nuevo umbral fiscal mínimo europeo para los cigarrillos y situación de España (diciembre de 2026)",
+     "r": "La UE fija un mínimo de C{200 €} por C{1.000} cigarrillos en D{2036} (frente a C{90 €}) y un C{60 %} del precio ; España parte de C{150 €} y del C{48,5 %}, aplicando desde D{julio de 2028}.\n→ Ejemplo clave de B{armonización fiscal} y fiscalidad pigouviana para corregir externalidades sanitarias → argumento útil sobre política fiscal en la UE."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-espagnol-3",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/america/2026-12-13/desigualdad-a-la-brasilena-un-boom-de-milmillonarios-y-leve-reduccion-de-la-pobreza.html",
+   "minutes": 3,
+   "titre": "Brésil : explosion du nombre de milliardaires, recul limité de la pauvreté et persistance des inégalités",
+   "dossier": "inegalites-richesse-pauvrete-bresil",
+   "faits": "Selon un reportage publié par El País le 13 décembre 2026, la concentration des richesses au sommet de l'échelle sociale s'accélère au Brésil malgré les programmes sociaux publics. D'après des données financières d'UBS, le nombre de milliardaires en dollars a bondi d'environ 30 % en un an, passant de 47 à 61, tandis que leur patrimoine cumulé a doublé sur la période. Dans le même temps, la pauvreté ne recule que modestement, d'environ 2 %, permettant à 3,5 millions de Brésiliens de franchir le seuil de 8 dollars par jour sans entamer la misère structurelle. Cette divergence entre la cime et la base entraîne une remontée de l'indice de Gini. L'article illustre ce contraste par la cohabitation urbaine entre tours de luxe équipées de piscines privées et favelas à São Paulo.",
+   "enjeux": "Ce constat met en lumière les limites de la **redistribution budgétaire** par les seuls transferts sociaux lorsqu'une économie conserve un système fiscal peu progressif et une forte **concentration patrimoniale**. Bien que les aides publiques protègent une fraction des ménages vulnérables contre l'extrême indigence, la dynamique des revenus financiers et du capital alimente le haut de la distribution. Le cas brésilien illustre la pertinence des travaux sur les **inégalités mondiales** : il ne suffit pas de réduire la pauvreté absolue à la base pour contenir la **polarisation sociale** ni améliorer la cohésion nationale.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/FVT2JXOZENA7XNWVVQBAZ52AWI.jpg?auth=abbf79f8ed7a235f8ef0857537839ad0d157416d2134aa1c203444e1e8e4a09d",
+    "alt": "Contraste urbain entre immeubles de luxe et favelas au Brésil",
+    "credit": "El País",
+    "source": "https://elpais.com/america/2026-12-13/desigualdad-a-la-brasilena-un-boom-de-milmillonarios-y-leve-reduccion-de-la-pobreza.html"
+   },
+   "vo": {
+    "titre": "Desigualdad en Brasil: el auge de los milmillonarios convive con una modesta caída de la pobreza",
+    "faits": "Según un reportaje publicado por El País el 13 de diciembre de 2026, la concentración de la riqueza en la cúspide de la pirámide social sigue acelerándose en Brasil pese a las políticas públicas de asistencia. Datos de UBS muestran que el número de milmillonarios en dólares aumentó cerca de un 30 % en un año, de 47 a 61 personas, al tiempo que su fortuna conjunta se duplicaba. En contraste, la pobreza apenas descendió alrededor de un 2 %, permitiendo que 3,5 millones de personas superaran el umbral de ocho dólares diarios sin erradicar la miseria estructural. Esta brecha ha impulsado al alza el índice de Gini y se refleja en el paisaje urbano de São Paulo, donde torres de lujo conviven junto a favelas.",
+    "enjeux": "Esta dualidad evidencia los límites de las políticas redistributivas basadas únicamente en transferencias sociales cuando no se reforma una fiscalidad regresiva ni se frena la concentración patrimonial. Aunque los programas de apoyo evitan el deterioro extremo en la base, el dinamismo de las rentas del capital ensancha la distancia respecto a las élites económicas. El caso brasileño demuestra que reducir parcialmente la pobreza absoluta no basta para revertir la desigualdad relativa ni garantizar la cohesión social."
+   },
+   "vocab": [
+    ["los milmillonarios", "les milliardaires", "La fortuna de los milmillonarios brasileños se duplicó en apenas doce meses."],
+    ["el índice de Gini", "l'indice de Gini", "Un repunte del índice de Gini señala un aumento de la desigualdad de ingresos."],
+    ["la brecha socioeconómica", "le fossé socio-économique", "La brecha socioeconómica es visible en los contrastes urbanos de São Paulo."],
+    ["la concentración patrimonial", "la concentration des patrimoines", "Sin impuestos progresivos al capital, la concentración patrimonial tiende a acelerarse."],
+    ["el umbral de pobreza", "le seuil de pauvreté", "Tres millones y medio de ciudadanos lograron superar el umbral de los ocho dólares diarios."],
+    ["la cohesión social", "la cohésion sociale", "Las desigualdades extremas amenazan la cohesión social y la confianza democrática."]
+   ],
+   "sujets": [
+    "¿Basta con los programas de asistencia social para reducir la desigualdad estructural en América Latina?",
+    "¿Por qué persiste una fuerte concentración de la riqueza en las economías emergentes pese al crecimiento?"
+   ],
+   "anki": [
+    {
+     "q": "Evolución de los milmillonarios y de la pobreza en Brasil (El País / UBS, diciembre de 2026)",
+     "r": "Los milmillonarios aumentaron cerca de un C{30 %} (de C{47} a C{61}) duplicando su riqueza en un año, mientras la pobreza cayó solo un C{2 %} (C{3,5 millones} sobre C{8 $/día}).\n→ Muestra que el crecimiento y las transferencias no frenan por sí solos la B{concentración patrimonial} ni el alza del índice de Gini → dato clave sobre desigualdad en América Latina."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-espagnol-4",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
+   "minutes": 3,
+   "titre": "Venezuela : la séquestration dénoncée de syndicalistes met à l'épreuve l'ouverture politique",
+   "dossier": "syndicalisme-droits-travail-venezuela",
+   "faits": "Le dirigeant syndical Rubén González, âgé de 67 ans, et d'autres travailleurs de l'entreprise publique sidérurgique CVG Ferrominera Orinoco ont dénoncé auprès de BBC Mundo (11 décembre 2026) avoir été violemment attaqués et détenus pendant environ 48 heures après une protestation salariale à Ciudad Guayana. Selon son témoignage, entre 80 et 100 hommes armés et encagoulés, portant des chemises de l'entreprise minière, ont fait irruption à l'aube dans les locaux pour les frapper, les ligoter et les menacer de disparition. Le syndicaliste met en cause des personnes liées à la direction de l'entreprise publique et a saisi le parquet. De son côté, le ministre de l'Intérieur Diosdado Cabello a rejeté ces accusations à la télévision, les qualifiant de « mise en scène » et d'« auto-enlèvement ». Cet incident survient alors que les grèves sociales se multiplient depuis la capture de Nicolás Maduro par les forces américaines le 3 janvier 2026.",
+   "enjeux": "Cette affaire révèle les ambiguïtés de la **transition politique vénézuélienne** : malgré une relative ouverture permettant le retour de manifestations dans la rue, les appareils sécuritaires et les directions d'entreprises publiques conservent des pratiques d'intimidation. Au cœur d'une économie toujours minée par l'inflation et l'érosion du pouvoir d'achat, la question des **droits syndicaux** dans le secteur stratégique du fer et des matières premières devient un test décisif de l'État de droit. La banalisation d'arrestations extrajudiciaires fragilise à la fois la pacification sociale et la crédibilité institutionnelle du pays.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/8ce9/live/2eecea60-f560-11f1-a67a-55122d942ca0.jpg",
+    "alt": "Travailleurs et responsables syndicaux du secteur minier dans le sud-est du Venezuela",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss"
+   },
+   "vo": {
+    "titre": "Venezuela: la denuncia de secuestro de sindicalistas en Ferrominera pone a prueba la apertura política",
+    "faits": "El dirigente sindical Rubén González, de 67 años, y otros empleados de la empresa estatal CVG Ferrominera Orinoco denunciaron ante BBC Mundo haber sufrido una violenta agresión y una retención de cerca de 48 horas tras participar en una protesta laboral en Ciudad Guayana. Según su relato, entre 80 y 100 hombres armados y encapuchados, vestidos con camisas de la compañía minera, irrumpieron de madrugada, los golpearon, los ataron y los amenazaron con hacerlos desaparecer. González señaló a personas vinculadas a la dirección de la estatal y presentó una denuncia ante la Fiscalía, mientras el ministro del Interior, Diosdado Cabello, desestimó el caso calificándolo de «autosecuestro» y «novela». El suceso ocurre en un contexto de crecientes reclamos salariales tras la captura de Nicolás Maduro el 3 de enero de 2026.",
+    "enjeux": "El caso pone de relieve las contradicciones de la transición política venezolana: aunque la relativa apertura ha reactivado las protestas ciudadanas, persisten mecanismos de coacción y hostigamiento contra la disidencia sindical. En una economía golpeada por la inflación y la pérdida de poder adquisitivo, el respeto a la libertad sindical en empresas estratégicas del Estado constituye una prueba clave para el Estado de derecho. La respuesta de las autoridades determinará si la movilización obrera puede canalizarse por vías institucionales o si se consolida un clima de intimidación."
+   },
+   "vocab": [
+    ["la libertad sindical", "la liberté syndicale", "Las organizaciones de derechos humanos exigen garantías para ejercer la libertad sindical."],
+    ["el poder adquisitivo", "le pouvoir d'achat", "La inflación continúa deteriorando el poder adquisitivo de los trabajadores venezolanos."],
+    ["la empresa estatal", "l'entreprise publique", "Los conflictos laborales en la empresa estatal minera evidencian tensiones internas."],
+    ["la apertura política", "l'ouverture politique", "La represión de las protestas genera dudas sobre el alcance real de la apertura política."],
+    ["el Estado de derecho", "l'État de droit", "Investigar las detenciones irregulares resulta indispensable para consolidar el Estado de derecho."],
+    ["desestimar una denuncia", "rejeter / écarter une plainte", "El ministro optó por desestimar la denuncia en lugar de anunciar una investigación independiente."]
+   ],
+   "sujets": [
+    "¿Es posible una transición democrática sólida en Venezuela sin garantías efectivas para el sindicalismo y la protesta social?",
+    "¿Qué papel desempeñan los conflictos salariales en las transiciones políticas de América Latina?"
+   ],
+   "anki": [
+    {
+     "q": "Hecho denunciado en CVG Ferrominera Orinoco que cuestiona la apertura en Venezuela (diciembre de 2026)",
+     "r": "Sindicalistas denunciaron haber sido retenidos C{48 horas} por C{80–100} hombres armados tras una protesta salarial en Ciudad Guayana ; el ministro Diosdado Cabello lo tachó de «autosecuestro».\n→ Ilustra las limitaciones de la B{apertura política} pos-Maduro (D{enero de 2026}) frente a la movilización laboral → ejemplo útil sobre Estado de derecho en Venezuela."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-espagnol-5",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/eje-ultra-francia-espana-e-italia-convierte-alemania-objetivo-batir-debilitar-ue_1_13729213.html",
+   "minutes": 3,
+   "titre": "Europe : l'axe Le Pen–Abascal–Meloni cible l'Allemagne pour réformer l'Union européenne",
+   "dossier": "axe-souverainiste-europe-vox",
+   "faits": "Lors du forum annuel Atreju du parti de Giorgia Meloni en Italie puis dans la prise de parole de Santiago Abascal le 12 décembre, les dirigeants d'extrême droite d'Italie, de France et d'Espagne ont esquissé un « axe méditerranéen » destiné à affaiblir le poids de l'Allemagne dans l'Union européenne. Marine Le Pen y a défendu l'idée que « l'Europe des nations » doit remplacer « l'Europe allemande », en visant la présidente de la Commission Ursula von der Leyen et le chancelier Friedrich Merz, fragilisés politiquement. Santiago Abascal et l'organe idéologique de Vox, la fondation Disenso, reprennent cette ligne et revendiquent le ministère espagnol des Affaires étrangères dans un futur gouvernement de coalition afin de réorienter la politique européenne de Madrid. Au Parlement européen, les trois grands groupes d'extrême droite (Patriotes avec Vox et le RN, ECR avec Fratelli d'Italia, et ESN avec l'AfD) rassemblent désormais 197 députés.",
+   "enjeux": "Cette convergence révèle une recomposition des **équilibres politiques européens** : plutôt qu'une sortie frontale de l'Union européenne, les droites radicales privilégient une stratégie de **renationalisation de l'UE** de l'intérieur en fracturant le couple franco-allemand. Pour l'Espagne, historiquement pro-européenne et bénéficiaire nette des fonds communautaires, une telle inflexion souverainiste marquerait une rupture majeure avec quarante ans de consensus diplomatique. Toutefois, les divergences idéologiques entre partis, notamment entre les souverainistes méditerranéens et l'AfD allemande sur l'économie ou la Russie, limitent la cohésion de ce bloc de 197 eurodéputés.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/0fd7c6f3-a207-4359-b305-f4072c752c33_16-9-discover-aspect-ratio_default_0_x762y376.jpg",
+    "alt": "Marine Le Pen et Santiago Abascal lors d'un rassemblement politique",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/internacional/eje-ultra-francia-espana-e-italia-convierte-alemania-objetivo-batir-debilitar-ue_1_13729213.html"
+   },
+   "vo": {
+    "titre": "Europa: el eje de Francia, España e Italia convierte a Alemania en su objetivo para reformar la UE",
+    "faits": "Durante el foro anual Atreju celebrado en Italia por el partido de Giorgia Meloni y en las intervenciones de Santiago Abascal del 12 de diciembre, las fuerzas de extrema derecha de Italia, Francia y España han impulsado un «eje mediterráneo» destinado a reducir la influencia de Alemania en la Unión Europea. Marine Le Pen defendió sustituir «la Europa alemana» por una «Europa de las naciones», señalando directamente a Ursula von der Leyen y al canciller Friedrich Merz en un momento de debilidad política en Berlín. En sintonía con esa estrategia, Vox y su fundación Disenso aspiran a dirigir la política exterior española en una eventual coalición para modificar la posición de Madrid en Bruselas. En la Eurocámara, los tres grupos ultraderechistas (Patriotas, ECR y ESN) suman ya 197 escaños.",
+    "enjeux": "Esta ofensiva refleja un cambio de táctica en la extrema derecha europea, que ya no prioriza abandonar la Unión Europea sino renacionalizar sus instituciones desde dentro debilitando el eje franco-alemán. En el caso de España, tradicionalmente alineada con la integración comunitaria, un giro hacia el soberanismo mediterráneo supondría una ruptura profunda respecto a las últimas cuatro décadas. No obstante, las divisiones estratégicas entre los propios partidos nacionalistas —especialmente con la AfD alemana— restringen su capacidad para formar una mayoría alternativa estable en Bruselas."
+   },
+   "vocab": [
+    ["la Europa de las naciones", "l'Europe des nations", "Los partidos soberanistas proponen una Europa de las naciones con menos poder para Bruselas."],
+    ["el eje franco-alemán", "le couple / l'axe franco-allemand", "La pérdida de impulso del eje franco-alemán abre espacio a nuevas alianzas en la UE."],
+    ["el giro soberanista", "le virage souverainiste", "Un giro soberanista en Madrid alteraría el tradicional consenso europeísta español."],
+    ["el grupo parlamentario", "le groupe parlementaire", "La fragmentación en tres grupos parlamentarios dificulta la unidad de la extrema derecha en la Eurocámara."],
+    ["el peso institucional", "le poids institutionnel", "España busca reforzar su peso institucional dentro de los debates estratégicos europeos."],
+    ["la política exterior", "la política étrangère", "La fundación Disenso aspira a reorientar la política exterior española hacia Roma y París."]
+   ],
+   "sujets": [
+    "¿Amenaza el auge de un eje soberanista mediterráneo la cohesión y el funcionamiento de la Unión Europea?",
+    "¿Puede España abandonar su tradicional vocación europeísta en el nuevo ciclo político?"
+   ],
+   "anki": [
+    {
+     "q": "Peso de los tres grupos de extrema derecha en el Parlamento Europeo (elDiario.es, diciembre de 2026)",
+     "r": "Patriotas (Vox, RN), ECR (Meloni) y ESN (AfD) suman C{197} eurodiputados, mientras el eje Le Pen–Meloni–Abascal busca debilitar el liderazgo de Alemania.\n→ Muestra el paso del abandono de la UE a una estrategia de B{renacionalización interna} → dato útil sobre la crisis de la gobernanza europea."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/cine/lejos-arboles-joya-cine-espanol-reivindicar-memoria-identidad-hibrida-tiempos_1_13727896.html",
+   "minutes": 3,
+   "titre": "Cinéma : « Lejos de los árboles » de Meritxell Colell ravive la mémoire et l'héritage de l'École de Barcelone",
+   "dossier": "cine-lejos-de-los-arboles",
+   "faits": "Sorti dans les salles espagnoles le 11 décembre 2026, le nouveau film de la cinéaste catalane Meritxell Colell reprend le titre du célèbre documentaire réalisé en 1963 par Jacinto Esteva, figure de l'École de Barcelone. Alors qu'Esteva montrait en pleine dictature franquiste la pauvreté rurale que le régime voulait dissimuler aux touristes, Colell suit une artiste sonore partie au Pérou sur la trace de langues menacées de disparition (« linguicide »), tout en tissant l'histoire d'un grand-père catalan exilé attaché à sa langue. À la frontière du documentaire et de la fiction, le film privilégie l'écoute et la bande sonore plutôt que la seule image. Il interroge également les rapports de classe discrets entre la protagoniste, son guide péruvien et l'aidante immigrée qui s'occupe de sa mère restée en Espagne.",
+   "enjeux": "Ce dialogue entre 1963 et 2026 montre comment le **cinéma d'auteur espagnol** utilise la création contemporaine pour interroger la **mémoire historique**, l'exil républicain et les héritages coloniaux. À rebours des replis identitaires ou nationalistes, Colell défend une **identité hybride** et « transterritoriale » reliant la Catalogne, l'Espagne et l'Amérique latine autour des langues minoritaires et de l'expérience migratoire. L'œuvre illustre aussi la vitalité d'une génération de réalisatrices espagnoles (avec Carla Simón ou Pilar Palomero) qui renouvellent le regard porté sur les territoires périphériques.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/ce09f23d-9920-4938-b1e0-f4a18f76c084_facebook-aspect-ratio-1200-675_default_0_x641y397.jpg",
+    "alt": "Photogramme du film Lejos de los árboles de Meritxell Colell",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/cultura/cine/lejos-arboles-joya-cine-espanol-reivindicar-memoria-identidad-hibrida-tiempos_1_13727896.html"
+   },
+   "vo": {
+    "titre": "Cine: «Lejos de los árboles» de Meritxell Colell reivindica la memoria plural y el legado de la Escuela de Barcelona",
+    "faits": "Estrenada en los cines españoles el 11 de diciembre de 2026, la nueva película de la directora catalana Meritxell Colell retoma el título del célebre documental dirigido en 1963 por Jacinto Esteva, referente de la Escuela de Barcelona. Mientras Esteva retrataba bajo el franquismo una España rural marcada por la miseria que la propaganda oficial ocultaba, Colell sigue a una artista sonora que viaja a Perú en busca de lenguas al borde de la extinción, entrelazándolo con la memoria de un abuelo catalán exiliado que defendió su lengua desde fuera. En la frontera entre ficción y no ficción, el filme otorga un papel central al sonido frente al dominio de la imagen y expone con sutileza las asimetrías de clase entre la protagonista, su guía andino y la cuidadora de su madre en España.",
+    "enjeux": "El puente tendido entre 1963 y 2026 demuestra cómo el cine de autor español contemporáneo sigue empleando la creación para rescatar la memoria democrática, el exilio y las huellas del poscolonialismo. Frente al auge de los discursos nacionalistas, Colell reivindica una identidad híbrida y transterritorial que conecta Cataluña, España y América Latina a través de la escucha y la diversidad lingüística. La cinta confirma además el protagonismo de una brillante generación de cineastas españolas —junto a Carla Simón o Pilar Palomero— que ha renovado la mirada sobre los márgenes rurales y sociales."
+   },
+   "vocab": [
+    ["el cine de autor", "le cinéma d'auteur", "El cine de autor español destaca en festivales internacionales gracias a directoras como Meritxell Colell."],
+    ["la memoria histórica", "la mémoire historique", "La película dialoga con el pasado para mantener viva la memoria histórica del exilio."],
+    ["la identidad híbrida", "l'identité hybride", "Frente a los nacionalismos excluyentes, el relato defiende una identidad híbrida y abierta."],
+    ["el exilio republicano", "l'exil républicain", "La defensa de la lengua catalana en el exilio republicano vertebra el vínculo familiar del filme."],
+    ["en peligro de extinción", "en voie de disparition", "La protagonista graba testimonios en lenguas indígenas en peligro de extinción."],
+    ["a contracorriente", "à contre-courant", "Su apuesta por el sonido frente al ritmo comercial sitúa su obra a contracorriente."]
+   ],
+   "reperes": [
+    ["L'École de Barcelone (années 1960)", "Mouvement cinématographique d'avant-garde catalan (Jacinto Esteva, Pere Portabella, Vicente Aranda) qui s'opposait à la fois au cinéma académique franquiste et au réalisme classique de Madrid."],
+    ["Lejos de los árboles (1963) de Jacinto Esteva", "Documentaire majeur tourné clandestinement sur les survivances archaïques et la pauvreté de l'Espagne rurale, achevé et diffusé près d'une décennie plus tard après avoir affronté la censure."],
+    ["La nouvelle vague des réalisatrices espagnoles", "Depuis la fin des années 2010, des cinéastes comme Carla Simón (Alcarràs, Ours d'or à Berlin), Pilar Palomero et Meritxell Colell (Con el viento) renouvellent le cinéma ibérique entre documentaire, mémoire et ruralité."]
+   ],
+   "entretien": "En entretien de personnalité, je peux l'amener naturellement si le jury m'interroge sur mon goût pour l'Espagne ou le cinéma : « Au-delà des grands classiques d'Almodóvar, je suis très attentive au jeune cinéma d'auteur espagnol, et j'ai été marquée ces jours-ci par la sortie de Lejos de los árboles de Meritxell Colell. » J'y défendrais l'idée que la vraie force culturelle de l'Espagne réside dans sa capacité à regarder ses propres fractures — exil, pluralité linguistique, monde rural — avec nuance plutôt qu'avec des clichés touristiques. Cela résonne avec mes voyages en Espagne, où l'on sent immédiatement la richesse des identités régionales et le lien très vivant avec l'Amérique latine, tout en rejoignant mon intérêt pour les arts visuels et la création contemporaine. Si le jury me demande si ce cinéma n'est pas trop élitiste ou confidentiel par rapport aux séries de plateformes, je répondrai que ce cinéma d'auteur rayonne justement dans les grands festivals comme Berlin (avec Alcarràs) et nourrit l'identité culturelle européenne face à la standardisation.",
+   "sujets": [
+    "¿Cómo contribuye el cine español contemporáneo a superar los silencios de la memoria histórica?",
+    "¿Qué aporta el diálogo cultural entre España y América Latina frente a la uniformización audiovisual?"
+   ],
+   "anki": [
+    {
+     "q": "Vínculo entre el filme de Meritxell Colell (2026) y el documental homónimo de Jacinto Esteva (1963)",
+     "r": "Colell retoma el título de B{Lejos de los árboles} (D{1963}, Escuela de Barcelona, censurado bajo el franquismo) para unir memoria del exilio catalán y lenguas amenazadas en Perú.\n→ Ilustra la vitalidad de las cineastas españolas contemporáneas y una B{identidad híbrida} hispanoamericana → referencia cultural precisa para entrevistas."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Dette publique : « cessons les rustines, changeons de méthode »",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/dette-publique-cessons-les-rustines-changeons-de-methode-2267493",
+   "pourquoi": "Une tribune utile pour problématiser le pilotage structurel des **finances publiques** françaises au-delà des ajustements budgétaires annuels de court terme."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Actions, crédit, matières premières… Cette tempête qui balaye les marchés mondiaux",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/actions-credit-matieres-premieres-cette-tempete-qui-balaye-les-marches-mondiaux-2267614",
+   "pourquoi": "Un panorama des tensions actuelles sur les **marchés financiers** et les primes de risque face aux incertitudes sur les taux d'intérêt, l'IA et les matières premières."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Les « AI swing states », ces pays qui ont leur carte à jouer dans l'IA entre les Etats-Unis et la Chine",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/les-ai-swing-states-ces-pays-qui-ont-leur-carte-a-jouer-dans-lia-entre-les-etats-unis-et-la-chine-2267527",
+   "pourquoi": "Une analyse géopolitique originale des pays intermédiaires qui tirent parti de la rivalité technologique entre Pékin et Washington dans la **chaîne de valeur de l'IA**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+   "pourquoi": "Une réflexion critique sur le pouvoir des **oligopoles technologiques** et l'absence de choix démocratique dans l'orientation du progrès technique."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+   "pourquoi": "Un décryptage institutionnel des limites de la **gouvernance décentralisée** des cryptoactifs face aux chocs techniques et aux enjeux de confiance."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "En France, la difficile course aux petits réacteurs nucléaires",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
+   "pourquoi": "Un point sur les défis de financement et de viabilité industrielle des **SMR** dans la stratégie française de décarbonation de la chaleur industrielle."
+  }
+ ]
+}
