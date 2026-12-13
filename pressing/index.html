@@ -3112,12 +3112,14 @@ a.rail-box:hover .t { color: var(--accent); }
   // Leçons ESH (cartes mentales et cartes de débats)
   function loadScript(src) { return new Promise((ok, ko) => { if (document.querySelector('script[data-src="' + src + '"]')) return ok(); const sc = document.createElement("script"); sc.src = src + "?v=1"; sc.dataset.src = src; sc.onload = ok; sc.onerror = ko; document.head.appendChild(sc); }); }
   async function lecons() { await loadScript("lecons/cours-esh.js"); await loadScript("lecons/cours-debats.js"); await loadScript("lecons/debats-fiches.js"); await loadScript("lecons/debats-liens.js"); await loadScript("lecons/debats-smi.js"); await loadScript("lecons/cartes.js"); return window.ESH_LESSONS || []; }
+  function rxHead(kicker, stats) { return '<header class="rx-head"><div><span class="label muted">' + kicker + '</span><h1>Référentiel<br>ESH</h1></div><div class="rx-stats">' + stats.map(x => '<div><b>' + x[0] + '</b><span class="label muted">' + x[1] + '</span></div>').join("") + '</div></header>'; }
   function eshTabs(cur) { return '<nav class="subtabs label" aria-label="Référentiel ESH"><a href="#referentiel/esh"' + (cur === "fiches" ? ' aria-current="page"' : '') + '>Fiches</a><a href="#lecons"' + (cur === "lecons" ? ' aria-current="page"' : '') + '>Leçons</a><a href="#debats"' + (cur === "debats" ? ' aria-current="page"' : '') + '>Débats</a></nav>'; }
   async function viewLecons(parts) {
     const ls = await lecons();
     const back = '<a class="back label" href="#referentiel">← Référentiel</a>';
     if (!parts.length) {
-      app.innerHTML = '<div class="narrow">' + back + '<div class="page-head"><span class="label muted">ESH</span><h1>Leçons</h1><p class="muted" style="margin:4px 0 0">Pour chaque leçon : la carte mentale de chaque partie et les cartes de débats pour la dissertation.</p></div>' + eshTabs("lecons") +
+      const nCartes = ls.reduce((t, l) => t + l.vmaps.length, 0);
+      app.innerHTML = '<div class="rx-page">' + back + rxHead("Cartes mentales · débats de chaque leçon", [[ls.length, ls.length > 1 ? "leçons" : "leçon"], [nCartes, "cartes"]]) + eshTabs("lecons") +
         '<div class="lec-list" style="margin-top:20px">' + ls.map(l => { const nd = ((window.ESH_DEBATS || {})[l.id] || []).reduce((t, m) => t + m.debates.length, 0); return '<a class="lec" href="#lecons/' + l.id + '"><span class="no">' + esc(l.short) + '</span><span class="ti">' + esc(l.title) + '</span><span class="nb">' + [l.vmaps.length ? l.vmaps.length + " cartes" : "", nd ? nd + " débats" : ""].filter(Boolean).join(" · ") + '</span></a>'; }).join("") + '</div></div>';
       return;
     }
@@ -3234,7 +3236,7 @@ a.rail-box:hover .t { color: var(--accent); }
       return;
     }
     const tid = parts[0] === "t" ? parts[1] : null;
-    const tete = '<div class="page-head"><span class="label muted">ESH</span><h1>Débats</h1><p class="muted" style="margin:4px 0 0">' + th.reduce((s, t) => s + t.items.length, 0) + ' débats pour la dissertation, rangés par leçon. Chaque débat a sa fiche : les arguments pour, contre et les nuances, avec auteurs, œuvres et exemples.</p></div>' + eshTabs("debats");
+    const tete = rxHead("Arguments pour, contre et nuances", [[th.reduce((s, t) => s + t.items.length, 0), "débats"], [th.length, "thèmes"]]) + eshTabs("debats");
     const bulleDeb = (it, L, t, haut) => '<a class="fd-item" data-q="' + esc(debTexte(it, L, t)) + '" href="#debats/' + it.lid + '/' + it.key + '"><span class="fd-gl deb-gl">' + (haut ? '<span class="label fd-gl-c">' + esc(haut) + '</span>' : '') + '<span class="fd-gl-n">' + esc(it.D.q) + '</span></span></a>';
     const verre = x => '<div class="fd-glwrap fd-glwrap-s"><div class="fd-blobs" aria-hidden="true"><i></i><i></i><i></i></div><div class="fd-grid fd-glgrid">' + x + '</div></div>';
     if (!parts.length || tid) {
@@ -3332,7 +3334,7 @@ a.rail-box:hover .t { color: var(--accent); }
       { href: "#cg", i: "02 / Culture G.", img: "img/ref-cg.jpg", alt: "Bibliothèque et rayonnages de livres", s: "L'Humanité", t: "Culture<br>G.", d: "Auteurs, poèmes, romans, tableaux, films, rangés par enjeu.", n: nC }
     ];
     app.innerHTML = '<div class="rph"><header class="rph-h"><span class="rph-sub">Référentiel</span><h1>Que veux-tu réviser ?</h1></header>' +
-      '<main class="rph-cards">' + cards.map((c, k) => '<a class="rph-card' + (k ? ' rph-r' : '') + '" href="' + c.href + '"><div class="rph-v"><img src="' + c.img + '" alt="' + esc(c.alt) + '" loading="eager"><span class="rph-i">' + esc(c.i) + '</span></div>' +
+      '<main class="rph-cards">' + cards.map((c, k) => '<a class="rph-card' + (k ? ' rph-r' : '') + '" href="' + c.href + '"><div class="rph-v"><img src="' + c.img + '" alt="' + esc(c.alt) + '" loading="eager" onerror="this.remove()"><span class="rph-i">' + esc(c.i) + '</span></div>' +
         '<div class="rph-c"><i class="rph-dot"></i><span class="rph-cat">' + esc(c.s) + '</span><h2>' + c.t + '</h2><p class="rph-d">' + esc(c.d) + '</p><footer class="rph-f"><span>' + esc(c.n) + '</span><span class="rph-ar">→</span></footer></div></a>').join("") + '</main>' +
       '<nav class="rph-more"><a href="#cg-peaknews">PeakNews</a><span>·</span><a href="#notes">' + (EDIT() ? "Mes notes" : "Notes") + '</a></nav></div>';
     window.scrollTo(0, 0);
