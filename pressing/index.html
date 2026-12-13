@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="fr"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Index prépa</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
@@ -93,7 +93,7 @@ header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; 
 .top-icon:hover { color: var(--fg); background: var(--soft); }
 .top-edit { border: 1px solid var(--fg); border-radius: 99px; padding: 6px 12px; }
 .top-edit.on { background: var(--fg); color: var(--bg); }
-.read-prog { position: fixed; left: 0; top: 0; height: 2px; width: 0; background: var(--accent, var(--fg)); z-index: 35; pointer-events: none; transition: width 0.08s linear; }
+.read-prog { position: fixed; left: 0; top: 0; height: 2px; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent, var(--fg)); z-index: 35; pointer-events: none; transition: transform 0.08s linear; }
 
 nav.bottom { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--bg); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-bottom: env(safe-area-inset-bottom, 0px); padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
 nav.bottom a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; padding-block: 10px 11px; color: var(--muted); font-size: 9.5px; }
@@ -860,7 +860,7 @@ body.au-dragging, body.au-dragging * { cursor: grabbing !important; user-select:
 .ov-use li b { display: block; margin-bottom: 3px; }
 .ch-aut { display: flex; align-items: baseline; justify-content: space-between; text-decoration: none; color: var(--fg); padding: 2px 0 6px; }
 .ch-aut b { font-size: 24px; font-weight: 650; letter-spacing: -.02em; }
-.ch-aut b span { color: var(--accent); transition: margin .2s; }
+.ch-aut b span { color: var(--accent); }
 .ch-aut:hover b { color: var(--accent); }
 .ch-aut > span { font-size: 14px; color: var(--muted); }
 .ch-shelf { display: flex; align-items: flex-end; gap: 6px; padding: 0 8px; border-bottom: 2px solid var(--fg); height: 330px; overflow-x: auto; scrollbar-width: none; }
@@ -939,7 +939,7 @@ a.au-a:hover { text-decoration: underline; }
 .au-mo .k { display: block; text-decoration: none; color: inherit; }
 .au-mo .k .label { color: var(--muted); font-size: 10.5px; }
 .au-mo .t { display: block; margin: 3px 0 5px; font-size: 16px; font-weight: 650; line-height: 1.35; }
-.au-mo .ar { color: var(--accent); transition: margin .2s; }
+.au-mo .ar { color: var(--accent); }
 .au-mo .k:hover .t { color: var(--accent); }
 .au-mo .u { font-size: 14.5px; line-height: 1.5; color: var(--muted); }
 .au-aussi { display: block; margin-top: 4px; font-size: 13.5px; }
@@ -1118,7 +1118,7 @@ a.cg-lli:hover .cg-lln { text-decoration: underline; }
 .cg-u { text-decoration: underline; text-underline-offset: 3px; }
 /* cartes d'arguments qu'on fait glisser */
 .cg-rail { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 4px 2px 14px; margin: 18px -2px 0; scroll-margin-top: 90px; scrollbar-width: thin; }
-.cg-rail:focus { outline: none; }
+.cg-rail:focus:not(:focus-visible) { outline: none; }
 .cg-card2 { flex: 0 0 min(88%, 640px); scroll-snap-align: start; display: flex; flex-direction: column; gap: 12px; padding: 24px 24px 26px; border: 1px solid var(--line); border-radius: 26px; background: var(--bg); }
 .cg-card2.lim { border: 1.5px solid var(--accent); }
 .cg-card2 .cg-tag { align-self: flex-start; }
@@ -1715,6 +1715,12 @@ a.rail-box:hover .t { color: var(--accent); }
 @media (max-width: 599px) { .coll-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; } .coll-mos { aspect-ratio: 1; border-radius: 14px; gap: 3px; } .coll-n { font-size: 15px; } .coll-c { font-size: 9.5px; } .fd-rec { flex-basis: 150px; } }
 .coll.fd-over .coll-mos { outline: 2px solid var(--accent); outline-offset: 3px; }
 
+/* Accessibilité : focus visible dans les recherches, toucher, toast Annuler */
+.qs-head:focus-within { outline: 1px solid var(--fg); outline-offset: -3px; }
+.rx-search:focus-within, .ch-search:focus-within, .au-search:focus-within { outline: 1px solid var(--fg); outline-offset: 3px; }
+a, button, input, textarea, select, label, summary { touch-action: manipulation; }
+.toast-undo { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+.toast-undo button { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 </style>
 <div id="gate"><form autocomplete="off"><p class="g-brand">INDEX PRÉPA</p><label class="g-label" for="g-code">Code d'accès</label><div class="g-field"><input id="g-code" type="password" required><button type="button" class="g-eye" id="g-eye" aria-label="Afficher le code" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><line class="g-slash" x1="3" y1="3" x2="21" y2="21"/></svg></button></div><button type="submit">Entrer</button><p class="g-err" id="g-err" role="alert"></p></form></div>
 <script>
@@ -1830,16 +1836,18 @@ a.rail-box:hover .t { color: var(--accent); }
   function supprBtn(k) { if (!editOn()) return ""; return '<div class="ref-suppr"><button type="button" class="label more" data-cacher="' + esc(k) + '">Supprimer cette référence</button></div>'; }
   function notesBox(key, titre) {
     if (!EDIT()) { const n = notes[key]; return n && n.texte ? '<section class="sec mes-notes"><h2 class="label">Notes d\'Alicia</h2><div class="prose"><p style="white-space:pre-line">' + esc(n.texte) + '</p></div></section>' : ""; }
-    return '<section class="sec mes-notes"><h2 class="label">Mes notes</h2><textarea class="note-area" data-note="' + esc(key) + '" data-titre="' + esc(titre) + '" placeholder="Écris ici tes idées, citations, exemples, liens avec ton cours…" rows="5">' + esc((notes[key] || {}).texte || "") + '</textarea><span class="label muted note-etat" aria-live="polite">' + (notes[key] ? "Publié" : "Publié automatiquement") + '</span></section>';
+    return '<section class="sec mes-notes"><h2 class="label">Mes notes</h2><textarea class="note-area" aria-label="Mes notes" data-note="' + esc(key) + '" data-titre="' + esc(titre) + '" placeholder="Écris ici tes idées, citations, exemples, liens avec ton cours…" rows="5">' + esc((notes[key] || {}).texte || "") + '</textarea><span class="label muted note-etat" aria-live="polite">' + (notes[key] ? "Publié" : "Publié automatiquement") + '</span></section>';
   }
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
   function fmt(s) { return esc(s).replace(/\[(a|d|w|n):([^\]]+)\]/g, (m, t, v) => '<span class="t' + t + '">' + v + '</span>').replace(/\{e:([^{}]+)\}/g, '<span class="te">$1</span>').replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>"); }
   function pd(d) { const [y, m, j] = d.split("-").map(Number); return new Date(y, m - 1, j); }
-  function dLong(d) { const x = pd(d); return JOURS[x.getDay()] + " " + x.getDate() + " " + MOIS[x.getMonth()] + " " + x.getFullYear(); }
-  function dShort(d) { const x = pd(d); return String(x.getDate()).padStart(2, "0") + "." + String(x.getMonth() + 1).padStart(2, "0") + "." + String(x.getFullYear()).slice(2); }
+  const F_LONG = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }), F_JOUR = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long" }), F_COURT = new Intl.DateTimeFormat("fr-FR", { day: "2-digit", month: "2-digit", year: "2-digit" }), F_MOIS = new Intl.DateTimeFormat("fr-FR", { month: "long" });
+  function dLong(d) { return F_LONG.format(pd(d)); }
+  function dShort(d) { return F_COURT.format(pd(d)).replace(/\//g, "."); }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function firstSentence(t) { const m = t.match(/^.*?[.!?](\s|$)/); return m ? m[0] : t; }
+  function toastUndo(msg, undo) { document.querySelectorAll(".toast").forEach(x => x.remove()); const t = document.createElement("div"); t.className = "toast label toast-undo"; t.setAttribute("role", "status"); t.textContent = msg + " "; const b = document.createElement("button"); b.type = "button"; b.textContent = "Annuler"; b.onclick = () => { t.remove(); undo(); }; t.appendChild(b); document.body.appendChild(t); setTimeout(() => t.remove(), 6000); }
   function toast(msg) { const t = document.createElement("div"); t.className = "toast label"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); }
   const BOOKMARK = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>';
 
@@ -1883,7 +1891,7 @@ a.rail-box:hover .t { color: var(--accent); }
     const une = ed.cards[0], u = tt(une);
     let h = latestNote();
     const nAL = (ed.a_lire || []).filter(a => a && /^https:\/\//.test(a.url || "")).length;
-    h += '<div class="une-head"><h1 class="une-date"><span class="label muted">Édition n° ' + num + '</span>' + cap(JOURS[x.getDay()]) + ' ' + x.getDate() + ' ' + MOIS[x.getMonth()] + '</h1>' +
+    h += '<div class="une-head"><h1 class="une-date"><span class="label muted">Édition n° ' + num + '</span>' + cap(F_JOUR.format(x)) + '</h1>' +
       '<div class="une-stats label muted"><span><b>' + ed.cards.length + '</b> actualités</span><span><b>' + minutes + '</b> min de lecture</span><a href="#nonlues" data-nl-link></a></div></div>';
     const somm = mats.map(m => { const cs = ed.cards.filter(c => c.matiere === m && c !== une); const pick = cs.filter(c => !c.culture).slice(0, 2).concat(cs.filter(c => c.culture).slice(0, 1));
       return pick.map(c => { const v = tt(c); return '<a class="somm-i" href="#' + c.id + '"><span class="label acc">' + (c.culture ? 'Culture · ' : '') + esc(NOM[m]) + (v.tag && !c.culture ? ' · ' + esc(v.tag) : '') + '</span><span class="t">' + esc(v.titre) + '</span></a>'; }).join(""); }).join("");
@@ -1918,9 +1926,9 @@ a.rail-box:hover .t { color: var(--accent); }
     if (!EDIT()) { toast("Active d'abord le mode éditrice (clé GitHub dans Mes notes)"); return; }
     fdClose(); const w = document.createElement("div"); w.className = "fd-sheet-bg";
     w.innerHTML = '<div class="fd-sheet" role="dialog" aria-label="Proposer un article"><span class="label muted">Proposer un article</span>' +
-      '<input class="search" type="url" placeholder="Colle le lien de l\'article" data-prop-url>' +
+      '<input class="search" type="url" aria-label="Lien de l\'article" placeholder="Colle le lien de l\'article" data-prop-url>' +
       '<div class="seg label prop-mats" role="group" aria-label="Matière">' + MATS.filter(m => m !== "allemand").map(m => '<button type="button" data-prop-mat="' + m + '" aria-pressed="' + (m === "esh") + '">' + NOM[m] + '</button>').join("") + '</div>' +
-      '<textarea class="note-area" rows="5" placeholder="Seulement si l\'article est payant (Les Échos, Le Monde…) : colle ici son texte" data-prop-texte></textarea>' +
+      '<textarea class="note-area" rows="5" aria-label="Texte de l\'article" placeholder="Seulement si l\'article est payant (Les Échos, Le Monde…) : colle ici son texte" data-prop-texte></textarea>' +
       '<button type="button" class="btn label fd-ok" data-prop-ok>Ajouter à la file</button></div>';
     document.body.appendChild(w); w.addEventListener("click", e => { if (e.target === w) fdClose(); });
     const u = w.querySelector("[data-prop-url]"); u.focus();
@@ -1986,7 +1994,7 @@ a.rail-box:hover .t { color: var(--accent); }
     h += '<p class="art-pills"><span class="pill2 on">' + NOM[c.matiere] + (c.culture ? ' · Culture' : '') + ' · ' + (pos + 1) + '/' + same.length + '</span>' + (ci ? '<span class="pill2">Module ' + esc(ci.mod) + ' · ' + esc(ci.num) + ' ' + esc(ci.titre) + '</span>' : '') + '</p>';
     h += '<h1 class="art-title" lang="' + L + '" translate="no">' + esc(t.titre) + '</h1>';
     if (c.suite && lang !== "vo") h += '<p class="art-chapo">' + fmt(c.suite) + '</p>';
-    h += '<p class="art-meta label muted"><b>' + esc(c.source) + '</b><span>' + cap(JOURS[x.getDay()]) + ' ' + x.getDate() + ' ' + MOIS[x.getMonth()] + '</span><span>' + (c.minutes || 3) + ' min de lecture</span></p>';
+    h += '<p class="art-meta label muted"><b>' + esc(c.source) + '</b><span>' + cap(F_JOUR.format(x)) + '</span><span>' + (c.minutes || 3) + ' min de lecture</span></p>';
     if (c.vo) h += '<div class="seg label" role="group" aria-label="Langue du texte"><button type="button" data-lang="fr" aria-pressed="' + (lang === "fr") + '">Français</button><button type="button" data-lang="vo" aria-pressed="' + (lang === "vo") + '">' + VO_LABEL[c.matiere] + ' · C1</button></div>';
     h += '</header>';
     if (c.image && c.image.url) h += '<figure class="art-fig">' + photo(c) + (c.image.credit ? '<figcaption>Photo · ' + (c.image.source ? '<a href="' + esc(c.image.source) + '" target="_blank" rel="noopener">' + esc(c.image.credit) + '</a>' : esc(c.image.credit)) + '</figcaption>' : '') + '</figure>';
@@ -2111,8 +2119,8 @@ a.rail-box:hover .t { color: var(--accent); }
     m.querySelector("[data-ctx-del]").focus();
     m.querySelector("[data-ctx-del]").onclick = () => {
       ctxClose();
-      if (auto) { const ms = load("pressing:autoMasques", []); if (!ms.includes(auto)) ms.push(auto); save("pressing:autoMasques", ms); toast("Thème supprimé"); }
-      else { dossiers = dossiers.filter(x => !fdIn(x, d)); Object.values(favs).forEach(f => { if (f.dossiers) f.dossiers = f.dossiers.filter(x => !fdIn(x, d)); }); saveFavs("Favoris : supprime un dossier"); toast("Dossier supprimé"); }
+      if (auto) { const ms = load("pressing:autoMasques", []), avant = ms.slice(); if (!ms.includes(auto)) ms.push(auto); save("pressing:autoMasques", ms); toastUndo("Thème supprimé", () => { save("pressing:autoMasques", avant); fdRefresh(); }); }
+      else { const avant = JSON.stringify({ d: dossiers, f: favs }); dossiers = dossiers.filter(x => !fdIn(x, d)); Object.values(favs).forEach(f => { if (f.dossiers) f.dossiers = f.dossiers.filter(x => !fdIn(x, d)); }); saveFavs("Favoris : supprime un dossier"); toastUndo("Dossier supprimé", () => { const o = JSON.parse(avant); dossiers = o.d; favs = o.f; saveFavs("Favoris : annule une suppression"); fdRefresh(); }); }
       fdRefresh();
     };
   });
@@ -2248,7 +2256,7 @@ a.rail-box:hover .t { color: var(--accent); }
     fdOuvrir('<span class="label muted">' + (nouveau ? 'Ajouté aux favoris · ranger dans…' : 'Ranger dans…') + '</span><h3>' + esc(f.titre) + '</h3>' +
       (dossiers.length && fdChips(id) ? '<div class="fd-sugg"><span class="label muted">Suggestions</span><div class="fd-sugg-row">' + fdChips(id, true) + '</div></div><span class="label muted fd-tous">Tous tes dossiers</span>' : '') +
       (dossiers.length ? fdTree().map(d => '<label class="fd-check" style="padding-left:' + (d.split("/").length - 1) * 24 + 'px"><input type="checkbox" data-fd-tog="' + esc(id) + '" value="' + esc(d) + '"' + (ds.includes(d) ? ' checked' : '') + '> ' + esc(fdLeaf(d)) + '</label>').join("") : '<p class="muted" style="margin:0">Pas encore de dossier : crées-en un.</p>') +
-      '<div class="fd-add"><input class="search" placeholder="Nouveau dossier" data-fd-input="' + esc(id) + '"><button type="button" class="btn label" data-fd-create="' + esc(id) + '">Créer</button></div><button type="button" class="btn label fd-ok" data-fd-close>' + (nouveau ? 'Plus tard' : 'OK') + '</button>');
+      '<div class="fd-add"><input class="search" aria-label="Nouveau dossier" placeholder="Nouveau dossier" data-fd-input="' + esc(id) + '"><button type="button" class="btn label" data-fd-create="' + esc(id) + '">Créer</button></div><button type="button" class="btn label fd-ok" data-fd-close>' + (nouveau ? 'Plus tard' : 'OK') + '</button>');
     if (!fdSheet.charge) { fdSheet.charge = 1; favEditions().then(() => { const ok = document.querySelector(".fd-sheet [data-fd-close]"); if (ok && document.querySelector('.fd-sheet [data-fd-input="' + id + '"]')) fdSheet(id, ok.textContent === "Plus tard"); }); }
   }
 
@@ -2294,7 +2302,7 @@ a.rail-box:hover .t { color: var(--accent); }
   });
   function fdNoteSheet(id) {
     const f = favs[id];
-    const w = fdOuvrir('<span class="label muted">Ta note</span><h3>' + esc(f.titre) + '</h3><textarea class="note-area" rows="4" placeholder="Pourquoi tu l\'as gardé : accroche, exemple, chiffre, sujet où le placer…">' + esc(f.note || "") + '</textarea><button type="button" class="btn label fd-ok" data-fd-note-ok="' + id + '">Enregistrer</button>');
+    const w = fdOuvrir('<span class="label muted">Ta note</span><h3>' + esc(f.titre) + '</h3><textarea class="note-area" rows="4" aria-label="Note sur ce favori" placeholder="Pourquoi tu l\'as gardé : accroche, exemple, chiffre, sujet où le placer…">' + esc(f.note || "") + '</textarea><button type="button" class="btn label fd-ok" data-fd-note-ok="' + id + '">Enregistrer</button>');
     w.querySelector("textarea").focus();
   }
   function fdClose() { const x = document.querySelector(".fd-sheet-bg"); if (x) x.remove(); }
@@ -2311,10 +2319,10 @@ a.rail-box:hover .t { color: var(--accent); }
     if (t.hasAttribute("data-fd-close")) { fdClose(); fdRefresh(); }
     else if (t.dataset.fdNoteOk) { const f = favs[t.dataset.fdNoteOk], v = document.querySelector(".fd-sheet textarea").value.trim(); if (v) f.note = v; else delete f.note; saveFavs("Favoris : note"); fdClose(); fdRefresh(); toast(v ? "Note enregistrée" : "Note supprimée"); }
     else if (t.dataset.fdNote) fdNoteSheet(t.dataset.fdNote);
-    else if (t.hasAttribute("data-fd-new")) { const par = t.dataset.fdNew || ""; const w = fdOuvrir('<span class="label muted">' + (par ? 'Nouveau sous-dossier dans « ' + esc(fdLeaf(par)) + ' »' : 'Nouveau dossier') + '</span><div class="fd-add"><input class="search" placeholder="' + (par ? 'Ex. Mexique, Colombie' : 'Ex. Amérique latine, IA, pouvoir économique') + '" data-fd-input=""><button type="button" class="btn label" data-fd-create="" data-fd-parent="' + esc(par) + '">Créer</button></div>'); w.querySelector("input").focus(); }
+    else if (t.hasAttribute("data-fd-new")) { const par = t.dataset.fdNew || ""; const w = fdOuvrir('<span class="label muted">' + (par ? 'Nouveau sous-dossier dans « ' + esc(fdLeaf(par)) + ' »' : 'Nouveau dossier') + '</span><div class="fd-add"><input class="search" aria-label="Nom du dossier" placeholder="' + (par ? 'Ex. Mexique, Colombie' : 'Ex. Amérique latine, IA, pouvoir économique') + '" data-fd-input=""><button type="button" class="btn label" data-fd-create="" data-fd-parent="' + esc(par) + '">Créer</button></div>'); w.querySelector("input").focus(); }
     else if (t.dataset.fdRanger) fdSheet(t.dataset.fdRanger);
     else if (t.dataset.fdCreate !== undefined) { const id = t.dataset.fdCreate, inp = t.parentNode.querySelector("input"); if (fdCreate(inp.value, id, t.dataset.fdParent || "")) { toast("Dossier créé"); if (id) fdSheet(id, document.querySelector(".fd-ok") && document.querySelector(".fd-ok").textContent === "Plus tard"); else { fdClose(); fdRefresh(); } } }
-    else if (t.dataset.fdRen) { if (t.dataset.ok) return; t.dataset.ok = 1; const old = t.dataset.fdRen, w = document.createElement("div"); w.className = "fd-add"; w.innerHTML = '<input class="search" value="' + esc(fdLeaf(old)) + '"><button type="button" class="btn label">Renommer</button>'; t.parentNode.after(w); const inp = w.querySelector("input"); inp.focus();
+    else if (t.dataset.fdRen) { if (t.dataset.ok) return; t.dataset.ok = 1; const old = t.dataset.fdRen, w = document.createElement("div"); w.className = "fd-add"; w.innerHTML = '<input class="search" aria-label="Nouveau nom du dossier" value="' + esc(fdLeaf(old)) + '"><button type="button" class="btn label">Renommer</button>'; t.parentNode.after(w); const inp = w.querySelector("input"); inp.focus();
       w.querySelector("button").onclick = () => { const n = fdNet(inp.value), par = fdPar(old), nom = n ? (par ? par + "/" + n : n) : ""; if (!n || nom === old || dossiers.includes(nom) || n === "tous" || n.startsWith("__") || n.startsWith("recap")) { viewFavoris(old); return; }
         const mv = d => fdIn(d, old) ? nom + d.slice(old.length) : d; dossiers = dossiers.map(mv); Object.values(favs).forEach(f => { if (f.dossiers) f.dossiers = f.dossiers.map(mv); }); saveFavs("Favoris : renomme un dossier"); history.replaceState(null, "", "#favoris/" + encodeURIComponent(nom)); viewFavoris(nom); }; }
     else if (t.dataset.fdDel) { const d = t.dataset.fdDel, nk = dossiers.filter(x => x !== d && fdIn(x, d)).length; if (!t.dataset.ok) { t.dataset.ok = 1; t.textContent = "Confirmer la suppression" + (nk ? " (et ses " + nk + " sous-dossier" + (nk > 1 ? "s" : "") + ")" : "") + " · les articles restent dans tes favoris"; return; }
@@ -2982,7 +2990,7 @@ a.rail-box:hover .t { color: var(--accent); }
           const titre = k === "decrire" && rub.id !== "art" ? "Le passage ou la scène clé" : t;
           h += '<label class="label">' + titre + '</label><textarea id="f-' + k + '" class="fin" rows="4" data-titre="' + esc(titre) + '">' + esc(txt(titre)) + '</textarea>';
         });
-        h += '<label class="label">Trois usages (sujet, puis argument)</label>' + [0, 1, 2].map(i => '<div class="f-usage"><input class="fin f-ut" placeholder="Sujet" value="' + esc((us[i] || {}).t || "") + '"><textarea class="fin f-ud" rows="2" placeholder="Ce que la référence permet de montrer">' + esc((us[i] || {}).d || "") + '</textarea></div>').join("");
+        h += '<label class="label">Trois usages (sujet, puis argument)</label>' + [0, 1, 2].map(i => '<div class="f-usage"><input class="fin f-ut" aria-label="Sujet" placeholder="Sujet" value="' + esc((us[i] || {}).t || "") + '"><textarea class="fin f-ud" rows="2" aria-label="Ce que la référence permet de montrer" placeholder="Ce que la référence permet de montrer">' + esc((us[i] || {}).d || "") + '</textarea></div>').join("");
       }
       h += '<button type="button" class="btn label" id="f-ok" style="margin-top:12px">Enregistrer et publier</button></article></div>';
       app.innerHTML = h;
@@ -3078,7 +3086,7 @@ a.rail-box:hover .t { color: var(--accent); }
       const n = notes[k] || { titre: "", texte: "" };
       app.innerHTML = '<div class="narrow"><a class="back label" href="#notes">← Mes notes</a><article class="card"><span class="label muted">Note libre</span>' +
         '<input class="note-titre" id="note-titre" placeholder="Titre" value="' + esc(n.titre) + '">' +
-        '<textarea class="note-area big" data-note="' + esc(k) + '" placeholder="Écris ce que tu veux : une idée de plan, une accroche, un argument, une référence trouvée…" rows="14">' + esc(n.texte) + '</textarea>' +
+        '<textarea class="note-area big" aria-label="Mes notes" data-note="' + esc(k) + '" placeholder="Écris ce que tu veux : une idée de plan, une accroche, un argument, une référence trouvée…" rows="14">' + esc(n.texte) + '</textarea>' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="label muted note-etat" aria-live="polite">' + (notes[k] ? "Enregistré" : "") + '</span>' + (notes[k] ? '<button type="button" class="label more" data-suppr="' + esc(k) + '">Supprimer</button>' : '') + '</div></article></div>';
       const t = document.getElementById("note-titre"), a = app.querySelector(".note-area");
       t.addEventListener("input", () => { a.dataset.titre = t.value; a.dispatchEvent(new Event("input", { bubbles: true })); });
@@ -3488,7 +3496,7 @@ a.rail-box:hover .t { color: var(--accent); }
   }, true);
   const comAsk = document.createElement("button"); comAsk.type = "button"; comAsk.id = "com-ask"; comAsk.innerHTML = BULB + "<span>Commenter</span>"; document.body.appendChild(comAsk);
   const comBox = document.createElement("div"); comBox.id = "com-edit"; comBox.className = "cg-bub"; comBox.hidden = true;
-  comBox.innerHTML = '<span class="label com-who">Mon commentaire</span><p class="com-q"></p><textarea rows="4" placeholder="Ton commentaire… (**gras** possible)"></textarea><span class="com-act"><button type="button" class="label com-ok">Enregistrer</button><button type="button" class="label com-no">Annuler</button></span>';
+  comBox.innerHTML = '<span class="label com-who">Mon commentaire</span><p class="com-q"></p><textarea rows="4" aria-label="Commentaire" placeholder="Ton commentaire… (**gras** possible)"></textarea><span class="com-act"><button type="button" class="label com-ok">Enregistrer</button><button type="button" class="label com-no">Annuler</button></span>';
   document.body.appendChild(comBox);
   let comSel = "", comRect = null, comId = null, comPage = "";
   function comMontrer(e) {
@@ -3839,7 +3847,7 @@ a.rail-box:hover .t { color: var(--accent); }
       if (suivis.length) h += '<section class="ar-sec"><div class="ar-head"><h2>Sujets suivis</h2><a class="label muted" href="#archives/sujets">Tout voir →</a></div><div class="suivis">' + suivis.slice(0, 8).map(suiviTuile).join("") + '</div></section>';
       const mois = [...new Set(eds.map(d => d.slice(0, 7)))];
       mois.forEach((mo, i) => {
-        const ds = eds.filter(d => d.startsWith(mo)), x = pd(mo + "-01"), titre = cap(MOIS[x.getMonth()]) + ' ' + x.getFullYear();
+        const ds = eds.filter(d => d.startsWith(mo)), x = pd(mo + "-01"), titre = cap(F_MOIS.format(x)) + ' ' + x.getFullYear();
         const cartes = ds.map(d => {
           const dc = cs.filter(c => c.id.startsWith(d + "-")).sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true })); if (!dc.length) return "";
           const im = dc.find(c => c.image && c.image.url), y = pd(d);
@@ -3886,9 +3894,9 @@ a.rail-box:hover .t { color: var(--accent); }
   const progEl = document.getElementById("read-prog");
   function updateProg() {
     if (!progEl) return;
-    if (state.view !== "carte" && state.view !== "fiche") { progEl.style.width = "0"; return; }
+    if (state.view !== "carte" && state.view !== "fiche") { progEl.style.transform = "scaleX(0)"; return; }
     const h = document.documentElement.scrollHeight - window.innerHeight;
-    progEl.style.width = h > 40 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)).toFixed(1) + "%" : "0";
+    progEl.style.transform = "scaleX(" + (h > 40 ? Math.min(1, Math.max(0, window.scrollY / h)).toFixed(3) : "0") + ")";
   }
   window.addEventListener("scroll", updateProg, { passive: true });
   window.addEventListener("resize", updateProg, { passive: true });
@@ -3926,7 +3934,7 @@ a.rail-box:hover .t { color: var(--accent); }
     ]);
     const bg = document.createElement("div");
     bg.className = "qs-bg";
-    bg.innerHTML = '<div class="qs-box" role="dialog" aria-label="Recherche rapide"><div class="qs-head"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg><input type="search" placeholder="Chercher une fiche, un auteur, un mot-clé d\'article…" autocomplete="off"><button type="button" class="label muted" data-qs-close>Échap</button></div><div class="qs-list"></div></div>';
+    bg.innerHTML = '<div class="qs-box" role="dialog" aria-label="Recherche rapide"><div class="qs-head"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg><input type="search" aria-label="Rechercher sur le site" placeholder="Chercher une fiche, un auteur, un mot-clé d\'article…" autocomplete="off"><button type="button" class="label muted" data-qs-close>Échap</button></div><div class="qs-list"></div></div>';
     document.body.appendChild(bg);
     const inp = bg.querySelector("input"), list = bg.querySelector(".qs-list");
     let A = null, charge = false;
@@ -4019,7 +4027,7 @@ a.rail-box:hover .t { color: var(--accent); }
 <aside id="ia-side" aria-label="Demander à l'IA">
   <div class="ia-head"><b>Demander</b><button type="button" class="ia-x" aria-label="Fermer">✕</button></div>
   <div class="ia-pane"><p class="ia-quote"></p><div class="ia-chips"></div><div class="ia-log"></div></div>
-  <form><input placeholder="Ta question…" autocomplete="off"><button type="submit" aria-label="Envoyer">↑</button></form>
+  <form><input aria-label="Ta question" placeholder="Ta question…" autocomplete="off"><button type="submit" aria-label="Envoyer">↑</button></form>
 </aside>
 <script>
 (function () {
