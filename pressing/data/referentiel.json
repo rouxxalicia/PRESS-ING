@@ -16027,6 +16027,315 @@
           ]
         }
       ]
+    },
+    {
+      "id": "credit-banque-centrale-thornton",
+      "nom": "Crédit, monnaie fiduciaire et rôle de la banque centrale",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1802",
+      "auteur": "Henry Thornton",
+      "accroche": "Une création excessive de billets alimente l'inflation, mais un resserrement brutal du crédit paralyse la production et déclenche la crise.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Henry Thornton**, *An Enquiry into the Nature and Effects of the Paper Credit of Great Britain* (*Recherches sur la nature et les effets du crédit papier de la Grande-Bretagne*, 1802).",
+            "Banquier et parlementaire britannique, Thornton écrit pendant la suspension de la convertibilité-or de la Banque d'Angleterre (1797-1821). Il propose la première analyse moderne du **taux d'intérêt**, du **crédit** et des fonctions d'une banque centrale."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La monnaie ne se réduit pas aux pièces d'or : les **billets de banque** et le **crédit commercial** assurent l'essentiel des paiements de l'économie.",
+            "Si la banque centrale maintient un taux d'intérêt inférieur au rendement du capital ou émet trop de billets au-delà des capacités de production, les **prix montent** et la monnaie se déprécie.",
+            "À l'inverse, si elle restreint brutalement le crédit face à une crise ou à une hausse des prix, les entreprises manquent de liquidités, l'**activité se contracte** et des faillites en chaîne menacent.",
+            "La banque centrale doit donc piloter finement le coût du refinancement et jouer le rôle de **prêteur en dernier ressort** en cas de panique bancaire."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La politique monétaire repose sur un **arbitrage permanent entre stabilité des prix et financement de l'activité**. Une banque centrale ne peut ni laisser dériver l'inflation par un crédit trop abondant, ni casser la croissance et le système productif par un tour de vis aveugle."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Currency School vs Banking School (XIXe siècle)",
+              "d": "David Ricardo veut lier strictement les billets à l'encaisse-or ; Thomas Tooke soutient que le crédit doit s'adapter aux besoins de l'économie."
+            },
+            {
+              "t": "Walter Bagehot (1873)",
+              "d": "Formalise dans *Lombard Street* la règle du **prêteur en dernier ressort** : prêter largement, contre bonnes garanties et à taux élevé."
+            },
+            {
+              "t": "Knut Wicksell (1898)",
+              "d": "Distingue **taux d'intérêt naturel** et **taux monétaire** : l'écart entre les deux gouverne l'inflation et l'investissement."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Thornton raisonne sur une économie où la finance reste adossée au commerce de biens et où les chocs proviennent surtout du crédit intérieur. Il n'intègre pas les **chocs d'offre énergétiques** contemporains ni l'inertie des anticipations salariales dans les économies modernes."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les hausses de taux de la BCE ou de la Fed",
+              "d": "Relever les taux directeurs freine l'inflation mais renchérit l'investissement et risque de faire caler la croissance."
+            },
+            {
+              "t": "La crise bancaire de 2008 ou de 2023 (SVB)",
+              "d": "Les banques centrales injectent des liquidités d'urgence pour éviter une contraction brutale du crédit."
+            },
+            {
+              "t": "La politique monétaire des années 1970-1980",
+              "d": "Le « choc Volcker » montre le coût récessif d'un resserrement monétaire destiné à briser l'inflation."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Walter Bagehot (1873)",
+              "idee": "la banque centrale doit éviter l'asphyxie de liquidité en période de crise"
+            },
+            {
+              "sens": "=",
+              "nom": "Thomas Tooke (1838)",
+              "idee": "le crédit doit accompagner les besoins réels de l'activité productive"
+            },
+            {
+              "sens": "≠",
+              "nom": "David Ricardo (1810)",
+              "idee": "la création de billets doit être strictement plafonnée pour préserver la valeur de la monnaie"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1963)",
+              "idee": "une règle fixe de croissance monétaire vaut mieux qu'un pilotage discrétionnaire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concurrence-monopolistique-chamberlin",
+      "nom": "Concurrence monopolistique et différenciation des produits",
+      "categorie": "fondamentaux",
+      "type": "Théorie",
+      "annee": "1933",
+      "auteur": "Edward Chamberlin",
+      "accroche": "En différenciant leurs produits par la marque, la qualité ou l'image, les entreprises deviennent faiseuses de prix même sur un marché très concurrentiel.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Edward Chamberlin**, *The Theory of Monopolistic Competition* (*La Théorie de la concurrence monopolistique*, 1933), publié la même année que les travaux de Joan Robinson sur la concurrence imparfaite.",
+            "Contre le modèle néoclassique de **concurrence pure et parfaite** où les biens sont homogènes et les firmes preneuses de prix (*price-takers*), Chamberlin observe que la plupart des marchés réels mêlent rivalité entre nombreux vendeurs et pouvoir de monopole local."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Chaque entreprise **différencie** son offre (marque, design, localisation, service, prestige) pour qu'elle ne soit pas parfaitement substituable à celle des concurrents.",
+            "Cette singularité fidélise une clientèle et confère à la firme un **pouvoir de marché** : elle devient faiseuse de prix (*price-maker*) sur son segment, comme un petit monopole.",
+            "À court terme, l'entreprise dégage un **surprofit** grâce à sa marge, sans devoir s'aligner uniquement sur le prix le plus bas.",
+            "À long terme, l'entrée libre de nouveaux concurrents attirés par ces marges ou l'érosion de la différenciation grignote les ventes jusqu'à annuler le profit exceptionnel."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La compétitivité d'une entreprise repose autant sur sa **différenciation hors-prix** (image de marque, positionnement, expérience client) que sur ses coûts. Dès qu'une enseigne brouille son positionnement ou perd ce qui la rend unique, elle retombe dans une guerre des prix destructrice pour ses marges."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Paul Krugman (1979)",
+              "d": "Transpose la concurrence monopolistique au commerce international pour expliquer l'**échange intra-branche** et le goût pour la variété."
+            },
+            {
+              "t": "Kelvin Lancaster (1966 ; 1980)",
+              "d": "Analyse les biens comme des paniers de caractéristiques : chaque consommateur recherche sa variété idéale."
+            },
+            {
+              "t": "Michael Porter (1985)",
+              "d": "Fait de la **différenciation** l'une des stratégies génériques d'avantage concurrentiel face à la domination par les coûts."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose une entrée et une sortie faciles sur le marché et sous-estime le poids des **économies d'échelle**, des effets de réseau numériques et des plateformes à très bas coûts qui peuvent éliminer durablement les acteurs intermédiaires."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La crise des grands magasins face au e-commerce",
+              "d": "Une enseigne qui perd ses marques sélectives ou brouille son image perd sa rente de différenciation."
+            },
+            {
+              "t": "L'essor de l'ultra-fast fashion (Shein, Temu)",
+              "d": "La concurrence par les prix et les volumes met sous pression les acteurs positionnés sur le milieu de gamme."
+            },
+            {
+              "t": "La stratégie des groupes de luxe européens",
+              "d": "La rareté, la marque et la qualité soutiennent des marges élevées malgré l'existence d'autres maisons."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Joan Robinson (1933)",
+              "idee": "rompt également avec la concurrence parfaite pour analyser le pouvoir de marché des firmes"
+            },
+            {
+              "sens": "=",
+              "nom": "Michael Porter (1985)",
+              "idee": "la compétitivité hors-prix protège les marges contre la guerre des prix"
+            },
+            {
+              "sens": "≠",
+              "nom": "Léon Walras (1874)",
+              "idee": "la concurrence pure et parfaite suppose des produits homogènes et des firmes preneuses de prix"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arbitrage-egalite-efficacite-okun",
+      "nom": "Arbitrage égalité-efficacité (« seau percé »)",
+      "categorie": "societe",
+      "type": "Théorie",
+      "annee": "1975",
+      "auteur": "Arthur Okun",
+      "accroche": "Réduire les inégalités par l'impôt et les transferts entraîne des pertes d'efficacité économique, comme un « seau percé » qui laisse fuir une partie de l'eau transportée.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Arthur Okun**, *Equality and Efficiency: The Big Tradeoff* (*Égalité et efficacité*, 1975), ancien conseiller économique du président Lyndon Johnson.",
+            "Okun observe une tension fondamentale au cœur des démocraties capitalistes : l'ordre politique repose sur l'**égalité des droits** (un citoyen, une voix), tandis que le marché engendre des **inégalités économiques** qui incitent à l'effort et à l'innovation. Comment concilier les deux sans briser le moteur de la croissance ?"
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'État prélève des **impôts progressifs** sur les hauts revenus et le capital pour financer des transferts et des services publics.",
+            "Ce transfert passe par un « **seau percé** » (*leaky bucket*) : coûts administratifs de gestion, désincitation au travail et à l'épargne, risque d'évitement fiscal.",
+            "Une part de la richesse prélevée est donc perdue en chemin : le gâteau total peut croître moins vite, obligeant la société à arbitrer entre **équité** et **efficacité**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'image du « seau percé » évite deux caricatures en dissertation : ni l'illusion d'une redistribution gratuite sans effet sur les incitations, ni le rejet libéral de toute correction des inégalités. Okun est favorable à la redistribution tant que la « fuite » reste acceptable, et rappelle que certains droits fondamentaux (justice, vote, santé, éducation) ne doivent pas s'acheter."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La courbe de Laffer (1974)",
+              "d": "Version radicalisée : au-delà d'un seuil, la hausse des taux d'imposition réduit tellement l'activité que les recettes fiscales baissent."
+            },
+            {
+              "t": "L'impôt négatif (Milton Friedman, 1962)",
+              "d": "Remplacer une partie des aides complexes par un versement automatique sous un seuil de revenu pour limiter les effets de trappe à inactivité."
+            },
+            {
+              "t": "Jonathan Ostry, Andrew Berg et Charalambos Tsangarides (FMI, 2014)",
+              "d": "Une redistribution modérée ne freine pas la croissance et la rend même plus **durable**, en réduisant l'instabilité financière et en soutenant le capital humain."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'arbitrage n'est pas systématique : quand les inégalités deviennent extrêmes, elles nuisent elles-mêmes à l'efficacité (sous-investissement dans la santé et l'éducation des plus modestes, rentes de monopole, fragilisation de la cohésion sociale et du consentement à l'impôt). De plus, la **transparence fiscale** et la simplification des prélèvements peuvent réduire la taille des « trous » du seau."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La fiscalité nordique et la transparence",
+              "d": "En Norvège, des prélèvements élevés vont de pair avec la publication des revenus et impôts (*skattelistene*) pour préserver la confiance et limiter la fraude."
+            },
+            {
+              "t": "Le débat français sur les prélèvements obligatoires",
+              "d": "Avec des prélèvements dépassant 44 % du PIB, la question porte sur le niveau de « fuite » tolérable et l'efficacité de la dépense publique."
+            },
+            {
+              "t": "Les réformes du RSA et de la prime d'activité",
+              "d": "Chercher à « faire que le travail paie » pour réduire la désincitation marginale à la reprise d'emploi."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Arthur Laffer (1974)",
+              "idee": "des taux marginaux excessifs réduisent l'incitation au travail et à l'investissement"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "la redistribution soutient la demande effective grâce à la propension à consommer plus élevée des modestes"
+            },
+            {
+              "sens": "≠",
+              "nom": "Thomas Piketty (2013)",
+              "idee": "sans impôt fortement progressif sur le capital et les hauts revenus, la concentration des patrimoines s'auto-entretient"
+            },
+            {
+              "sens": "=",
+              "nom": "John Rawls (1971)",
+              "idee": "les inégalités ne sont justes que si elles profitent aux plus défavorisés (principe de différence)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

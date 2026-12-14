@@ -1,0 +1,1153 @@
+{
+ "date": "2026-12-14",
+ "cards": [
+  {
+   "id": "2026-12-14-esh-1",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/la-regle-d-or-ou-l-histoire-d-un-plafond-que-tout-le-monde-contourne_14-12-2026",
+   "minutes": 3,
+   "titre": "Règle d'or budgétaire : pourquoi les plafonds constitutionnels échouent à discipliner les États",
+   "dossier": "regle-or-budgetaire",
+   "faits": "Selon des informations de presse reprises le 14 décembre par Alternatives économiques, Emmanuel Macron envisage de réunir le Congrès en janvier pour inscrire une règle d'or budgétaire dans la Constitution française. L'idée bénéficie d'un large consensus politique, des Républicains au Rassemblement national en passant par plusieurs anciens ministres, alors que l'adoption du budget 2027 s'est révélée très difficile. Les économistes Clara Léonard et Mathilde Viennot rappellent toutefois que le frein à l'endettement allemand, inscrit dans la Loi fondamentale depuis 2009, a été contourné par des financements hors bilan via des banques publiques comme la KfW. En mars 2025, Berlin y a même dérogé en créant un fonds de 500 milliards d'euros pour les infrastructures et la transition énergétique. À l'échelle européenne, le cadre budgétaire réformé en 2024 a déjà connu deux régimes d'exception en quatorze mois pour la défense et l'énergie, et aucune amende pour déficit excessif n'a été infligée depuis 1997. Entre 2009 et 2013, l'application de règles rigides a surtout entraîné une baisse de 0,8 point de PIB de l'investissement public brut dans l'Union européenne.",
+   "enjeux": "Ce débat met en lumière l'arbitrage entre **crédibilité budgétaire** et préservation de l'**investissement public** de long terme. Un plafond strict portant sur le solde nominal incite les gouvernements à couper dans les dépenses d'avenir — comme le Fonds vert ou la rénovation thermique dans le budget 2027 — plutôt que dans les dépenses courantes politiquement coûteuses à réduire. Or, selon l'analyse citée, l'absence d'investissements climatiques porterait la **dette publique** à 130 % du PIB en 2070 contre 105 % avec une transition financée dès aujourd'hui. L'exemple allemand illustre aussi le phénomène de **débudgétisation**, qui vide la règle de sa substance tout en réduisant la transparence démocratique. Pour concilier discipline et soutenabilité, les autrices proposent de remplacer les plafonds comptables par des objectifs physiques contrôlés par une autorité indépendante et financés par la suppression de niches fiscales fossiles.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/legacy/leonard_viennot.jpg",
+    "alt": "Portraits des économistes Clara Léonard et Mathilde Viennot",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/la-regle-d-or-ou-l-histoire-d-un-plafond-que-tout-le-monde-contourne_14-12-2026"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Robert Barro",
+     "ouvrage": "« Les obligations d'État sont-elles une richesse nette ? »",
+     "annee": "1974",
+     "ref": "equivalence-ricardienne",
+     "cours": "1A-hpe",
+     "texte": "Barro formalise l'**équivalence ricardienne** : les agents rationnels anticipent que les déficits d'aujourd'hui seront financés par des impôts demain et augmentent leur épargne en conséquence, rendant le **multiplicateur budgétaire** nul. Sur cette actualité, cette thèse éclaire les arguments des partisans d'une règle d'or constitutionnelle, qui jugent l'endettement chronique inefficace pour relancer l'activité et néfaste pour la confiance. À mobiliser dans un sujet sur la **soutenabilité de la dette publique** ou l'efficacité des politiques budgétaires."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "demande-effective-keynes",
+     "cours": "1A-hpe",
+     "texte": "Keynes montre que la dépense publique soutient la **demande effective** grâce à l'effet du **multiplicateur** et compense la faiblesse de l'investissement privé lorsque les anticipations se dégradent. Sur le débat français autour de la règle d'or, son approche met en garde contre une austérité procyclique qui amputerait l'investissement public d'avenir et réduirait la croissance potentielle, aggravant in fine le ratio dette sur PIB. À mobiliser pour critiquer la rigidité des règles budgétaires face aux besoins d'investissement écologique."
+    }
+   ],
+   "notions": [
+    [
+     "Règle d'or budgétaire",
+     "Règle juridique limitant l'endettement public, souvent en interdisant de financer les dépenses courantes par l'emprunt."
+    ],
+    [
+     "Politique procyclique",
+     "Politique budgétaire qui accentue les fluctuations économiques en réduisant les dépenses pendant un ralentissement."
+    ],
+    [
+     "Soutenabilité de la dette",
+     "Capacité d'un État à honorer durablement le service de sa dette sans défaut ni hausse insupportable des impôts."
+    ]
+   ],
+   "sujets": [
+    "Les règles budgétaires garantissent-elles la soutenabilité des finances publiques ?",
+    "Faut-il exclure les investissements d'avenir du calcul du déficit public ?"
+   ],
+   "anki": [
+    {
+     "q": "Part de baisse de l'investissement public brut dans l'UE sous l'effet des règles d'austérité (2009-2013)",
+     "r": "C{0,8 point de PIB} entre D{2009} et D{2013}.\n→ Montre qu'une règle budgétaire rigide conduit souvent les États à sacrifier les B{investissements d'avenir} plutôt que les dépenses courantes. A{Keynes}, O{Théorie générale de l'emploi, de l'intérêt et de la monnaie} (D{1936}) : réduire l'investissement public freine la demande et la croissance potentielle → accroche pour un sujet sur les règles budgétaires."
+    },
+    {
+     "q": "Fonds créé par l'Allemagne en mars 2025 malgré son frein constitutionnel à l'endettement",
+     "r": "Un fonds de C{500 Md€} pour les infrastructures et la transition énergétique en D{mars 2025}.\n→ Illustre les limites et le contournement des B{règles d'or} dès que les besoins d'investissement deviennent pressants. A{Barro}, O{« Les obligations d'État sont-elles une richesse nette ? »} (D{1974}) : l'endettement suscite des anticipations d'impôts futurs qui alimentent le débat sur la crédibilité budgétaire."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-esh-2",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/la-bce-sapprete-a-finir-2026-sur-une-hausse-de-taux-2267663",
+   "minutes": 3,
+   "titre": "La BCE s'apprête à relever ses taux directeurs face à une inflation persistante",
+   "dossier": "politique-monetaire-bce-2026",
+   "faits": "Selon Les Échos du 14 décembre, la Banque centrale européenne devrait procéder à un nouveau relèvement de ses taux directeurs de 0,25 point de pourcentage lors de sa réunion du jeudi 17 décembre 2026. Ce tour de vis porterait le taux de la facilité de dépôt à 2,75 %, contre 2,50 % après le statu quo observé en octobre, et marquerait la troisième hausse de l'année après celles de juin et de septembre. Bien que l'inflation en zone euro ait légèrement reflué en novembre à 3,7 % sur un an après un pic à 4,0 % en octobre, elle reste nettement au-dessus de l'objectif de 2 % à moyen terme. Plusieurs membres du Conseil des gouverneurs, dont le chef économiste Philip Lane, Emmanuel Moulin et Joachim Nagel, ont préparé les marchés à cette décision. Les tensions énergétiques nourries par le conflit au Moyen-Orient continuent d'entretenir les risques de reprise des prix.",
+   "enjeux": "Cette décision illustre le dilemme classique d'une **banque centrale** confrontée à un **choc d'offre** énergétique : relever les taux permet d'ancrer les **anticipations d'inflation** et de préserver la crédibilité de la BCE, au risque toutefois de freiner le crédit et l'investissement en Europe. Alors que la Fed américaine vient elle aussi de resserrer sa politique monétaire, Francfort choisit de privilégier la stabilité des prix conformément à son mandat unique inscrit dans les traités européens. L'exercice reste néanmoins délicat, car une politique monétaire restrictive agit sur la demande globale sans pouvoir faire baisser directement les prix importés de l'énergie. Le débat sur le rythme de hausse en 2027 opposera les « faucons » soucieux d'éviter une boucle prix-salaires et les « colombes » inquiètes pour la croissance de la zone euro.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Le siège de la Banque centrale européenne à Francfort à l'aube",
+    "credit": "DXR / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Finn Kydland et Edward Prescott",
+     "ouvrage": "« Les règles plutôt que la discrétion »",
+     "annee": "1977",
+     "ref": "incoherence-temporelle",
+     "cours": "1A-hpe",
+     "texte": "Kydland et Prescott montrent que les politiques monétaires discrétionnaires souffrent d'**incohérence temporelle**, ce qui justifie de confier la lutte contre l'inflation à une **banque centrale indépendante** guidée par une règle crédible. Dans le cas présent, la BCE agit de manière prévisible et relève ses taux malgré les pressions conjoncturelles afin de maintenir sa **crédibilité** sur l'objectif de 2 %. À mobiliser dans tout sujet portant sur l'indépendance des banques centrales et l'ancrage des anticipations d'inflation."
+    },
+    {
+     "nom": "Henry Thornton",
+     "ouvrage": "An Enquiry into the Nature and Effects of the Paper Credit of Great Britain",
+     "annee": "1802",
+     "ref": "credit-banque-centrale-thornton",
+     "cours": "2A-05-smi-change",
+     "texte": "Thornton souligne que si une émission excessive de monnaie et de crédit fait monter les prix, restreindre trop brutalement le crédit déprime l'activité productive et fragilise les entreprises. Appliqué à la BCE en décembre 2026, cet avertissement explique la prudence du Conseil des gouverneurs face à la suite du cycle de resserrement, de peur de provoquer un ralentissement économique excessif dans une zone euro déjà exposée aux chocs énergétiques. À mobiliser pour nuancer l'efficacité ou le coût réel d'une politique monétaire restrictive."
+    }
+   ],
+   "notions": [
+    [
+     "Taux directeur",
+     "Taux d'intérêt fixé par la banque centrale qui gouverne le coût du refinancement bancaire et oriente l'ensemble des taux de l'économie."
+    ],
+    [
+     "Anticipations d'inflation",
+     "Prévisions d'évolution future des prix formées par les ménages et les entreprises, qui influencent les négociations salariales et la fixation des prix."
+    ],
+    [
+     "Choc d'offre négatif",
+     "Perturbation exogène, telle qu'une hausse du prix de l'énergie, qui augmente les coûts de production tout en freinant la croissance."
+    ]
+   ],
+   "sujets": [
+    "La hausse des taux directeurs est-elle un remède adapté à une inflation d'origine énergétique ?",
+    "L'indépendance des banques centrales reste-t-elle garante de la stabilité macroéconomique ?"
+   ],
+   "anki": [
+    {
+     "q": "Niveau attendu du taux de dépôt de la BCE en décembre 2026 et niveau de l'inflation en zone euro en novembre",
+     "r": "Taux de dépôt porté à C{2,75 %} (+C{0,25 point}) pour une inflation à C{3,7 %} en D{novembre 2026} (cible à C{2 %}).\n→ Illustre l'ancrage des B{anticipations d'inflation} par une banque centrale crédible face à un choc énergétique. A{Kydland et Prescott}, O{« Les règles plutôt que la discrétion »} (D{1977}) : la crédibilité exige de privilégier la stabilité des prix à long terme."
+    },
+    {
+     "q": "Arbitrage de politique monétaire mis en évidence par la 3e hausse de taux de la BCE en 2026",
+     "r": "Lutter contre une inflation à C{3,7 %} sans casser une croissance fragilisée par les coûts énergétiques.\n→ Révèle les limites d'un resserrement monétaire face à un B{choc d'offre}. A{Thornton}, O{Paper Credit} (D{1802}) : trop restreindre le crédit déprime l'activité réelle → à utiliser en nuance d'une politique restrictive."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-esh-3",
+   "matiere": "esh",
+   "source": "France Culture",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/panique-sur-le-prix-des-medicaments-en-europe-8571867",
+   "minutes": 3,
+   "titre": "Prix des médicaments en Europe : les pressions américaines menacent les systèmes de santé",
+   "dossier": "prix-medicaments-europe",
+   "faits": "Selon France Culture le 14 décembre, de nombreux pays européens redoutent une envolée des prix des médicaments sous la pression de l'administration de Donald Trump. À parité de pouvoir d'achat, les traitements coûtent trois fois moins cher en France qu'aux États-Unis, et près de deux fois moins en moyenne dans les cinq grands marchés européens. Washington accuse l'Europe de profiter de la recherche financée par les patients américains et menace les États européens de droits de douane supplémentaires ou d'enquêtes antidumping s'ils n'acceptent pas de relever leurs prix. Le National Health Service britannique a déjà cédé à l'hiver 2025 en acceptant une hausse de 25 % des prix des nouveaux médicaments. Des contrats conclus entre la Maison-Blanche et Pfizer ou Eli Lilly prévoient même que les surplus engrangés à l'étranger soient reversés au Trésor américain, tandis qu'AstraZeneca, Novartis et Novo Nordisk réclament aussi des hausses à Bruxelles.",
+   "enjeux": "Cette offensive mêle **politique commerciale stratégique**, financement de l'**innovation** et soutenabilité de l'**État-providence**. Les laboratoires pharmaceutiques détiennent des rentes liées aux **brevets** et pratiquent une tarification différenciée selon le pouvoir de négociation des États et des assureurs. En utilisant la menace tarifaire pour forcer l'Europe à payer davantage, Washington cherche à corriger ce qu'il perçoit comme un comportement de **passager clandestin** sur la R&D médicale. Pour les pays européens, accepter ces hausses alourdirait fortement les dépenses d'assurance maladie en plein bouclage des budgets sociaux, tandis que refuser expose l'industrie pharmaceutique européenne à des représailles commerciales ou à des retards d'accès aux molécules innovantes.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pill_3.jpg/1280px-Pill_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gros plan sur des gélules et comprimés pharmaceutiques",
+    "credit": "freestocks.org / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pill_3.jpg"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "Joan Robinson",
+     "ouvrage": "L'Économie de la concurrence imparfaite",
+     "annee": "1933",
+     "ref": "concurrence-imparfaite-robinson",
+     "cours": "1A-entreprise",
+     "texte": "Robinson montre que les grandes entreprises disposent d'un **pouvoir de marché** et peuvent segmenter les consommateurs pour pratiquer une **discrimination par les prix** selon leur disposition à payer. Dans l'industrie pharmaceutique, les brevets confèrent aux laboratoires un monopole temporaire qui explique l'écart de prix du simple au triple entre la France et les États-Unis, où l'absence de négociateur public unique laisse filer les tarifs. À mobiliser dans un sujet sur la concurrence imparfaite ou la régulation des monopoles."
+    },
+    {
+     "nom": "Joseph François et Laura Baughman",
+     "ouvrage": "The Unintended Consequences of US Steel Import Tariffs",
+     "annee": "2003",
+     "ref": "effets-pervers-protectionnisme",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "François et Baughman montrent que les droits de douane sur un intrant ou un secteur stratégique génèrent des coûts diffus bien supérieurs aux gains protégés, détruisant environ 200 000 emplois aux États-Unis lors des tarifs sur l'acier de 2002. Sur cette actualité, le recours de Washington à l'arme tarifaire pour imposer des hausses de prix en Europe risque de provoquer des distorsions dans les chaînes d'approvisionnement médicales et d'alourdir la facture pour les ménages et les budgets publics. À mobiliser pour critiquer le protectionnisme coercitif."
+    }
+   ],
+   "notions": [
+    [
+     "Discrimination par les prix",
+     "Pratique d'une firme disposant d'un pouvoir de marché qui facture un même bien à des prix différents selon les marchés ou les acheteurs."
+    ],
+    [
+     "Clause de la nation la plus favorisée",
+     "Principe commercial imposant d'accorder à un partenaire ou de s'aligner sur les conditions tarifaires les plus avantageuses consenties ailleurs."
+    ],
+    [
+     "Passager clandestin",
+     "Acteur qui bénéficie d'un bien ou d'une innovation financée par d'autres sans contribuer proportionnellement à son coût."
+    ]
+   ],
+   "sujets": [
+    "Comment concilier financement de l'innovation pharmaceutique et accès universel aux soins ?",
+    "Les droits de douane sont-ils devenus un instrument de politique industrielle et fiscale ?"
+   ],
+   "anki": [
+    {
+     "q": "Écart de prix des médicaments entre la France et les États-Unis et hausse acceptée par le NHS britannique",
+     "r": "Médicaments C{3 fois} moins chers en France qu'aux États-Unis en PPA ; le NHS a accepté +C{25 %} sur les nouveaux traitements.\n→ Montre le pouvoir de négociation des B{systèmes publics de santé} face au pouvoir de monopole des brevets et l'effet des pressions tarifaires américaines. A{Robinson}, O{L'Économie de la concurrence imparfaite} (D{1933}) : les firmes segmentent les marchés selon la disposition à payer."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-esh-4",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+   "minutes": 3,
+   "titre": "Transports franciliens : grève contre l'ouverture à la concurrence et la filialisation",
+   "dossier": "ouverture-concurrence-transports-idf",
+   "faits": "À l'appel d'une large intersyndicale réunissant SUD-Rail, la CGT Cheminots, l'UNSA, la CFDT et FO, une grève illimitée a débuté le 13 décembre 2026 sur plusieurs lignes de l'ouest francilien, perturbant fortement le trafic le lundi 14 décembre. Le mouvement vise le transfert de l'exploitation de la ligne L du Transilien à une filiale de droit privé de SNCF Voyageurs, baptisée SNCF Voyageurs Cœur Ouest Île-de-France, dans le cadre de l'ouverture à la concurrence ferroviaire. Les syndicats dénoncent les conditions de ce transfert et redoutent une remise en cause des roulements, des horaires, des salaires et des garanties sociales des cheminots. Sur la ligne L, le trafic est tombé à environ un train par heure en moyenne. Le conflit affecte aussi par ricochet la ligne J, avec parfois un train sur trois, ainsi que les branches occidentales du RER A exploitées par la SNCF vers Cergy-le-Haut et Poissy.",
+   "enjeux": "Ce conflit illustre les tensions entre **libéralisation des services en réseau** impulsée par l'Union européenne et préservation du **modèle social** attaché aux monopoles historiques. Dans un **monopole naturel** caractérisé par des coûts fixes très élevés pour les infrastructures, la concurrence ne s'exerce pas directement sur les rails mais par appels d'offres (« concurrence pour le marché ») sous le contrôle d'autorités organisatrices comme Île-de-France Mobilités. Les pouvoirs publics attendent de cette mise en concurrence des gains d'**efficacité productive** et une maîtrise des coûts pour le contribuable. Les salariés craignent au contraire un ajustement par les **coûts du travail** et une fragmentation du statut protecteur, illustrant le coût social et les résistances institutionnelles des réformes structurelles.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/RER_A_Double-Decker_Train_at_Gare_d%E2%80%99Auber.jpg/1280px-RER_A_Double-Decker_Train_at_Gare_d%E2%80%99Auber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rames à deux niveaux du RER A à quai en gare d'Auber à Paris",
+    "credit": "Wilfredo Rodríguez / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:RER_A_Double-Decker_Train_at_Gare_d%E2%80%99Auber.jpg"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.3 – Entreprise et organisations : les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "Simon Nora (Rapport Nora)",
+     "ouvrage": "Rapport sur les entreprises publiques",
+     "annee": "1967",
+     "ref": "entreprises-publiques-rapport-nora",
+     "cours": "1A-entreprise",
+     "texte": "Le rapport Nora soutient que les entreprises publiques protégées de la concurrence tendent à fonctionner en sous-régime et doivent être gérées avec des critères d'efficacité proches du secteur privé, sous contrat avec l'État. Appliqué au transport ferroviaire francilien, ce diagnostic justifie la filialisation et les appels d'offres pour accroître la productivité et responsabiliser les exploitants. À mobiliser pour défendre la modernisation et la mise en concurrence des services publics en réseau."
+    },
+    {
+     "nom": "Robert Castel",
+     "ouvrage": "Les Métamorphoses de la question sociale",
+     "annee": "1995",
+     "ref": "desaffiliation-castel",
+     "cours": "1A-transformations-sociales",
+     "texte": "Castel montre que la société salariale repose sur la **propriété sociale**, c'est-à-dire l'ensemble des droits collectifs et des protections attachés au statut de salarié, dont l'effritement engendre précarité et conflictualité. Dans ce conflit sur les lignes L, J et le RER A, le transfert vers une filiale de droit privé est perçu par les agents comme une érosion de ces garanties collectives acquises au sein du statut public. À mobiliser pour analyser les coûts sociaux de la flexibilisation et de l'ouverture à la concurrence."
+    }
+   ],
+   "notions": [
+    [
+     "Monopole naturel",
+     "Situation où les économies d'échelle et les coûts fixes sont si élevés qu'une seule entreprise assure la production au moindre coût."
+    ],
+    [
+     "Concurrence pour le marché",
+     "Mécanisme d'attribution d'un monopole temporaire par appel d'offres lorsque la concurrence simultanée sur un même réseau est impossible."
+    ],
+    [
+     "Propriété sociale",
+     "Ensemble des droits, assurances et garanties collectives attachés au travail qui protègent les salariés dépourvus de patrimoine."
+    ]
+   ],
+   "sujets": [
+    "L'ouverture à la concurrence améliore-t-elle toujours l'efficacité des services publics ?",
+    "Comment concilier modernisation des entreprises publiques et préservation des droits sociaux ?"
+   ],
+   "anki": [
+    {
+     "q": "Mécanisme économique appliqué lors du transfert d'une ligne de Transilien à une filiale ouverte à la concurrence (décembre 2026)",
+     "r": "Une B{concurrence pour le marché} par filialisation et appel d'offres, contestée par une grève sur la ligne L, la ligne J et le RER A depuis le D{13 décembre 2026}.\n→ Illustre la tension entre recherche d'efficacité productive et défense de la B{propriété sociale}. A{Simon Nora}, O{Rapport sur les entreprises publiques} (D{1967}) vs A{Castel}, O{Les Métamorphoses de la question sociale} (D{1995})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-esh-5",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213",
+   "minutes": 3,
+   "titre": "Déploiement de l'IA : la flambée des coûts d'utilisation freine les entreprises",
+   "dossier": "couts-deploiement-ia-entreprises",
+   "faits": "Dans un article publié le 13 décembre par Le Figaro, des acteurs économiques alertent sur l'envolée de la facture liée à l'intelligence artificielle dans les entreprises. Après une phase d'expérimentation où les fournisseurs de modèles et de cloud offraient des crédits gratuits ou des tarifs subventionnés pour attirer des clients, le passage au déploiement opérationnel à grande échelle révèle des coûts beaucoup plus lourds. Contrairement aux licences logicielles traditionnelles à tarif fixe, l'utilisation d'agents conversationnels et la consommation de jetons génèrent des dépenses variables et imprévisibles pour les directions financières. Les sociétés doivent également financer le nettoyage de leurs bases de données et l'adaptation de leurs infrastructures informatiques. Face à cette « taxe IA », les dirigeants exigent désormais un retour sur investissement mesurable, alors que les gains de productivité tardent parfois à compenser ces surcoûts.",
+   "enjeux": "Cette évolution rappelle que la diffusion d'une **technologie générique** comme l'IA obéit à une logique économique stricte : l'adoption massive dépend de son **rendement marginal** net, une fois levées les subventions de lancement des géants numériques. Tant que les coûts d'inférence restent élevés et volatils, les entreprises hésitent à généraliser l'automatisation des tâches, ce qui peut ralentir les gains agrégés de **productivité globale des facteurs**. Ce phénomène éclaire aussi le **paradoxe de Solow** : une rupture technologique ne transforme pas immédiatement la croissance, car elle exige des investissements complémentaires coûteux en organisation, en formation du **capital humain** et en réingénierie des processus.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/13/8ae68657cfbd40e6d541b750d2f41c8032cf602c0d6a9c8659da3481a58b42b5.jpg",
+    "alt": "Illustration technologique symbolisant les coûts croissants de l'intelligence artificielle en entreprise",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Robert Solow",
+     "ouvrage": "« We'd better watch out » (New York Times Book Review)",
+     "annee": "1987",
+     "ref": "paradoxe-de-solow",
+     "cours": "1A-croissance",
+     "texte": "Solow formule son célèbre paradoxe : on voit des ordinateurs partout sauf dans les statistiques de productivité, soulignant le délai nécessaire entre l'apparition d'une innovation et ses effets macroéconomiques. Face à l'envolée de la facture de l'IA dans les entreprises, son analyse montre que les coûts d'apprentissage, d'équipement et de réorganisation pèsent d'abord sur les comptes avant que la **productivité** ne décolle. À mobiliser dans tout sujet sur l'IA, le progrès technique et le ralentissement de la productivité."
+    },
+    {
+     "nom": "Joseph Schumpeter",
+     "ouvrage": "Business Cycles",
+     "annee": "1939",
+     "ref": "destruction-creatrice",
+     "cours": "1A-croissance",
+     "texte": "Schumpeter explique que les cycles économiques sont rythmés par des **grappes d'innovations** qui réorganisent en profondeur l'appareil productif et finissent par relancer la croissance à long terme. Dans le cas de l'IA, la fin des tarifs subventionnés opère une sélection entre usages gadget et applications réellement créatrices de valeur, étape normale de maturation d'une révolution industrielle. À mobiliser pour inscrire les difficultés actuelles d'adoption de l'IA dans la dynamique des cycles d'innovation."
+    }
+   ],
+   "notions": [
+    [
+     "Paradoxe de Solow",
+     "Décalage constaté entre la diffusion rapide d'une nouvelle technologie et l'apparition tardive de gains mesurables de productivité."
+    ],
+    [
+     "Productivité globale des facteurs",
+     "Part de la croissance économique qui ne s'explique pas par la quantité de travail ou de capital, mais par le progrès technique et l'organisation."
+    ],
+    [
+     "Coût variable",
+     "Charge de production qui augmente directement avec le volume d'activité ou d'utilisation, contrairement aux coûts fixes."
+    ]
+   ],
+   "sujets": [
+    "L'intelligence artificielle est-elle condamnée à reproduire le paradoxe de Solow ?",
+    "À quelles conditions une innovation technologique se traduit-elle en gains de productivité pour les entreprises ?"
+   ],
+   "anki": [
+    {
+     "q": "Obstacle financier freinant le passage à grande échelle de l'IA dans les entreprises (fin 2026)",
+     "r": "Fin des tarifs subventionnés de lancement et explosion des B{coûts variables} liés à l'usage réel (requêtes, jetons, mise à niveau des données).\n→ Montre qu'une innovation ne dope pas mécaniquement les profits à court terme. A{Solow}, O{« We'd better watch out »} (D{1987}) : les gains de productivité exigent du temps et des investissements organisationnels."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-esh-6",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/comment-le-bhv-s-est-retrouve-au-bord-de-la-liquidation-judiciaire_6821512_3234.html",
+   "minutes": 3,
+   "titre": "Comment le BHV s'est retrouvé au bord de la liquidation judiciaire",
+   "dossier": "crise-grands-magasins-bhv",
+   "faits": "Dans une enquête publiée le 14 décembre, Le Monde retrace la dérive financière qui a conduit le grand magasin parisien BHV Marais au bord de la liquidation judiciaire après son placement en redressement à l'automne 2026. L'enseigne accumule plus de 120 millions d'euros de passif exigible pour environ 400 000 euros de liquidités disponibles, après une chute de son chiffre d'affaires de 274 millions d'euros en 2024 à 170 millions en 2025. Le modèle économique fondé sur la commission — encaisser les ventes avant de reverser aux marques tierces — s'est enrayé dès que les recettes ont baissé, créant des dizaines de millions d'euros d'impayés fournisseurs. L'accueil controversé du géant de l'ultra-fast fashion Shein fin 2025 a provoqué le départ de nombreuses maisons historiques de mode et de décoration. Enfin, une succession de rachats depuis la cession par les Galeries Lafayette en 2023 et des conflits avec le fonds Brookfield, propriétaire des murs, ont achevé d'asphyxier la trésorerie.",
+   "enjeux": "La crise du BHV illustre la vulnérabilité du commerce physique traditionnel face à l'essor du **commerce électronique** et des plateformes à très bas coûts, qui exercent une pression intense sur les marges. Elle révèle surtout l'importance stratégique de la **différenciation** sur un marché concurrentiel : en associant une enseigne historique de centre-ville à l'ultra-fast fashion, la direction a détruit le positionnement qui justifiait la venue des marques sélectives et de la clientèle urbaine. Sur le plan financier, l'instabilité de la **gouvernance d'entreprise** et les conflits entre propriétaires des murs et exploitants montrent comment les **coûts d'agence** et la séparation entre actif immobilier et fonds de commerce peuvent accélérer la défaillance d'une firme.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/13/1036/0/7175/3587/644/322/60/0/6dbab42_upload-1-hnxs0odtwpn9-afp-20251105-834a3ct-v1-highres-francechinaretailecommerce.jpg",
+    "alt": "La façade du grand magasin BHV Marais à Paris avec des affiches promotionnelles",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/14/comment-le-bhv-s-est-retrouve-au-bord-de-la-liquidation-judiciaire_6821512_3234.html"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.3 – Entreprise et organisations : les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "Edward Chamberlin",
+     "ouvrage": "The Theory of Monopolistic Competition",
+     "annee": "1933",
+     "ref": "concurrence-monopolistique-chamberlin",
+     "cours": "1A-entreprise",
+     "texte": "Chamberlin montre qu'en **concurrence monopolistique**, une entreprise protège ses marges en différenciant son offre par l'image de marque, le prestige et la qualité de service, ce qui la rend faiseuse de prix sur son segment. Dans le cas du BHV, l'arrivée de Shein a brouillé cette différenciation, poussant les marques historiques à fuir et précipitant l'effondrement du chiffre d'affaires. À mobiliser dans un sujet sur la **compétitivité hors-prix** et les stratégies de marché des firmes."
+    },
+    {
+     "nom": "Michael Jensen et William Meckling",
+     "ouvrage": "« Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure »",
+     "annee": "1976",
+     "ref": "theorie-agence-jensen-meckling",
+     "cours": null,
+     "texte": "Jensen et Meckling analysent les **coûts d'agence** qui naissent lorsque les intérêts des dirigeants, des actionnaires, des créanciers et des partenaires divergent au sein de l'entreprise. Au BHV, les rachats successifs depuis 2023 et les contentieux ouverts avec le propriétaire foncier Brookfield ainsi qu'avec les fournisseurs impayés ont bloqué tout redressement durable. À mobiliser pour montrer comment les conflits de **gouvernance** fragilisent la pérennité d'une entreprise."
+    }
+   ],
+   "notions": [
+    [
+     "Concurrence monopolistique",
+     "Structure de marché mêlant de nombreux vendeurs et une forte différenciation des produits qui donne à chacun un pouvoir de marché limité."
+    ],
+    [
+     "Compétitivité hors-prix",
+     "Capacité d'une entreprise à capter la demande par la qualité, la marque, l'innovation ou le service plutôt que par le seul prix bas."
+    ],
+    [
+     "Coûts d'agence",
+     "Coûts résultant des divergences d'intérêts et des asymétries d'information entre propriétaires, dirigeants et créanciers d'une firme."
+    ]
+   ],
+   "sujets": [
+    "La différenciation suffit-elle à protéger les entreprises face aux plateformes à bas coûts ?",
+    "La gouvernance de l'entreprise détermine-t-elle sa performance économique ?"
+   ],
+   "anki": [
+    {
+     "q": "Effondrement du chiffre d'affaires et montant du passif exigible du BHV Marais (2024-2026)",
+     "r": "Chiffre d'affaires tombé de C{274 M€} en D{2024} à C{170 M€} en D{2025}, pour plus de C{120 M€} de passif exigible.\n→ Illustre la perte de B{différenciation} d'un grand magasin historique après l'accueil de l'ultra-fast fashion. A{Chamberlin}, O{The Theory of Monopolistic Competition} (D{1933}) : perdre son positionnement singulier détruit la rente de marque."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-anglais-1",
+   "matiere": "anglais",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+   "minutes": 3,
+   "titre": "BP vend ses derniers actifs en mer du Nord pour 3,6 milliards de dollars",
+   "dossier": "sortie-bp-mer-du-nord",
+   "faits": "Le géant pétrolier britannique BP a annoncé le 14 décembre un accord pouvant atteindre 3,6 milliards de dollars (environ 2,8 milliards de livres) pour céder ses derniers gisements en mer du Nord britannique au groupe Serica Energy. Cette transaction, composée d'un versement initial de 2,45 milliards de dollars et jusqu'à 1,15 milliard de paiements conditionnels, met fin à plus de soixante ans d'exploitation de BP dans les eaux britanniques. La vente inclut quatre pôles majeurs de production, dont ETAP et Clair, représentant près de 80 000 barils équivalent pétrole par jour et le transfert d'environ 1 000 à 1 100 salariés. Serica Energy reprendra également environ 1,3 milliard de dollars de passifs de démantèlement. La directrice générale Meg O'Neill a justifié ce retrait par la nécessité de simplifier le portefeuille mondial du groupe et d'orienter le capital vers les actifs les plus rentables.",
+   "enjeux": "Ce retrait historique relance le débat sur la **sécurité énergétique** du Royaume-Uni et l'avenir du bassin vieillissant de la mer du Nord. Sur le plan politique, le gouvernement travailliste s'est engagé en 2024 à ne plus délivrer de nouvelles licences de forage tout en honorant les permis existants, mais la flambée des prix de l'énergie liée au conflit avec l'Iran accroît la pression sur les factures des ménages. Alors que Donald Trump critique régulièrement les freins réglementaires britanniques à l'extraction d'hydrocarbures, les ONG écologistes soulignent que les gisements restants ne couvriraient qu'une faible part de la demande future de gaz du pays. L'opération illustre ainsi la tension britannique entre **transition climatique**, désinvestissement des majors européennes et souveraineté énergétique.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+    "alt": "Plateforme pétrolière et gazière exploitée par BP en mer du Nord",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
+   },
+   "vo": {
+    "titre": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "faits": "On 14 December, British energy giant BP announced a deal worth up to $3.6bn (£2.8bn) to sell its remaining North Sea assets to UK-based Serica Energy, ending more than six decades of production in British waters. The transaction comprises an upfront payment of $2.45bn alongside up to $1.15bn in contingent payments, and covers four major production hubs, including ETAP and Clair. Roughly 80,000 barrels of oil equivalent per day and around 1,000 to 1,100 employees will transfer to Serica, which will also assume an estimated $1.3bn in decommissioning liabilities. Chief executive Meg O'Neill stated that the mature North Sea portfolio no longer competed for capital within BP's global strategy, which aims to streamline operations and focus on higher-return projects.",
+    "enjeux": "BP's departure marks a watershed moment in Britain's ongoing debate over **energy security**, **decarbonisation** and industrial decline in Scotland. While Labour pledged in 2024 to halt new drilling licences while honouring existing ones, soaring global fuel prices linked to conflict in the Middle East have intensified pressure on Westminster to curb household energy bills. US President Donald Trump has repeatedly urged London to maximise North Sea extraction, whereas environmental groups argue that remaining fields make only a marginal difference to domestic gas supplies. The handover from a global major to a smaller domestic operator highlights how **capital allocation** and climate policy are reshaping Britain's energy mix."
+   },
+   "vocab": [
+    [
+     "decommissioning liabilities",
+     "les coûts / passifs de démantèlement",
+     "Serica Energy agreed to assume the decommissioning liabilities of the ageing offshore platforms."
+    ],
+    [
+     "drilling licences",
+     "les permis de forage",
+     "The government promised not to issue new North Sea drilling licences."
+    ],
+    [
+     "a watershed moment",
+     "un tournant historique",
+     "BP's exit represents a watershed moment for the British oil industry."
+    ],
+    [
+     "upfront payment",
+     "un versement initial",
+     "The takeover includes a $2.45bn upfront payment upon completion."
+    ],
+    [
+     "capital allocation",
+     "l'allocation du capital",
+     "Rising borrowing costs have forced energy majors to tighten capital allocation."
+    ],
+    [
+     "to streamline operations",
+     "rationaliser / simplifier ses activités",
+     "The chief executive wants to streamline operations and cut overhead."
+    ]
+   ],
+   "sujets": [
+    "Can the UK reconcile net-zero climate pledges with national energy security?",
+    "Does the North Sea still have an economic future in post-Brexit Britain?"
+   ],
+   "anki": [
+    {
+     "q": "Value of BP's North Sea exit deal with Serica Energy and duration of BP's presence there (Dec 2026)",
+     "r": "Up to C{$3.6bn} (C{£2.8bn}), ending over C{60 years} of BP operations in the UK North Sea (D{2026}).\n→ Highlights the shift of oil majors away from mature basins and fuels the UK debate between B{net-zero} targets and energy security."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-anglais-2",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+   "minutes": 3,
+   "titre": "Défense : Londres envisage d'élargir la définition des dépenses militaires pour atteindre l'objectif de l'OTAN",
+   "dossier": "depenses-defense-royaume-uni-otan",
+   "faits": "Selon The Guardian du 13 décembre, le chancelier de l'Échiquier britannique John Healey a indiqué que le Royaume-Uni discutait avec l'OTAN d'un éventuel élargissement des critères comptables des dépenses de défense. Londres prépare une trajectoire budgétaire devant porter son effort militaire de base à 3,5 % du PIB d'ici 2035, avec un palier intermédiaire à 3 %. S'exprimant lors d'un déplacement au Qatar, John Healey a suggéré que les investissements privés garantis par l'État ou réalisés via des institutions publiques comme le National Wealth Fund et la British Business Bank pourraient être comptabilisés dans l'effort de défense. Il a justifié ce recours aux capitaux privés par un environnement sécuritaire dégradé face à la Russie et à l'Iran. Cette piste permettrait à Londres d'afficher un respect de ses engagements internationaux sans alourdir immédiatement la dépense budgétaire directe.",
+   "enjeux": "Cette initiative révèle la forte **contrainte budgétaire** qui pèse sur le gouvernement travailliste d'Andy Burnham, pris en tenaille entre le respect de ses **règles fiscales**, la pression de Washington au sein de l'OTAN et le financement des services publics britanniques. Redéfinir le périmètre de la dépense militaire en intégrant des garanties publiques ou du capital privé rappelle les débats européens sur la comptabilité des budgets de défense et pose la question de la sincérité de l'effort stratégique réel. Pour le Royaume-Uni post-Brexit, la défense reste un pilier central de son influence diplomatique et industrielle, mais sa soutenabilité financière devient un enjeu politique majeur à Westminster.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/NATO_Ministers_of_Defence%2C_February_2025.jpg/1280px-NATO_Ministers_of_Defence%2C_February_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Réunion des ministres de la Défense des pays membres de l'OTAN autour d'une table",
+    "credit": "U.S. Department of Defense / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:NATO_Ministers_of_Defence,_February_2025.jpg"
+   },
+   "vo": {
+    "titre": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+    "faits": "Speaking during a visit to Qatar on 13 December, Chancellor John Healey signalled that the UK is in talks with Nato allies about broadening what counts as defence expenditure. The government is mapping out a pathway to reach Nato's benchmark of 3.5% of GDP on core defence by 2035, via an interim target of 3%. Healey suggested that private capital mobilised through state-backed institutions such as the National Wealth Fund and the British Business Bank, as well as government guarantees, could be included in the calculation. He argued that mounting geopolitical threats from Russia and Iran require unlocking private finance alongside traditional Treasury allocations.",
+    "enjeux": "Healey's remarks lay bare the acute **fiscal constraints** facing Prime Minister Andy Burnham's Labour administration as it juggles strict **fiscal rules**, strained public services and US pressure to shoulder more of Europe's security burden. Counting private-sector loans or public guarantees towards Nato benchmarks risks drawing criticism over **creative accounting** rather than genuine military capability. Nevertheless, Britain's defence sector remains one of its few globally competitive industrial strengths, making the balance between fiscal credibility and strategic readiness a defining dilemma for Westminster."
+   },
+   "vocab": [
+    [
+     "to meet a benchmark / target",
+     "atteindre un objectif / un seuil",
+     "European allies are struggling to meet Nato's higher spending benchmark."
+    ],
+    [
+     "state-backed",
+     "garanti / soutenu par l'État",
+     "The Treasury wants state-backed funds to crowd in private defence investment."
+    ],
+    [
+     "creative accounting",
+     "la comptabilité créative / l'habillage comptable",
+     "Opposition MPs accused the Chancellor of relying on creative accounting."
+    ],
+    [
+     "fiscal constraints",
+     "les contraintes budgétaires",
+     "High debt servicing costs tighten fiscal constraints across Whitehall."
+    ],
+    [
+     "to map out a pathway",
+     "tracer une trajectoire",
+     "Ministers promised to map out a clear pathway to 3.5% of GDP."
+    ],
+    [
+     "to shoulder a burden",
+     "assumer / supporter un fardeau",
+     "Washington insists European members shoulder a larger share of defence costs."
+    ]
+   ],
+   "sujets": [
+    "Can Britain afford its Nato defence commitments without raising taxes?",
+    "Is mobilising private finance a viable solution to fund national security?"
+   ],
+   "anki": [
+    {
+     "q": "UK core defence spending target under Nato discussions and interim goal (Dec 2026)",
+     "r": "C{3.5% of GDP} by D{2035}, with an interim goal of C{3%}, potentially counting private capital and state guarantees.\n→ Shows how B{fiscal constraints} push governments to blend public guarantees and private finance to meet geopolitical commitments."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-anglais-3",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e",
+   "minutes": 3,
+   "titre": "États-Unis : face à l'inaction fédérale, les parlements des États fédérés encadrent l'IA",
+   "dossier": "regulation-ia-etats-americains",
+   "faits": "Dans une enquête publiée le 14 décembre, le Financial Times montre que les législatures des États américains ont pris le relais de Washington pour réguler l'intelligence artificielle. Alors que l'administration de Donald Trump et un Congrès paralysé s'opposent à une réglementation fédérale contraignante, les élus locaux — souvent des parlementaires à temps partiel issus du secteur privé ou de l'ingénierie — ont adopté 181 lois sur l'IA dans 40 États au cours de l'année 2026. Ces initiatives ont été votées malgré un lobbying intense des grandes entreprises technologiques et des menaces de rétorsion sur les subventions fédérales. Elles couvrent des domaines sensibles comme la transparence des algorithmes, la protection des mineurs et la sécurité des systèmes automatisés.",
+   "enjeux": "Ce phénomène illustre le rôle du **fédéralisme américain** comme laboratoire législatif lorsque l'exécutif fédéral privilégie la déréglementation. Toutefois, la multiplication de règles divergentes d'un État à l'autre crée une **fragmentation réglementaire** redoutée par les entreprises de la Silicon Valley, contraintes d'adapter leurs produits à cinquante cadres distincts. À l'instar de la Californie pour les normes environnementales ou de confidentialité, ces lois locales pourraient finir par imposer un standard de fait à l'échelle nationale, ravivant le débat constitutionnel américain sur le partage des compétences entre États fédérés et pouvoir fédéral.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8b500579-dad6-4332-a1d3-672d8eef13b4.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Illustration du Financial Times sur les législateurs des États américains encadrant l'intelligence artificielle",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e"
+   },
+   "vo": {
+    "titre": "The part-time lawmakers reining in AI",
+    "faits": "On 14 December, the Financial Times reported that US state legislatures have stepped into the regulatory vacuum left by federal gridlock to govern artificial intelligence. Despite President Donald Trump's opposition to strict federal rules and intense lobbying from tech companies, statehouses enacted 181 AI-related laws across 40 states over the past year. Many of these bills were championed by part-time lawmakers—including engineers, consultants and small-business owners—who resisted pressure from both Silicon Valley and federal threats over funding. The legislation targets areas such as algorithmic transparency, consumer safeguards and protections against automated harms.",
+    "enjeux": "This wave of local legislation underscores how **American federalism** allows states to act as policy laboratories when Washington embraces deregulation. Yet the proliferation of 181 separate measures is creating a **regulatory patchwork** that tech firms warn could raise compliance costs and slow innovation. As happened previously with California's privacy and emissions standards, assertive statehouse rules may either force Congress to enact a uniform federal pre-emption law or set de facto national standards for the US tech sector."
+   },
+   "vocab": [
+    [
+     "to rein in",
+     "brider / encadrer / contenir",
+     "State lawmakers are trying to rein in unchecked AI deployment."
+    ],
+    [
+     "a regulatory patchwork",
+     "un mosaïque / patchwork réglementaire",
+     "Tech firms complain that a regulatory patchwork drives up compliance costs."
+    ],
+    [
+     "federal gridlock",
+     "la paralysie fédérale",
+     "Federal gridlock in Washington has shifted policy battles to state capitals."
+    ],
+    [
+     "statehouses",
+     "les parlements des États fédérés",
+     "Crucial debates over digital privacy are now playing out in statehouses."
+    ],
+    [
+     "compliance costs",
+     "les coûts de mise en conformité",
+     "Startups warn that heavy compliance costs favour established tech giants."
+    ],
+    [
+     "de facto standard",
+     "une norme de fait",
+     "Strict state legislation often becomes a de facto standard nationwide."
+    ]
+   ],
+   "sujets": [
+    "Should artificial intelligence be regulated at the federal level rather than by individual US states?",
+    "Does American federalism help or hinder technological innovation?"
+   ],
+   "anki": [
+    {
+     "q": "Number of AI laws enacted by US state legislatures in 2026 despite Trump's opposition",
+     "r": "C{181 AI laws} enacted across C{40 US states} in D{2026}.\n→ Demonstrates how B{American federalism} fills federal regulatory vacuums while creating a B{regulatory patchwork} for tech firms."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-anglais-4",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
+   "minutes": 3,
+   "titre": "Los Angeles : Nithya Raman investie maire face à la crise du logement et au défi des JO 2028",
+   "dossier": "politique-urbaine-los-angeles-raman",
+   "faits": "Le 13 décembre, comme le rapporte The New York Times, Nithya Raman a prêté serment devant l'hôtel de ville en tant que 44e maire de Los Angeles après sa victoire contre la maire sortante Karen Bass en novembre. Elle devient ainsi la première personne d'origine sud-asiatique et la première élue issue des Socialistes démocrates d'Amérique à diriger la deuxième ville des États-Unis. Dans son discours d'investiture, elle a évoqué une « crise de confiance » nourrie par des budgets municipaux sous tension, la dégradation des services publics de base, le coût exorbitant du logement et le sans-abrisme. Son mandat de quatre ans débute alors que la métropole californienne doit achever la préparation des Jeux olympiques et paralympiques de 2028.",
+   "enjeux": "L'élection de Nithya Raman prolonge la poussée d'une nouvelle génération progressiste dans les grandes métropoles américaines, à l'image de Zohran Mamdani à New York, en rupture avec l'aile modérée du Parti démocrate. Son arrivée met à l'épreuve la capacité des municipalités américaines à résorber la **crise du logement abordable** et le **sans-abrisme** par des politiques publiques ambitieuses malgré des recettes fiscales contraintes. Le dossier des **Jeux olympiques de 2028** cristallise cette tension : il exige d'importants investissements d'infrastructure et de sécurité tout en exposant la nouvelle maire aux critiques sur la gentrification ou les déplacements de personnes sans abri.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/13/multimedia/13nat-raman-inauguration-qkhl/13nat-raman-inauguration-qkhl-mediumSquareAt3X.jpg",
+    "alt": "Cérémonie d'investiture de la nouvelle maire de Los Angeles Nithya Raman",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
+   },
+   "vo": {
+    "titre": "A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges",
+    "faits": "On 13 December, Nithya Raman was sworn in on the steps of City Hall as the 44th mayor of Los Angeles, following her victory over incumbent Karen Bass in November's election. Raman makes history as both the city's first South Asian mayor and the first democratic socialist to hold the office in the nation's second-largest metropolis. In her inaugural address, she spoke of a 'crisis of spirit' driven by strained municipal budgets, declining basic services, soaring housing costs and entrenched homelessness. Her four-year term also coincides with the final, high-stakes countdown to hosting the 2028 Summer Olympics.",
+    "enjeux": "Raman's inauguration reflects a broader insurgent wave of progressive mayors in major US cities challenging the Democratic Party's moderate establishment on **housing affordability** and **inequality**. Yet delivering ambitious social programmes while balancing tight city budgets and reforming municipal bureaucracy will test her coalition early on. Preparing for the **2028 Olympics** heightens the stakes: upgrading transit and public spaces risks colliding with fears of displacement and renewed conflict over how Los Angeles addresses street homelessness."
+   },
+   "vocab": [
+    [
+     "to be sworn in",
+     "prêter serment / être investi",
+     "The new mayor was sworn in before a large crowd outside City Hall."
+    ],
+    [
+     "incumbent",
+     "le titulaire sortant",
+     "Voters rejected the incumbent after years of rising living costs."
+    ],
+    [
+     "entrenched homelessness",
+     "le sans-abrisme chronique / enraciné",
+     "Entrenched homelessness remains the defining social crisis in Californian cities."
+    ],
+    [
+     "housing affordability",
+     "l'accessibilité financière du logement",
+     "Zoning reform is central to restoring housing affordability."
+    ],
+    [
+     "strained budgets",
+     "des budgets sous tension",
+     "City councils face strained budgets as pandemic relief funds expire."
+    ],
+    [
+     "thorny challenges",
+     "des défis épineux",
+     "The incoming administration inherits several thorny challenges."
+    ]
+   ],
+   "sujets": [
+    "Why are progressive candidates gaining ground in major American cities?",
+    "Do mega-events like the Olympics worsen or help solve urban housing crises?"
+   ],
+   "anki": [
+    {
+     "q": "Historic milestone marked by Nithya Raman's inauguration as Mayor of Los Angeles (Dec 2026)",
+     "r": "First South Asian and first democratic socialist mayor of Los Angeles, sworn in on D{13 December 2026} ahead of the D{2028} Olympics.\n→ Illustrates the rise of progressive urban politics in the US focused on B{housing affordability} and inequality."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-anglais-5",
+   "matiere": "anglais",
+   "source": "The Economist",
+   "url": "https://www.economist.com/britain/2026/12/12/andy-burnhams-drive-to-end-rough-sleeping-is-off-to-a-bad-start",
+   "minutes": 3,
+   "titre": "Royaume-Uni : le plan d'Andy Burnham contre le sans-abrisme de rue peine à tenir ses promesses",
+   "dossier": "sans-abrisme-royaume-uni-burnham",
+   "faits": "Publié le 12 décembre, The Economist dresse un bilan critique de l'offensive hivernale du Premier ministre britannique Andy Burnham contre le sans-abrisme de rue. Arrivé à Downing Street en juillet 2026, le dirigeant travailliste avait promis d'offrir à chaque personne vivant dans la rue en Angleterre une solution d'hébergement avant Noël, avec un financement national porté vers 874 millions de livres. À l'approche de l'échéance hivernale, les collectivités locales et les associations caritatives se heurtent toutefois à une grave pénurie de logements temporaires et pérennes. Les services sociaux doivent aussi composer avec des besoins complexes en matière de santé mentale et d'addictions, dans des délais jugés trop courts pour absorber la hausse récente du sans-abrisme.",
+   "enjeux": "Cette difficulté met en évidence les limites des **plans d'urgence sociale** financés à court terme lorsqu'ils ne s'accompagnent pas d'une réforme structurelle de l'**offre de logements**. Au Royaume-Uni, plus d'une décennie d'austérité municipale, la hausse des loyers et le manque de logements sociaux contraignent les conseils locaux à recourir à des hôtels coûteux plutôt qu'à des solutions durables. Sur le plan politique, ce revers fragilise la crédibilité du virage social promis par l'aile gauche du Parti travailliste, montrant que la volonté budgétaire se heurte rapidement aux goulets d'étranglement immobiliers et administratifs.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Prime_Minister_Andy_Burnham_arrives_at_10_Downing_Street_%2855406667976%29.jpg/1280px-Prime_Minister_Andy_Burnham_arrives_at_10_Downing_Street_%2855406667976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Le Premier ministre britannique Andy Burnham arrivant au 10 Downing Street à Londres",
+    "credit": "UK Prime Minister / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_arrives_at_10_Downing_Street_(55406667976).jpg"
+   },
+   "vo": {
+    "titre": "Andy Burnham’s drive to end rough sleeping is off to a bad start",
+    "faits": "In an article published on 12 December, The Economist assesses the rocky start of Prime Minister Andy Burnham's flagship winter campaign to end rough sleeping in England. Having entered Downing Street in July 2026, Burnham pledged to offer every street sleeper a route off the streets by Christmas, backed by funding scaling towards £874m. Yet as winter bites, local councils and housing charities report severe bottlenecks, particularly a chronic shortage of both temporary and permanent accommodation. Frontline workers also warn that tight deadlines leave little capacity to address complex mental health and addiction needs.",
+    "enjeux": "The setback exposes the limits of short-term **emergency pledges** when **housing supply** remains structurally constrained. Years of squeezed local-government budgets and soaring private rents have forced English councils into costly temporary accommodation, undermining long-term prevention. Politically, stumbling on a signature social promise risks denting Labour's credibility under Burnham, showing that fresh central funding alone cannot quickly overcome planning bottlenecks and local-authority capacity gaps."
+   },
+   "vocab": [
+    [
+     "rough sleeping",
+     "le sans-abrisme de rue",
+     "Charities warn that rough sleeping rises sharply when rents outpace wages."
+    ],
+    [
+     "temporary accommodation",
+     "l'hébergement temporaire / d'urgence",
+     "Local councils spend billions each year on temporary accommodation."
+    ],
+    [
+     "a flagship pledge",
+     "une promesse phare",
+     "Ending child poverty was a flagship pledge of the manifesto."
+    ],
+    [
+     "local councils",
+     "les collectivités locales britanniques",
+     "Cash-strapped local councils struggle to maintain statutory welfare services."
+    ],
+    [
+     "a bottleneck",
+     "un goulet d'étranglement",
+     "Planning delays remain a major bottleneck for new social housing."
+    ],
+    [
+     "to be off to a bad start",
+     "prendre un mauvais départ",
+     "The winter welfare drive is off to a bad start due to staffing shortages."
+    ]
+   ],
+   "sujets": [
+    "Why has the UK struggled for decades to solve its housing and homelessness crisis?",
+    "Can central government pledges succeed without empowering and funding local authorities?"
+   ],
+   "anki": [
+    {
+     "q": "Funding behind PM Andy Burnham's winter drive against rough sleeping in England and its main obstacle (Dec 2026)",
+     "r": "Package scaling towards C{£874m} to house rough sleepers by Christmas, stalled by a severe shortage of permanent and temporary housing.\n→ Shows that B{emergency social funding} fails without structural reform of B{housing supply} and local council capacity."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-espagnol-1",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://cincodias.elpais.com/companias/2026-12-14/la-audiencia-exige-a-hacienda-devolver-570-millones-a-las-grandes-empresas-por-la-reforma-fiscal-de-aznar.html",
+   "minutes": 3,
+   "titre": "Espagne : la justice contraint le Trésor public à rembourser 570 millions d'euros aux grandes entreprises",
+   "dossier": "devoluciones-fiscales-aznar-espana",
+   "faits": "Selon Cinco Días (El País) du 14 décembre, l'Audiencia Nacional espagnole a rendu en un an une vingtaine de décisions obligeant le ministère des Finances (Hacienda) à restituer plus de 570 millions d'euros à de grandes entreprises. Parmi les groupes bénéficiaires figurent notamment Telefónica, Ferrovial, Abertis, FCC, Iberdrola et la maison mère de Leroy Merlin. Ces contentieux trouvent leur origine dans une réforme fiscale adoptée il y a un quart de siècle sous le gouvernement de José María Aznar, qui permettait aux firmes espagnoles de déduire fiscalement le fonds de commerce lors d'acquisitions à l'étranger. Après l'annulation de ce dispositif par Bruxelles, puis un long bras de fer judiciaire européen et national, l'État a fini par renoncer à contester ces remboursements, dont la facture totale pour le prochain gouvernement pourrait dépasser 1,5 milliard d'euros.",
+   "enjeux": "Cette affaire illustre les risques budgétaires à long terme des **niches fiscales** nationales jugées contraires au droit de l'**Union européenne** sur les aides d'État. La facture de plus de 1,5 milliard d'euros pèsera directement sur le futur gouvernement issu des élections du 29 novembre, réduisant sa marge de manœuvre alors même que la Commission européenne et la Banque d'Espagne exigent un assainissement des comptes publics. Ce dossier relance également le débat espagnol sur l'**équité fiscale** et la contribution réelle des multinationales de l'IBEX 35 par rapport aux PME et aux ménages.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/INJF7WEPC5L2ZAD5GG4E4TNVKY.jpg?auth=991aa11fd6ccc99da8dbd6d5878bb8e3b3088e8ac74eec62b629ec7c274a9ec1",
+    "alt": "Façade du siège du ministère espagnol des Finances à Madrid",
+    "credit": "El País",
+    "source": "https://cincodias.elpais.com/companias/2026-12-14/la-audiencia-exige-a-hacienda-devolver-570-millones-a-las-grandes-empresas-por-la-reforma-fiscal-de-aznar.html"
+   },
+   "vo": {
+    "titre": "La Audiencia exige a Hacienda devolver 570 millones a las grandes empresas por la reforma fiscal de Aznar",
+    "faits": "Según publicó Cinco Días (El País) el 14 de diciembre, la Audiencia Nacional ha dictado en el último año una veintena de sentencias que obligan a Hacienda a devolver más de 570 millones de euros a grandes corporaciones. Entre las compañías favorecidas figuran Telefónica, Ferrovial, Abertis, FCC, Iberdrola y la matriz de Leroy Merlin. El litigio procede de una reforma fiscal aprobada hace veinticinco años bajo el Gobierno de José María Aznar, que permitía a las empresas españolas deducirse el fondo de comercio financiero al adquirir compañías en el extranjero. Tras el varapalo de Bruselas y años de batalla judicial, la Abogacía del Estado ha dado el pulso por perdido y el próximo Ejecutivo heredará una factura total superior a los 1.500 millones de euros.",
+    "enjeux": "Este episodio pone de relieve el coste presupuestario diferido de los **beneficios fiscales** nacionales que chocan con la normativa europea sobre **ayudas de Estado**. El desembolso superior a 1.500 millones de euros mermará el margen fiscal del nuevo Gobierno surgido de las elecciones del 29N en un momento de exigencia de consolidación presupuestaria. Además, reaviva el debate en España sobre la **justicia tributaria** y la carga impositiva efectiva que soportan las multinacionales frente a las pymes y los contribuyentes individuales."
+   },
+   "vocab": [
+    [
+     "Hacienda",
+     "le Trésor public / le fisc espagnol",
+     "Hacienda deberá devolver cientos de millones por sentencia firme."
+    ],
+    [
+     "una sentencia",
+     "un arrêt / une décision de justice",
+     "La sentencia judicial obliga al Estado a compensar a las empresas afectadas."
+    ],
+    [
+     "deducirse",
+     "déduire fiscalement",
+     "Las multinacionales pudieron deducirse la inversión en filiales extranjeras."
+    ],
+    [
+     "un litigio",
+     "un litige / un contentieux",
+     "El litigio fiscal con la Comisión Europea se prolongó durante décadas."
+    ],
+    [
+     "el margen fiscal",
+     "la marge de manœuvre budgétaire",
+     "El pago de intereses reduce el margen fiscal del nuevo Ejecutivo."
+    ],
+    [
+     "dar el pulso por perdido",
+     "jeter l'éponge / abandonner le bras de fer",
+     "La administración dio el pulso por perdido ante los tribunales."
+    ]
+   ],
+   "sujets": [
+    "¿Deben las normas europeas de competencia limitar las políticas fiscales nacionales?",
+    "¿Es justa la fiscalidad de las grandes empresas en España?"
+   ],
+   "anki": [
+    {
+     "q": "Monto exigido al fisco español por la Audiencia Nacional y factura total prevista por la reforma fiscal de Aznar (dic 2026)",
+     "r": "C{570 millones €} en una veintena de fallos recientes, con una factura total superior a C{1.500 millones €}.\n→ Muestra los riesgos presupuestarios de los B{beneficios fiscales} contrarios al derecho europeo sobre ayudas de Estado."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-espagnol-2",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/jubilacion-anticipada-transportistas-afronta-recta-final-in-extremis-huelga-navidad_1_13730208.html",
+   "minutes": 3,
+   "titre": "Espagne : la retraite anticipée des routiers en suspens à l'approche d'une grève à Noël",
+   "dossier": "jubilacion-anticipada-transportistas-espana",
+   "faits": "Comme l'indique elDiario.es le 13 décembre, la Commission d'évaluation de la Sécurité sociale espagnole se réunit le mardi 15 décembre pour décider si les conducteurs routiers de marchandises et de voyageurs peuvent bénéficier de la retraite anticipée pour pénibilité sans décote sur leur pension. Les deux dossiers concernent environ 450 000 conducteurs de poids lourds — dont un tiers d'indépendants — et près de 90 000 chauffeurs de transport de voyageurs. Fait rare en Espagne, cette demande a été déposée conjointement par les syndicats et par des organisations patronales comme la CETM, Fenadismer et CONFEBUS. Toutefois, face aux retards accumulés durant la fin de mandat de la coalition sortante et à l'incertitude sur la décision finale du futur gouvernement, le syndicat CCOO a maintenu un préavis de grève pour les 23 et 24 décembre.",
+   "enjeux": "Ce dossier illustre le débat européen sur la reconnaissance de la **pénibilité au travail** face au recul progressif de l'âge légal de départ à la retraite, qui atteindra 67 ans en Espagne à partir de 2027 pour les carrières incomplètes. Le financement de ces coefficients réducteurs suppose une hausse des **cotisations sociales** pour les entreprises et les travailleurs, expliquant les réticences d'autres secteurs comme le bâtiment. Par ailleurs, la menace d'une grève des transports en pleine période de Noël démontre le poids stratégique de la **logistique** dans l'économie espagnole et la difficulté de clore des réformes sociales en période de transition politique.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/74919e59-cd62-44f9-9b2d-242386ad0753_facebook-aspect-ratio-1200-675_default_0.jpg",
+    "alt": "Camions stationnés lors d'une mobilisation de transporteurs routiers près de Barcelone",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/economia/jubilacion-anticipada-transportistas-afronta-recta-final-in-extremis-huelga-navidad_1_13730208.html"
+   },
+   "vo": {
+    "titre": "La jubilación anticipada de los transportistas afronta su recta final 'in extremis' con una huelga en Navidad",
+    "faits": "Según informó elDiario.es el 13 de diciembre, la Comisión Evaluadora de la Seguridad Social se reúne el martes 15 para dictaminar si los transportistas por carretera pueden acceder a la jubilación anticipada sin recortes por penosidad y peligrosidad. Los dos expedientes afectan a unos 450.000 conductores de mercancías —un tercio de ellos autónomos— y a cerca de 90.000 profesionales del transporte de viajeros. A diferencia de otros sectores, la solicitud fue impulsada conjuntamente por sindicatos y patronales como CETM, Fenadismer y CONFEBUS. Ante la demora acumulada y la incertidumbre política tras el cambio de ciclo gubernamental, CCOO mantiene convocada una huelga para los días 23 y 24 de diciembre.",
+    "enjeux": "El conflicto refleja la tensión entre el endurecimiento de los requisitos de **jubilación** en España y la necesidad de reconocer la **penosidad laboral** en oficios de alto desgaste. Conceder coeficientes reductores implica elevar las **cotizaciones sociales** de empresas y asalariados para preservar el equilibrio del sistema, motivo por el cual otras ramas como la construcción no han alcanzado acuerdos similares. Asimismo, el pulso en vísperas navideñas subraya el poder de presión de un sector logístico clave mientras el país atraviesa un relevo institucional."
+   },
+   "vocab": [
+    [
+     "la jubilación anticipada",
+     "la retraite anticipée",
+     "Los conductores reclaman la jubilación anticipada sin pérdida de poder adquisitivo."
+    ],
+    [
+     "la penosidad",
+     "la pénibilité",
+     "La ley exige informes médicos que acrediten la penosidad del oficio."
+    ],
+    [
+     "las cotizaciones sociales",
+     "les cotisations sociales",
+     "Adelantar el retiro obliga a aumentar las cotizaciones sociales del sector."
+    ],
+    [
+     "el dictamen",
+     "l'avis / le rapport d'expertise",
+     "El dictamen de la comisión técnica es clave para aprobar la reforma."
+    ],
+    [
+     "un trabajador autónomo",
+     "un travailleur indépendant",
+     "Un tercio de los transportistas de mercancías trabaja como autónomo."
+    ],
+    [
+     "convocar una huelga",
+     "appeler à la grève",
+     "Los sindicatos decidieron convocar una huelga ante la falta de garantías."
+    ]
+   ],
+   "sujets": [
+    "¿Cómo conciliar la sostenibilidad financiera de las pensiones con la penosidad de ciertos oficios?",
+    "¿Tienen demasiado peso las huelgas en sectores estratégicos como el transporte?"
+   ],
+   "anki": [
+    {
+     "q": "Número de trabajadores afectados por la solicitud de jubilación anticipada del transporte por carretera en España (dic 2026)",
+     "r": "Unos C{450.000} transportistas de mercancías (un tercio autónomos) y C{90.000} de viajeros, con huelga convocada para el D{23 y 24 de diciembre}.\n→ Ilustra el debate sobre el reconocimiento de la B{penosidad laboral} y su financiación mediante mayores cotizaciones."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-espagnol-3",
+   "matiere": "espagnol",
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/cartera/estados-unidos-amenaza-con-nuevo-arancel-mexico-rechaza-acusacion-por-sobrecapacidad/",
+   "minutes": 3,
+   "titre": "Mexique : Washington menace de nouveaux droits de douane et accuse le pays de « surcapacité »",
+   "dossier": "aranceles-investigacion-ustr-mexico",
+   "faits": "Selon El Universal du 13 décembre, le bureau du Représentant américain au commerce (USTR) a publié un rapport d'enquête de 208 pages accusant le Mexique de soutenir une politique de bas salaires, de surcapacité industrielle et de dépendance excessive aux exportations. Washington estime que la croissance manufacturière mexicaine repose insuffisamment sur sa demande intérieure et ouvre la voie à de nouvelles mesures tarifaires visant notamment les régimes d'incitation à l'exportation comme IMMEX ou PROSEC. Le secrétariat mexicain à l'Économie a fermement rejeté ces critiques, rappelant que le salaire minimum a progressé de 173 % en termes reales depuis 2018 — en incluant la hausse prévue pour 2027 — et que la semaine de travail est progressivement réduite à 40 heures. Les chambres industrielles et agricoles mexicaines dénoncent une vision protectionniste qui ignore l'intégration productive de l'Amérique du Nord.",
+   "enjeux": "Cette offensive commerciale fragilise le modèle mexicain de **nearshoring** et complique l'avenir de l'accord nord-américain **T-MEC** entre les États-Unis, le Mexique et le Canada. En reprochant au Mexique un modèle tiré par les exportations plutôt que par la consommation nationale, Washington applique à son voisin des arguments habituellement réservés à la Chine et tente d'obtenir des concessions industrielles et salariales. Pourtant, les chaînes de valeur nord-américaines reposent sur une **production partagée** où des intrants américains sont assemblés au Mexique avant d'être réexportés, si bien que de nouveaux droits de douane renchériraient les prix des deux côtés du Río Bravo.",
+   "image": {
+    "url": "https://www.eluniversal.com.mx/resizer/v2/IGYXMEHVJ5B2BMPYRXJX3DUUPU.jpg?auth=0b67e1135e75cf37b99864d07b41ff8223d4902da62dc2c91f7a17bf46625f20",
+    "alt": "Porte-conteneurs et infrastructures portuaires illustrant le commerce international du Mexique",
+    "credit": "El Universal",
+    "source": "https://www.eluniversal.com.mx/cartera/estados-unidos-amenaza-con-nuevo-arancel-mexico-rechaza-acusacion-por-sobrecapacidad/"
+   },
+   "vo": {
+    "titre": "Estados Unidos amenaza con nuevo arancel; México rechaza acusación por sobrecapacidad",
+    "faits": "Según publicó El Universal el 13 de diciembre, la Representación Comercial de Estados Unidos (USTR) difundió una investigación de 208 páginas en la que acusa a México de impulsar una política de bajos salarios, exceso de capacidad productiva y crecimiento basado exclusivamente en las exportaciones. El informe cuestiona programas industriales y fiscales como IMMEX o PROSEC y abre la puerta a posibles aranceles punitivos contra las manufacturas mexicanas. La Secretaría de Economía rechazó los señalamientos y destacó que el salario mínimo ha crecido un 173 % en términos reales desde 2018, sumado a la reducción gradual de la jornada laboral a 40 horas semanales. Por su parte, las patronales industriales y agrícolas advirtieron de que una visión proteccionista dañaría una plataforma productiva compartida.",
+    "enjeux": "Esta ofensiva comercial pone a prueba el modelo mexicano de **relocalización cercana (nearshoring)** y anticipa tensiones crecientes en la revisión del **T-MEC**. Al acusar a México de no contribuir suficientemente a la demanda global y aprovechar los mercados importadores estadounidenses, Washington emplea contra su principal socio una retórica similar a la dirigida contra China. Sin embargo, dado que la industria norteamericana funciona bajo esquemas de **producción compartida**, nuevos aranceles elevarían los costes para las propias empresas y consumidores de Estados Unidos."
+   },
+   "vocab": [
+    [
+     "un arancel",
+     "un droit de douane",
+     "El sector exportador teme que un nuevo arancel frene la inversión extranjera."
+    ],
+    [
+     "la sobrecapacidad",
+     "la surcapacité",
+     "Washington acusa a varios países exportadores de fomentar la sobrecapacidad industrial."
+    ],
+    [
+     "la producción compartida",
+     "la production partagée",
+     "El sector automotriz de América del Norte opera bajo un modelo de producción compartida."
+    ],
+    [
+     "la demanda interna",
+     "la demande intérieure",
+     "El informe critica que México no impulse lo suficiente su demanda interna."
+    ],
+    [
+     "en términos reales",
+     "en termes réels (corrigé de l'inflation)",
+     "El poder adquisitivo del salario mínimo subió notablemente en términos reales."
+    ],
+    [
+     "rechazar una acusación",
+     "rejeter une accusation",
+     "El Gobierno rechazó la acusación de competencia desleal."
+    ]
+   ],
+   "sujets": [
+    "¿Está amenazado el modelo exportador mexicano por el giro proteccionista de Estados Unidos?",
+    "¿Hasta qué punto la integración productiva del T-MEC protege a México frente a las sanciones comerciales?"
+   ],
+   "anki": [
+    {
+     "q": "Argumento de México frente a la acusación estadounidense de competir mediante bajos salarios (dic 2026)",
+     "r": "El salario mínimo mexicano ha aumentado un C{173 %} en términos reales desde D{2018} y avanza la jornada de C{40 horas}.\n→ Muestra la defensa de México ante la amenaza arancelaria de la USTR sobre su modelo de B{producción compartida} en el T-MEC."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-espagnol-4",
+   "matiere": "espagnol",
+   "source": "Clarín",
+   "url": "https://www.clarin.com/mundo/brasil-desempolva-proyecto-faraonico-tren-alta-velocidad-san-pablo-rio-janeiro_0_AXvqWwUT72.html",
+   "minutes": 3,
+   "titre": "Brésil : Brasilia relance le projet de train à grande vitesse entre São Paulo et Rio de Janeiro",
+   "dossier": "tren-alta-velocidad-brasil",
+   "faits": "Selon Clarín du 13 décembre, le gouvernement brésilien relance son projet emblématique et longtemps ajourné de ligne ferroviaire à grande vitesse reliant São Paulo à Rio de Janeiro. Long d'environ 417 à 470 kilomètres, ce corridor doit ramener le temps de trajet entre le cœur financier du pays et sa métropole touristique à environ une heure quarante-cinq. Le coût de l'ouvrage étant estimé autour de 12 milliards de dollars, Brasilia — notamment sous l'impulsion du vice-président Geraldo Alckmin — et l'opérateur autorisé TAV Brasil cherchent des partenaires industriels et financiers européens. Des groupes allemands, italiens, espagnols et autrichiens comme Siemens, Ferrovie dello Stato, Webuild, Copasa ou Voestalpine participent ainsi aux discussions. S'il aboutit dans la prochaine décennie, ce projet deviendrait le premier train à grande vitesse d'Amérique du Sud.",
+   "enjeux": "Ce projet illustre le défi historique des **infrastructures de transport** en Amérique latine, où le déficit logistique et l'absence de réseau ferroviaire moderne pour les voyageurs freinent la productivité et l'intégration territoriale. En privilégiant un modèle de **concession et de partenariat privé** plutôt qu'un financement exclusivement public, le Brésil cherche à attirer des technologies européennes face à la concurrence croissante des groupes chinois dans les infrastructures sud-américaines. L'ampleur de l'investissement — 12 milliards de dollars — et les précédents d'ajournement rappellent toutefois les obstacles financiers et environnementaux propres aux grands chantiers sur le continent.",
+   "image": {
+    "url": "https://www.clarin.com/images/2026/12/13/_uzFW2-Nk_2000x1500__1.jpg",
+    "alt": "Train à grande vitesse illustrant le projet ferroviaire entre São Paulo et Rio de Janeiro",
+    "credit": "Clarín",
+    "source": "https://www.clarin.com/mundo/brasil-desempolva-proyecto-faraonico-tren-alta-velocidad-san-pablo-rio-janeiro_0_AXvqWwUT72.html"
+   },
+   "vo": {
+    "titre": "Brasil desempolva su proyecto faraónico: el tren de alta velocidad entre San Pablo y Río de Janeiro",
+    "faits": "Según informó Clarín el 13 de diciembre, Brasil vuelve a impulsar su ambicioso y postergado proyecto de tren de alta velocidad (TAV) para unir las ciudades de San Pablo y Río de Janeiro. El trazado, de unos 417 a 470 kilómetros, permitiría enlazar el principal centro financiero del país con la capital turística en aproximadamente una hora y cuarenta y cinco minutos. Ante un presupuesto estimado en unos 12.000 millones de dólares, las autoridades brasileñas —con el impulso del vicepresidente Geraldo Alckmin— y la firma privada autorizada TAV Brasil negocian alianzas con grupos ferroviarios europeos de Alemania, Italia, España y Austria, entre ellos Siemens, Ferrovie dello Stato, Webuild y Copasa. De materializarse en la próxima década, sería la primera línea de alta velocidad de Sudamérica.",
+    "enjeux": "El relanzamiento pone de relieve el histórico **déficit de infraestructuras** en América Latina, cuya falta de conectividad ferroviaria limita la competitividad económica y la transición hacia un transporte menos contaminante. Al apostar por un régimen de **autorización privada** y buscar socios tecnológicos europeos, Brasil pretende captar inversión extranjera en un terreno disputado también por China. No obstante, el elevado coste del corredor y los retrasos acumulados desde hace años reflejan las dificultades de financiación y ejecución de las grandes obras públicas en la región."
+   },
+   "vocab": [
+    [
+     "desempolvar un proyecto",
+     "ressortir un projet des tiroirs",
+     "El ministerio decidió desempolvar un proyecto ferroviario archivado hace años."
+    ],
+    [
+     "el tren de alta velocidad",
+     "le train à grande vitesse (TGV)",
+     "El tren de alta velocidad reduciría drásticamente los vuelos entre ambas urbes."
+    ],
+    [
+     "el déficit de infraestructuras",
+     "le déficit d'infrastructures",
+     "El déficit de infraestructuras encarece la logística en toda América Latina."
+    ],
+    [
+     "postergado",
+     "ajourné / repoussé",
+     "El plan fue postergado varias veces por falta de rentabilidad."
+    ],
+    [
+     "una alianza estratégica",
+     "une alliance stratégique",
+     "Las empresas europeas buscan forjar una alianza estratégica en Brasil."
+    ],
+    [
+     "enlazar dos ciudades",
+     "relier deux villes",
+     "La nueva línea permitirá enlazar dos ciudades separadas por más de 400 kilómetros."
+    ]
+   ],
+   "sujets": [
+    "¿Son las grandes infraestructuras ferroviarias una prioridad realista para el desarrollo de América Latina?",
+    "¿Qué papel desempeñan las empresas europeas frente a China en las infraestructuras latinoamericanas?"
+   ],
+   "anki": [
+    {
+     "q": "Coste estimado y ciudades conectadas por el proyecto sudamericano de tren de alta velocidad relanzado por Brasil (dic 2026)",
+     "r": "Unos C{12.000 millones de dólares} para unir B{San Pablo} y B{Río de Janeiro} en unos 105 minutos.\n→ Ilustra el reto de financiar grandes B{infraestructuras} mediante socios privados europeos en América Latina."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-espagnol-5",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html",
+   "minutes": 3,
+   "titre": "Diplomatie : le nouveau gouvernement israélien va rétablir ses ambassades en Espagne et en Irlande",
+   "dossier": "relaciones-espana-israel",
+   "faits": "Selon elDiario.es du 13 décembre, le nouveau ministre israélien des Affaires étrangères, Yair Lapid, a annoncé lors de sa prise de fonctions que son pays renverrait son ambassadrice à Madrid et rouvrirait son ambassade en Irlande. Le précédent gouvernement dirigé par Benyamin Nétanyahou avait rappelé son ambassadrice d'Espagne en 2023 avant que Madrid et Dublin ne reconnaissent officiellement l'État de Palestine en 2024. Tout en critiquant vivement les positions passées des gouvernements espagnol et irlandais, Lapid a affirmé que la politique de boycott prenait fin et qu'Israël entendait résoudre les différends par le dialogue. Le nouveau gouvernement mené par Gadi Eisenkot a également annoncé la création d'une commission d'enquête sur le 7 octobre et un durcissement contre les violences de colons en Cisjordanie, tout en écartant la création d'un État palestinien à court terme.",
+   "enjeux": "Ce geste marque un tournant diplomatique majeur après la grave crise entre Israël et plusieurs capitales européennes déclenchée par la guerre à Gaza. Sous Pedro Sánchez, l'Espagne avait adopté l'une des positions les plus critiques de l'Union européenne envers Nétanyahou, assumant un rôle moteur dans la reconnaissance de la Palestine aux côtés de l'Irlande et de la Norvège. Cette normalisation annoncée intervient toutefois alors que l'Espagne change de cycle politique après la victoire du Parti populaire aux législatives du 29 novembre, ouvrant une nouvelle phase pour la **politique étrangère** de Madrid et la **cohésion diplomatique** de l'Union européenne au Proche-Orient.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/c4166f72-d25b-4f9e-8b07-3272e64c1089_facebook-aspect-ratio-1200-675_default_0_x1414y585.jpg",
+    "alt": "Le nouveau Premier ministre israélien Gadi Eisenkot devant le Parlement à Jérusalén",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html"
+   },
+   "vo": {
+    "titre": "El nuevo Gobierno de Israel anuncia que devolverá a su embajadora a España y que reabrirá su delegación en Irlanda",
+    "faits": "Según informó elDiario.es el 13 de diciembre, el nuevo ministro israelí de Asuntos Exteriores, Yair Lapid, anunció en el traspaso de cartera que Israel devolverá a su embajadora a Madrid y reabrirá su embajada en Irlanda. El anterior Ejecutivo de Benjamín Netanyahu había retirado a su representante de España en 2023 y endurecido la ruptura tras el reconocimiento del Estado palestino por parte de Madrid y Dublín. Aunque Lapid reprochó con dureza las críticas recibidas de ambos gobiernos europeos, subrayó que termina la política de boicots diplomáticos y apostó por recomponer los lazos. El nuevo gabinete encabezado por Gadi Eisenkot prometió también investigar los fallos del 7 de octubre y frenar la violencia en Cisjordania, aunque descartó un Estado palestino en los próximos años.",
+    "enjeux": "El anuncio abre una nueva etapa en las **relaciones diplomáticas** entre Israel y la Unión Europea tras la ruptura provocada por la guerra en Gaza. España se había situado como uno de los países europeos más activos en la defensa del derecho internacional y en el reconocimiento de Palestina junto con Irlanda. Este giro hacia la **normalización** coincide además con el cambio de ciclo político en Madrid tras las elecciones del 29N, lo que reconfigurará la proyección exterior española en Oriente Próximo y dentro de la diplomacia comunitaria."
+   },
+   "vocab": [
+    [
+     "el traspaso de cartera",
+     "la passation de pouvoir ministérielle",
+     "El nuevo ministro fijó sus prioridades durante el traspaso de cartera."
+    ],
+    [
+     "la delegación diplomática",
+     "la représentation diplomatique",
+     "El cierre de la delegación diplomática agravó el aislamiento del país."
+    ],
+    [
+     "recomponer los lazos",
+     "renouer / rétablir les liens",
+     "Ambos países buscan recomponer los lazos tras dos años de tensión."
+    ],
+    [
+     "el reconocimiento de un Estado",
+     "la reconnaissance d'un État",
+     "El reconocimiento del Estado palestino dividió a los socios de la UE."
+    ],
+    [
+     "los diferendos",
+     "les différends",
+     "La diplomacia exige dialogar para resolver los diferendos bilaterales."
+    ],
+    [
+     "la proyección exterior",
+     "le rayonnement / la politique extérieure",
+     "La postura sobre Gaza marcó la proyección exterior del Gobierno español."
+    ]
+   ],
+   "sujets": [
+    "¿Ha logrado España reforzar su peso diplomático en Europa a raíz de su postura sobre Gaza?",
+    "¿Puede la Unión Europea hablar con una sola voz en política exterior?"
+   ],
+   "anki": [
+    {
+     "q": "Decisión diplomática anunciada por el nuevo canciller israelí Yair Lapid respecto a España e Irlanda (dic 2026)",
+     "r": "Devolver a su embajadora a B{Madrid} y reabrir la embajada en B{Irlanda}, poniendo fin a la crisis iniciada en D{2023-2024}.\n→ Marca un giro en las relaciones entre B{Israel} y la UE coincidiendo con el cambio político en España."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El País",
+   "url": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html",
+   "minutes": 3,
+   "titre": "Culture : « El cant dels ocells », le chant d'exil par lequel Pau Casals réclamait paix et liberté",
+   "dossier": "pau-casals-150-aniversario",
+   "faits": "Le 14 décembre, à l'approche du 150e anniversaire de la naissance du violoncelliste et compositeur catalan Pau Casals (né à El Vendrell le 29 décembre 1876), El País revient sur l'histoire de son interprétation mythique de « El cant dels ocells » (« Le chant des oiseaux »). Ce chant de Noël traditionnel catalan, d'auteur anonyme, fut transformé par Casals en hymne universel contre la dictature franquiste durant son exil français. En 1941, deux ans après avoir quitté l'Espagne à l'issue de la guerre civile, le musicien répéta cette mélodie apprise de sa mère pour un concert de bienfaisance à Prades et fit pleurer les réfugiés espagnols présents. Dès lors, il joua systématiquement ce morceau lors de ses concerts internationaux et jusque devant l'Assemblée générale de l'ONU, rôle auquel rendent hommage plusieurs célébrations fin décembre 2026 au Palau de la Música Catalana et à L'Auditori de Barcelone.",
+   "enjeux": "Au-delà de la virtuosité musicale, la trajectoire de Pau Casals incarne la puissance politique de la **culture en exil** et la fracture durable laissée par la **guerre civile espagnole** et le franquisme. En refusant de se produire dans les pays qui reconnaissaient la dictature de Franco tout en portant une mélodie populaire catalane sur les scènes mondiales, Casals a fait de l'identité catalane et du pacifisme un patrimoine universel. Ce 150e anniversaire rappelle combien la **mémoire historique** et la diversité culturelle des langues d'Espagne demeurent des marqueurs essentiels de la société espagnole contemporaine.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/4HI5W4EXBBGV7NFGGIWVVR4PCM.jpg?auth=78a559813e25591af6222934a7ffafa5ec908b7fd34836ee80d10b24d944f567",
+    "alt": "Le violoncelliste et compositeur catalan Pau Casals jouant de son instrument",
+    "credit": "El País",
+    "source": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html"
+   },
+   "vo": {
+    "titre": "La música de Navidad con la que Pau Casals pidió paz y libertad desde el exilio",
+    "faits": "El 14 de diciembre, en vísperas del 150.º aniversario del nacimiento del violonchelista y director Pau Casals (nacido en El Vendrell el 29 de diciembre de 1876), El País recuerda la historia de «El cant dels ocells». Este villancico popular catalán, de autor anónimo, se convirtió gracias a Casals en un símbolo mundial de resistencia frente al franquismo desde su exilio en Francia. En 1941, durante un ensayo para un concierto benéfico en Prades tras huir de la Guerra Civil, comenzó a tocar la melodía que le cantaba su madre y conmovió hasta las lágrimas a los refugiados republicanos. Desde entonces, interpretó la pieza en sus conciertos internacionales y ante las Naciones Unidas, legado que conmemoran este diciembre el Palau de la Música Catalana y L'Auditori de Barcelona.",
+    "enjeux": "La figura de Pau Casals encarna la fuerza moral de la **cultura española en el exilio** y la huella profunda de la **Guerra Civil** y la dictadura en la identidad contemporánea del país. Al negarse a actuar en Estados que legitimaban al régimen de Franco mientras difundía una canción tradicional catalana por el mundo, Casals unió el arraigo local con un **humanismo universal**. Este sesquicentenario subraya cómo la música, la lengua y la memoria democrática siguen dialogando en la España actual."
+   },
+   "vocab": [
+    [
+     "un villancico",
+     "un chant de Noël traditionnel",
+     "El cant dels ocells pasó de ser un villancico popular a un himno por la paz."
+    ],
+    [
+     "el exilio",
+     "l'exil",
+     "Numerosos intelectuales y artistas españoles crearon lo mejor de su obra desde el exilio."
+    ],
+    [
+     "el violonchelista",
+     "le violoncelliste",
+     "Pau Casals revolucionó la técnica moderna del violonchelo en el siglo XX."
+    ],
+    [
+     "conmemorar un aniversario",
+     "commémorer un anniversaire",
+     "Barcelona organiza conciertos especiales para conmemorar el 150.º aniversario del músico."
+    ],
+    [
+     "el arraigo",
+     "l'enracinement",
+     "Su música combina un profundo arraigo catalán con una vocación universal."
+    ],
+    [
+     "el legado",
+     "l'héritage / le legs",
+     "El legado ético de Casals sigue inspirando a jóvenes intérpretes."
+    ]
+   ],
+   "reperes": [
+    [
+     "L'exil culturel républicain (1939)",
+     "À la chute de la République espagnole, des centaines de milliers d'Espagnols, dont Pau Casals, Joan Miró, Luis Buñuel ou Antonio Machado, fuient en France et en Amérique latine."
+    ],
+    [
+     "Le Festival de Prades (1950)",
+     "Exilé dans les Pyrénées-Orientales, Casals crée ce festival pour marquer le bicentenaire de Jean-Sébastien Bach tout en refusant de jouer dans les pays complices de Franco."
+    ],
+    [
+     "Le discours à l'ONU (1971)",
+     "À 94 ans, Casals reçoit la Médaille de la Paix des Nations unies et prononce son célèbre discours en anglais (« I am a Catalan ») avant d'interpréter El cant dels ocells."
+    ],
+    [
+     "Les Suites pour violoncelle de Bach",
+     "À 13 ans, Casals redécouvre chez un bouquiniste de Barcelone les six Suites de Bach, jusqu'alors traitées comme de simples exercices, et en fait des chefs-d'œuvre du répertoire."
+    ]
+   ],
+   "entretien": "En entretien de personnalité, vous pouvez amener ce sujet en évoquant un voyage en Catalogne ou à Barcelone — par exemple devant la façade moderniste du Palau de la Música Catalana — et le 150e anniversaire de Pau Casals célébré en cette fin décembre 2026. Vous pouvez défendre l'idée qu'un artiste engagé peut avoir un impact politique plus durable par la fidélité à ses principes que par des déclarations partisanes, comme Casals lorsqu'il transforma un simple chant de Noël catalan en hymne mondial pour la liberté. Faites le lien avec votre propre goût pour le voyage, la création artistique et ce qui fait l'âme d'un territoire au-delà des clichés touristiques. Si le jury vous relance en demandant si un artiste doit boycotter certains pays pour des raisons politiques, répondez qu'à vos yeux le boycott a du sens lorsqu'il reste cohérent avec une démarche personnelle exigeante, mais que la culture demeure aussi un pont irremplaçable pour faire entendre les peuples opprimés.",
+   "sujets": [
+    "¿Puede la música convertirse en una forma eficaz de resistencia política?",
+    "¿Qué papel desempeñó el exilio republicano en la proyección internacional de la cultura española?"
+   ],
+   "anki": [
+    {
+     "q": "Pieza tradicional catalana convertida por Pau Casals en himno de paz desde su exilio (1941) y efeméride de dic 2026",
+     "r": "O{El cant dels ocells}, interpretado desde D{1941} en Prades y ante la ONU, en vísperas del C{150.º aniversario} de su nacimiento (D{29 de diciembre de 1876}).\n→ Simboliza el compromiso ético de la B{cultura en el exilio} frente al franquismo y el valor universal de las tradiciones locales."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "« Américains et Européens commettent une grave erreur en voulant éliminer les déficits commerciaux bilatéraux, ça n'a aucun sens »",
+   "url": "https://www.lesechos.fr/monde/enjeux-internationaux/americains-et-europeens-commettent-une-grave-erreur-en-voulant-eliminer-les-deficits-commerciaux-bilateraux-ca-na-aucun-sens-2267632",
+   "pourquoi": "L'ancien chef économiste du FMI Pierre-Olivier Gourinchas démonte l'obsession mercantiliste des **balances commerciales bilatérales** et rappelle les dangers d'une fragmentation **protectionniste** de l'économie mondiale."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Pourquoi Arkema mise sur la R&D en France pour gagner la guerre des batteries",
+   "url": "https://www.lesechos.fr/industrie-services/energie-environnement/pourquoi-arkema-mise-sur-la-rd-en-france-pour-gagner-la-guerre-des-batteries-2267661",
+   "pourquoi": "Un cas concret de **réindustrialisation par la montée en gamme** et d'ancrage de la **R&D** en France alors que la production de cellules reste dominée par les acteurs chinois."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Présidentielle 2027 : pourquoi la France de Marine Le Pen ne serait pas l'Italie de Giorgia Meloni",
+   "url": "https://www.lesechos.fr/idees-debats/editos-analyses/presidentielle-2027-pourquoi-la-france-de-marine-le-pen-ne-serait-pas-litalie-de-giorgia-meloni-2267666",
+   "pourquoi": "Une analyse comparative des **institutions** (régime parlementaire de coalition contre Ve République présidentielle) et du rapport à la contrainte européenne et financière entre Rome et Paris."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/le-maroc-et-la-tunisie-victimes-collaterales-de-la-loi-sur-le-made-in-europe-dans-le-secteur-automobile_6821521_3212.html",
+   "pourquoi": "Illustre les effets externes d'une **politique industrielle européenne** protectionniste sur les pays voisins intégrés aux **chaînes de valeur régionales**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« Se préoccuper du patrimoine des enfants dès leur naissance traduit les doutes de nos sociétés sur leur capacité à assurer la prospérité des générations futures »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/14/se-preoccuper-du-patrimoine-des-enfants-des-leur-naissance-traduit-les-doutes-de-nos-societes-sur-leur-capacite-a-assurer-la-prosperite-des-generations-futures_6821516_3232.html",
+   "pourquoi": "Éclaire le retour d'une **société patrimoniale**, la transmission intergénérationnelle et l'angoisse du **déclassement** dans les économies développées."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Présidentielle 2027 : « L’Etat français a été conçu pour être placé au-dessus et en dehors de la société »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/13/presidentielle-2027-l-etat-francais-a-ete-concu-pour-etre-place-au-dessus-et-en-dehors-de-la-societe_6821383_3232.html",
+   "pourquoi": "Une mise en perspective historique du **rôle de l'État** et de la **centralisation administrative** en France au cœur des débats économiques de la campagne 2027."
+  }
+ ]
+}
