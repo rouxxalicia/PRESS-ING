@@ -16336,6 +16336,424 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fear-of-floating-calvo-reinhart",
+      "nom": "Peur du flottement (Fear of Floating)",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "2002",
+      "auteur": "Guillermo Calvo et Carmen Reinhart",
+      "accroche": "De nombreux pays officiellement en régime de change flottant interviennent en réalité sur leurs réserves et leurs taux pour stabiliser leur monnaie face au dollar.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Guillermo Calvo** et **Carmen Reinhart**, « *Fear of Floating* » (*Quarterly Journal of Economics*, 2002).",
+            "Après les crises de change des années 1990 (Mexique 1994, Asie 1997, Russie 1998, Brésil 1999), de nombreux pays émergents abandonnent officiellement les changes fixes pour adopter le **change flottant**. Selon la théorie classique (Milton Friedman, 1953) et le **triangle d'incompatibilité de Mundell** (1961), le flottement doit absorber les chocs externes et restaurer l'autonomie monétaire. Or Calvo et Reinhart observent que ces pays continuent en pratique d'empêcher leur monnaie de flotter librement."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un choc externe (remontée des taux de la **Réserve fédérale**, hausse du dollar, fuite des capitaux) exerce une pression à la **dépréciation** sur les monnaies émergentes.",
+            "Laisser la devise chuter ferait flamber l'inflation importée et gonflerait le coût en monnaie locale des dettes libellées en dollars (**péché originel**).",
+            "Pour éviter ce choc de bilan et préserver la crédibilité anti-inflationniste, la banque centrale vend ses **réserves de change** et relève ses **taux d'intérêt**, même en pleine récession."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Il existe un écart majeur entre le **régime de change de jure** (déclaré au FMI) et le **régime de change de facto**. Dans un système monétaire international dominé par le dollar, la liberté formelle du flottement ne garantit pas l'autonomie de la politique monétaire des économies émergentes : la hausse du dollar ou des taux américains les contraint souvent à mener des politiques **procycliques** qui aggravent le ralentissement intérieur."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le péché originel (Eichengreen et Hausmann, 1999)",
+              "d": "L'incapacité des pays émergents à emprunter à long terme dans leur propre monnaie crée un **déséquilibre de devises** dans les bilans en cas de dépréciation."
+            },
+            {
+              "t": "Le dilemme plutôt que le trilemme (Hélène Rey, 2013)",
+              "d": "Avec la libre circulation des capitaux, le cycle financier mondial dicté par la Fed réduit le **trilemme de Mundell** à un dilemme : autonomie monétaire ou ouverture financière."
+            },
+            {
+              "t": "Le flottement dirigé (managed floating)",
+              "d": "Politique consistant à accumuler d'importantes **réserves de change** en période favorable pour amortir les chocs sans défendre une parité officielle rigide."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La peur du flottement n'est pas universelle ni immuable : à partir des années 2000, plusieurs grands émergents ont développé des marchés obligataires en **monnaie locale**, adopté des régimes de **ciblage d'inflation** crédibles et accumulé d'importantes réserves, ce qui a réduit leur vulnérabilité sans pour autant supprimer l'influence du dollar."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'appréciation du dollar et la Fed",
+              "d": "Quand la Fed maintient des taux élevés, les sorties de capitaux forcent les banques centrales émergentes à défendre leur devise."
+            },
+            {
+              "t": "La crise asiatique de 1997",
+              "d": "La chute brutale des monnaies (baht, won, rupiah) a provoqué des faillites en chaîne à cause des dettes bancaires et privées en dollars."
+            },
+            {
+              "t": "Le flottement du peso argentin",
+              "d": "L'Argentine et le FMI arbitrent sans cesse entre flexibilité du change et crainte d'une poussée inflationniste et de défiance financière."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Barry Eichengreen et Ricardo Hausmann (1999)",
+              "idee": "le péché originel explique pourquoi la dépréciation fragilise les bilans en devises"
+            },
+            {
+              "sens": "=",
+              "nom": "Hélène Rey (2013)",
+              "idee": "le cycle financier mondial empêche le change flottant d'assurer l'autonomie monétaire"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1953)",
+              "idee": "le change flottant permet en théorie un ajustement fluide et autonome aux chocs"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Mundell (1961)",
+              "idee": "dans le triangle d'incompatibilité, le flottement libère la politique monétaire nationale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insiders-outsiders-lindbeck-snower",
+      "nom": "Modèle insiders-outsiders",
+      "categorie": "politiques",
+      "type": "Modèle",
+      "annee": "1988",
+      "auteur": "Assar Lindbeck et Dennis Snower",
+      "accroche": "Les salariés déjà en poste (insiders) disposent d'un pouvoir de négociation qui maintient les salaires au-dessus du niveau d'équilibre et tient les chômeurs (outsiders) à l'écart de l'emploi.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Assar Lindbeck** et **Dennis Snower**, *The Insider-Outsider Theory of Employment and Unemployment* (1988).",
+            "Ce modèle s'inscrit dans la **nouvelle économie keynésienne**, qui cherche des fondements microéconomiques au **chômage involontaire** et à la rigidité des salaires réels. Pour les économistes classiques, un chômeur devrait pouvoir se faire embaucher en acceptant un salaire légèrement inférieur ; Lindbeck et Snower expliquent pourquoi cette concurrence par les salaires ne fonctionne pas."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Remplacer un salarié en poste (**insider**) par un chômeur (**outsider**) coûte cher à l'entreprise : coûts d'embauche, de formation, d'indemnités de licenciement et risque de mauvaise coopération de l'équipe en place.",
+            "Cette rente donne aux *insiders* (et aux syndicats qui les représentent) un **pouvoir de marché** : ils négocient les salaires pour défendre leur propre revenu et leur emploi.",
+            "Les salaires restent ainsi supérieurs au niveau d'équilibre du marché, ce qui rationne l'embauche et maintient les *outsiders* (jeunes, chômeurs de longue durée, travailleurs précaires) hors de l'emploi stable."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le chômage peut persister à un niveau élevé même sans salaire minimum légal, à cause de la **segmentation du marché du travail** entre salariés protégés et travailleurs en marge. Le modèle éclaire ainsi la **dualité** entre contrats stables (CDI) et emplois précaires (CDD, intérim), ainsi que la difficulté des jeunes à accéder au premier emploi stable."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'effet d'hystérèse (Blanchard et Summers, 1986)",
+              "d": "Après une récession, les chômeurs sortent du groupe des *insiders* ; ceux qui restent en poste négocient des salaires empêchant leur réembauche, pérennisant le chômage."
+            },
+            {
+              "t": "La segmentation primaire / secondaire (Doeringer et Piore, 1971)",
+              "d": "Le marché du travail se scinde en un secteur **primaire** (stabilité, carrières, bons salaires) et un secteur **secondaire** (précarité, rotation rapide)."
+            },
+            {
+              "t": "Le contrat unique (Cahuc et Kramarz, 2004)",
+              "d": "Proposition visant à supprimer la frontière entre CDD et CDI en instaurant des droits progressifs selon l'ancienneté pour réduire le dualisme."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose que le frein principal à l'embauche réside dans le pouvoir des *insiders* et les coûts de licenciement. Or de nombreux économistes soulignent que la persistance du chômage tient aussi à l'insuffisance de la **demande effective** (Keynes), au manque de qualifications adaptées ou au coût des cotisations sociales sur les bas salaires, et que la flexibilisation des contrats ne garantit pas à elle seule la création d'emplois durables."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le débat sur le contrat de travail unique",
+              "d": "Relancé régulièrement en France pour réduire la fracture entre CDI (83 % des salariés privés) et CDD courts occupés par les jeunes."
+            },
+            {
+              "t": "Les ordonnances travail de 2017 en France",
+              "d": "Plafonnement du barème prud'homal pour réduire l'incertitude liée aux coûts de séparation et encourager les embauches."
+            },
+            {
+              "t": "Le chômage de longue durée en Europe",
+              "d": "Dans les années 1980-1990, la modération salariale a été freinée par les salariés protégés alors même que le chômage grimpait."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Olivier Blanchard et Lawrence Summers (1986)",
+              "idee": "les insiders expliquent l'effet d'hystérèse du chômage européen"
+            },
+            {
+              "sens": "=",
+              "nom": "George Akerlof et Janet Yellen (1986)",
+              "idee": "le salaire d'efficience maintient lui aussi les salaires au-dessus du niveau d'équilibre"
+            },
+            {
+              "sens": "=",
+              "nom": "Milton Friedman (1968)",
+              "idee": "les rigidités institutionnelles du marché du travail entretiennent le chômage naturel"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "le chômage involontaire vient d'une insuffisance de la demande effective, non des salaires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modele-mundell-fleming",
+      "nom": "Modèle Mundell-Fleming et triangle d'incompatibilité",
+      "categorie": "monnaie",
+      "type": "Modèle",
+      "annee": "1962-1963",
+      "auteur": "Robert Mundell et Marcus Fleming",
+      "accroche": "En économie ouverte avec libre circulation des capitaux, un pays ne peut pas concilier taux de change fixe et autonomie de sa politique monétaire : c'est le triangle d'incompatibilité.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Marcus Fleming** (*« Domestic Financial Policies under Fixed and under Floating Exchange Rates »*, 1962) et **Robert Mundell** (*« Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates »*, 1963) étendent le modèle keynésien **IS-LM** à une économie ouverte via la courbe **BP** (équilibre de la balance des paiements).",
+            "À la sortie du système de **Bretton Woods**, où la mobilité internationale des capitaux renaît progressivement, leur modèle montre comment le **régime de change** (fixe ou flottant) détermine l'efficacité respective de la politique monétaire et de la politique budgétaire."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un État vise trois objectifs : la **stabilité du taux de change** (change fixe), la **libre circulation des capitaux** et une **politique monétaire autonome** (fixer ses taux d'intérêt selon sa conjoncture).",
+            "En **change fixe** avec capitaux mobiles, si la banque centrale baisse ses taux pour relancer l'activité, les capitaux fuient vers l'étranger ; pour défendre la parité, elle doit vendre ses réserves de change et remonter ses taux, ce qui annule la relance monétaire (seule la politique **budgétaire** reste efficace).",
+            "En **change flottant** avec capitaux mobiles, la banque centrale garde son **autonomie** : une hausse des taux attire les capitaux et apprécie la monnaie, tandis qu'une baisse déprécie le change et stimule les exportations ; en revanche, une relance budgétaire tend à apprécier la devise et évince les exportations."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Ce modèle éclaire la **contrainte externe** qui pèse sur toute politique économique et explique le **triangle d'incompatibilité** (ou trilemme de Mundell) : il est impossible de combiner durablement change fixe, mobilité parfaite des capitaux et autonomie monétaire.",
+            "Il permet de justifier pourquoi des pays comme le Royaume-Uni, l'Australie ou le Japon privilégient un **change flottant** afin de conserver la maîtrise de leurs taux directeurs face à l'inflation, et pourquoi la **zone euro** a dû renoncer aux politiques monétaires nationales pour éliminer le risque de change."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La peur du flottement (Calvo et Reinhart, 2002)",
+              "d": "Même en régime officiellement flottant, beaucoup de banques centrales interviennent pour éviter des variations de change déstabilisatrices."
+            },
+            {
+              "t": "Le dilemme d'Hélène Rey (2013)",
+              "d": "Avec la **globalisation financière**, même un change flottant ne garantit plus l'autonomie monétaire face au cycle financier mondial dicté par la Fed."
+            },
+            {
+              "t": "Les zones monétaires optimales (Mundell, 1961)",
+              "d": "Sans autonomie monétaire ni change flottant, une union monétaire requiert une forte mobilité du travail ou des transferts budgétaires."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose des prix rigides à court terme, raisonne à **anticipations de change fixes** et néglige les **effets de bilan** : dans les pays émergents endettés en dollars (**péché originel**), une dépréciation du change ne relance pas toujours l'activité car elle gonfle la valeur réelle de la dette en devises et fragilise les banques."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La création de l'euro (1999)",
+              "d": "L'Europe choisit les changes irrévocablement fixes et la liberté des capitaux, en transférant la souveraineté monétaire à la BCE."
+            },
+            {
+              "t": "Le modèle chinois",
+              "d": "Pékin préserve un change administré et une politique monétaire autonome en maintenant un **contrôle des capitaux**."
+            },
+            {
+              "t": "La Banque de réserve d'Australie",
+              "d": "Le change flottant permet à la RBA de relever ses taux contre l'inflation tout en gérant des réserves de devises liquides."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1923)",
+              "idee": "la parité des taux d'intérêt relie les écarts de rendement aux mouvements attendus du change"
+            },
+            {
+              "sens": "≠",
+              "nom": "Hélène Rey (2013)",
+              "idee": "le change flottant ne protège plus du cycle financier mondial, réduisant le trilemme à un dilemme"
+            },
+            {
+              "sens": "≠",
+              "nom": "Guillermo Calvo et Carmen Reinhart (2002)",
+              "idee": "les économies émergentes craignent le flottement pur en raison de l'endettement en devises"
+            },
+            {
+              "sens": "≠",
+              "nom": "Barry Eichengreen et Ricardo Hausmann (1999)",
+              "idee": "le péché originel transforme une dépréciation compétitive en choc financier récessif"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dilemme-financier-rey",
+      "nom": "Cycle financier mondial : dilemme plutôt que trilemme",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "2013",
+      "auteur": "Hélène Rey",
+      "accroche": "Dans un monde de capitaux libres, le taux de change flottant ne suffit plus à isoler un pays de la politique monétaire américaine : le trilemme de Mundell se transforme en dilemme.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Hélène Rey**, *« Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence »* (symposium de Jackson Hole, 2013).",
+            "Alors que le **modèle Mundell-Fleming** promettait qu'un régime de change flottant garantit l'indépendance de la politique monétaire nationale, Hélène Rey observe depuis les années 1990 une synchronisation mondiale des prix d'actifs, de l'endettement bancaire et des flux bruts de capitaux."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La politique monétaire de la **Réserve fédérale américaine (Fed)** et l'appétit pour le risque des grandes banques internationales gouvernent un **cycle financier mondial** unique.",
+            "Quand la Fed maintient des taux bas, les liquidités en **dollars** affluent vers le reste du monde et gonflent le crédit et les actifs ; quand elle relève ses taux et que le dollar s'apprécie, le levier se retourne et les capitaux refluent brutalement (**sudden stop**).",
+            "Ce canal financier frappe aussi bien les pays à **change flottant** que ceux à change fixe : l'ajustement du change ne protège donc plus l'économie domestique."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette théorie démontre l'**asymétrie du système monétaire international** dominé par le dollar et remet en cause le consensus libéral sur la libre circulation intégrale des capitaux.",
+            "Pour retrouver une véritable autonomie monétaire face aux décisions de la Fed et aux hausses du billet vert, les États n'ont plus le choix entre trois sommets du triangle mais face à un **dilemme** : accepter de perdre leur indépendance monétaire ou instaurer des **politiques macroprudentielles** et un **contrôle ciblé des capitaux**."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les règles du jeu monétaires (Mishra et Rajan, 2016)",
+              "d": "Les politiques monétaires des grandes puissances créent des **externalités** négatives sur les émergents et appellent une coordination."
+            },
+            {
+              "t": "Le semi-étalon-dollar (Aglietta)",
+              "d": "La domination du dollar repose sur la liquidité des marchés américains et son statut d'actif refuge."
+            },
+            {
+              "t": "Les politiques macroprudentielles",
+              "d": "Coussins de capital contracycliques et limites aux emprunts en devises réduisent la vulnérabilité au cycle financier global."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Si le change flottant n'isole pas totalement du cycle financier mondial, il continue tout de même d'amortir les **chocs commerciaux réels** et limite l'accumulation de déséquilibres durables par rapport à un ancrage rigide. De plus, des contrôles de capitaux mal calibrés peuvent renchérir durablement le coût de financement des économies émergentes."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La hausse du dollar et la Fed",
+              "d": "Lorsque le dollar grimpe sous l'effet de taux américains élevés, les entreprises et États émergents voient leurs conditions financières se durcir."
+            },
+            {
+              "t": "Le « Taper Tantrum » de 2013",
+              "d": "La simple annonce par la Fed d'un ralentissement de ses achats d'actifs a provoqué des sorties massives de capitaux des émergents."
+            },
+            {
+              "t": "Le retour des contrôles de capitaux au FMI",
+              "d": "Depuis les années 2010, le FMI reconnaît la légitimité de mesures temporaires de gestion des flux de capitaux en cas de choc."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "≠",
+              "nom": "Robert Mundell et Marcus Fleming (1962-1963)",
+              "idee": "le change flottant suffit selon eux à préserver l'autonomie de la politique monétaire"
+            },
+            {
+              "sens": "=",
+              "nom": "Barry Eichengreen et Ricardo Hausmann (1999)",
+              "idee": "l'endettement en dollars rend les économies émergentes vulnérables aux mouvements du change"
+            },
+            {
+              "sens": "=",
+              "nom": "Paul Krugman (1999)",
+              "idee": "les effets de bilan en devises transforment une crise de change en crise bancaire et récessive"
+            },
+            {
+              "sens": "=",
+              "nom": "Prachi Mishra et Raghuram Rajan (2016)",
+              "idee": "la Fed génère des externalités monétaires mondiales nécessitant des règles de coopération"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
