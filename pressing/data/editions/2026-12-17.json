@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-17",
+ "cards": [
+  {
+   "id": "2026-12-17-esh-1",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/la-dominance-budgetaire-n-est-pas-une-option-l-avertissement-du-futur-president-de-la-banque-centrale-europeenne-a-la-france-20261216",
+   "minutes": 3,
+   "titre": "Pablo Hernández de Cos à la BCE : « La dominance budgétaire n'est pas une option »",
+   "dossier": "succession-lagarde-bce",
+   "faits": "L'économiste espagnol Pablo Hernández de Cos, âgé de 55 ans et actuel directeur de la Banque des règlements internationaux, a été formellement nommé à la présidence de la Banque centrale européenne pour succéder à Christine Lagarde à partir du 8 février 2027. Sa désignation par les dirigeants européens a été largement approuvée par le Parlement européen cette semaine, après son audition devant les eurodéputés le 7 décembre à Bruxelles. À cette occasion, l'ancien gouverneur de la Banque d'Espagne a affirmé qu'il n'hésiterait pas à agir face à d'éventuelles turbulences sur les marchés obligataires souverains. Il a toutefois posé une limite claire en soulignant que « la dominance budgétaire n'est pas une option » en zone euro. Sans citer directement la France, il a averti que la politique monétaire de Francfort ne pouvait pas être dictée par les besoins de financement des États les plus endettés. Il a rappelé que des ajustements budgétaires progressifs demeurent la meilleure protection contre un retournement brutal de la confiance des investisseurs.",
+   "enjeux": "Cette prise de position replace au cœur du débat européen la question de l'**indépendance des banques centrales** et de la cohérence du **policy mix** en union monétaire. En refusant toute **dominance budgétaire**, le futur président de la BCE signale aux pays lourdement endettés, France en tête, que l'institut d'émission ne monétisera pas leurs déficits et ne maintiendra pas artificiellement des taux bas pour alléger le service de leur dette. Dans une zone euro où la politique monétaire est unique mais les politiques budgétaires restent nationales, le dérapage d'un grand État membre expose à un risque d'**externalité négative** sur les taux souverains et la **stabilité financière** de l'ensemble du bloc. L'équilibre délicat consiste à éviter une crise obligataire via des instruments de sauvegarde crédibles sans encourager l'**aléa moral** budgétaire des gouvernements.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/2850x1604_crop/2026/12/16/bf54e4e21ce1912a6dd6d62841b6405c6c38db3d8eaf5f3f2b0c64467c032f84.jpg",
+    "alt": "Pablo Hernández de Cos lors de son audition au Parlement européen à Bruxelles",
+    "credit": "NICOLAS TUCAT / AFP / Le Figaro",
+    "source": "https://www.lefigaro.fr/conjoncture/la-dominance-budgetaire-n-est-pas-une-option-l-avertissement-du-futur-president-de-la-banque-centrale-europeenne-a-la-france-20261216"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Finn Kydland et Edward Prescott",
+     "ouvrage": "« Rules Rather than Discretion: The Inconsistency of Optimal Plans »",
+     "annee": "1977",
+     "ref": "incoherence-temporelle",
+     "cours": "1A-monnaie",
+     "texte": "Kydland et Prescott montrent que les politiques discrétionnaires souffrent d'**incohérence temporelle** : un gouvernement est tenté de relancer avant les élections ou de laisser filer l'inflation pour réduire la valeur réelle de la dette, ce qui dégrade la **crédibilité** monétaire. Pour ancrer les anticipations d'inflation, il faut confier la monnaie à une **banque centrale indépendante** soumise à des règles strictes. Sur cette actu, leur modèle justifie la fermeté de Pablo Hernández de Cos face aux attentes des États très endettés, et se mobilise dans tout sujet sur l'indépendance de la BCE."
+    },
+    {
+     "nom": "Thomas Sargent et Neil Wallace",
+     "ouvrage": "« Some Unpleasant Monetarist Arithmetic »",
+     "annee": "1981",
+     "ref": "dominance-budgetaire-sargent-wallace",
+     "texte": "Sargent et Wallace théorisent la **dominance budgétaire** : lorsque l'État accumule des déficits primaires non corrigés, la banque centrale finit contrainte d'assouplir sa politique ou de monétiser la dette pour éviter une crise souveraine, provoquant le retour de l'inflation. À travers son avertissement, le futur président de la BCE cherche précisément à préserver un régime de **dominance monétaire** et à contraindre les gouvernements à assainir leurs comptes. À mobiliser pour analyser les interactions entre **politique monétaire** et **politique budgétaire**."
+    }
+   ],
+   "notions": [
+    ["Dominance budgétaire", "Situation dans laquelle la politique monétaire se retrouve subordonnée aux besoins de financement de l'État, contraignant la banque centrale à tolérer l'inflation ou à monétiser la dette."],
+    ["Incohérence temporelle", "Biais qui conduit une autorité publique à revenir sur ses engagements initiaux une fois que les agents privés ont formé leurs anticipations, ce qui nuit à sa crédibilité."],
+    ["Policy mix", "Combinaison et degré de coordination entre la politique monétaire menée par la banque centrale et la politique budgétaire conduite par le gouvernement."],
+    ["Aléa moral budgétaire", "Comportement d'un État qui relâche sa discipline financière en anticipant que la banque centrale ou ses partenaires viendront le secourir en cas de crise."]
+   ],
+   "sujets": [
+    "L'indépendance de la banque centrale suffit-elle à garantir la stabilité des prix ?",
+    "Politique monétaire et politique budgétaire peuvent-elles être menées indépendamment dans la zone euro ?"
+   ],
+   "anki": [
+    {
+     "q": "Date de prise de fonction de Pablo Hernández de Cos à la présidence de la BCE et avertissement clé sur la dette",
+     "r": "Le D{8 février 2027}, l'ancien gouverneur de la Banque d'Espagne succédera à Christine Lagarde et a prévenu que la B{dominance budgétaire} « n'est pas une option ».\n→ A{Kydland} et A{Prescott} (D{1977}) : illustre la défense de l'indépendance de la banque centrale face aux pressions budgétaires (accroche sur la BCE et le policy mix)."
+    },
+    {
+     "q": "Risque théorisé par Sargent et Wallace (1981) face à des déficits publics persistants",
+     "r": "La B{dominance budgétaire} : si la discipline budgétaire manque, la banque centrale finit contrainte de financer l'État par création monétaire.\n→ A{Sargent} et A{Wallace}, O{Some Unpleasant Monetarist Arithmetic} (D{1981}) : montre que la stabilité des prix exige la cohérence entre politique budgétaire et monétaire."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-esh-2",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/un-cout-demprunt-au-plus-bas-depuis-2000-pourquoi-la-dette-chinoise-navigue-a-contre-courant-des-grandes-economies-mondiales-2268349",
+   "minutes": 3,
+   "titre": "Chine : le coût d'emprunt de l'État tombe au plus bas depuis 2000 face au risque déflationniste",
+   "dossier": "dette-taux-chine",
+   "faits": "Alors que les rendements obligataires restent élevés dans les grandes économies occidentales, le coût d'emprunt de l'État chinois s'est effondré pour retrouver ses niveaux du début des années 2000. Les rendements des obligations souveraines chinoises à dix ans évoluent désormais autour de 1,5 %, témoignant d'un afflux massif des investisseurs vers les titres publics jugés sûrs. Ce mouvement reflète un ralentissement durable de l'activité en Chine, marqué par une demande intérieure atone, la prolongation de la crise immobilière et un essoufflement de l'investissement privé. Face à des pressions déflationnistes persistantes, la Banque populaire de Chine maintient une orientation monétaire accommodante et abaisse ses taux directeurs, à rebours de la Fed et de la BCE. Parallèlement, les autorités de Pékin s'efforcent de restructurer le lourd endettement accumulé par les gouvernements locaux et les entreprises publiques.",
+   "enjeux": "Cette divergence spectaculaire met en lumière les dangers d'un engrenage **déflationniste** et les limites de la politique monétaire lorsque la confiance des agents privés est rompue. Même si le taux nominal d'emprunt paraît très bas, la faiblesse ou la baisse des prix maintient un **taux d'intérêt réel** élevé, alourdissant le poids réel des dettes accumulées par les ménages, les promoteurs et les collectivités. La ruée des banques et épargnants chinois vers les obligations d'État illustre une forme de **trappe à liquidité** : les liquidités injectées par la banque centrale financent la détention d'actifs sans risque plutôt que la consommation ou l'investissement productif. Pour les économies occidentales, cette désinflation chinoise exporte à la fois des biens manufacturés à bas prix et un défi géopolitique sur la **demande mondiale**.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pudong_Shanghai_November_2017_panorama.jpg/1280px-Pudong_Shanghai_November_2017_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Panorama du quartier financier de Pudong à Shanghai en Chine",
+    "credit": "King of Hearts / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Irving Fisher",
+     "ouvrage": "The Theory of Interest",
+     "annee": "1930",
+     "ref": "relation-de-fisher",
+     "cours": "1A-inflation",
+     "texte": "Selon la **relation de Fisher**, le taux d'intérêt réel est égal au taux nominal diminué de l'inflation anticipée (r = i − πe). En situation de **déflation** ou de désinflation prononcée, le taux réel reste élevé même lorsque le taux nominal chute à des planchers historiques, ce qui freine l'investissement et alourdit le fardeau des débiteurs. En Chine, malgré des taux souverains autour de 1,5 %, le climat déflationniste réduit l'efficacité des baisses de taux et justifie, dans un sujet sur la déflation ou la Chine, l'importance d'une cible d'inflation positive."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "preference-liquidite-keynes",
+     "cours": "1A-monnaie",
+     "texte": "Keynes montre que lorsque les anticipations sont déprimées, les agents manifestent une forte **préférence pour la liquidité** et pour les placements sans risque : l'économie bascule dans la **trappe à liquidité**, où l'assouplissement monétaire ne relance plus ni le crédit ni la dépense. Ce mécanisme éclaire l'impuissance relative de la Banque populaire de Chine face à la crise immobilière et au repli de la consommation. À mobiliser pour montrer pourquoi une **relance budgétaire** ciblant la demande des ménages devient indispensable lorsque la politique monétaire perd prise."
+    }
+   ],
+   "notions": [
+    ["Taux d'intérêt réel", "Taux d'intérêt nominal corrigé de l'inflation anticipée (r = i − πe), qui mesure le coût véritable de l'emprunt pour les agents économiques."],
+    ["Déflation", "Baisse générale et durable du niveau des prix, qui incite les ménages à reporter leur consommation et accroît la valeur réelle des dettes."],
+    ["Trappe à liquidité", "Situation décrite par Keynes où les taux d'intérêt sont si bas que les agents préfèrent conserver leurs liquidités ou actifs sûrs plutôt que d'investir, rendant la politique monétaire inefficace."],
+    ["Désinflation", "Ralentissement durable du rythme de hausse des prix, distinct de la déflation où les prix baissent en niveau absolu."]
+   ],
+   "sujets": [
+    "La politique monétaire est-elle impuissante face à la déflation ?",
+    "Le modèle économique chinois peut-il surmonter ses déséquilibres par la seule baisse des taux ?"
+   ],
+   "anki": [
+    {
+     "q": "Niveau des taux souverains chinois à dix ans fin 2026 et précédent historique",
+     "r": "Environ C{1,5 %}, soit le coût d'emprunt le plus bas depuis D{2000}, à contre-courant des économies occidentales.\n→ A{Fisher}, O{The Theory of Interest} (D{1930}) : en climat déflationniste, le B{taux réel} reste élevé malgré des taux nominaux au plancher → accroche sur déflation ou modèle chinois."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-esh-3",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
+   "minutes": 3,
+   "titre": "Au Brésil, l'entrée en vigueur de la semaine de travail de cinq jours pour 15 millions de salariés",
+   "dossier": "semaine-travail-bresil",
+   "faits": "Depuis le mercredi 16 décembre 2026, environ 15 millions de salariés brésiliens bénéficient désormais de deux jours de repos hebdomadaire rémunérés sans diminution de salaire. Cette réforme historique met progressivement fin au régime dit « 6x1 », qui contraignait des millions d'employés du commerce, des services et de l'industrie à travailler six jours d'affilée pour un seul jour de congé. Issue d'une mobilisation lancée en 2023 par un caissier de pharmacie et devenue virale sur les réseaux sociaux, la mesure repose sur un amendement constitutionnel soutenu par le président Lula et adopté par le Parlement. La durée hebdomadaire maximale du travail passe dans un premier temps de 44 à 42 heures sur cinq jours, avant un passage définitif à 40 heures prévu pour décembre 2027. Alors que les syndicats saluent une avancée sociale majeure pour la santé et la vie familiale, plusieurs fédérations patronales, notamment dans le tourisme et l'industrie, redoutent une hausse des coûts salariaux.",
+   "enjeux": "Cette réforme illustre le débat économique classique autour de la **réduction du temps de travail** sans baisse de rémunération et de son impact sur la **compétitivité** des entreprises. À court terme, la réduction de l'horaire hebdomadaire à salaire inchangé relève mécaniquement le **salaire horaire** et peut peser sur les marges des secteurs intensifs en main-d'œuvre peu qualifiée, comme le commerce de détail ou l'hôtellerie. Toutefois, cet effet prix peut être compensé par des gains de **productivité horaire** liés à la baisse de la fatigue, à une meilleure organisation des équipes et à une diminution du taux de rotation du personnel. Au-delà de l'entreprise, l'enjeu macroéconomique porte sur le partage de la valeur ajoutée et la capacité d'une économie émergente à passer d'une croissance fondée sur le bas coût du travail à un modèle à plus forte productivité.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/16/332/0/8256/4128/644/322/60/0/4764a89_ftp-1-nrbtpgd8ejzs-afp-e2qn23w.jpg",
+    "alt": "Travailleurs et commerçants dans une rue animée au Brésil",
+    "credit": "Le Monde / AFP",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Carl Shapiro et Joseph Stiglitz",
+     "ouvrage": "« Equilibrium Unemployment as a Worker Discipline Device »",
+     "annee": "1984",
+     "ref": "salaire-d-efficience",
+     "cours": "1A-hpe",
+     "texte": "Selon la théorie du **salaire d'efficience**, accorder une rémunération supérieure au salaire d'équilibre ou de meilleures conditions de travail accroît l'effort, réduit le **turnover** et limite les coûts de surveillance, rendant la hausse du salaire horaire en partie autofinancée. Appliquée au Brésil, cette logique explique pourquoi la fin du régime 6x1 sans baisse de paie peut stimuler la motivation et la productivité dans les services, tout en créant un risque d'ajustement à la baisse sur les embauches peu qualifiées. À mobiliser dans les sujets sur le coût du travail et les politiques de l'emploi."
+    },
+    {
+     "nom": "Suzanne Berger",
+     "ouvrage": "Made in Monde",
+     "annee": "2006",
+     "ref": "cout-unitaire-fmn-berger",
+     "cours": "2A-02-ftn",
+     "texte": "Suzanne Berger souligne que les entreprises ne raisonnent pas en simple **salaire horaire**, mais en **coût unitaire du travail**, qui rapporte la rémunération à la productivité réelle des salariés. Ainsi, les craintes du patronat brésilien face au passage vers les 40 heures doivent être nuancées si l'amélioration des conditions de repos permet de moderniser l'organisation productive et d'élever la valeur ajoutée par heure travaillée. À mobiliser pour déconstruire l'idée qu'un allègement du temps de travail dégrade automatiquement la compétitivité."
+    }
+   ],
+   "notions": [
+    ["Coût unitaire du travail", "Rapport entre le coût total de la rémunération salariale et la productivité réelle du travail, déterminant central de la compétitivité-prix."],
+    ["Salaire d'efficience", "Salaire supérieur au niveau d'équilibre du marché versé par l'employeur pour inciter le salarié à fournir un effort plus élevé et réduire la rotation du personnel."],
+    ["Productivité horaire du travail", "Quantité de valeur ajoutée produite par heure travaillée, qui conditionne la capacité d'une économie à financer des hausses de salaires ou une baisse du temps de travail."],
+    ["Partage de la valeur ajoutée", "Répartition de la richesse créée par les entreprises entre la rémunération du travail (salaires et cotisations) et celle du capital (excédent brut d'exploitation)."]
+   ],
+   "sujets": [
+    "La réduction du temps de travail nuit-elle nécessairement à la compétitivité des entreprises ?",
+    "La hausse du coût horaire du travail est-elle un frein à l'emploi et à la croissance ?"
+   ],
+   "anki": [
+    {
+     "q": "Réforme du temps de travail entrée en vigueur au Brésil en décembre 2026 (bénéficiaires et trajectoire horaire)",
+     "r": "Fin du régime « 6x1 » pour C{15 millions} de salariés : semaine de C{5 jours} sans baisse de salaire, passant de C{44 h} à C{42 h} puis C{40 h} en D{décembre 2027}.\n→ A{Berger}, O{Made in Monde} (D{2006}) : l'impact sur la compétitivité dépend du B{coût unitaire du travail} (productivité incluse) → accroche sur temps de travail et compétitivité."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-esh-4",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/industrie-services/energie-environnement/pourquoi-la-consommation-mondiale-de-charbon-atteindra-un-nouveau-record-cette-annee-2268388",
+   "minutes": 3,
+   "titre": "Énergie : la consommation mondiale de charbon atteint un nouveau record historique en 2026",
+   "dossier": "consommation-mondiale-charbon-aie",
+   "faits": "D'après les données de l'Agence internationale de l'énergie, la consommation mondiale de charbon atteint en 2026 un nouveau sommet historique autour de 8,9 milliards de tonnes. Ce rebond tient d'abord au choc géopolitique au Moyen-Orient et aux perturbations du trafic dans le détroit d'Ormuz, qui ont renchéri le gaz naturel liquéfié et incité plusieurs économies importatrices, dont l'Allemagne, le Japon et la Corée du Sud, à recourir davantage aux centrales à charbon. Parallèlement, l'Inde enregistre une très forte progression de sa demande, pénalisée par une mousson plus faible réduisant l'hydroélectricité et par le recours massif à la climatisation. Enfin, la Chine maintient sa consommation à un niveau proche de 4,9 milliards de tonnes, soit plus de la moitié du total mondial, malgré un déploiement rapide des énergies solaire et éolienne. Sans ces chocs d'approvisionnement et climatiques, l'AIE estimait que la demande mondiale aurait pu amorcer un léger recul.",
+   "enjeux": "Ce nouveau record illustre la difficulté d'opérer un **découplage absolu** entre croissance mondiale et émissions de carbone lorsque sécurité d'approvisionnement et transition climatique entrent en tension. Malgré l'essor des renouvelables en Chine, les énergies bas-carbone s'ajoutent encore à la consommation fossile au lieu de s'y substituer pleinement, confirmant l'inertie des systèmes électriques et les effets d'addition énergétique. Le cas indien rappelle aussi l'arbitrage entre **plancher social** et **plafond écologique** : la hausse des besoins en électricité et en climatisation est indissociable du rattrapage économique et de l'adaptation aux vagues de chaleur. Enfin, le report du gaz vers le charbon en Europe et en Asie montre que la géopolitique des matières premières peut provoquer un retour temporaire vers des énergies plus carbonées en l'absence d'un **prix du carbone** mondial harmonisé.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sihanoukville_Province._Steung_Hav_Coal_Power_Plant_04.jpg/1280px-Sihanoukville_Province._Steung_Hav_Coal_Power_Plant_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Centrale électrique au charbon vue de l'extérieur",
+    "credit": "Dmitry Makeev / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sihanoukville_Province._Steung_Hav_Coal_Power_Plant_04.jpg"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Timothée Parrique",
+     "ouvrage": "Ralentir ou périr. L'économie de la décroissance",
+     "annee": "2023",
+     "ref": "decroissance-decouplage-parrique",
+     "cours": "1A-soutenabilite",
+     "texte": "Timothée Parrique soutient qu'un **découplage** absolu, mondial et suffisamment rapide entre la croissance du PIB et les pressions environnementales est impossible, car les gains d'efficacité et les renouvelables s'ajoutent souvent aux énergies fossiles sans les remplacer. Le maintien de la consommation chinoise autour de 4,9 milliards de tonnes malgré le boom du solaire et de l'éolien illustre cette impasse de la **croissance verte**. À mobiliser dans les dissertations sur la **soutenabilité forte** et la compatibilité entre croissance et climat."
+    },
+    {
+     "nom": "Kate Raworth",
+     "ouvrage": "La Théorie du donut",
+     "annee": "2017",
+     "ref": "theorie-du-donut-raworth",
+     "cours": "1A-soutenabilite",
+     "texte": "Kate Raworth propose de piloter l'économie dans un espace sûr compris entre un **plancher social** (accès à l'énergie, au logement, à la santé) et un **plafond écologique** (limites planétaires dont le climat). L'envolée du charbon en Inde pour répondre aux besoins d'électricité et de climatisation met en évidence ce dilemme : les pays émergents exigent des transferts technologiques et financiers pour satisfaire leur plancher social sans crever le plafond climatique. À mobiliser pour analyser les inégalités Nord-Sud dans la **transition écologique**."
+    }
+   ],
+   "notions": [
+    ["Découplage absolu", "Situation dans laquelle le PIB continue d'augmenter tandis que les émissions de gaz à effet de serre et l'extraction de ressources diminuent en volume absolu."],
+    ["Soutenabilité forte", "Conception selon laquelle le capital naturel est non substituable par du capital physique ou humain et doit être préservé en deçà de seuils écologiques critiques."],
+    ["Théorie du donut", "Modèle économique de Kate Raworth visant à satisfaire les besoins sociaux fondamentaux de l'humanité sans dépasser les limites écologiques de la planète."],
+    ["Externalité négative climatique", "Dommage environnemental imposé à la collectivité par la combustion d'énergies fossiles sans que son coût social soit pleinement intégré dans le prix de marché."]
+   ],
+   "sujets": [
+    "La croissance économique mondiale est-elle compatible avec la transition énergétique ?",
+    "Les pays émergents peuvent-ils concilier rattrapage économique et sobriété carbone ?"
+   ],
+   "anki": [
+    {
+     "q": "Consommation mondiale de charbon en 2026 selon l'AIE et part approximative de la Chine",
+     "r": "Record autour de C{8,9 Md} de tonnes, dont environ C{4,9 Md} de tonnes en Chine (plus de la moitié du total mondial).\n→ A{Parrique}, O{Ralentir ou périr} (D{2023}) : l'essor des renouvelables ne produit pas encore de B{découplage absolu} avec les fossiles → accroche sur croissance et climat."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-esh-5",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/societes/avec-la-hausse-des-taux-d-interet-le-credit-cher-pese-sur-l-investissement-des-entreprises-20261216",
+   "minutes": 3,
+   "titre": "Avec le resserrement monétaire, le crédit cher freine l'investissement des entreprises françaises",
+   "dossier": "credit-investissement-entreprises",
+   "faits": "Selon Le Figaro, le durcissement des conditions monétaires de la Banque centrale européenne et les inquiétudes entourant la dette souveraine française renchérissent nettement le coût du crédit pour les entreprises en France. D'après les statistiques de la Banque de France publiées à l'automne 2026, le coût moyen des nouveaux financements aux sociétés non financières a atteint 4,00 % en septembre, après 3,74 % en août, tiré par les titres de dette (4,40 %) et les nouveaux crédits bancaires (3,78 %). Les petites et moyennes entreprises sont particulièrement exposées, avec un taux moyen sur les nouveaux prêts bancaires porté à 3,84 %. Après une année de croissance quasi nulle, de nombreux dirigeants peinent à obtenir l'accord des banques pour renouveler leurs équipements ou financer leur modernisation. Plusieurs chefs d'entreprise interrogés témoignent de refus bancaires qui les contraignent à reporter leurs projets d'investissement.",
+   "enjeux": "Cette tension sur le financement des entreprises révèle les canaux de transmission restrictifs de la **politique monétaire** vers l'économie réelle, particulièrement dans une **économie d'endettement** où les PME dépendent du crédit bancaire. En situation d'information imparfaite et de conjoncture morose, les banques ne se contentent pas de relever leurs taux : elles durcissent leurs critères d'octroi et pratiquent un **rationnement du crédit** envers les emprunteurs jugés les plus fragiles. En outre, la prime de risque sur la dette publique française se répercute sur les taux obligataires privés, illustrant un **effet d'éviction** financier au détriment du secteur productif. Le report de l'investissement aujourd'hui pénalise à la fois la **demande globale** immédiate et la croissance potentielle future via le ralentissement de l'accumulation de capital.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/3000x1549_crop/2026/12/16/c31a33b0a0b047d9bb9106c2539a351f3be7d2d3467eb986573ec3f4cea6c970.jpg",
+    "alt": "Bâtiments industriels et bureaux symbolisant le financement des entreprises",
+    "credit": "worradirek / Adobe Stock / Le Figaro",
+    "source": "https://www.lefigaro.fr/societes/avec-la-hausse-des-taux-d-interet-le-credit-cher-pese-sur-l-investissement-des-entreprises-20261216"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Joseph Stiglitz et Andrew Weiss",
+     "ouvrage": "« Credit Rationing in Markets with Imperfect Information »",
+     "annee": "1981",
+     "ref": "rationnement-du-credit-stiglitz-weiss",
+     "cours": "1A-monnaie",
+     "texte": "Stiglitz et Weiss démontrent qu'en présence d'**asymétries d'information**, les banques préfèrent **rationner le crédit** plutôt que de relever indéfiniment les taux, car des taux trop élevés attirent les projets les plus risqués (**sélection adverse**) et incitent à la prise de risque (**aléa moral**). Ce modèle explique pourquoi les PME françaises, comme celles citées par Le Figaro, essuient des refus de financement lorsque les taux montent et la croissance cale. À mobiliser sur le financement des PME et les limites du canal du crédit."
+    },
+    {
+     "nom": "Evsey Domar",
+     "ouvrage": "« Capital Expansion, Rate of Growth, and Employment »",
+     "annee": "1946",
+     "ref": "double-effet-investissement-domar",
+     "cours": "1A-monnaie",
+     "texte": "Domar met en évidence le **double effet de l'investissement** : il soutient à court terme le revenu et la demande globale, tout en augmentant à long terme les **capacités de production** de l'économie. Lorsque le crédit cher contraint les entreprises à différer le renouvellement de leur capital productif, l'économie subit un double recul : contraction de la demande immédiate et vieillissement de l'offre future. À mobiliser pour montrer le coût de long terme d'un ralentissement de l'investissement."
+    }
+   ],
+   "notions": [
+    ["Rationnement du crédit", "Situation où les banques limitent la quantité de prêts accordés au taux du marché au lieu d'augmenter davantage ce taux, afin d'éviter la sélection adverse."],
+    ["Canal du crédit", "Mécanisme par lequel les variations de taux directeurs et de bilan des banques modifient l'offre de prêts bancaires et donc l'investissement des ménages et entreprises."],
+    ["Effet d'éviction financier", "Hausse des taux d'intérêt provoquée par les besoins d'emprunt élevés de l'État, qui renchérit le financement privé et évince certains investissements productifs."],
+    ["Double effet de l'investissement", "Propriété de l'investissement analysée par Domar d'accroître simultanément la demande globale à court terme et les capacités productives à long terme."]
+   ],
+   "sujets": [
+    "Le financement de l'investissement des entreprises est-il avant tout contraint par le niveau des taux d'intérêt ?",
+    "Comment la politique monétaire affecte-t-elle la croissance à court et à long terme ?"
+   ],
+   "anki": [
+    {
+     "q": "Coût moyen des nouveaux financements aux entreprises en France et taux bancaire pour les PME (Banque de France, sept. 2026)",
+     "r": "Coût global à C{4,00 %} (contre C{3,74 %} en août) et C{3,84 %} pour les nouveaux crédits bancaires aux PME.\n→ A{Stiglitz} et A{Weiss}, O{Credit Rationing in Markets with Imperfect Information} (D{1981}) : la hausse des taux renforce le B{rationnement du crédit} envers les PME → accroche sur le financement des entreprises."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-esh-6",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+   "minutes": 3,
+   "titre": "Gestion sous mandat : LCL sanctionnée de 7 millions d'euros par l'AMF pour conflits d'intérêts",
+   "dossier": "regulation-financiere-amf-lcl",
+   "faits": "Par une décision rendue publique cette semaine (datée du 14 décembre 2026), la Commission des sanctions de l'Autorité des marchés financiers (AMF) a infligé un blâme et une amende de 7 millions d'euros au Crédit Lyonnais (LCL). Le contrôle portait sur son activité de gestion sous mandat entre septembre 2021 et avril 2025. Le régulateur reproche à la banque de ne pas avoir encadré les conflits d'intérêts liés au rôle central d'Amundi Asset Management, filiale du même groupe Crédit Agricole, aboutissant à une surreprésentation des fonds maison. De plus, LCL a orienté l'épargne de ses clients vers des parts dites « retail », nettement plus chargées en frais de gestion, alors que des parts « clean shares » moins onéreuses étaient disponibles, générant un surcoût évalué à environ 26,4 millions d'euros sur cinq ans. L'AMF a également sanctionné le non-reversement de certaines rétrocessions, tout en tenant compte de l'indemnisation ultérieure des clients et du changement de pratiques engagé dès 2025.",
+   "enjeux": "Cette sanction illustre les **défaillances de marché** inhérentes à la délégation de l'épargne et la nécessité d'une **régulation financière** indépendante pour protéger les investisseurs particuliers. Dans le mandat de gestion, l'épargnant ne dispose ni de l'expertise ni de la visibilité nécessaires pour comparer les frais cachés des supports sélectionnés, créant une forte **asymétrie d'information** au profit de l'intermédiaire bancaire. La présence d'une société de gestion appartenant au même conglomérat bancaire accentue le problème de **relation d'agence** : l'intérêt de l'agent (maximiser les commissions intra-groupe) diverge de celui du principal (maximiser le rendement net du client). Sans contrôle strict et sanctions dissuasives d'une autorité publique comme l'AMF, la confiance dans les marchés financiers et la canalisation de l'épargne vers l'économie productive risquent de s'éroder.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/11/19/500/0/6000/3000/644/322/60/0/0be24f5_ftp-1-zbscqlqrszsz-2026-11-19t140401z-144609859-rc2o3z9i9kqk-rtrmadp-3-amundi-outlook.JPG",
+    "alt": "Siège et logo d'un acteur de la gestion d'actifs financière",
+    "credit": "Reuters / Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.3 – Entreprise et organisations : les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "Michael Jensen et William Meckling",
+     "ouvrage": "« Theory of the Firm: Managerial Behavior, Agency Costs, and Capital Structure »",
+     "annee": "1976",
+     "ref": "theorie-agence-jensen-meckling",
+     "cours": "1A-entreprise",
+     "texte": "Jensen et Meckling montrent que toute **relation d'agence** entre un principal et un agent chargé d'agir en son nom engendre des **coûts d'agence** lorsque leurs intérêts divergent et que l'information est asymétrique. Dans l'affaire LCL, la banque et la société de gestion du même groupe ont privilégié des fonds maison plus chargés en frais au détriment des clients mandants. À mobiliser sur la gouvernance des groupes financiers, les conflits d'intérêts et le contrôle des mandataires."
+    },
+    {
+     "nom": "George Akerlof",
+     "ouvrage": "« The Market for \"Lemons\" »",
+     "annee": "1970",
+     "ref": "asymetrie-d-information-akerlof",
+     "cours": "1A-hpe",
+     "texte": "Akerlof démontre que l'**asymétrie d'information** entre vendeurs et acheteurs dégrade la qualité moyenne des produits échangés (**antisélection**) et peut conduire à l'effondrement de la confiance sur le marché. Ici, l'opacité sur les rétrocessions et les frais des parts « retail » pénalise l'épargnant non averti et justifie l'intervention d'un régulateur public comme l'AMF pour imposer transparence et loyauté. À mobiliser dans tout sujet sur les **défaillances de marché** et le rôle régulateur de l'État."
+    }
+   ],
+   "notions": [
+    ["Relation d'agence", "Contrat par lequel un principal confie à un agent le soin d'agir en son nom, générant des coûts de surveillance et un risque d'opportunisme si leurs intérêts divergent."],
+    ["Asymétrie d'information", "Situation de marché dans laquelle une partie à l'échange détient plus d'informations pertinentes que l'autre sur la qualité ou le coût réel du service."],
+    ["Conflit d'intérêts", "Situation où un intermédiaire financier est incité à privilégier son propre intérêt commercial ou celui de son groupe au détriment de l'intérêt de son client."],
+    ["Régulation financière", "Ensemble des règles et contrôles exercés par des autorités publiques indépendantes pour assurer la transparence, la protection des épargnants et la stabilité des marchés."]
+   ],
+   "sujets": [
+    "L'autorégulation des marchés financiers suffit-elle à protéger les épargnants ?",
+    "Les asymétries d'information appellent-elles nécessairement l'intervention d'autorités publiques de régulation ?"
+   ],
+   "anki": [
+    {
+     "q": "Sanction de l'AMF contre LCL en décembre 2026 et surcoût estimé pour les épargnants",
+     "r": "Amende de C{7 M€} et blâme pour conflits d'intérêts en gestion sous mandat (surcoût estimé à C{26,4 M€} sur cinq ans via des fonds plus coûteux).\n→ A{Jensen} et A{Meckling} (D{1976}) : illustre les coûts d'une B{relation d'agence} mal encadrée → accroche sur régulation financière et asymétrie d'information."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-anglais-1",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+   "minutes": 3,
+   "titre": "L'Inde et l'Union européenne signent un accord commercial historique face aux guerres tarifaires",
+   "dossier": "accord-libre-echange-ue-inde",
+   "faits": "Après près de deux décennies de négociations, l'Inde et l'Union européenne ont officiellement signé mercredi à Bruxelles un vaste accord de libre-échange, qualifié par Ursula von der Leyen de « mère de tous les accords ». Ce traité englobe un marché de près de deux milliards d'habitants, représentant environ un quart du PIB mondial et un tiers du commerce international. Selon la BBC, il libéralisera les échanges sur plus de 96 % des exportations européennes vers l'Inde et 99 % des exportations indiennes vers l'UE, après approbation du Parlement européen. Le commerce bilatéral a déjà crû de 84 % en dix ans pour approcher 220 milliards de dollars sur l'exercice fiscal 2026, avec un excédent indien de 6,2 milliards sur les biens selon le GTRI. Plus de 6 000 entreprises européennes opèrent déjà en Inde et y emploient environ trois millions de personnes. Pour New Delhi, ce traité s'ajoute aux accords récemment conclus avec les États-Unis et le Canada.",
+   "enjeux": "Dans un contexte marqué par les droits de douane américains de l'administration Trump et la domination chinoise sur les chaînes d'approvisionnement critiques, cet accord illustre le basculement vers un **régionalisme stratégique** et la recherche de **diversification commerciale**. Sur le plan économique, l'alliance entre les Vingt-Sept et l'Inde repose sur une forte **complémentarité** : l'Inde exporte des biens intensifs en main-d'œuvre (textile, pharmacie, électronique assemblée, composants), tandis que l'Europe fournit des machines de pointe, de l'aéronautique et des équipements industriels. Pour New Delhi, longtemps perçue comme protectionniste, l'abaissement des barrières douanières vise à intégrer davantage son industrie dans les chaînes de valeur mondiales (mobilité électrique, électronique). Ce pacte témoigne ainsi d'une recomposition pragmatique du commerce mondial hors du seul cadre multilatéral de l'OMC.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+    "alt": "Ursula von der Leyen, Narendra Modi et António Costa lors du sommet UE-Inde à Bruxelles",
+    "credit": "Bloomberg / Getty Images / BBC",
+    "source": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+   },
+   "vo": {
+    "titre": "India and the EU seal landmark trade deal amid global tariff wars",
+    "faits": "After nearly two decades of negotiations, India and the European Union signed a sweeping free trade agreement in Brussels on Wednesday, hailed by Commission President Ursula von der Leyen as the 'mother of all deals'. The pact covers a combined market of almost two billion people, accounting for roughly a quarter of global GDP and a third of world trade. Pending European Parliament approval, it will liberalise tariffs on over 96% of EU exports to India and 99% of Indian exports to the bloc. Bilateral trade has expanded by 84% over the past decade to nearly $220bn in goods and services in FY2026, with India running a $6.2bn surplus in goods according to the Delhi-based think tank GTRI. More than 6,000 European firms currently operate in India, employing around three million workers. For Prime Minister Narendra Modi, the agreement caps a rapid diplomatic push following recent trade deals with both the United States and Canada.",
+    "enjeux": "Against the backdrop of Donald Trump's tariff wars and China's grip on critical supply chains, the agreement underscores a shift towards strategic regionalism and supply-chain diversification. Economically, the partnership rests on clear structural complementarity rather than head-on rivalry: India exports labour-intensive goods such as garments, pharmaceuticals and assembled electronics, while the EU supplies high-end machinery, aircraft and industrial inputs. For India, long viewed as a reluctant champion of free trade, cutting import duties lowers input costs for domestic manufacturers in sectors like electric mobility. More broadly, Brussels and New Delhi are signalling that bilateral mega-deals are replacing stalled multilateralism as the primary engine of global trade governance."
+   },
+   "vocab": [
+    ["a landmark trade deal", "un accord commercial historique", "The EU and India signed a landmark trade deal to diversify their supply chains."],
+    ["tariff wars", "les guerres tarifaires", "Global tariff wars have prompted middle powers to forge new trade alliances."],
+    ["to liberalise trade", "libéraliser les échanges", "The treaty will gradually liberalise trade across industrial and agricultural goods."],
+    ["supply chains", "les chaînes d'approvisionnement", "Governments are striving to secure critical supply chains against geopolitical shocks."],
+    ["structural complementarity", "la complémentarité structurelle", "Economists point to the structural complementarity between European machinery and Indian manufacturing."],
+    ["reluctant champion", "défenseur réticent", "Long a reluctant champion of free trade, New Delhi has accelerated bilateral negotiations."]
+   ],
+   "sujets": [
+    "Are bilateral mega-deals replacing multilateralism in global trade?",
+    "Can trade diversification shield economies from US protectionism and Chinese dominance?"
+   ],
+   "anki": [
+    {
+     "q": "Scope of the EU-India free trade deal signed in December 2026 (population, GDP share, and tariff cuts)",
+     "r": "Nearly C{2 billion} people (C{1/4} of global GDP, C{1/3} of world trade); removes tariffs on C{96%} of EU exports and C{99%} of Indian exports.\n→ Illustrates B{strategic regionalism} and supply-chain diversification amid US tariff wars."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-anglais-2",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
+   "minutes": 3,
+   "titre": "Royaume-Uni : les députés réclament un droit de veto sur le patron du gendarme financier (FCA)",
+   "dossier": "independance-regulateurs-uk-fca",
+   "faits": "La présidente travailliste de la commission du Trésor du Parlement britannique, Meg Hillier, a déposé un amendement au projet de loi sur les services et marchés financiers pour obtenir un droit de veto sur la nomination et la révocation du président de la Financial Conduct Authority (FCA). Ce pouvoir s'ajouterait à celui que détient déjà la commission depuis 2010 sur les dirigeants de l'Office for Budget Responsibility (OBR), instauré à l'époque par George Osborne. Meg Hillier explique avoir été décidée à agir après une visite de sa commission aux États-Unis le mois dernier, où elle a constaté l'affaiblissement des régulateurs indépendants sous l'administration Trump. Elle évoque des agences vidées d'une partie de leurs effectifs et une politisation croissante, citant notamment les critiques répétées de la Maison-Blanche contre la Réserve fédérale. Selon elle, ce verrou parlementaire protégerait la régulation financière britannique contre des nominations partisanes par de futurs gouvernements.",
+   "enjeux": "Cette initiative britannique révèle une prise de conscience institutionnelle quant à la fragilité des **contre-pouvoirs** et des **autorités administratives indépendantes** face à la polarisation politique. Dans une démocratie libérale, la crédibilité d'un régulateur financier ou d'un organe de prévision budgétaire comme l'OBR repose sur son **expertise technique** et son autonomie vis-à-vis du calendrier électoral de l'exécutif. Le contre-exemple américain, où le pouvoir présidentiel cherche à étendre son emprise sur les agences fédérales et la banque centrale, pousse Westminster à renforcer la **supervision parlementaire** transpartisane. Pour Londres et la City, la préservation d'un cadre réglementaire prévisible et impartial constitue un atout majeur d'attractivité financière post-Brexit.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Palace_of_Westminster_London_2023_01.jpg/1280px-Palace_of_Westminster_London_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Le palais de Westminster, siège du Parlement britannique à Londres, vu depuis la Tamise",
+    "credit": "Julian Herzog / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg"
+   },
+   "vo": {
+    "titre": "UK MPs seek veto power over financial watchdog chair to prevent politicisation",
+    "faits": "Labour MP Meg Hillier, who chairs Parliament's cross-party Treasury committee, has tabled an amendment to the financial services and markets bill granting MPs a final veto over the appointment and dismissal of the Financial Conduct Authority (FCA) chair. The committee has already exercised similar oversight over the Office for Budget Responsibility (OBR) since reforms introduced by former Conservative chancellor George Osborne in 2010. Hillier said she was prompted to act after committee members visited the United States last month and saw independent watchdogs 'hollowed out' through staffing cuts under the Trump administration. She pointed to growing presidential pressure on US regulators, including repeated attacks on the Federal Reserve. Extending statutory veto powers to the FCA is intended to prevent future governments from installing politically aligned figures at the helm of Britain's financial regulator.",
+    "enjeux": "This push at Westminster highlights rising concern across Western democracies over the resilience of institutional checks and balances and independent regulatory agencies. Financial watchdogs and fiscal councils derive their market credibility from technical impartiality and insulation from short-term partisan pressures. By citing Washington's confrontation with federal regulators as a cautionary tale, British lawmakers are seeking to fortify cross-party parliamentary scrutiny as a safeguard against executive overreach. For the City of London, maintaining a predictable, rules-based regulatory environment remains essential to investor confidence in a post-Brexit landscape."
+   },
+   "vocab": [
+    ["a financial watchdog", "un gendarme financier / régulateur financier", "An independent financial watchdog helps maintain trust in capital markets."],
+    ["to table an amendment", "déposer un amendement", "Lawmakers decided to table an amendment to strengthen parliamentary oversight."],
+    ["cross-party", "transpartisan", "The cross-party committee unanimously backed stronger statutory safeguards."],
+    ["to hollow out", "vider de sa substance", "Critics warned that budget cuts could hollow out federal regulatory agencies."],
+    ["executive overreach", "l'abus de pouvoir de l'exécutif", "Parliamentary vetoes are designed to act as a bulwark against executive overreach."],
+    ["statutory lock", "un verrou législatif", "MPs argued that a statutory lock is needed to protect the regulator's autonomy."]
+   ],
+   "sujets": [
+    "How vital are independent regulators to democratic checks and balances?",
+    "Is the independence of economic and financial institutions under threat in Western democracies?"
+   ],
+   "anki": [
+    {
+     "q": "UK precedent cited by MP Meg Hillier for her proposed parliamentary veto over the FCA chair",
+     "r": "Since D{2010} (under George Osborne), the Treasury committee already holds veto power over appointments and dismissals at the B{Office for Budget Responsibility (OBR)}.\n→ Shows how Westminster uses B{parliamentary oversight} to shield independent regulators from executive politicisation."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-anglais-3",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+   "minutes": 3,
+   "titre": "Google accepte de désactiver l'IA dans les écoles après une amende record d'un milliard de dollars",
+   "dossier": "ia-ecole-regulation-ftc-google",
+   "faits": "À la suite d'un accord amiable de 1 milliard de dollars conclu mercredi avec la Federal Trade Commission (FTC), Google va permettre aux établissements scolaires primaires et secondaires (K-12) et aux parents de désactiver ses fonctions d'intelligence artificielle dans son moteur de recherche. Le régulateur américain accusait le géant technologique d'avoir intégré de façon trompeuse et unilatérale son IA dans des services très utilisés par les enfants sans consentement parental. Cette sanction constitue la plus lourde amende jamais infligée au titre de la loi fédérale sur la protection de la vie privée des enfants en ligne. En novembre, Google avait pourtant refusé de dissocier la recherche web de ses résumés générés par IA dans les outils éducatifs, provoquant une fronde de grands districts scolaires comme New York et Los Angeles et une action collective de parents. Google occupe une position dominante dans l'éducation américaine grâce à ses ordinateurs Chromebook et à sa suite Google Classroom.",
+   "enjeux": "Cette affaire illustre la confrontation croissante entre la puissance des **plateformes numériques** et les autorités de régulation sur la gouvernance de l'intelligence artificielle. En s'appuyant sur sa position quasi monopolistique dans l'équipement scolaire (Chromebooks, Workspace), Google a cherché à accélérer l'adoption de son assistant Gemini auprès des plus jeunes, au risque d'exploiter un **marché captif**. La riposte conjointe de la FTC, des districts scolaires et des parents pose la question du **consentement éclairé**, de la protection des mineurs et des effets cognitifs des raccourcis automatisés sur l'apprentissage. Ce précédent d'un milliard de dollars montre que l'encadrement fédéral américain conserve des leviers juridiques puissants lorsqu'il porte sur la protection des consommateurs et des enfants.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3487x1961+0+182/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F49%2F533a096b42549d7900f87e89d8df%2Fap26350633032865.jpg",
+    "alt": "Enseigne Google devant le siège de l'entreprise en Californie",
+    "credit": "Jeff Chiu / AP / NPR",
+    "source": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+   },
+   "vo": {
+    "titre": "Google to let schools turn off AI search features after record $1bn FTC settlement",
+    "faits": "Google announced on Wednesday that K-12 schools worldwide and parents will soon be able to disable artificial intelligence components—such as AI Overviews and AI Mode—within Google Search. The reversal follows a landmark $1 billion settlement with the Federal Trade Commission (FTC), which accused the tech giant of deceptively forcing AI chatbots onto schoolchildren without parental consent. According to the FTC, the $1bn penalty is the largest ever levied for violating a federal children's online privacy law. Google had previously insisted in November that web search and AI could not be separated in classroom tools, sparking a fierce backlash from major school districts including New York City and Los Angeles, alongside a federal class-action lawsuit by parents. The company holds a dominant position in American classrooms through its low-cost Chromebooks and Google Classroom software.",
+    "enjeux": "The settlement highlights mounting friction between Big Tech's race for AI adoption and public demands for accountability, especially where minors are concerned. By bundling generative AI into tools already entrenched in schools, Google risked leveraging its dominant edtech footprint over a largely captive audience. Parents and educators raised alarms both over children's data privacy and over AI shortcuts undermining critical thinking and learning. Ultimately, the record fine shows that US consumer-protection regulators can still compel major product reversals when public pressure and statutory privacy safeguards converge."
+   },
+   "vocab": [
+    ["a landmark settlement", "un accord amiable historique", "The company agreed to a landmark settlement after facing federal privacy charges."],
+    ["a fierce backlash", "une vive levée de boucliers", "The policy triggered a fierce backlash from parents and teachers across the country."],
+    ["parental consent", "le consentement parental", "Platforms must obtain verifiable parental consent before rolling out chatbots to minors."],
+    ["a captive audience", "un public captif", "Dominant software providers enjoy access to a captive audience in public schools."],
+    ["to sideline", "écarter / mettre de côté", "Several large school districts threatened to sideline the tech giant's search engine."],
+    ["a class-action lawsuit", "une action de groupe / recours collectif", "Families filed a class-action lawsuit demanding the removal of AI tools from classrooms."]
+   ],
+   "sujets": [
+    "Should artificial intelligence tools be restricted or banned in schools?",
+    "How effectively can regulators curb Big Tech's market power over young users?"
+   ],
+   "anki": [
+    {
+     "q": "Record FTC fine against Google in December 2026 and policy change for schools",
+     "r": "C{$1 billion} settlement (largest ever under US federal children's online privacy law); K-12 schools and parents can now disable AI features in Google Search.\n→ Highlights consumer-protection limits on B{Big Tech bundling} in a captive education market."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-anglais-4",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+   "minutes": 3,
+   "titre": "Australie : l'immigration nette chute à son plus bas niveau en quatre ans, entre soulagement locatif et risque de récession",
+   "dossier": "immigration-economie-australie",
+   "faits": "Selon des données publiées jeudi par l'Australian Bureau of Statistics (ABS), l'immigration nette en Australie a reculé à 286 400 personnes sur l'exercice clos en juin 2026, puis à environ 254 400 personnes sur douze mois à fin septembre d'après une première estimation. Il s'agit du niveau le plus bas depuis quatre ans, rapprochant rapidement le gouvernement travailliste d'Anthony Albanese de son objectif annuel de 245 000 entrées nettes, avant 225 000 en 2027-2028. Cette décrue s'explique principalement par la baisse des arrivées sous visas étudiants, dont le nombre de titulaires temporaires a chuté d'environ 635 000 à 551 000 après le relèvement des frais de visa et le durcissement des règles en septembre. Ce repli s'est accompagné d'une légère détente sur les logements vacants (1,6 % en novembre, au plus haut depuis 2021), même si les loyers affichés progressent encore de 4,7 %. Sur le plan politique, l'opposition conservatrice et One Nation réclament des coupes bien plus drastiques.",
+   "enjeux": "La trajectoire australienne met en évidence le dilemme macroéconomique auquel font face les économies développées vieillissantes lorsqu'elles restreignent les flux migratoires. D'un côté, la réduction des arrivées internationales répond à la pression politique sur les **infrastructures publiques** et la **crise du logement**, même si la désinflation des loyers reste lente. De l'autre, plusieurs économistes, dont My Bui chez AMP, avertissent que le freinage brutal de la croissance démographique, combiné à la hausse des taux d'intérêt et à l'affaiblissement du marché du travail, accroît nettement la probabilité d'une **récession**. L'Australie illustre ainsi la tension entre l'acceptabilité sociale de l'immigration dans les grandes métropoles et son rôle de moteur de la **croissance potentielle** et du secteur universitaire exportateur.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/87d68dfe6a9229def04175e828a97d2d7c6e6d74/391_0_4229_3383/master/4229.jpg?width=700&quality=85&auto=format&fit=max&s=e705978f135c478ceba8b3d8b0e47cce",
+    "alt": "Voyageurs et arrivées à l'aéroport en Australie",
+    "credit": "Dan Peled / EPA / The Guardian",
+    "source": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years"
+   },
+   "vo": {
+    "titre": "Australian net migration hits four-year low, easing housing pressure but raising recession fears",
+    "faits": "Net overseas migration to Australia has dropped to a four-year low, according to figures released on Thursday by the Australian Bureau of Statistics (ABS). Annual net migration fell to 286,400 in the year to June 2026, and early estimates suggest a further decline to 254,400 in the year to September, bringing Anthony Albanese's Labor government close to its 245,000 target. The slowdown was driven chiefly by a fall in international student arrivals—with temporary student visa holders dropping from roughly 635,000 to 551,000—after the government hiked visa fees and tightened rules on 'visa-hopping' in September. Meanwhile, the rental vacancy rate rose to 1.6% in November, its highest since 2021, although advertised rents still climbed by 4.7%. Despite the sharp fall, the Coalition and One Nation continue to advocate far deeper cuts.",
+    "enjeux": "Australia's slowdown captures the policy trade-off confronting many advanced economies as they curb migration inflows. Politically, lower arrivals help ease pressure on overburdened urban housing markets and public services, though rental affordability remains strained. Economically, however, analysts warn that slower population growth removes a key pillar of aggregate demand and labour supply just as high interest rates weigh on households. With AMP economist My Bui warning that a recession is now likely, Canberra's experience underscores the tension between curbing migration for domestic political reasons and sustaining headline GDP growth."
+   },
+   "vocab": [
+    ["net overseas migration", "le solde migratoire extérieur net", "Net overseas migration has been a primary driver of Australia's population growth."],
+    ["rental vacancy rate", "le taux de vacance locative", "A higher rental vacancy rate usually gives tenants slightly more bargaining power."],
+    ["to tighten restrictions", "durcir les restrictions", "The government moved to tighten restrictions on temporary student visas."],
+    ["visa-hopping", "le changement successif de visas (pour prolonger un séjour)", "Authorities banned onshore visa-hopping to prevent permanent stays through temporary routes."],
+    ["aggregate demand", "la demande globale", "Slower population growth can dampen aggregate demand and weigh on retail spending."],
+    ["a policy trade-off", "un arbitrage politique / dilemme", "Policymakers face a delicate trade-off between housing relief and economic growth."]
+   ],
+   "sujets": [
+    "Can advanced economies curb immigration without hurting their economic growth?",
+    "Is migration the main driver of the housing crisis in English-speaking cities?"
+   ],
+   "anki": [
+    {
+     "q": "Australia's net overseas migration in the year to September 2026 and main driver of the fall",
+     "r": "Fell to C{254,400} (a 4-year low, near Labor's C{245,000} target), driven mainly by fewer student visas (down from C{635,000} to C{551,000}).\n→ Shows the trade-off between easing B{housing pressure} and risking a B{recession} from slower population growth."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-anglais-5",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "minutes": 3,
+   "titre": "États-Unis : Donald Trump oppose son veto à la loi de transparence sur l'affaire Epstein",
+   "dossier": "transparence-epstein-congres",
+   "faits": "Vingt minutes avant que le texte ne devienne automatiquement loi ce jeudi à 0 h 01 heure locale, le président américain Donald Trump a opposé son veto à l'Epstein Files Transparency Act II. Ce projet de loi bipartisan, adopté à une écrasante majorité par le Congrès, devait contraindre l'administration à publier de nouveaux documents liés à l'affaire Jeffrey Epstein. Le texte permettait également aux victimes, aux élus du Congrès et aux procureurs d'État de poursuivre le ministère de la Justice en cas de rétention ou de caviardage jugés abusifs. Donald Trump a qualifié la loi d'« inconstitutionnelle » et affirmé qu'elle ne protégeait pas suffisamment l'identité des témoins et des victimes. Toutefois, la Chambre des représentants doit voter dès jeudi pour tenter de lever ce veto présidentiel, suivie potentiellement par le Sénat, une majorité des deux tiers suffisant à imposer le texte.",
+   "enjeux": "Ce bras de fer illustre le fonctionnement concret du système américain de **séparation des pouvoirs** et des **freins et contrepoids** (*checks and balances*) prévu par la Constitution. Si le **droit de veto** confère au président une arme puissante face au pouvoir législatif, le Congrès dispose avec le vote de contournement aux deux tiers (*veto override*) d'un mécanisme rarissime mais décisif lorsqu'un consensus **bipartisan** s'est formé. Au-delà de l'affaire Epstein elle-même — où plus de trois millions de documents avaient déjà été rendus publics l'an dernier sous pression parlementaire — l'épisode met en lumière la méfiance croissante du législateur envers l'exécutif et le ministère de la Justice. À l'approche de l'entrée en fonctions d'un nouveau Congrès en janvier, ce veto teste la loyauté du camp républicain envers la Maison-Blanche sur un dossier à fort enjeu de transparence publique.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+    "alt": "Le Capitole des États-Unis à Washington, siège du Congrès américain",
+    "credit": "Getty Images / BBC",
+    "source": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+   },
+   "vo": {
+    "titre": "Trump vetoes bipartisan Epstein transparency bill minutes before deadline",
+    "faits": "Just twenty minutes before the bill was due to become law automatically on Thursday morning, President Donald Trump vetoed the Epstein Files Transparency Act II. The legislation, which passed Congress with overwhelming bipartisan backing, would have compelled the administration to release further records tied to the late financier and sex offender Jeffrey Epstein. Crucially, it would also have empowered survivors, lawmakers and state prosecutors to sue the Department of Justice over records deemed unlawfully withheld or redacted. Calling the bill 'patently unconstitutional', Trump argued it failed to shield the identities of witnesses and victims adequately, despite more than three million files having already been released under an earlier statute. However, the House of Representatives is expected to vote promptly to override the veto, a move the Senate could follow if two-thirds majorities hold.",
+    "enjeux": "The standoff provides a textbook demonstration of the American constitutional architecture of checks and balances. While the presidential veto is a formidable executive check on Congress, the legislature retains the ultimate constitutional remedy of a two-thirds override when broad bipartisan coalitions align. Beyond the political sensitivity of the Epstein files—and victims' complaints that prior disclosures exposed personal details while shielding potential accomplices—the dispute reflects deepening congressional distrust of executive secrecy at the Department of Justice. For Trump, challenging a rare bipartisan consensus risks a humiliating legislative rebuke on the threshold of a new Congress."
+   },
+   "vocab": [
+    ["to veto a bill", "opposer son veto à un projet de loi", "The president decided to veto the bill shortly before the constitutional deadline."],
+    ["to override a veto", "passer outre un veto / lever un veto", "A two-thirds majority in both chambers is required to override a presidential veto."],
+    ["bipartisan support", "un soutien bipartisan", "Few transparency measures achieve such strong bipartisan support in a polarised Congress."],
+    ["patently unconstitutional", "manifestement inconstitutionnel", "The White House dismissed the enforcement clause as patently unconstitutional."],
+    ["to withhold records", "retenir des documents", "Critics accused federal officials of unlawfully seeking to withhold key records."],
+    ["checks and balances", "les freins et contrepoids institutionnels", "The override mechanism is a cornerstone of the US system of checks and balances."]
+   ],
+   "sujets": [
+    "Do US constitutional checks and balances still effectively constrain presidential power?",
+    "Why is transparency towards citizens such a decisive issue for democratic trust in the United States?"
+   ],
+   "anki": [
+    {
+     "q": "Constitutional mechanism US Congress can use to enact the Epstein transparency bill despite Trump's veto",
+     "r": "A B{veto override}, requiring a C{two-thirds} majority vote in both the House of Representatives and the Senate.\n→ Textbook illustration of US B{checks and balances} when bipartisan coalitions oppose the executive."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-espagnol-1",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o",
+   "minutes": 3,
+   "titre": "L'Argentine de Javier Milei bascule en récession technique au troisième trimestre 2026",
+   "dossier": "economie-argentine-milei",
+   "faits": "Selon les chiffres officiels publiés mercredi par l'institut statistique Indec, l'Argentine est officiellement entrée en récession technique au troisième trimestre 2026. Le PIB s'est contracté de 1,6 % entre juillet et septembre par rapport au trimestre précédent, après un premier recul de 0,6 % au deuxième trimestre. Ce retournement fragilise le bilan du président Javier Milei à moins d'un an de l'élection présidentielle d'octobre 2027. D'après l'analyse de BBC Mundo, l'économie argentine fonctionne désormais « à deux vitesses » : l'ouverture commerciale dope les exportations minières, énergétiques et agro-industrielles — attendues à un record de 102 milliards de dollars en 2026 contre 66,9 milliards en 2023 selon BBVA — mais ces secteurs créent peu d'emplois. À l'inverse, le commerce, la construction et l'industrie ont souffert : plus de 30 000 entreprises ont fermé et environ 270 000 emplois formels ont disparu en trois ans, portant le chômage à 7,9 % et la pauvreté à 32,3 % début 2026, tandis que la baisse de l'inflation marque le pas.",
+   "enjeux": "Cette récession technique met en lumière les limites structurelles d'un modèle fondé sur l'**ajustement budgétaire** rapide et la **primarisation** des exportations. Si le décollage des hydrocarbures, du lithium et de l'agro-industrie améliore les comptes extérieurs, leur faible intensité en main-d'œuvre ne compense pas l'effondrement de la demande intérieure et du tissu de PME industrielles et commerciales. Ce phénomène de **« croissance sans emploi »** observé en 2024-2025 débouche désormais sur une contraction globale et une précarisation accrue, le secteur informel absorbant une partie des destructions de postes formels. À l'approche du scrutin de 2027, l'équilibre entre stabilité macroéconomique, reprise du pouvoir d'achat et cohésion sociale reste le principal défi de l'expérience ultralibérale argentine.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4e4/live/219721a0-fa01-11f1-8fa1-a54610e984de.jpg",
+    "alt": "Le président argentin Javier Milei lors d'une apparition officielle",
+    "credit": "Ricardo Ceppi / Getty Images / BBC Mundo",
+    "source": "https://www.bbc.com/mundo/articles/cmy49x9py384o"
+   },
+   "vo": {
+    "titre": "La Argentina de Milei entra en recesión técnica atrapada en una economía «a dos velocidades»",
+    "faits": "Según los datos difundidos este miércoles por el Instituto Nacional de Estadística y Censos (Indec), Argentina entró oficialmente en recesión técnica en el tercer trimestre de 2026. El Producto Interno Bruto se contrajo un 1,6 % respecto al trimestre anterior, tras haber caído ya un 0,6 % en el segundo trimestre. Este frenazo enciende una señal de alarma para el presidente Javier Milei, que buscará su reelección en octubre de 2027. La economía argentina muestra una marcada dualidad: la apertura comercial impulsó las exportaciones de minería, energía y agroindustria —que según el BBVA alcanzarán un récord de 102.000 millones de dólares en 2026 frente a 66.900 millones en 2023—, pero son sectores poco intensivos en mano de obra. En cambio, el comercio, la construcción y la industria han acumulado cierres de más de 30.000 empresas y la pérdida de unos 270.000 empleos registrados en tres años, elevando el desempleo al 7,9 % y la pobreza de nuevo al 32,3 %, mientras la desinflación se ha estancado.",
+    "enjeux": "La entrada en recesión técnica expone las vulnerabilidades de un programa económico centrado en el ajuste fiscal y en la reprimarización exportadora. Aunque el auge extractivo y agroexportador fortalece la balanza comercial, su reducida capacidad para generar empleo formal no logra compensar la contracción de la demanda interna ni el deterioro del tejido industrial y comercial. El fenómeno previo de «crecimiento sin empleo» ha derivado así en una caída abierta de la actividad, amortiguada únicamente por el refugio de los trabajadores en la informalidad y el cuentapropismo con ingresos más bajos. De cara a las presidenciales de 2027, el gran dilema de Milei será reactivar el consumo y el empleo sin reavivar las presiones inflacionarias."
+   },
+   "vocab": [
+    ["la recesión técnica", "la récession technique", "Dos trimestres seguidos de caída del PIB confirman la entrada en recesión técnica."],
+    ["una economía a dos velocidades", "une économie à deux vitesses", "El auge exportador contrasta con la crisis del consumo en una economía a dos velocidades."],
+    ["intensivo en mano de obra", "intensif en main-d'œuvre", "La construcción es un sector intensivo en mano de obra, clave para el empleo urbano."],
+    ["el empleo registrado", "l'emploi formel déclaré", "La caída del consumo ha destruido miles de puestos de empleo registrado."],
+    ["la reprimarización", "la reprimarisation (spécialisation dans les matières premières)", "Los economistas advierten sobre los riesgos de la reprimarización exportadora en América Latina."],
+    ["estancarse", "stagner / marquer le pas", "El descenso de la inflación ha empezado a estancarse tras los primeros ajustes."]
+   ],
+   "sujets": [
+    "¿Puede el auge de las exportaciones de materias primas sostener por sí solo el desarrollo económico de América Latina?",
+    "¿Qué balance social y económico deja el modelo de ajuste de Javier Milei en Argentina?"
+   ],
+   "anki": [
+    {
+     "q": "Caída del PIB argentino en el tercer trimestre de 2026 según el Indec y cifra récord de exportaciones",
+     "r": "El PIB cayó un C{1,6 %} tras un C{-0,6 %} en el segundo trimestre (recesión técnica), pese a exportaciones récord estimadas en C{102.000 M$} (frente a C{66.900 M$} en D{2023}).\n→ Ilustra la B{economía a dos velocidades} (auge extractivo sin empleo frente a la caída del mercado interno)."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-espagnol-2",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html",
+   "minutes": 3,
+   "titre": "Bruxelles saisit la justice européenne contre l'Espagne pour abus de contrats précaires dans le secteur public",
+   "dossier": "temporalidad-empleo-publico-espana",
+   "faits": "La Commission européenne a annoncé jeudi qu'elle poursuivait l'Espagne devant la Cour de justice de l'Union européenne (CJUE) pour deux infractions liées au recours abusif aux contrats à durée déterminée dans la fonction publique, qui touchent les travailleurs intérimaires (*interinos*). Bruxelles reproche d'abord à Madrid de discriminer les agents publics temporaires par rapport au personnel permanent en matière de congés, de calcul de l'ancienneté et de primes salariales, sans justification objective. Elle estime ensuite que la législation espagnole ne prévoit pas de sanctions efficaces pour prévenir la succession abusive de contrats précaires. En avril déjà, la CJUE avait jugé les mesures espagnoles non conformes au droit européen, et l'ultimatum fixé au 29 juin par la Commission est resté sans réponse satisfaisante, Madrid ayant sollicité un délai jusqu'en mars 2027. En parallèle, le Tribunal suprême espagnol a récemment titularisé une agente contractuelle tout en limitant cette sanction aux candidats ayant déjà réussi un processus de sélection.",
+   "enjeux": "Cette procédure contentieuse met en lumière l'un des maux structurels les plus persistants du marché du travail espagnol : la **dualité** entre salariés protégés et travailleurs précaires, y compris au sein même de l'État. Pendant des années, les administrations centrales et autonomes ont utilisé les *interinos* comme variable d'ajustement budgétaire pour contourner les gels de recrutement de fonctionnaires tout en assurant les services publics (santé, éducation). Cette stratégie crée une inégalité de traitement et entretient une **précarité institutionnelle** que le droit communautaire sanctionne désormais frontalement. L'enjeu pour Madrid est autant financier que constitutionnel : convertir massivement des contractuels en titulaires sans concours se heurte aux principes d'égalité et de mérite d'accès à la fonction publique espagnole.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/61ee6253-9a31-404d-b06c-620458bcae3b_16-9-discover-aspect-ratio_default_0_x923y409.jpg",
+    "alt": "Siège de la Cour de justice de l'Union européenne ou bâtiment institutionnel européen",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
+   },
+   "vo": {
+    "titre": "Bruselas lleva a España ante la Justicia europea por el abuso de la temporalidad pública",
+    "faits": "La Comisión Europea anunció este jueves la remisión de España ante el Tribunal de Justicia de la Unión Europea (TJUE) por dos incumplimientos graves relativos al empleo temporal en las Administraciones Públicas. En primer lugar, Bruselas denuncia la discriminación laboral que sufren los trabajadores con contrato de duración determinada —los interinos— frente al personal fijo en derechos como permisos, cómputo de antigüedad y complementos salariales. En segundo lugar, el Ejecutivo comunitario considera que la normativa española carece de mecanismos disuasorios eficaces para prevenir y sancionar la concatenación abusiva de contratos temporales. La Justicia europea ya había advertido a España en abril de que su legislación no se ajustaba al derecho comunitario, y el Gobierno español dejó vencer el plazo del 29 de junio pidiendo una prórroga hasta marzo de 2027. Entretanto, el Tribunal Supremo solo ha admitido la fijeza como remedio en los casos en que el empleado hubiera superado un proceso selectivo.",
+    "enjeux": "El expediente comunitario evidencia la persistente dualidad del mercado laboral español, que no solo afecta al sector privado sino también al propio empleo público. Durante décadas, el recurso masivo a los interinos ha permitido a las Administraciones sostener servicios esenciales como la sanidad y la educación evitando convocatorias regulares de oposiciones por restricciones presupuestarias. Sin embargo, esta práctica consolida una brecha de derechos entre trabajadores estables y precarios que choca de lleno con las directivas europeas. España afronta ahora un dilema jurídico y financiero complejo: responder a las exigencias de Bruselas sin vulnerar los principios constitucionales de mérito y capacidad en el acceso a la función pública."
+   },
+   "vocab": [
+    ["el abuso de temporalidad", "l'abus de contrats précaires / temporaires", "Bruselas exige medidas eficaces para frenar el abuso de temporalidad en las Administraciones."],
+    ["los trabajadores interinos", "les agents contractuels / intérimaires du secteur public", "Miles de trabajadores interinos encadenan contratos durante años en la sanidad y la educación."],
+    ["el contrato de duración determinada", "le contrat à durée déterminée (CDD)", "La directiva europea prohíbe discriminar al personal con contrato de duración determinada."],
+    ["medidas disuasorias", "des mesures dissuasives", "El tribunal exige sanciones y medidas disuasorias frente a la contratación fraudulenta."],
+    ["la fijeza", "la titularisation / le statut permanent", "Los sindicatos reclaman la fijeza para los empleados públicos en situación de abuso."],
+    ["la brecha laboral", "le clivage / l'écart sur le marché du travail", "La reforma busca reducir la brecha laboral entre empleados fijos y temporales."]
+   ],
+   "sujets": [
+    "¿Por qué persiste la dualidad entre empleo estable y precario en el mercado laboral español?",
+    "¿Hasta qué punto el derecho de la Unión Europea transforma la protección laboral en los Estados miembros?"
+   ],
+   "anki": [
+    {
+     "q": "Motivo del recurso de la Comisión Europea contra España ante el TJUE en diciembre de 2026",
+     "r": "Discriminación de los B{interinos} públicos (permisos, antigüedad, primas) y falta de sanciones eficaces contra el abuso de temporalidad.\n→ Revela la B{dualidad laboral} estructural dentro del propio sector público español."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-espagnol-3",
+   "matiere": "espagnol",
+   "source": "ABC",
+   "url": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html",
+   "minutes": 3,
+   "titre": "Repsol et le Venezuela signent un nouvel accord pétrolier malgré les tensions politiques sur les sanctions",
+   "dossier": "petrole-venezuela-repsol",
+   "faits": "Le groupe énergétique espagnol Repsol et les compagnies indiennes Reliance et ONGC Videsh ont signé mercredi un contrat de participation productive avec l'entreprise publique PDVSA pour opérer le bloc pétrolier Petrocarabobo dans la ceinture de l'Orénoque au Venezuela. Chaque partenaire détient un tiers de la société opératrice conjointe, avec l'objectif de porter la production jusqu'à 210 000 barils par jour. L'accord a été paraphé en présence de la présidente par intérim Delcy Rodríguez, après la sortie de Nicolás Maduro du gouvernement et le rétablissement progressif des activités de Repsol au Venezuela en 2026, alors que Donald Trump avait révoqué des licences pétrolières en mars 2025. Selon le bulletin Cores, l'Espagne a importé 3,1 millions de tonnes de brut vénézuélien entre janvier et octobre 2026, contre seulement 700 000 tonnes sur l'ensemble de 2025. Toutefois, un bras de fer politique oppose Delcy Rodríguez au chef du Parti populaire Alberto Núñez Feijóo, qui refuse la levée des sanctions européennes visant la dirigeante vénézuélienne sans avancées démocratiques.",
+   "enjeux": "Ce retour en force de Repsol dans l'Orénoque met en lumière l'imbrication étroite entre **sécurité énergétique**, **géopolitique des sanctions** et intérêts industriels entre l'Espagne et l'Amérique latine. Pour Madrid, la reprise des flux de pétrole lourd vénézuélien renforce la diversification d'approvisionnement de ses raffineries dans un contexte mondial tendu. Mais la cohabitation d'un consortium réunissant une grande firme européenne et des géants indiens au Venezuela montre aussi comment les puissances émergentes et les majors européennes tentent de se repositionner au gré des revirements politiques de Washington et de Caracas. Enfin, l'affrontement entre Delcy Rodríguez et Alberto Núñez Feijóo illustre le dilemme diplomatique récurrent de l'Espagne : concilier la défense des investissements de ses multinationales avec l'exigence de **conditionnalité démocratique** au sein de l'UE.",
+   "image": {
+    "url": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/17/Repsol%20afp-U08013875521aRH-1200x630@diario_abc.jpg",
+    "alt": "Installations pétrolières et logo du groupe énergétique espagnol Repsol",
+    "credit": "AFP / Diario ABC",
+    "source": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
+   },
+   "vo": {
+    "titre": "Repsol sella un nuevo pacto petrolero en Venezuela en pleno pulso por las sanciones",
+    "faits": "La energética española Repsol y las compañías indias Reliance y ONGC Videsh firmaron este miércoles un Contrato de Participación Productiva con la estatal venezolana PDVSA para operar el bloque Petrocarabobo en la Faja Petrolífera del Orinoco. Las tres socias, con un tercio de participación cada una en la operadora conjunta, aspiran a elevar la extracción hasta los 210.000 barriles diarios. La rúbrica tuvo lugar en un acto encabezado por la presidenta interina venezolana, Delcy Rodríguez, consolidando la reactivación operativa de Repsol en 2026 tras el duro revés que supuso la revocación de permisos por Donald Trump en marzo de 2025 y la posterior salida de Nicolás Maduro. Según datos de Cores, España importó 3,1 millones de toneladas de crudo venezolano entre enero y octubre de 2026, frente a apenas 700.000 toneladas en 2025. Sin embargo, el acuerdo coincide con un choque abierto entre Rodríguez y el líder del PP, Alberto Núñez Feijóo, contrario a retirar las sanciones de la UE sin avances democráticos.",
+    "enjeux": "La nueva alianza en el Orinoco refleja la estrecha interdependencia entre la seguridad energética española, las sanciones internacionales y la transición política en América Latina. Para España, recuperar los volúmenes de crudo pesado venezolano supone diversificar suministros estratégicos en un mercado global volátil, mientras que la entrada conjunta con grupos indios evidencia una recomposición pragmática del mapa energético. Al mismo tiempo, la tensión entre Delcy Rodríguez y Alberto Núñez Feijóo anticipa los dilemas que enfrentará la política exterior española hacia Caracas: defender los intereses de las multinacionales ibéricas sin renunciar a la condicionalidad democrática ni a la cohesión de la Unión Europea."
+   },
+   "vocab": [
+    ["la Faja Petrolífera del Orinoco", "la ceinture pétrolifère de l'Orénoque", "La Faja Petrolífera del Orinoco concentra algunas de las mayores reservas de crudo pesado del mundo."],
+    ["el crudo pesado", "le pétrole brut lourd", "Las refinerías españolas están adaptadas para procesar crudo pesado procedente de América Latina."],
+    ["la revocación de permisos", "la révocation des licences / autorisations", "La revocación de permisos estadounidenses paralizó temporalmente las exportaciones petroleras."],
+    ["el levantamiento de las sanciones", "la levée des sanctions", "Bruselas supedita el levantamiento de las sanciones a garantías democráticas verificables."],
+    ["una empresa operadora conjunta", "une société d'exploitation conjointe (joint-venture)", "Las petroleras crearon una empresa operadora conjunta para compartir riesgos e inversiones."],
+    ["las importaciones de hidrocarburos", "les importations d'hydrocarbures", "España ha diversificado sus importaciones de hidrocarburos para reducir dependencias."]
+   ],
+   "sujets": [
+    "¿Cómo conciliar la defensa de los intereses económicos españoles en América Latina con la exigencia democrática?",
+    "¿Qué papel desempeña el petróleo venezolano en la geopolítica energética actual?"
+   ],
+   "anki": [
+    {
+     "q": "Volumen de crudo venezolano importado por España entre enero y octubre de 2026 frente a 2025",
+     "r": "C{3,1 millones} de toneladas (según Cores), frente a solo C{700.000} toneladas en D{2025}, tras nuevos acuerdos de Repsol en el Orinoco (meta de C{210.000} barriles diarios en Petrocarabobo).\n→ Muestra el peso de la B{geopolítica energética} en las relaciones España-Venezuela."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html",
+   "minutes": 3,
+   "titre": "Au Costa Rica, le gouvernement de Laura Fernández défie la justice en promulguant son budget 2027",
+   "dossier": "crise-institutionnelle-costa-rica",
+   "faits": "Le gouvernement de la présidente costaricienne Laura Fernández et sa majorité parlementaire ont promulgué la loi de finances pour 2027 en passant outre aux décisions de la Cour constitutionnelle (Sala IV). Ce budget, axé sur la rigueur financière autour de 12,4 billions de colones, impose d'importantes restrictions budgétaires au pouvoir judiciaire — dont environ 30 milliards de colones conditionnés — ainsi que des coupes dans le financement des universités publiques. Or la Cour constitutionnelle avait relevé des vices de procédure et jugé ces limitations contraires à l'ordre juridique en ordonnant leur suppression. Malgré ces arrêts, le Parlement à majorité gouvernementale a maintenu les dispositions contestées et l'exécutif a aussitôt publié le texte au journal officiel *La Gaceta*. La présidente de la Cour suprême, Patricia Vargas, a dénoncé un précédent « extrêmement grave » qui porte atteinte à la séparation des pouvoirs, tandis que l'exécutif invoque la nécessité de contrôler la dépense publique.",
+   "enjeux": "Cette crise institutionnelle frappe l'un des pays traditionnellement considérés comme les plus stables et démocratiques d'Amérique latine sur le plan de l'**État de droit**. En ignorant ouvertement des décisions contraignantes du juge constitutionnel, le pouvoir exécutif et sa majorité parlementaire affaiblissent l'architecture des **contre-pouvoirs** au nom de la discipline budgétaire. Les attaques financières visant l'appareil judiciaire et les universités publiques — piliers du modèle social et éducatif costaricien depuis 1948 — rappellent les dérives observées ailleurs en Amérique centrale lorsque l'exécutif s'appuie sur sa légitimité électorale pour réduire l'autonomie des institutions de contrôle. Ce bras de fer illustre les tensions croissantes entre **populisme majoritaire**, austérité fiscale et garantie des équilibres constitutionnels dans la région.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/2IYLOK7BBZDSFAXLJAM22G6EEQ.jpg?auth=ac96300496e519f2289a22d98ded0e02e75b56f79544a7eae582b00ef0b2a8df",
+    "alt": "La présidente du Costa Rica Laura Fernández lors d'une allocution officielle",
+    "credit": "El País",
+    "source": "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html"
+   },
+   "vo": {
+    "titre": "El Gobierno de Laura Fernández desafía a la Justicia en Costa Rica al promulgar el presupuesto de 2027",
+    "faits": "El Ejecutivo de la presidenta costarricense Laura Fernández y su mayoría en la Asamblea Legislativa promulgaron la Ley de Presupuesto de 2027 desoyendo los fallos de la Sala Constitucional. Las cuentas públicas, orientadas a la contención del gasto en torno a 12,4 billones de colones, imponen restricciones financieras al Poder Judicial —con cerca de 30.000 millones de colones condicionados— y recortes en los fondos destinados a las universidades estatales. La Sala Constitucional había señalado vicios de procedimiento y ordenado eliminar dichas limitaciones por considerarlas contrarias al ordenamiento jurídico. Sin embargo, el oficialismo aprobó el texto manteniendo las reglas objetadas y el Gobierno procedió a su publicación inmediata en el diario oficial La Gaceta. La presidenta de la Corte Suprema, Patricia Vargas, calificó el episodio de «sumamente grave» por vulnerar la separación de poderes, mientras el Ejecutivo defiende la necesidad de fiscalizar el gasto público.",
+    "enjeux": "El conflicto abre una crisis institucional inédita en Costa Rica, históricamente considerada un referente democrático y de Estado de derecho en América Latina. Al desconocer resoluciones vinculantes del tribunal constitucional en nombre de la austeridad fiscal, el Ejecutivo y su mayoría parlamentaria debilitan los contrapesos institucionales y la independencia judicial. Además, el recorte de recursos a las universidades públicas y a los tribunales golpea dos pilares del pacto social costarricense. El episodio refleja una tendencia regional más amplia en la que gobiernos respaldados por mayorías legislativas invocan la eficacia presupuestaria para cuestionar la autoridad de los órganos de control."
+   },
+   "vocab": [
+    ["desoír un fallo", "ignorer / passer outre à une décision de justice", "El Ejecutivo decidió desoír el fallo de la Sala Constitucional y promulgar la ley."],
+    ["la separación de poderes", "la séparation des pouvoirs", "Los magistrados alertaron de una grave quiebra en la separación de poderes."],
+    ["el Estado de derecho", "l'État de droit", "El acatamiento de las sentencias judiciales es esencial para preservar el Estado de derecho."],
+    ["las cuentas públicas", "les finances / comptes publics", "El Gobierno justificó los recortes por la necesidad de sanear las cuentas públicas."],
+    ["el oficialismo", "le camp gouvernemental / majorité au pouvoir", "El oficialismo impuso su mayoría parlamentaria pese a las críticas de la oposición."],
+    ["la contención del gasto", "la maîtrise / compression des dépenses", "La política de contención del gasto afectó a la enseñanza superior pública."]
+   ],
+   "sujets": [
+    "¿Está retrocediendo la separación de poderes en las democracias latinoamericanas?",
+    "¿Hasta dónde puede la austeridad presupuestaria justificar recortes en la justicia y la educación pública?"
+   ],
+   "anki": [
+    {
+     "q": "Conflicto institucional en Costa Rica en diciembre de 2026 en torno al presupuesto de 2027",
+     "r": "El Gobierno de Laura Fernández promulgó unas cuentas de C{12,4 billones} de colones recortando fondos a tribunales y universidades pese al rechazo de la B{Sala Constitucional}.\n→ Alerta sobre el deterioro de la B{separación de poderes} en una democracia emblemática de América Latina."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/economia/2026-12-17/naturgy-alerta-a-sus-inversores-de-que-puede-perder-su-contrato-de-gas-ruso-por-11000-millones-por-el-veto-de-la-ue.html",
+   "minutes": 3,
+   "titre": "Naturgy avertit les marchés qu'il risque de perdre son contrat de gaz russe de 11 milliards d'euros face au veto de l'UE",
+   "dossier": "veto-gaz-russe-naturgy",
+   "faits": "Le groupe énergétique espagnol Naturgy a formellement averti les investisseurs, dans une communication destinée notamment à la Bourse de Luxembourg, qu'il pourrait perdre son contrat d'approvisionnement en gaz naturel liquéfié (GNL) russe en raison du durcissement du veto européen. Signé en 2013 et courant jusqu'en 2041, ce contrat à long terme porte sur l'achat de gaz issu du projet russe Yamal LNG, soit environ 38 térawattheures par an et près de 17 % du portefeuille total d'approvisionnement de l'entreprise. Les engagements restants liés à cet accord sont évalués à près de 11 milliards d'euros. Les nouvelles sanctions de l'Union européenne interdisent l'importation et la commercialisation de gaz russe sur le sol européen, y compris pour les contrats de long terme conclus avant la guerre en Ukraine. Bien que Naturgy envisage de rediriger ces cargaisons vers des marchés hors UE ou d'invoquer la force majeure, le groupe reconnaît que le maintien du contrat n'est pas garanti.",
+   "enjeux": "Cette alerte met en évidence le coût économique et juridique de la **rupture énergétique** de l'Union européenne avec la Russie pour les entreprises européennes liées par des contrats de très long terme (*take-or-pay*). Jusqu'ici, l'Espagne figurait parmi les principaux acheteurs européens de GNL russe grâce à ses terminaux méthaniers, tout en diversifiant ses fournisseurs vers les États-Unis et l'Algérie. La prohibition totale décidée par Bruxelles transforme une vulnérabilité géopolitique en risque financier direct pour les grands opérateurs, partagés entre clauses contractuelles rigides et **souveraineté énergétique** européenne. À moyen terme, cette sortie forcée du gaz russe accélère la réorientation des flux gaziers mondiaux et renforce la nécessité d'investir dans les renouvelables et les interconnexions européennes.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/4M23Q7VD6BGJVJ2C7AG3ACJCRM.jpg?auth=8746bba45ba17c486760166870cfa000553e167978f4b8e18f9fbe00378ac682",
+    "alt": "Méthanier ou infrastructure gazière en Espagne liée au groupe Naturgy",
+    "credit": "El País",
+    "source": "https://elpais.com/economia/2026-12-17/naturgy-alerta-a-sus-inversores-de-que-puede-perder-su-contrato-de-gas-ruso-por-11000-millones-por-el-veto-de-la-ue.html"
+   },
+   "vo": {
+    "titre": "Naturgy advierte al mercado de que el veto europeo pone en riesgo su contrato de gas ruso de 11.000 millones",
+    "faits": "La energética española Naturgy comunicó formalmente a los inversores que no puede garantizar la continuidad de su gran contrato de gas natural licuado (GNL) ruso ante el endurecimiento del veto de la Unión Europea. Suscrito en 2013 y con vigencia hasta 2041, este acuerdo a largo plazo para el suministro procedente de Yamal LNG representa alrededor del 17 % de su cartera global de aprovisionamiento, unos 38 TWh anuales. El valor de los compromisos vinculados a este contrato ronda los 11.000 millones de euros. Las nuevas disposiciones sancionadoras de Bruselas prohíben la entrada de gas ruso en territorio comunitario incluso cuando existan contratos firmados con anterioridad a la invasión de Ucrania. Aunque la compañía estudia desviar esos volúmenes hacia mercados ajenos a la UE o ampararse en cláusulas de fuerza mayor, admite el riesgo real de una rescisión o suspensión anticipada.",
+    "enjeux": "La advertencia de Naturgy ilustra las fricciones jurídicas y financieras que conlleva la desconexión energética definitiva entre la Unión Europea y Rusia. Durante los últimos años, España mantuvo un peso destacado en la recepción de GNL ruso gracias a la capacidad de sus plantas regasificadoras, pese a diversificar paralelamente sus compras hacia Estados Unidos o Argelia. El cierre regulatorio decretado por Bruselas obliga ahora a las grandes compañías europeas a asumir la incertidumbre de contratos rígidos a largo plazo en nombre de la soberanía energética común. A medio plazo, este giro consolida la reconfiguración del mercado mundial del gas y refuerza la urgencia de acelerar las interconexiones ibéricas y las energías limpias."
+   },
+   "vocab": [
+    ["el gas natural licuado (GNL)", "le gaz naturel liquéfié (GNL)", "España dispone de una amplia red de terminales para importar gas natural licuado."],
+    ["el veto energético", "l'embargo / le veto énergétique", "El veto energético comunitario obliga a rescindir suministros procedentes de Rusia."],
+    ["a largo plazo", "à long terme", "Los contratos gasistas a largo plazo fijan compromisos de compra durante décadas."],
+    ["la cartera de aprovisionamiento", "le portefeuille d'approvisionnement", "El suministro ruso aún representaba el 17 % de su cartera de aprovisionamiento."],
+    ["la fuerza mayor", "la force majeure", "La empresa podría invocar cláusulas de fuerza mayor para evitar penalizaciones."],
+    ["la soberanía energética", "la souveraineté énergétique", "Reducir la dependencia exterior es clave para la soberanía energética de Europa."]
+   ],
+   "sujets": [
+    "¿Qué costes económicos implica para España y Europa lograr una plena soberanía energética?",
+    "¿Logran las sanciones europeas reducir eficazmente la dependencia energética frente a Rusia?"
+   ],
+   "anki": [
+    {
+     "q": "Peso y valor del contrato de gas ruso Yamal LNG amenazado para Naturgy por el veto de la UE",
+     "r": "Unos C{11.000 M€} en compromisos hasta D{2041}, equivalentes al C{17 %} de su aprovisionamiento (C{38 TWh} anuales).\n→ Evidencia el coste financiero y jurídico de la B{desconexión energética} europea frente a Rusia."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "ABC",
+   "url": "https://www.abc.es/cultura/teatros/rey-pasmado-sube-escenario-quiero-ver-reina-20261216012135-nt.html",
+   "minutes": 3,
+   "titre": "« Crónica del rey pasmado » : la satire de Torrente Ballester adaptée au théâtre à Madrid",
+   "dossier": "rey-pasmado-torrente-ballester",
+   "faits": "À partir d'aujourd'hui 17 décembre 2026 et jusqu'au 10 janvier 2027, le Teatro Fernán Gómez de Madrid accueille une adaptation théâtrale de *Crónica del rey pasmado*, célèbre roman de l'écrivain galicien Gonzalo Torrente Ballester publié en 1989. Réalisée et mise en scène par Cándido Pazó, la pièce retrace l'épisode inspiré de lettres jésuites au XVIIe siècle : après avoir découvert les plaisirs charnels, le jeune roi Philippe IV choque la Cour et l'Inquisition en voulant contempler la reine nue. L'œuvre avait déjà marqué le cinéma espagnol en 1991 grâce au film d'Imanol Uribe, récompensé aux Goya. Le metteur en scène souligne que le texte interroge avec ironie la morale érigée en alibi de l'intolérance et l'hypocrisie du pouvoir, tout en mêlant la mélancolie d'une Espagne impériale sur le déclin à un humour typiquement galicien.",
+   "enjeux": "Cette relecture théâtrale montre comment la littérature et le cinéma espagnols contemporains s'appuient sur le **Siècle d'or** baroque pour critiquer les travers moraux et politiques de l'Espagne moderne. Écrite quinze ans après la fin du franquisme, *Crónica del rey pasmado* déconstruit le puritanisme et l'alliance historique entre le trône et le dogme religieux, un thème qui résonne encore aujourd'hui dans les débats espagnols sur la **liberté d'expression** et le poids des traditions. Le choix de Cándido Pazó rappelle également la vitalité de la **création périphérique**, notamment galicienne, qui apporte une ironie distanciée (*retranca*) face au centralisme madrilène et castillan. Relier cette œuvre à la mélancolie impériale qui culminera avec la Génération de 98 permet d'offrir une vision nuancée et profonde de l'identité culturelle hispanique.",
+   "image": {
+    "url": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/16/375-U54636824543BBD-1200x630@diario_abc.jpg",
+    "alt": "Représentation théâtrale de l'adaptation de Crónica del rey pasmado à Madrid",
+    "credit": "Diario ABC",
+    "source": "https://www.abc.es/cultura/teatros/rey-pasmado-sube-escenario-quiero-ver-reina-20261216012135-nt.html"
+   },
+   "vo": {
+    "titre": "«Crónica del rey pasmado» sube a las tablas en Madrid para revivir la sátira de Torrente Ballester",
+    "faits": "Desde este 17 de diciembre hasta el 10 de enero de 2027, el Teatro Fernán Gómez de Madrid acoge la adaptación teatral de «Crónica del rey pasmado», la célebre novela del escritor gallego Gonzalo Torrente Ballester publicada en 1989. Dirigida y adaptada por Cándido Pazó, la obra parte de una anécdota inspirada en cartas jesuitas del siglo XVII: tras visitar a una prostituta, el joven rey Felipe IV provoca un escándalo en la Corte y ante la Inquisición al pretender ver desnuda a la reina. La novela ya había tenido una célebre adaptación cinematográfica en 1991 dirigida por Imanol Uribe. Pazó destaca la vigencia del texto para retratar mediante la ironía cómo la moral se utiliza como coartada para la intolerancia y la hipocresía del poder, combinando la melancolía de la España del Barroco declinante con la socarronería gallega.",
+    "enjeux": "El montaje teatral demuestra cómo la cultura española contemporánea sigue utilizando el Siglo de Oro para cuestionar los mecanismos del poder, el dogmatismo moral y la hipocresía social. Publicada en plena consolidación democrática tras el franquismo, la sátira de Torrente Ballester desacraliza la rigidez de la monarquía de los Austrias y del Santo Oficio, anticipando cuestiones todavía vigentes sobre la libertad artística y el peso de las tradiciones. Asimismo, el enfoque de Cándido Pazó reivindica la riqueza de las culturas periféricas —en este caso la ironía gallega frente al canon centralista— como instrumento crítico. Al conectar la decadencia imperial del siglo XVII con la sensibilidad que estallará en la Generación del 98, la obra invita a reflexionar sobre las raíces históricas de la identidad española."
+   },
+   "vocab": [
+    ["la sátira", "la satire", "La sátira histórica permite criticar las costumbres políticas del presente con distancia."],
+    ["el pensamiento único", "la pensée unique", "La obra utiliza el humor para cuestionar el pensamiento único y el dogmatismo."],
+    ["la socarronería", "la gouaille / l'ironie mordante", "El texto destaca por la socarronería característica de la literatura gallega."],
+    ["subir a las tablas", "monter sur les planches (être adapté au théâtre)", "Varias novelas españolas contemporáneas suben a las tablas esta temporada en Madrid."],
+    ["el Siglo de Oro", "le Siècle d'or espagnol", "La pintura de Velázquez y el teatro de Calderón encarnan el esplendor del Siglo de Oro."],
+    ["el declive imperial", "le déclin impérial", "La crisis del siglo XVII marcó el inicio del declive imperial de la monarquía hispánica."]
+   ],
+   "reperes": [
+    ["Gonzalo Torrente Ballester (1910-1999)", "Écrivain galicien majeur du XXe siècle et prix Cervantès 1985, célèbre pour sa trilogie *Los gozos y las sombras* et son mélange d'érudition historique et d'ironie."],
+    ["Le film d'Imanol Uribe (1991)", "Adaptation culte de *El rey pasmado* portée par Gabino Diego, qui remporta 8 prix Goya et incarne le renouveau du cinéma historique espagnol post-Transition."],
+    ["Le Siècle d'or et le règne de Philippe IV", "Paradoxe historique de l'Espagne des Habsbourg au XVIIe siècle : apogée artistique (Velázquez, Calderón, Quevedo) sur fond de déclin économique et de rigorisme religieux."],
+    ["La Génération de 98", "Mouvement intellectuel (Unamuno, Valle-Inclán, Machado) né après la perte des dernières colonies en 1898, qui interroge précisément cette « mélancolie » espagnole héritée du déclin impérial."]
+   ],
+   "entretien": "En entretien de personnalité, je peux l'amener naturellement si l'on me parle de l'Espagne ou de mon goût pour le cinéma et la littérature : « J'ai récemment découvert qu'on adaptait au théâtre à Madrid *Crónica del rey pasmado* de Gonzalo Torrente Ballester, un auteur galicien prix Cervantès dont j'avais aussi repéré la célèbre adaptation au cinéma des années 1990. » Ce que je trouve passionnant et que je défendrais devant le jury, c'est cette capacité propre à la culture espagnole — de Velázquez à Almodóvar en passant par Torrente Ballester — à utiliser l'autodérision et la satire baroque pour dénoncer l'hypocrisie du pouvoir sans tomber dans le discours moralisateur. Cela rejoint ce qui me frappe lors de mes séjours en Espagne : un rapport très vivant à l'histoire nationale et une créativité régionale forte, ici l'humour galicien face au centralisme madrilène. Si le jury me demande : « Comment expliquez-vous qu'une histoire du XVIIe siècle reste actuelle en Espagne ? », je répondrai que la tension entre poids des traditions morales et aspiration à la liberté individuelle a traversé toute l'histoire espagnole jusqu'à la Transition démocratique, et continue de nourrir le débat culturel contemporain.",
+   "sujets": [
+    "¿Por qué el Siglo de Oro sigue siendo una fuente privilegiada de crítica política en la cultura española actual?",
+    "¿Qué aporta el humor y la sátira a la memoria histórica de un país?"
+   ],
+   "anki": [
+    {
+     "q": "Autor de «Crónica del rey pasmado» (1989), director de su película (1991) y tema central de la sátira",
+     "r": "Novela de A{Gonzalo Torrente Ballester} (Premio Cervantes D{1985}), adaptada al cine por Imanol Uribe (C{8 Goya}) y ahora al teatro en Madrid.\n→ Sátira sobre la B{hipocresía del poder} y la moral en la España de Felipe IV, útil en entrevistas sobre cultura española."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "« 2027 s'annonce à peine meilleure que 2026 » : l'économie française engluée dans une « morosité persistante »",
+   "url": "https://www.lesechos.fr/economie-france/conjoncture/2027-sannonce-a-peine-meilleure-que-2026-leconomie-francaise-engluee-dans-une-morosite-persistante-2268253",
+   "pourquoi": "Décrypte les dernières prévisions de l'Insee et la faiblesse de la **croissance française** (0,1 % attendu par trimestre début 2027) sous l'effet de l'attentisme fiscal et politique."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Comment l'essor des agents IA personnels bouleverse le commerce en ligne en France",
+   "url": "https://www.lesechos.fr/industrie-services/conso-distribution/comment-lessor-des-agents-ia-personnels-bouleverse-le-commerce-en-ligne-en-france-2268096",
+   "pourquoi": "Analyse comment le **commerce agentique** réduit les asymétries d'information au profit des consommateurs et exerce une pression baissière sur les marges des distributeurs."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Hausse du coût du travail : l'Insee anticipe une accélération des destructions d'emplois",
+   "url": "https://www.lesechos.fr/economie-france/social/hausse-du-cout-du-travail-linsee-anticipe-une-acceleration-des-destructions-demplois-2268272",
+   "pourquoi": "Illustre le débat classique sur le **coût du travail** et les effets des revalorisations salariales automatiques sur les marges et l'emploi peu qualifié en période de croissance atone."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html",
+   "pourquoi": "Pose le diagnostic des vulnérabilités françaises dans les chaînes de valeur stratégiques (semi-conducteurs, médicaments, automobile, IA) face au recul du **multilatéralisme**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« Le Travail de l’ombre, et l’ombre du travail » : dans les coulisses de la mécanique prud’homale",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/17/le-travail-de-l-ombre-et-l-ombre-du-travail-dans-les-coulisses-de-la-mecanique-prud-homale_6822511_6768900.html",
+   "pourquoi": "Éclaire la sociologie du travail et les limites des **relations sociales** à travers les tensions internes du syndicalisme et le fonctionnement concret de la justice prud'homale."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« L’Afrique, ce jeune continent qui borde le Vieux Continent, devrait être une priorité pour l’Europe »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/17/l-afrique-ce-jeune-continent-qui-borde-le-vieux-continent-devrait-etre-une-priorite-pour-l-europe_6822494_3232.html",
+   "pourquoi": "Relie la **transition démographique** africaine aux enjeux géopolitiques et de codéveloppement de l'Union européenne au-delà de la seule gestion sécuritaire des migrations."
+  }
+ ]
+}

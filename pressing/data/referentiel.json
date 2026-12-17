@@ -16754,6 +16754,112 @@
           ]
         }
       ]
+    },
+    {
+      "id": "dominance-budgetaire-sargent-wallace",
+      "nom": "Dominance budgétaire",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1981",
+      "auteur": "Thomas Sargent et Neil Wallace",
+      "accroche": "Lorsque les déficits publics s'accumulent sans correction budgétaire, la banque centrale perd de fait son autonomie et finit contrainte de financer l'État par la création monétaire.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Thomas Sargent et Neil Wallace**, *« Some Unpleasant Monetarist Arithmetic »* (1981), article publié dans la *Federal Reserve Bank of Minneapolis Quarterly Review*.",
+            "Dans un contexte de forte inflation et de débats sur le **monétarisme**, ils formalisent les interactions stratégiques entre autorité budgétaire et banque centrale : si l'État refuse d'ajuster son solde primaire, la politique monétaire ne peut à elle seule garantir indéfiniment la **stabilité des prix**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'État maintient des **déficits primaires** persistants et finance son besoin de trésorerie par l'émission de dette publique.",
+            "Si la banque centrale adopte une politique **monétaire restrictive** (taux élevés, refus de monétiser), la charge d'intérêts et le stock de dette croissent plus vite que l'économie.",
+            "À terme, la demande des investisseurs pour les titres publics sature ou exige des primes de risque insoutenables, menaçant d'une **crise de liquidité souveraine**.",
+            "Pour éviter le défaut de l'État ou l'effondrement financier, la banque centrale finit contrainte d'assouplir sa politique ou de racheter des titres publics : c'est la **monétisation** et le retour de l'**inflation**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'indépendance statutaire d'une banque centrale ne suffit pas à protéger la monnaie si la **discipline budgétaire** fait défaut : le **policy mix** doit être cohérent dans la durée.",
+            "Sargent et Wallace montrent qu'une politique monétaire très dure face à des déficits non maîtrisés peut même conduire à plus d'inflation à long terme qu'une coordination précoce."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Théorie fiscale du niveau des prix (FTPL)",
+              "d": "Développée notamment par **Eric Leeper** (1991), **Michael Woodford** et **John Cochrane** : le niveau des prix s'ajuste pour égaliser la valeur réelle de la dette publique à la somme actualisée des excédents primaires anticipés."
+            },
+            {
+              "t": "Régime monétaire vs régime budgétaire actif",
+              "d": "**Eric Leeper** distingue les équilibres où la banque centrale ancre les prix (régime de **dominance monétaire**) de ceux où le Trésor impose ses besoins de financement."
+            },
+            {
+              "t": "Règles budgétaires européennes",
+              "d": "Le **Pacte de stabilité et de croissance** (1997) et l'interdiction du financement monétaire des déficits (article 123 du TFUE) visent précisément à empêcher toute dominance budgétaire en zone euro."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose que la dette atteint rapidement une limite d'absorption par les marchés ; en pratique, lorsque le taux d'intérêt reste inférieur au taux de croissance (**r < g**), comme l'a souligné **Olivier Blanchard** (2019), l'État dispose d'une marge de manœuvre budgétaire plus large sans déclencher de dominance budgétaire ni de poussée inflationniste."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Avertissements de la BCE à la France (2026)",
+              "d": "Pablo Hernández de Cos rappelle que la politique monétaire de Francfort ne peut être dictée par les besoins des États les plus endettés."
+            },
+            {
+              "t": "Crise des dettes souveraines en zone euro (2010-2012)",
+              "d": "Tension entre l'interdiction de financement monétaire et l'intervention de la BCE (programme OMT de Mario Draghi) pour calmer les écarts de taux."
+            },
+            {
+              "t": "Tensions entre la Maison-Blanche et la Fed",
+              "d": "Pressions politiques pour maintenir des taux bas afin d'alléger le coût du service de la dette fédérale américaine."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Finn Kydland et Edward Prescott (1977)",
+              "idee": "L'indépendance de la banque centrale est nécessaire pour garantir la crédibilité anti-inflationniste face à l'incohérence temporelle"
+            },
+            {
+              "sens": "=",
+              "nom": "Milton Friedman (1963)",
+              "idee": "L'inflation finit toujours par sanctionner une création monétaire excessive"
+            },
+            {
+              "sens": "≠",
+              "nom": "Olivier Blanchard (2019)",
+              "idee": "Tant que r < g, le coût budgétaire et social d'une dette publique élevée reste modéré"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "En sous-emploi, le déficit public soutient la demande effective et génère des recettes futures"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
