@@ -24,7 +24,6 @@ MODEL = CONFIG["modele"]
 MODEL_ID = int(MODEL["id"])
 FIELDS = [f["name"] for f in MODEL["flds"]]
 MATIERES = ("esh", "anglais", "espagnol")  # pas d'allemand
-MOIS = "janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.".split()
 
 SCHEMA = """
 CREATE TABLE col (id integer PRIMARY KEY, crt integer NOT NULL, mod integer NOT NULL, scm integer NOT NULL,
@@ -67,19 +66,11 @@ def markup(text):
     return out.replace("\n", "<br>")
 
 
-def label(date, c):
-    a, m, j = date.split("-")
-    return f"Press'ing · {int(j)} {MOIS[int(m) - 1]} {a}"
-
-
-def notes_of(date, c):
-    """Renvoie [(paquet, champs, étiquettes)] pour un article."""
+def notes_of(c):
+    """Renvoie [(paquet, champs, étiquettes)] pour un article (vocabulaire uniquement)."""
     m = c["matiere"]
     tag = "Pressing"
     out = []
-    for f in c.get("anki") or []:
-        out.append((CONFIG["paquets"][m], {"Question": markup(f["q"]), "Réponse": markup(f["r"]), "Partie": label(date, c)},
-                    [tag, m, "actu"]))
     for v in c.get("notions") or []:
         if m != "esh" or len(v) < 2:
             continue
@@ -152,7 +143,7 @@ def main():
     for c in ed["cards"]:
         if c.get("matiere") not in MATIERES:
             continue
-        notes = notes_of(date, c)
+        notes = notes_of(c)
         if notes:
             build(OUT / f"{c['id']}.apkg", c["id"], notes)
             total += 1

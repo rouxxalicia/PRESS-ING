@@ -276,7 +276,7 @@ for c in cards:
             errors.append(f"{cid} : au plus 4 cartes dans anki")
         if any(not f.get("q") or not f.get("r") for f in anki):
             errors.append(f"{cid} : chaque carte anki a besoin de q et r")
-        has_notes = bool(anki) or (c.get("matiere") == "esh" and bool(c.get("notions"))) or (c.get("matiere") != "esh" and bool(c.get("vocab")))
+        has_notes = (c.get("matiere") == "esh" and bool(c.get("notions"))) or (c.get("matiere") != "esh" and bool(c.get("vocab")))
         if has_notes and not (ROOT / "data" / "anki" / f"{cid}.apkg").exists():
             errors.append(f"{cid} : paquet Anki absent — lance python3 scripts/anki.py")
 
