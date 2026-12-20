@@ -1,0 +1,1165 @@
+{
+ "date": "2026-12-20",
+ "cards": [
+  {
+   "id": "2026-12-20-esh-1",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/orange-free-et-bouygues-telecom-s-engagent-a-racheter-sfr-pour-20-35-milliards-d-euros-20261219",
+   "minutes": 3,
+   "titre": "Télécoms : Bouygues, Free et Orange scellent le rachat de SFR pour 20,35 milliards d'euros",
+   "dossier": "rachat-sfr-telecoms",
+   "faits": "Le 19 décembre, Bouygues Telecom, Free (groupe Iliad) et Orange ont signé avec Altice France un accord engageant en vue du rachat de SFR pour une valeur d'entreprise de 20,35 milliards d'euros, assorti d'une avance de 750 millions d'euros. Le périmètre cédé représente environ 8 milliards d'euros de chiffre d'affaires annuel et 25 millions d'abonnés. Selon le partage prévu, Bouygues Telecom financera 42 % de l'opération pour reprendre notamment le marché des entreprises (B2B) et une part du grand public, Free 31 % en récupérant les clients de RED by SFR, et Orange 27 % pour environ 4,9 millions d'abonnés. La veille, les repreneurs ont signé avec l'UNSA, la CFDT et la CFTC un accord social garantissant pendant deux ans un emploi aux 8 000 salariés concernés. L'opération reste toutefois soumise au feu vert de l'Autorité de la concurrence et de l'Arcep, pour un bouclage envisagé d'ici la fin 2027.",
+   "enjeux": "Cette consolidation ferait passer le marché français des télécommunications d'un **oligopole** à quatre opérateurs, issu de l'entrée de Free en 2012, à un marché à trois acteurs. Pour les opérateurs, la réduction de l'intensité concurrentielle doit restaurer des **marges** fragilisées par la guerre des prix et financer les lourds **coûts fixes** de la fibre et de la 5G. Pour les régulateurs, l'enjeu est l'arbitrage classique entre les **économies d'échelle** des firmes et le risque de hausse des tarifs pour les consommateurs, qui avait conduit Bruxelles à bloquer plusieurs fusions par le passé. Le dossier illustre aussi la place croissante de la négociation sociale dans les **restructurations industrielles**, avec des engagements d'emploi visant à désamorcer les résistances avant l'instruction antitrust.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/19/dda5de1fbf60a10714104c11e41c0e266be44646636b723d8ebdab873f5eb994.JPG",
+    "alt": "Façade d'une boutique de téléphonie mobile SFR",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/secteur/high-tech/orange-free-et-bouygues-telecom-s-engagent-a-racheter-sfr-pour-20-35-milliards-d-euros-20261219"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.3 – Entreprise et organisations : les transformations de l'entreprise et de sa gouvernance depuis le XIXe siècle"
+   },
+   "auteurs": [
+    {
+     "nom": "Joan Robinson",
+     "ouvrage": "L'Économie de la concurrence imparfaite",
+     "annee": "1933",
+     "ref": "concurrence-imparfaite-robinson",
+     "cours": "1A-entreprise",
+     "texte": "Joan Robinson intègre monopole et oligopole dans l'analyse microéconomique et rompt avec l'hypothèse d'**atomicité** des agents. Elle montre que les grandes firmes disposent d'un **pouvoir de marché** leur permettant d'influencer les prix au-delà du coût marginal et de capter une rente. Sur le cas SFR, ce cadre explique pourquoi l'Autorité de la concurrence craint qu'un passage de quatre à trois opérateurs renforce le pouvoir de fixation des prix des trois acteurs restants : à mobiliser dans tout sujet sur la concentration et la régulation de la concurrence."
+    },
+    {
+     "nom": "Oliver Williamson",
+     "ouvrage": "Economies as an Antitrust Defense: The Welfare Tradeoffs",
+     "annee": "1968",
+     "ref": "arbitrage-fusions-antitrust-williamson",
+     "cours": "2A-02-ftn",
+     "texte": "Oliver Williamson montre qu'une fusion peut accroître le **bien-être global** si ses **gains d'efficacité** (économies d'échelle, mutualisation des réseaux) dépassent la **perte sèche** liée à la hausse du pouvoir de marché. Cette grille est précisément celle qu'utiliseront l'Autorité de la concurrence et l'Arcep pour évaluer la cession de SFR : les économies de coûts sur les infrastructures pèseront-elles plus lourd que le risque de hausse des forfaits ? À mobiliser pour nuancer l'opposition systématique aux oligopoles dans les industries de réseau."
+    }
+   ],
+   "notions": [
+    [
+     "Oligopole",
+     "Structure de marché caractérisée par un petit nombre de vendeurs interdépendants face à une multitude d'acheteurs."
+    ],
+    [
+     "Pouvoir de marché",
+     "Capacité d'une entreprise à fixer durablement son prix au-dessus du coût marginal sans perdre toute sa clientèle."
+    ],
+    [
+     "Économies d'échelle",
+     "Baisse du coût moyen unitaire obtenue lorsque le volume de production augmente grâce à l'étalement des coûts fixes."
+    ],
+    [
+     "Politique de la concurrence",
+     "Action des autorités publiques visant à préserver la rivalité entre entreprises et à contrôler les concentrations ou abus de position dominante."
+    ]
+   ],
+   "sujets": [
+    "La concentration des entreprises est-elle toujours défavorable au consommateur ?",
+    "Comment réguler les industries de réseau entre concurrence et efficacité productive ?"
+   ],
+   "anki": [
+    {
+     "q": "Montant et partage du rachat de SFR scellé le 19 décembre 2026",
+     "r": "C{20,35 Md€} (Bouygues C{42 %}, Free C{31 %}, Orange C{27 %}), ramenant la France à C{3} opérateurs.\n→ Illustration de B{concentration oligopolistique} : A{Williamson}, O{Economies as an Antitrust Defense} (D{1968}) montre l'arbitrage entre gains d'échelle et pouvoir de marché."
+    },
+    {
+     "q": "Volet social de l'accord de reprise de SFR (décembre 2026)",
+     "r": "Garantie d'emploi de C{24 mois} pour C{8 000} salariés.\n→ Montre le rôle du dialogue social pour sécuriser l'acceptabilité d'une B{restructuration} soumise à un examen antitrust de C{18 mois}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-esh-2",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+   "minutes": 3,
+   "titre": "Budget 2027 : des économies sur les politiques de l'emploi et une taxation accrue des indemnités",
+   "dossier": "budget-france-2027",
+   "suite": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés le 18 décembre.",
+   "faits": "Le 18 décembre, après le rejet des dernières motions de censure consécutives au recours à l'article 49.3, les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés. L'exécutif vise un déficit public ramené à 5 % du PIB en 2027, contre 5,4 % attendus en 2026, et une réduction du déficit de la Sécurité sociale de 22,3 à 13,7 milliards d'euros. Pour dégager des économies, le texte prévoit une baisse importante des effectifs au ministère du Travail et à France Travail, ainsi qu'un tour de vis sur les politiques de l'emploi. Parallèlement, la fiscalité est durcie sur les allocations-chômage, les indemnités journalières d'arrêt maladie et les indemnités de licenciement ou de rupture conventionnelle, dont l'exonération est plafonnée à un plafond annuel de la Sécurité sociale (48 060 euros).",
+   "enjeux": "Ce budget illustre le dilemme de la **consolidation budgétaire** en France dans un contexte de croissance quasi nulle et de dette publique proche de 120 % du PIB. Pour éviter une sanction des **marchés financiers** et respecter la trajectoire européenne, le gouvernement combine maîtrise de la dépense sociale et hausses d'impôts ciblées sur le facteur travail et les revenus de remplacement. Toutefois, réduire les moyens de l'accompagnement des chômeurs et alourdir la taxation des ruptures de contrat alors que le chômage menace de remonter expose à un effet **procyclique** : freiner la **demande globale** et fragiliser les **stabilisateurs automatiques** au moment même où l'activité ralentit.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/17/664/0/8000/4000/644/322/60/0/41a091c_upload-1-csqjsnfxqtv3-jmug261216050.jpg",
+    "alt": "Hémicycle de l'Assemblée nationale lors des débats budgétaires",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Richard Musgrave",
+     "ouvrage": "Théorie des finances publiques",
+     "annee": "1959",
+     "ref": "fonctions-etat",
+     "cours": "1A-acteurs-fonctions",
+     "texte": "Richard Musgrave distingue trois fonctions économiques de l'État : l'**allocation** des ressources, la **redistribution** des revenus et la **stabilisation** conjoncturelle. Le budget 2027 met ces trois fonctions en tension : en réduisant les effectifs de France Travail et en taxant davantage les indemnités, l'exécutif rogne sur la redistribution et la stabilisation automatique pour restaurer la soutenabilité budgétaire. À mobiliser pour analyser les arbitrages d'une loi de finances."
+    },
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+     "annee": "1936",
+     "ref": "demande-effective-keynes",
+     "cours": "1A-hpe",
+     "texte": "Keynes montre que le niveau d'emploi dépend de la **demande effective** et que la dépense publique exerce un **effet multiplicateur** sur le revenu national. Appliqué au budget 2027, son cadre avertit qu'une rigueur ciblant les prestations sociales et les indemnités des ménages, dont la **propension marginale à consommer** est élevée, risque de freiner l'activité et de réduire les recettes fiscales attendues. À utiliser pour critiquer les politiques d'austérité en période d'atonie économique."
+    }
+   ],
+   "notions": [
+    [
+     "Stabilisateurs automatiques",
+     "Mécanismes fiscaux et sociaux (impôts progressifs, allocations-chômage) qui amortissent spontanément les fluctuations économiques sans décision nouvelle."
+    ],
+    [
+     "Politique budgétaire procyclique",
+     "Politique qui réduit les dépenses ou hausse les impôts en période de ralentissement, accentuant le creux conjoncturel."
+    ],
+    [
+     "Multiplicateur budgétaire",
+     "Rapport entre la variation du PIB et la variation initiale de la dépense publique ou des prélèvements qui l'a provoquée."
+    ]
+   ],
+   "sujets": [
+    "Peut-on réduire les déficits publics sans peser sur l'emploi et la croissance ?",
+    "Les politiques de l'emploi doivent-elles être préservées en période de rigueur budgétaire ?"
+   ],
+   "anki": [
+    {
+     "q": "Cible de déficit public fixée par le budget français 2027 adopté le 18 décembre",
+     "r": "C{5 %} du PIB en D{2027} (contre C{5,4 %} attendus en D{2026}), avec baisse du déficit de la Sécu de C{22,3} à C{13,7 Md€}.\n→ Accroche sur l'arbitrage B{soutenabilité vs stabilisation} : A{Keynes}, O{Théorie générale} (D{1936}) alerte sur le risque procyclique d'une contraction de la demande."
+    },
+    {
+     "q": "Plafond d'exonération des indemnités de licenciement dans le budget 2027",
+     "r": "Ramène l'exonération fiscale à C{1 PASS} (C{48 060 €}), tout en réduisant les effectifs de France Travail.\n→ Illustre les tensions entre fonction de B{redistribution} (A{Musgrave}, O{Théorie des finances publiques}, D{1959}) et consolidation fiscale."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-esh-3",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+   "minutes": 3,
+   "titre": "« Made in Europe » : l'Italie lie la préférence industrielle européenne à l'assouplissement sur le thermique",
+   "dossier": "politique-industrielle-made-in-europe",
+   "faits": "Le 19 décembre, la présidente du Conseil italien Giorgia Meloni a exigé de nouvelles règles européennes favorables aux moteurs thermiques pour valider l'accord sur le « Made in Europe » dans l'automobile. Rome, appuyée par plusieurs acteurs industriels et l'Allemagne sur la neutralité technologique, réclame que la révision des normes d'émissions de CO2 à l'horizon 2035 laisse place aux hybrides, aux biocarburants et aux carburants de synthèse. Ce blocage intervient alors que les Vingt-Sept négocient des critères de contenu local européen pour conditionner les aides publiques et protéger l'industrie continentale face à la concurrence asiatique, notamment chinoise. Les pays européens restent divisés entre la défense d'une électrification rapide portée par la France et la protection des filières thermiques traditionnelles en Italie et en Allemagne.",
+   "enjeux": "Cette crise révèle la contradiction au cœur de la stratégie européenne entre **politique industrielle** et **transition écologique**. D'un côté, l'Union européenne tente de rompre avec sa naïveté commerciale en adoptant une forme de **préférence communautaire** (« Made in Europe ») pour retenir la valeur ajoutée des batteries et des véhicules propres sur le continent. De l'autre, le **verrouillage technologique** autour du tout-électrique menace les sous-traitants spécialisés dans les moteurs thermiques, alimentant un conflit distributif entre États membres. L'épisode montre qu'une règle climatique ambitieuse devient politiquement vulnérable si elle paraît accélérer la **désindustrialisation** face à des rivaux subventionnés.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/15/23/0/5760/2880/644/322/60/0/969738b_ftp-1-gnbuakyoqgsi-afp-e2le4j6.jpg",
+    "alt": "Chaîne de montage dans une usine automobile européenne",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'ouverture des économies depuis le XIXe siècle, évolution et acteurs"
+   },
+   "auteurs": [
+    {
+     "nom": "Élie Cohen et Jean-Hervé Lorenzi",
+     "ouvrage": "Politiques industrielles pour l'Europe",
+     "annee": "2000",
+     "ref": "politique-industrielle-cohen-lorenzi",
+     "cours": "2A-02-ftn",
+     "texte": "Élie Cohen et Jean-Hervé Lorenzi définissent la **politique industrielle** comme une action publique ciblée, justifiée par l'**autonomie technologique**, la dépendance stratégique ou la défaillance de l'initiative privée. Dans le cas du « Made in Europe », leur analyse explique pourquoi l'UE cherche à imposer des critères de contenu local afin d'éviter que les subventions vertes européennes ne profitent aux constructeurs chinois. À mobiliser dans les sujets sur le retour des politiques industrielles et la souveraineté européenne."
+    },
+    {
+     "nom": "Christian Gollier",
+     "ouvrage": "Le climat après la fin du mois",
+     "annee": "2019",
+     "ref": "double-dividende-gollier",
+     "cours": "1A-soutenabilite",
+     "texte": "Christian Gollier montre que la « transition heureuse » est une utopie et que les politiques climatiques créent des perdants économiques et territoriaux (« fin du monde contre fin du mois »). Ses travaux éclairent la résistance de l'Italie face à la fin programmée du moteur thermique : sans mécanisme de compensation pour les filières et les ménages, la norme environnementale suscite un rejet politique qui bloque l'action collective. À utiliser pour discuter l'acceptabilité économique et sociale de la décarbonation."
+    }
+   ],
+   "notions": [
+    [
+     "Politique industrielle",
+     "Intervention ciblée des pouvoirs publics visant à orienter la spécialisation productive vers des secteurs jugés stratégiques."
+    ],
+    [
+     "Préférence communautaire",
+     "Principe consistant à réserver ou privilégier les aides, marchés publics ou accès tarifaires aux biens produits au sein d'une union régionale."
+    ],
+    [
+     "Neutralité technologique",
+     "Approche réglementaire fixant un objectif d'émissions sans imposer une technologie unique pour l'atteindre."
+    ]
+   ],
+   "sujets": [
+    "L'Union européenne peut-elle concilier réindustrialisation et transition écologique ?",
+    "Le « Made in Europe » marque-t-il la fin du dogme libre-échangiste européen ?"
+   ],
+   "anki": [
+    {
+     "q": "Condition posée par l'Italie pour valider l'accord « Made in Europe » (19 décembre 2026)",
+     "r": "Assouplissement des règles post-D{2035} en faveur des moteurs thermiques, hybrides et biocarburants.\n→ Illustre la tension entre B{politique industrielle} (A{Cohen et Lorenzi}, O{Politiques industrielles pour l'Europe}, D{2000}) et acceptabilité sociale de la transition (A{Gollier}, D{2019})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-esh-4",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261220-le-nigeria-se-tourne-vers-la-chine-pour-relancer-deux-raffineries",
+   "minutes": 3,
+   "titre": "Le Nigeria confie deux raffineries publiques à la Chine pour sortir de la dépendance aux importations",
+   "dossier": "raffineries-nigeria-chine",
+   "faits": "Le 19 décembre, la compagnie pétrolière nationale nigériane (NNPC) a annoncé un accord cédant 51 % du capital et la gestion opérationnelle de deux raffineries publiques, celles de Warri et de Port Harcourt, à un consortium chinois (Sanjiang–New Future Consortium). La NNPC conserve 49 % des parts et prévoit une reprise des travaux de modernisation dès le premier trimestre 2027, complétée par un projet d'usine de méthanol à l'horizon 2030. Premier producteur africain de pétrole brut, le Nigeria a consacré des milliards de dollars pendant des décennies à des tentatives infructueuses de réhabilitation publique de ses raffineries. Privé de capacités nationales suffisantes malgré l'essor du complexe privé Dangote, le pays reste contraint d'importer une large part de ses carburants raffinés.",
+   "enjeux": "Ce paradoxe d'un géant pétrolier obligé d'importer son essence illustre les faiblesses de la **remontée de filière** dans les économies rentières et le phénomène de **malédiction des ressources naturelles**. L'échec de la gestion publique pousse Abuja à recourir aux **investissements directs étrangers (IDE)** chinois, qui associent capitaux, ingénierie industrielle et prise de contrôle majoritaire. L'accord illustre ainsi la nouvelle division du travail en Afrique subsaharienne, où la Chine finance et exploite des infrastructures productives stratégiques, tout en posant la question de la **souveraineté économique** et du transfert de compétences locales.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/43ee567e-4668-11ee-bc32-005056bfb2b6/w:1024/p:16x9/000_Par8278734.jpg",
+    "alt": "Installations d'une raffinerie pétrolière au Nigeria",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/%C3%A9conomie/20261220-le-nigeria-se-tourne-vers-la-chine-pour-relancer-deux-raffineries"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : inégalités et stratégies de développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Raúl Prebisch et Hans Singer",
+     "ouvrage": "Travaux de la CEPAL",
+     "annee": "1949",
+     "ref": "degradation-termes-echange-prebisch",
+     "cours": "1A-inegalites-developpement",
+     "texte": "Raúl Prebisch et Hans Singer montrent que la spécialisation dans l'exportation de matières premières expose les pays en développement à une **dégradation séculaire des termes de l'échange**, car les gains de productivité et la valeur ajoutée sont captés par les pays industrialisés. Leur analyse explique pourquoi le Nigeria cherche à tout prix à restaurer le raffinage local pour ne plus exporter du brut à faible valeur ajoutée tout en important du carburant cher : à mobiliser sur les stratégies de développement et l'insertion dans le commerce mondial."
+    },
+    {
+     "nom": "Richard Auty",
+     "ouvrage": "Sustaining Development in Mineral Economies: The Resource Curse Thesis",
+     "annee": "1993",
+     "ref": "malediction-des-ressources-auty",
+     "texte": "Richard Auty forge le concept de **malédiction des ressources naturelles** pour montrer que l'abondance en hydrocarbures ou minerais freine souvent la diversification économique, favorise les comportements de **rente** et affaiblit la gouvernance des entreprises publiques. Cet éclairage explique pourquoi des milliards injectés par la NNPC dans Warri et Port Harcourt ont échoué à maintenir une production pérenne, contraignant l'État à céder la majorité du capital à des opérateurs étrangers. À mobiliser pour nuancer l'idée que les matières premières suffisent au décollage."
+    }
+   ],
+   "notions": [
+    [
+     "Malédiction des ressources naturelles",
+     "Paradoxe selon lequel les pays riches en matières premières connaissent souvent une croissance plus instable, une faible diversification et des institutions fragilisées par la rente."
+    ],
+    [
+     "Termes de l'échange",
+     "Rapport entre l'indice des prix des exportations d'un pays et l'indice des prix de ses importations."
+    ],
+    [
+     "Remontée de filière",
+     "Stratégie d'industrialisation consistant à transformer localement des matières premières afin de capter davantage de valeur ajoutée."
+    ],
+    [
+     "Investissement direct à l'étranger (IDE)",
+     "Acquisition d'une participation durable (au moins 10 % du capital) dans une entreprise étrangère avec volonté d'exercer un pouvoir de gestion."
+    ]
+   ],
+   "sujets": [
+    "L'abondance de ressources naturelles est-elle un atout ou un obstacle au développement ?",
+    "Les investissements chinois permettent-ils l'industrialisation de l'Afrique subsaharienne ?"
+   ],
+   "anki": [
+    {
+     "q": "Part cédée par le Nigeria à un consortium chinois dans deux raffineries publiques (décembre 2026)",
+     "r": "C{51 %} du capital et la gestion opérationnelle des raffineries de Warri et Port Harcourt.\n→ Exemple d'échec de la gestion rentière (A{Auty}, O{Sustaining Development in Mineral Economies}, D{1993}) et de recherche de B{remontée de filière} (A{Prebisch}, D{1949})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-esh-5",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises",
+   "minutes": 3,
+   "titre": "Fonction publique : l'intelligence artificielle relance le débat sur les gains de productivité dans l'État",
+   "dossier": "ia-productivite-service-public",
+   "faits": "Dans une tribune publiée le 19 décembre, Xavier Schällebaum soutient que la promesse de non-remplacement de 450 000 fonctionnaires en cinq ans est dépassée par l'essor des systèmes d'IA agentiques. Alors que l'Institut de l'Entreprise n'anticipe que 70 000 à 130 000 postes économisés d'ici 2035 et que l'assistant IA testé dans la fonction publique française ne fait gagner pour l'instant que deux minutes et demie par courriel, l'auteur cite des gains mesurés à l'étranger : +23,5 % de temps médical face au patient à Londres, 31 % de temps de préparation en moins pour des enseignants britanniques, ou une réponse passée de 19 à 3 jours sur Services Publics+. Selon lui, l'enjeu n'est pas de compter des suppressions de postes, mais de réorganiser les procédures pour rendre du temps humain aux usagers tout en maintenant une décision humaine finale.",
+   "enjeux": "Ce débat porte sur la **productivité globale des facteurs (PGF)** dans les services non marchands, historiquement confrontés à la **maladie des coûts de Baumol** faute de gains d'efficacité comparables à l'industrie. L'IA générative puis agentique promet de rompre cette stagnation en automatisant la paperasse administrative, la transcription ou le contrôle fiscal (2,8 milliards d'euros notifiés en France en 2025). Mais le passage d'expérimentations pilotes à une baisse de la dépense publique suppose des investissements préalables, une formation massive des agents et une refonte des tâches, sans quoi l'outil reste cantonné à un gain marginal.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/12/19/xavier-1797716361_f0bce259f62b615bce259f62b09bcev_.jpg",
+    "alt": "Portrait de l'auteur de la tribune sur l'IA dans les services publics",
+    "credit": "latribune.fr",
+    "source": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Robert Solow",
+     "ouvrage": "A Contribution to the Theory of Economic Growth",
+     "annee": "1956",
+     "ref": "croissance-extensive-intensive",
+     "cours": "1A-croissance",
+     "texte": "Robert Solow montre que l'accumulation seule de travail ou de capital se heurte aux **rendements décroissants** et que le moteur durable de la croissance est le **progrès technique** (croissance intensive). Dans la fonction publique, ce modèle éclaire la différence entre réduire mécaniquement les effectifs et transformer l'efficacité par la technologie ; il rappelle aussi son célèbre paradoxe (1987) : les gains statistiques n'apparaissent que lorsque l'organisation s'adapte. À mobiliser sur les liens entre IA, productivité et croissance."
+    },
+    {
+     "nom": "Frederick Winslow Taylor",
+     "ouvrage": "La Direction scientifique des entreprises",
+     "annee": "1911",
+     "ref": "organisation-scientifique-travail-taylor",
+     "cours": "1A-entreprise",
+     "texte": "Taylor montre que la rationalisation des tâches et la double **division du travail** (conception contre exécution, parcellisation des gestes) démultiplient la productivité horaire. L'irruption des **systèmes agentiques** dans l'administration prolonge cette logique en automatisant la préparation des dossiers tout en posant une limite sociale : si la machine retire les tâches répétitives, supprimer l'autonomie ou la décision humaine finale dégraderait la qualité du service public. À mobiliser sur les mutations contemporaines de l'organisation du travail."
+    }
+   ],
+   "notions": [
+    [
+     "Productivité globale des facteurs (PGF)",
+     "Part de la croissance de la production qui n'est expliquée ni par le volume de travail ni par celui du capital, reflétant le progrès technique et l'organisation."
+    ],
+    [
+     "Maladie des coûts de Baumol",
+     "Tendance à la hausse relative du coût des services intensifs en main-d'œuvre (santé, éducation, administration) où les gains de productivité sont plus lents que dans l'industrie."
+    ],
+    [
+     "Croissance intensive",
+     "Croissance fondée sur l'amélioration de la productivité grâce à l'innovation et au capital humain plutôt que sur la simple augmentation des facteurs."
+    ]
+   ],
+   "sujets": [
+    "L'intelligence artificielle peut-elle résoudre la crise d'efficacité de la dépense publique ?",
+    "Le progrès technique dans les services transforme-t-il l'organisation du travail plus qu'il ne détruit l'emploi ?"
+   ],
+   "anki": [
+    {
+     "q": "Gains fiscaux et délais obtenus par l'IA dans l'administration française cités fin 2026",
+     "r": "C{2,8 Md€} notifiés par le fisc en D{2025} et délai sur Services Publics+ ramené de C{19} à C{3} jours, mais seulement C{2,5 min} par courriel pour l'assistant pilote.\n→ Illustre le besoin de réorganisation du travail (A{Solow}, O{A Contribution to the Theory of Economic Growth}, D{1956}) pour passer d'un gain marginal à une B{croissance intensive}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-esh-6",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/le-japon-remonte-ses-taux-a-un-niveau-inedit-depuis-1995-et-suggere-une-acceleration-du-resserrement-monetaire-2268589",
+   "minutes": 3,
+   "titre": "Japon : la Banque du Japon porte son taux directeur à 1,5 %, un sommet depuis 1995",
+   "dossier": "politique-monetaire-boj-japon",
+   "faits": "Le 18 décembre, la Banque du Japon (BoJ) a relevé son principal taux directeur de 1,25 % à 1,5 %, par un vote de sept voix contre deux. Il s'agit de la troisième hausse de l'année 2026, après celles de juin et de septembre, portant le coût du crédit japonais à son plus haut niveau depuis 1995. Cette décision répond à une inflation sous-jacente (hors produits frais) atteignant 2,6 % en novembre, au-dessus de l'objectif de 2 %, ainsi qu'à la persistance d'un yen faible. L'institution de Tokyo a par ailleurs laissé entendre que le cycle de resserrement monétaire devrait se poursuivre en 2027 si les hausses salariales et les tensions sur les prix se confirment.",
+   "enjeux": "Cette décision acte le tournant historique de l'économie japonaise, longtemps symbole de **déflation** et de **trappe à liquidité** depuis les années 1990. En normalisant sa politique après des décennies de taux nuls, puis négatifs et d'achats massifs d'actifs, la BoJ cherche à restaurer la **crédibilité** de sa cible d'inflation et à soutenir le **taux de change** du yen sans casser la reprise. À l'échelle mondiale, le renchérissement du crédit japonais réduit l'attrait des opérations de *carry trade* financées en yens à bas coût, ce qui peut resserrer les conditions financières internationales et renchérir le service de la dette publique japonaise, la plus élevée des pays développés.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Minato_City%2C_Tokyo%2C_Japan.jpg/1280px-Minato_City%2C_Tokyo%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gratte-ciel du quartier d'affaires de Minato à Tokyo au crépuscule",
+    "credit": "David Kernan / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan.jpg"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Paul Krugman",
+     "ouvrage": "It's Baaack: Japan's Slump and the Return of the Liquidity Trap",
+     "annee": "1998",
+     "ref": "trappe-a-liquidite-krugman",
+     "cours": "1A-inflation",
+     "texte": "Paul Krugman montre que lorsqu'une économie est coincée dans une **trappe à liquidité** avec des taux nominaux bloqués à zéro, la banque centrale doit ancrer des **anticipations d'inflation** positives pour abaisser le taux d'intérêt réel et relancer la demande. La hausse du taux directeur à 1,5 % en 2026 marque précisément la sortie définitive de ce piège japonais analysé dès 1998, une fois l'inflation redevenue durablement supérieure à 2 %. À mobiliser dans tout sujet sur la déflation et les limites de la politique monétaire."
+    },
+    {
+     "nom": "Finn Kydland et Edward Prescott",
+     "ouvrage": "« Les règles plutôt que la discrétion »",
+     "annee": "1977",
+     "ref": "incoherence-temporelle",
+     "cours": "1A-hpe",
+     "texte": "Kydland et Prescott montrent que les politiques discrétionnaires souffrent d'**incohérence temporelle** : pour rester crédible sur sa cible de prix, une banque centrale indépendante doit suivre des règles claires et relever ses taux dès que l'inflation dérape. En procédant à trois hausses en 2026 face à 2,6 % d'inflation sous-jacente malgré le poids de la dette publique japonaise, la BoJ affirme sa **crédibilité** anti-inflationniste. À utiliser sur le rôle et l'indépendance des banques centrales."
+    }
+   ],
+   "notions": [
+    [
+     "Trappe à liquidité",
+     "Situation dans laquelle les taux d'intérêt sont si bas que les agents préfèrent conserver leurs liquidités, rendant la politique monétaire conventionnelle inefficace."
+    ],
+    [
+     "Taux directeur",
+     "Taux d'intérêt fixé par la banque centrale pour le refinancement des banques commerciales, qui influence l'ensemble des taux du crédit."
+    ],
+    [
+     "Crédibilité monétaire",
+     "Confiance des agents économiques dans la détermination et la capacité d'une banque centrale à respecter son objectif d'inflation."
+    ],
+    [
+     "Carry trade",
+     "Stratégie financière consistant à emprunter dans une devise à faible taux d'intérêt (comme le yen) pour placer dans des actifs plus rémunérateurs à l'étranger."
+    ]
+   ],
+   "sujets": [
+    "Comment une économie sort-elle durablement d'une trappe à liquidité ?",
+    "Le resserrement monétaire des banques centrales met-il en péril la soutenabilité des dettes publiques ?"
+   ],
+   "anki": [
+    {
+     "q": "Niveau du taux directeur de la Banque du Japon après sa hausse du 18 décembre 2026",
+     "r": "C{1,5 %} (C{3e} hausse en D{2026}, record depuis D{1995}) face à une inflation sous-jacente de C{2,6 %}.\n→ Acte la sortie de la B{trappe à liquidité} japonaise (A{Krugman}, D{1998}) et l'impératif de B{crédibilité} monétaire (A{Kydland et Prescott}, D{1977})."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-anglais-1",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+   "minutes": 3,
+   "titre": "États-Unis–Corée du Sud : Donald Trump menace de retirer les troupes américaines si le déficit commercial n'est pas réduit",
+   "dossier": "commerce-defense-etats-unis-coree",
+   "faits": "Lors d'une rencontre à Mar-a-Lago le 18 décembre avec le président sud-coréen Lee Jae Myung, Donald Trump a averti que les États-Unis pourraient retirer leurs forces militaires de Corée du Sud si Séoul ne réduisait pas le déficit commercial bilatéral américain, qui a culminé autour de 90 milliards de dollars sur les biens. Le président américain a affirmé que Washington ne pouvait plus assurer gratuitement la défense d'un pays affichant un tel excédent commercial. Il a également réitéré son intention de rencontrer le dirigeant nord-coréen Kim Jong-un en 2027. En réponse, Lee Jae Myung a souligné l'engagement de Séoul envers sa propre sécurité et l'objectif de porter ses dépenses militaires à 3,5 % du PIB.",
+   "enjeux": "Cette déclaration illustre la doctrine transactionnelle de Donald Trump, qui lie directement la **sécurité collective** et les alliances stratégiques au rééquilibrage des **balances commerciales bilatérales**. En utilisant le stationnement d'environ 28 500 soldats américains comme levier tarifaire et industriel, Washington remet en cause le modèle d'alliances hérité de l'après-1945, fondé sur le parapluie militaire américain en échange de la stabilité économique en Asie de l'Est. Pour la Corée du Sud, très exposée aux exportations vers les États-Unis et à la menace nord-coréenne, ce chantage renforce le dilemme entre autonomie stratégique accrue et concessions économiques coûteuses.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=700&quality=85&auto=format&fit=max&s=035c8264c7bd245970e1ae9093e3379b",
+    "alt": "Donald Trump lors de sa rencontre avec le président sud-coréen Lee Jae Myung",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+   },
+   "vo": {
+    "titre": "US–South Korea: Trump links troop presence to cutting bilateral trade deficit",
+    "faits": "During a Mar-a-Lago meeting on 18 December with South Korean President Lee Jae Myung, Donald Trump warned that the United States could withdraw its troops from South Korea unless Seoul takes steps to curb the US goods trade deficit, which peaked at roughly $90bn. Trump argued that Washington could no longer afford to underwrite the defence of a country running such a large trade surplus against the US. He also stated that he plans to meet North Korean leader Kim Jong-un next year. In response, President Lee stressed South Korea's commitment to self-reliance and pointed to its long-term target of raising defence spending to 3.5% of GDP.",
+    "enjeux": "The warning highlights the transactional nature of Donald Trump's foreign policy, which explicitly ties military alliances and security guarantees to bilateral trade balances. By leveraging the presence of roughly 28,500 US troops as bargaining power, Washington challenges the post-1945 architecture in East Asia that separated security commitments from commercial disputes. For Seoul, whose export-driven economy relies heavily on US demand while facing nuclear risks from the North, the episode underscores the growing pressure on American allies to shoulder both greater defence burdens and economic concessions."
+   },
+   "vocab": [
+    [
+     "to pull troops out",
+     "retirer des troupes",
+     "Washington threatened to pull troops out unless its allies increased their defence budgets."
+    ],
+    [
+     "a bilateral trade deficit",
+     "un déficit commercial bilatéral",
+     "Economists warn against judging trade health solely through a bilateral trade deficit."
+    ],
+    [
+     "to shoulder the burden",
+     "assumer le fardeau / la charge",
+     "European and Asian allies are increasingly urged to shoulder the burden of their own security."
+    ],
+    [
+     "bargaining power / leverage",
+     "un levier de négociation",
+     "Tariffs and military commitments are routinely used as leverage in trade talks."
+    ],
+    [
+     "to underwrite someone's defence",
+     "financer / garantir la défense de quelqu'un",
+     "Critics argue the US can no longer underwrite the defence of wealthy partners indefinitely."
+    ],
+    [
+     "self-reliance",
+     "l'autonomie / l'autosuffisance",
+     "Rising geopolitical tensions have pushed Seoul towards greater strategic self-reliance."
+    ]
+   ],
+   "sujets": [
+    "Should US military alliances be conditioned on balanced trade relationships?",
+    "Can traditional American allies in Asia afford strategic autonomy in an era of transactional diplomacy?"
+   ],
+   "anki": [
+    {
+     "q": "Condition set by Donald Trump for keeping US troops in South Korea (Dec 2026)",
+     "r": "Reducing the C{$90bn} US goods trade deficit; Seoul targets C{3.5%} of GDP in defence spending.\n→ Shows Washington's B{transactional diplomacy} linking military protection (~C{28,500} troops) to trade balances."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-anglais-2",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+   "minutes": 3,
+   "titre": "Royaume-Uni : les fonds souverains réexaminent leurs investissements immobiliers face à une nouvelle taxe",
+   "dossier": "fiscalite-fonds-souverains-royaume-uni",
+   "faits": "Selon le Financial Times du 20 décembre, de grands fonds souverains étrangers — dont le fonds souverain norvégien (Norges Bank Investment Management) et le singapourien GIC — réévaluent et suspendent certains projets immobiliers à long terme au Royaume-Uni. En cause : la décision du Trésor britannique de supprimer l'immunité fiscale souveraine à compter du 1er janvier 2029 pour soumettre ces investisseurs à l'impôt sur les revenus et plus-values immobilières. Le gouvernement espère ainsi récolter environ 2,6 milliards de livres d'ici 2032 et s'aligner sur les normes fiscales internationales. Pour éviter des taux d'imposition des sociétés pouvant atteindre 25 %, les conseillers anticipent que les fonds devront restructurer jusqu'à 90 % de leurs portefeuilles vers des foncières cotées (REIT) taxées à 15 %.",
+   "enjeux": "Cette réforme illustre le dilemme budgétaire du Royaume-Uni : élargir l'assiette fiscale pour financer des finances publiques contraintes sans décourager les **investissements étrangers directs** dans l'immobilier commercial et résidentiel. Les fonds souverains avaient joué un rôle stabilisateur à Londres lorsque les investisseurs privés se retiraient en raison des taux d'intérêt élevés et des coûts de construction. Alors que l'Office for Budget Responsibility souligne l'incertitude des recettes attendues, le débat pose la question de l'**attractivité fiscale** de la place financière britannique face à la nécessité de mettre fin à des exonérations jugées inéquitables.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F39391b3c-30fd-4013-929c-44f8a59a398d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Immeubles de bureaux et quartier financier à Londres",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1"
+   },
+   "vo": {
+    "titre": "UK: sovereign wealth funds review property investments ahead of tax overhaul",
+    "faits": "According to the Financial Times on 20 December, major sovereign wealth funds—including Norway's Norges Bank Investment Management and Singapore's GIC—are reviewing and pausing some long-term UK property deals. The shift follows the Treasury's move to end traditional sovereign tax immunity from 1 January 2029, bringing foreign state investors into the UK tax net on real estate income and gains. The government projects the reform will raise about £2.6bn by 2032 and bring Britain in line with international tax norms. To avoid headline corporate tax rates of up to 25%, advisers expect funds to restructure up to 90% of their holdings into Real Estate Investment Trusts (REITs), which qualify for a 15% rate.",
+    "enjeux": "The dispute captures Britain's fiscal balancing act: broadening the tax base to repair strained public finances without deterring vital long-term foreign capital. Sovereign wealth funds had served as a stabilising anchor for London's commercial and residential development while private investors stepped back amid high borrowing and construction costs. While ministers defend ending an outdated exemption as a matter of tax fairness, industry warnings—echoed by uncertainty flagged by the Office for Budget Responsibility—highlight the risk of eroding UK investment competitiveness."
+   },
+   "vocab": [
+    [
+     "a sovereign wealth fund",
+     "un fonds souverain",
+     "Norway's sovereign wealth fund holds major stakes in global equities and European real estate."
+    ],
+    [
+     "sovereign immunity",
+     "l'immunité souveraine (fiscale ou juridique)",
+     "Ending sovereign tax immunity will subject foreign state-backed funds to local property taxes."
+    ],
+    [
+     "to broaden the tax base",
+     "élargir l'assiette fiscale",
+     "Governments often seek to broaden the tax base rather than raise headline income tax rates."
+    ],
+    [
+     "to deter investment",
+     "décourager l'investissement",
+     "Property developers fear that abrupt tax changes could deter foreign investment in urban regeneration."
+    ],
+    [
+     "capital gains",
+     "les plus-values (en capital)",
+     "Foreign investors will face taxes on both rental income and capital gains from 2029."
+    ],
+    [
+     "a tax overhaul",
+     "une refonte fiscale",
+     "The Treasury's tax overhaul aims to align British rules with OECD standards."
+    ]
+   ],
+   "sujets": [
+    "Should foreign sovereign wealth funds enjoy tax exemptions when investing in domestic real estate?",
+    "How can Britain balance fiscal fairness with international investment attractiveness?"
+   ],
+   "anki": [
+    {
+     "q": "UK sovereign immunity tax change and revenue forecast (2029–2032)",
+     "r": "Exemption ends D{1 Jan 2029} (aiming for C{£2.6bn} by D{2032}); funds like NBIM and GIC may shift up to C{90%} of assets into C{15%}-taxed REITs.\n→ Shows the trade-off between B{tax fairness} and B{FDI attractiveness} in UK real estate."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-anglais-3",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "minutes": 3,
+   "titre": "Royaume-Uni : la facture du démantèlement nucléaire de Sellafield bondit de 40 milliards de livres en un an",
+   "dossier": "dechets-nucleaires-sellafield-uk",
+   "faits": "Selon les comptes publiés par la Nuclear Decommissioning Authority (NDA) et relayés par The Guardian le 20 décembre, le coût estimé de la dépollution et du démantèlement du site nucléaire de Sellafield, en Cumbrie, a bondi de 40 milliards de livres en un an pour atteindre 190,7 milliards de livres. L'échéance finale des travaux a été repoussée de vingt-cinq ans, de 2120 à 2145. Ces retards de chantier maintiennent le site ouvert plus longtemps, alourdissant les dépenses de maintenance, de sécurité et d'extraction des déchets. Au total, la facture restante pour l'ensemble des sites nucléaires historiques britanniques grimpe de 48,4 milliards de livres pour atteindre 271,7 milliards de livres à la charge du contribuable.",
+   "enjeux": "Cette dérive financière met en lumière le coût intergénérationnel considérable du **passif nucléaire** hérité de la guerre froide et des premières centrales civiles britanniques. Alors que Londres cherche à relancer le nucléaire pour assurer sa sécurité énergétique et sa décarbonation, l'explosion des coûts de Sellafield — considéré comme le site le plus dangereux d'Europe — alimente les critiques du Parlement et du National Audit Office sur le pilotage des **grands projets publics**. L'épisode illustre le problème des **externalités intertemporelles** : des décisions industrielles prises au XXe siècle pèsent sur les finances publiques britanniques pour plus d'un siècle encore.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/4722d17bc2d8247d52af0da5b9e2d2e3d7c107fa/19_0_3472_2778/master/3472.jpg?width=700&quality=85&auto=format&fit=max&s=770dbfba256b0133f0d754470da14f52",
+    "alt": "Vue aérienne du complexe nucléaire de Sellafield en Cumbrie",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+   },
+   "vo": {
+    "titre": "UK: Sellafield nuclear waste cleanup bill jumps £40bn in a single year",
+    "faits": "According to accounts released by the Nuclear Decommissioning Authority (NDA) and reported by The Guardian on 20 December, the forecast cost of cleaning up and decommissioning the Sellafield nuclear site in Cumbria surged by £40bn in one year to £190.7bn. The projected completion date has also been pushed back by 25 years, from 2120 to 2145. Construction delays and slower waste retrieval mean the facility must stay operational longer, inflating ongoing safety, security and maintenance outlays. Overall, the estimated remaining bill across all legacy UK nuclear sites rose by £48.4bn to £271.7bn, all borne by taxpayers.",
+    "enjeux": "The spiralling bill exposes the staggering intergenerational liability left by Britain's Cold War and early civil nuclear programmes. Just as London turns back to nuclear power to secure low-carbon baseload electricity, the cost overrun at Sellafield—widely viewed as Europe's most hazardous nuclear complex—has drawn sharp scrutiny from Parliament's Public Accounts Committee and the National Audit Office. The case vividly illustrates long-term environmental externalities and the chronic difficulties of managing mega-infrastructure projects under soft public budget constraints."
+   },
+   "vocab": [
+    [
+     "decommissioning",
+     "le démantèlement (d'une centrale ou installation)",
+     "Nuclear decommissioning requires decades of specialised engineering and tight safety oversight."
+    ],
+    [
+     "to spiral / spiralling costs",
+     "exploser / des coûts qui s'envolent",
+     "Lawmakers warned that spiralling costs on legacy infrastructure threaten departmental budgets."
+    ],
+    [
+     "hazardous waste",
+     "des déchets dangereux",
+     "Retrieving hazardous waste from ageing storage ponds remains the site's hardest task."
+    ],
+    [
+     "borne by taxpayers",
+     "supporté par les contribuables",
+     "Unlike private sector losses, long-term nuclear liabilities are ultimately borne by taxpayers."
+    ],
+    [
+     "a cost overrun",
+     "un dépassement de coûts",
+     "Repeated cost overruns have undermined public trust in large-scale state procurement."
+    ],
+    [
+     "intergenerational liability",
+     "une dette / un passif intergénérationnel",
+     "Environmental remediation often creates a heavy intergenerational liability lasting over a century."
+    ]
+   ],
+   "sujets": [
+    "Does the hidden cost of nuclear waste undermine the economic case for nuclear energy?",
+    "Why do major British public infrastructure projects so frequently suffer from massive cost overruns?"
+   ],
+   "anki": [
+    {
+     "q": "Updated cost and completion date for Sellafield nuclear cleanup (Dec 2026)",
+     "r": "Jumped C{£40bn} in a year to C{£190.7bn}, delayed C{25} years to D{2145} (total UK nuclear legacy: C{£271.7bn}).\n→ Prime example of B{intergenerational externalities} and public mega-project cost overruns."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-anglais-4",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o",
+   "minutes": 3,
+   "titre": "Canada : la Cour suprême censure les contrôles routiers aléatoires au Québec pour profilage racial",
+   "dossier": "profilage-racial-cour-supreme-canada",
+   "faits": "Le 18 décembre, la Cour suprême du Canada a invalidé par six voix contre deux une disposition du Code de la sécurité routière du Québec autorisant les contrôles aléatoires sans motif. La plus haute juridiction canadienne donnait ainsi raison à Joseph-Christopher Luamba, un Montréalais noir d'origine congolaise intercepté près d'une douzaine de fois en dix-huit mois entre 2019 et 2020 sans jamais recevoir de contravention. La majorité des juges a estimé que ce pouvoir discrétionnaire ouvrait la porte à des biais raciaux inconscients ou conscients et violait la Charte canadienne des droits et libertés, soulignant que le phénomène était si répandu qu'on le surnomme « Driving while Black ». Le procureur général du Québec et quatre autres provinces défendaient pourtant le maintien du texte au nom de la sécurité routière.",
+   "enjeux": "Cet arrêt historique avec effet immédiat crée un précédent national contre le **profilage racial** au Canada, alors même que la police de Montréal traverse une crise de confiance après le licenciement de sept agents en novembre pour racisme et violences présumées. Sur le plan juridique et institutionnel, la Cour réaffirme la primauté des **droits fondamentaux** (égalité devant la loi et protection contre la détention arbitraire) sur la commodité policière, en s'appuyant sur des études empiriques montrant une disproportion statistique des contrôles. Le débat fait écho aux controverses nord-américaines et européennes sur l'encadrement des contrôles d'identité et la légitimité des forces de l'ordre.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+    "alt": "Joseph-Christopher Luamba après sa victoire devant la Cour suprême du Canada",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/c64gnge034p7o"
+   },
+   "vo": {
+    "titre": "Canada: Supreme Court strikes down Quebec random traffic stops over racial profiling",
+    "faits": "On 18 December, Canada's Supreme Court ruled 6–2 that a provision of Quebec's Highway Safety Code allowing police to make random traffic stops without cause is unconstitutional. The landmark ruling followed a six-year legal challenge brought by Joseph-Christopher Luamba, a Black Montrealer of Congolese origin pulled over nearly a dozen times in 18 months without ever receiving a ticket. Writing for the majority, Justices Andromache Karakatsanis and Mahmud Jamal found that the discretionary power violated equality rights and protections against arbitrary detention under the Canadian Charter of Rights and Freedoms, noting the prevalence of 'Driving while Black'. Quebec's attorney general, backed by four other provinces, had argued the stops were vital for road safety.",
+    "enjeux": "Taking immediate effect, the ruling sets a nationwide legal precedent against racial profiling at a time when Montreal police face intense scrutiny following the dismissal of seven officers in November over misconduct allegations. Institutionally, the court asserted that empirical evidence of disproportionate stops eclipses marginal road-safety benefits, placing constitutional civil liberties above unfettered police discretion. The decision mirrors broader transatlantic debates over stop-and-search powers, systemic bias in law enforcement, and public trust in justice."
+   },
+   "vocab": [
+    [
+     "racial profiling",
+     "le profilage racial / le contrôle au faciès",
+     "Independent studies documented systemic racial profiling in routine street checks."
+    ],
+    [
+     "arbitrary detention",
+     "la détention arbitraire",
+     "The Charter explicitly shields citizens from arbitrary detention and unreasonable searches."
+    ],
+    [
+     "to strike down a law",
+     "invalider / censurer une loi",
+     "The Supreme Court decided to strike down the statute for breaching constitutional rights."
+    ],
+    [
+     "unfettered discretion",
+     "un pouvoir discrétionnaire sans limite",
+     "Judges warned that unfettered police discretion invites unconscious bias."
+    ],
+    [
+     "to set a precedent",
+     "créer un précédent",
+     "Legal scholars say the Quebec verdict will set a precedent across all Canadian provinces."
+    ],
+    [
+     "without cause",
+     "sans motif valable",
+     "Officers were barred from pulling over motorists without cause."
+    ]
+   ],
+   "sujets": [
+    "Where should democratic courts draw the line between public safety tools and protection against discrimination?",
+    "Are judicial rulings enough to eradicate systemic bias in policing?"
+   ],
+   "anki": [
+    {
+     "q": "Canadian Supreme Court ruling on Quebec random traffic stops (Dec 2026)",
+     "r": "Struck down (C{6–2}) a Quebec safety code clause in the Luamba case, citing C{Charter} equality rights against B{racial profiling}.\n→ Landmark precedent balancing police discretion and civil liberties in Canada."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-anglais-5",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "minutes": 3,
+   "titre": "États-Unis : le Congrès adopte une loi historique encadrant le sport universitaire",
+   "dossier": "sport-universitaire-ncaa-etats-unis",
+   "faits": "À l'aube du 20 décembre, le Sénat américain a adopté par 71 voix contre 27 le *Protect College Sports Act*, offrant un aval définitif du Congrès avant promulgation par la Maison-Blanche. Porté par les sénateurs Ted Cruz et Maria Cantwell, le texte instaure un cadre fédéral uniforme pour le marché du sport universitaire (NCAA), bouleversé depuis la légalisation de la rémunération des athlètes via leurs droits à l'image (NIL) et le partage direct des recettes. La loi limite les changements d'université à un transfert sans pénalité sur cinq ans d'éligibilité et accorde aux établissements une exemption limitée aux règles antitrust pour plafonner les dépenses et encadrer les primes de départ des entraîneurs. Un compromis ajouté par la Chambre plafonne également la proportion d'athlètes étrangers à 20 % des effectifs à partir de 2029.",
+   "enjeux": "Cette réforme illustre la transformation du modèle universitaire américain, pris entre l'**amateurisme traditionnel** et la professionnalisation d'une industrie de plusieurs milliards de dollars. En octroyant une exemption antitrust fédérale à la NCAA et aux grandes conférences, le Congrès choisit la régulation centrale contre la concurrence débridée entre États fédérés qui menaçait les sports universitaires non rentables. L'introduction d'un quota de 20 % sur les **athlètes internationaux** reflète aussi la poussée du **nationalisme économique** jusque dans les campus américains, au risque d'affecter l'attractivité internationale des universités.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
+    "alt": "Stade universitaire américain lors d'une rencontre de la NCAA",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+   },
+   "vo": {
+    "titre": "US: Congress gives final approval to sweeping college sports overhaul",
+    "faits": "Early on 20 December, the US Senate voted 71–27 to pass the Protect College Sports Act, sending the landmark legislation to President Trump's desk. Championed by Senators Ted Cruz and Maria Cantwell, the bill creates a uniform federal framework for college athletics after years of turmoil triggered by Name, Image and Likeness (NIL) payments and direct revenue-sharing with student-athletes. The law sets a standard five-year eligibility window, restricts players to one penalty-free transfer, and grants universities limited antitrust protection to enforce spending caps and curb massive coaching buyouts. House amendments also added a 20% cap on international athletes per roster starting in 2029.",
+    "enjeux": "The overhaul captures the deep tension in American higher education between its traditional amateur ideal and the commercial reality of a multi-billion-dollar sports industry. By granting colleges limited antitrust exemptions and replacing a patchwork of state laws with federal rules, Congress aims to stabilise athletic departments and protect non-revenue sports from runaway bidding wars. Yet the late cap on international athletes signals how protectionist sentiment is spilling onto US university campuses, potentially reshaping global talent recruitment."
+   },
+   "vocab": [
+    [
+     "a bipartisan overhaul",
+     "une refonte bipartisane",
+     "The Senate passed a bipartisan overhaul of college athletics by 71 votes to 27."
+    ],
+    [
+     "a patchwork of state laws",
+     "une mosaïque de lois étatiques",
+     "Businesses and universities often lobby Congress to replace a patchwork of state laws with federal standards."
+    ],
+    [
+     "antitrust exemption",
+     "une exemption antitrust / aux règles de concurrence",
+     "Lawmakers granted the NCAA a narrow antitrust exemption to enforce roster and transfer caps."
+    ],
+    [
+     "revenue-sharing",
+     "le partage des recettes",
+     "Direct revenue-sharing transformed top college athletes into de facto paid professionals."
+    ],
+    [
+     "a roster cap",
+     "un plafond d'effectif",
+     "The bill introduces a 20% roster cap on foreign student-athletes from 2029."
+    ],
+    [
+     "to curb runaway spending",
+     "freiner l'envolée des dépenses",
+     "New rules seek to curb runaway spending by wealthy booster collectives."
+    ]
+   ],
+   "sujets": [
+    "Has commercialism irrevocably eroded the amateur ideal of American higher education?",
+    "Should Congress grant antitrust exemptions to regulate booming markets like college sports?"
+   ],
+   "anki": [
+    {
+     "q": "Key provisions of the US Protect College Sports Act (Dec 2026)",
+     "r": "Passed Senate C{71–27} : federal NIL rules, C{1} free transfer, limited B{antitrust exemption}, and a C{20%} cap on foreign athletes from D{2029}.\n→ Shows federal regulation stepping in to tame commercialised US higher education."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-espagnol-1",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+   "minutes": 3,
+   "titre": "Espagne : le futur gouvernement hérite d'un dérapage budgétaire de 20 milliards d'euros face à Bruxelles",
+   "dossier": "trajectoire-budgetaire-espana",
+   "faits": "Selon un rapport de l'Autorité indépendante de responsabilité fiscale (AIReF) détaillé par La Vanguardia le 20 décembre, les administrations publiques espagnoles accumulent un dérapage budgétaire de 0,4 point de PIB par an, soit environ 6 700 millions d'euros annuels sur 2026, 2027 et 2028. Ce désajustement de près de 20 milliards d'euros par rapport au plan fiscal à moyen terme soumis à Bruxelles est imputé à une croissance excessive de la dépense primaire nette, tant au niveau de l'État central que des communautés autonomes, sans recettes compensatoires. Pour la seule année 2026, la Commission européenne chiffre l'écart à 5,1 milliards d'euros, alors que le pays n'a pas adopté de nouveau budget général depuis 2024. Le ministère des Finances rappelle que le conflit au Moyen-Orient et les catastrophes climatiques (comme la DANA) ont coûté 15 milliards d'euros, près d'un point de PIB, en 2026.",
+   "enjeux": "Malgré une croissance espagnole dynamique, cette dérive expose le prochain exécutif (qui dispose jusqu'au 30 avril pour remettre un nouveau plan budgétaire à base zéro à Bruxelles) à un rappel à l'ordre au titre des **règles budgétaires européennes** réformées. L'épisode met en lumière la vulnérabilité des **finances publiques** face aux dépenses imprévues liées au changement climatique, à la hausse de l'effort de défense et aux contentieux judiciaires (énergies renouvelables, concessions autoroutières). Il illustre également la difficulté de gouverner en Espagne avec des budgets prorogés et des **communautés autonomes** peu enclines à freiner leurs dépenses.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/image_1920_1080/uploads/2026/09/30/6abd18fd55eb9.jpeg",
+    "alt": "Bâtiment du ministère espagnol des Finances à Madrid",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+   },
+   "vo": {
+    "titre": "España: el próximo Gobierno hereda un desvío presupuestario de 20.000 millones frente a Bruselas",
+    "faits": "Según un informe de la Autoridad Independiente de Responsabilidad Fiscal (AIReF) recogido por La Vanguardia el 20 de diciembre, las administraciones públicas españolas acumulan un desvío presupuestario de cuatro décimas de PIB al año, unos 6.700 millones anuales entre 2026 y 2028. Este desfase acumulado de unos 20.000 millones respecto al Plan Fiscal Estructural pactado con Bruselas se debe a un aumento excesivo del gasto primario neto tanto del Estado como de las comunidades autónomas, sin medidas compensatorias de ingresos. Solo en 2026, la Comisión Europea calcula la desviación en 5.100 millones, tras años sin nuevos presupuestos generales aprobados desde 2024. Hacienda alega que las medidas ligadas a la guerra en Oriente Medio y a catástrofes climáticas como la DANA han restado 15.000 millones —casi un punto del PIB— en 2026.",
+    "enjeux": "A pesar del buen ritmo de la economía española, este desajuste sitúa al futuro Ejecutivo —que podrá presentar un nuevo plan fiscal antes del 30 de abril— ante el riesgo de un expediente de la Unión Europea bajo la nueva regla de gasto. El caso refleja la creciente presión sobre las cuentas públicas españolas derivada del coste climático, el aumento del gasto en defensa y pasivos judiciales heredados como los laudos de las renovables. Asimismo, pone de relieve las limitaciones institucionales de gobernar con presupuestos prorrogados y la difícil disciplina fiscal de las autonomías."
+   },
+   "vocab": [
+    [
+     "un desvío presupuestario",
+     "un dérapage budgétaire",
+     "La autoridad fiscal advirtió de que el desvío presupuestario obligará a recortar el gasto público."
+    ],
+    [
+     "la regla de gasto",
+     "la règle de dépense (européenne)",
+     "El nuevo marco fiscal europeo vigila estrechamente el cumplimiento de la regla de gasto."
+    ],
+    [
+     "los presupuestos prorrogados",
+     "les budgets reconduits",
+     "Gobernar con presupuestos prorrogados reduce la transparencia y frena nuevas inversiones."
+    ],
+    [
+     "embridar el gasto público",
+     "maîtriser / contenir la dépense publique",
+     "Bruselas instó al próximo ministro de Hacienda a embridar el gasto público autonómico."
+    ],
+    [
+     "las comunidades autónomas",
+     "les régions autonomes espagnoles",
+     "Las comunidades autónomas gestionan gran parte del gasto en sanidad y educación."
+    ],
+    [
+     "la rendición de cuentas",
+     "la reddition de comptes / transparence",
+     "La ausencia de cuentas anuales debilita la rendición de cuentas ante el Parlamento."
+    ]
+   ],
+   "sujets": [
+    "¿Lograrán las nuevas reglas fiscales europeas conciliar la disciplina presupuestaria con el coste del cambio climático y la defensa?",
+    "¿Cómo afecta la descentralización autonómica al control del déficit público en España?"
+   ],
+   "anki": [
+    {
+     "q": "Desvío presupuestario español acumulado para 2026–2028 según la AIReF (dic 2026)",
+     "r": "Unos C{20.000 millones €} (C{0,4 %} del PIB al año), tras un coste de C{15.000 M€} por clima y Oriente Medio en D{2026}.\n→ Ejemplifica la tensión entre las reglas de B{gasto neto} de Bruselas y los choques climáticos o geopolíticos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-espagnol-2",
+   "matiere": "espagnol",
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo",
+   "minutes": 3,
+   "titre": "Chili : de lourdes peines de prison contre sept ex-pompiers et agents forestiers pour les mégafeux de 2024",
+   "dossier": "incendios-valparaiso-justicia-chile",
+   "faits": "Le 18 décembre, le tribunal de Valparaíso a condamné sept anciens pompiers volontaires et agents de la Corporación Nacional Forestal (Conaf) à des peines allant de 20 à 38 ans de prison pour avoir volontairement déclenché les mégafeux de février 2024. Ces incendies dévastateurs avaient fait 138 morts à Viña del Mar, Valparaíso et Quilpué et laissé plus de 20 000 personnes sans logement, constituant la deuxième catastrophe incendiaire la plus meurtrière du XXIe siècle dans le monde. L'enquête a révélé l'existence d'une bande criminelle active depuis 2021 qui allumait des feux par forte chaleur pour toucher des heures supplémentaires ou prolonger des contrats temporaires. Outre les peines de prison — la plus lourde, 38 ans, visant le brigadiste Franco Pinto —, les condamnés devront verser environ 195 millions de pesos (192 000 dollars) à l'État et indemniser les victimes.",
+   "enjeux": "Ce verdict met en lumière l'effet pervers de la **précarité professionnelle** dans les services de secours chiliens, où des pompiers bénévoles et brigadistes saisonniers dépendent des interventions pour compléter leurs revenus ou renouveler leurs contrats. Il illustre aussi l'ampleur des **incendies de sixième génération**, rendus incontrôlables par le réchauffement climatique, la sécheresse et l'urbanisation informelle sur les collines de Valparaíso. Au-delà de la sanction pénale, le procès relance le débat au Chili sur la professionnalisation des pompiers, la prévention des risques climatiques et l'aménagement du territoire.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/a5aa/live/c070aa00-fb3a-11f1-b2e7-37090b85b16f.png",
+    "alt": "Image des incendies de forêt de février 2024 dans la région de Valparaíso au Chili",
+    "credit": "BBC News Mundo",
+    "source": "https://www.bbc.com/mundo/articles/cxp808y98y8vo"
+   },
+   "vo": {
+    "titre": "Chile: condenan a entre 20 y 38 años de cárcel a siete exbomberos y brigadistas por los megaincendios de 2024",
+    "faits": "El 18 de diciembre, un tribunal de Valparaíso condenó a siete exbomberos y exfuncionarios de la Corporación Nacional Forestal (Conaf) a penas de entre 20 y 38 años de prisión por provocar los megaincendios de febrero de 2024. El fuego arrasó Viña del Mar, Valparaíso y Quilpué, causando 138 muertos y dejando a más de 20.000 personas sin hogar, en la segunda tragedia por incendios más letal del mundo en este siglo. Según la fiscalía, los acusados formaban una asociación ilícita desde 2021 para iniciar focos y así cobrar horas extras o extender contratos temporales. El fallo impuso 38 años al brigadista Franco Pinto como autor intelectual, 34 años a dos exbomberos y el pago de casi 195 millones de pesos al Estado, además de indemnizaciones civiles.",
+    "enjeux": "La sentencia revela las perversas consecuencias de la precariedad laboral en las tareas de emergencia en Chile, donde brigadistas temporales y bomberos voluntarios enfrentan incentivos ligados a la duración de las campañas. Al mismo tiempo, la tragedia subraya la amenaza de los incendios de sexta generación, amplificados por el cambio climático, la sequía prolongada y el crecimiento urbano desordenado en quebradas vulnerables. El caso reabre en el debate público chileno la urgencia de profesionalizar la prevención forestal y reforzar la planificación territorial."
+   },
+   "vocab": [
+    [
+     "el incendio provocado",
+     "l'incendie criminel",
+     "El tribunal los declaró culpables de incendio provocado con resultado de muerte."
+    ],
+    [
+     "dejar sin hogar",
+     "laisser sans abri / sans logement",
+     "Las llamas dejaron sin hogar a decenas de miles de habitantes en los cerros costeros."
+    ],
+    [
+     "las horas extras",
+     "les heures supplémentaires",
+     "Los investigadores descubrieron que buscaban autogenerarse horas extras y renovar contratos."
+    ],
+    [
+     "el autor intelectual",
+     "le commanditaire / cerveau",
+     "La justicia impuso la pena más severa al autor intelectual de la trama."
+    ],
+    [
+     "el daño patrimonial",
+     "le préjudice matériel / financier à l'État",
+     "Los condenados deberán resarcir al Estado por el daño patrimonial causado."
+    ],
+    [
+     "la prevención forestal",
+     "la prévention des feux de forêt",
+     "Los expertos reclaman mayor inversión en prevención forestal ante las olas de calor."
+    ]
+   ],
+   "sujets": [
+    "¿Cómo conciliar la lucha contra el cambio climático y la reforma de los servicios de emergencia en América Latina?",
+    "¿De qué manera la vulnerabilidad social y la mala planificación urbana agravan los desastres naturales en Chile?"
+   ],
+   "anki": [
+    {
+     "q": "Condena por los incendios de Valparaíso de 2024 dictada en Chile (dic 2026)",
+     "r": "Entre C{20} y C{38} años de cárcel a C{7} exbomberos y brigadistas tras C{138} muertos y C{20.000} damnificados.\n→ Destaca la combinación de B{precariedad laboral} (búsqueda de horas extras) y B{riesgo climático} extremo."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-espagnol-3",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/andalucia/54-municipios-andaluces-tendra-problemas-despoblacion-2027-reunir-3-000-habitantes_1_13748136.html",
+   "minutes": 3,
+   "titre": "Andalousie : 54 % des communes connaîtront des difficultés de dépeuplement en 2027",
+   "dossier": "despoblacion-rural-andalucia",
+   "faits": "Selon une résolution officielle du gouvernement régional andalou fondée sur les recensements municipaux au 1er janvier 2026, 424 des 785 communes d'Andalousie — soit 54 %, deux de plus que l'an dernier — passeront en 2027 sous le seuil des 3 000 habitants et seront classées comme souffrant de « problèmes de dépeuplement ». La province de Grenade concentre à elle seule 121 localités concernées, suivie d'Almería (68) et de Málaga (58), soit 58 % du total dans l'Andalousie orientale. Pour enrayer cet exode, la Junta accorde à ces communes des incitations fiscales dès 2027 : une déduction d'impôt sur le revenu (IRPF) portée à 400 euros par naissance ou adoption et des taux réduits sur les droits de mutation pour l'achat d'un logement.",
+   "enjeux": "Ce constat montre que le phénomène de l'**España vaciada**, longtemps associé aux deux Castilles et à l'Aragon, gagne désormais l'arrière-pays andalou malgré le dynamisme démographique de la côte et de Séville. L'asymétrie croissante entre métropoles touristiques et campagnes intérieures pose un défi majeur d'**aménagement du territoire** : le vieillissement de la population rurale menace le maintien des écoles, des centres de santé et des services bancaires. L'article soulève aussi la question de l'efficacité des **incitations fiscales** locales face à des facteurs structurels comme le manque d'emplois qualifiés et de transports.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/e5fb379b-1175-4bdd-821e-c01fa6151163_facebook-aspect-ratio-1200-675_default_0.jpg",
+    "alt": "Village rural d'Andalousie confronté au vieillissement et au dépeuplement",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/andalucia/54-municipios-andaluces-tendra-problemas-despoblacion-2027-reunir-3-000-habitantes_1_13748136.html"
+   },
+   "vo": {
+    "titre": "Andalucía: el 54 % de los municipios sufrirá problemas de despoblación en 2027",
+    "faits": "Según una resolución de la Consejería de Economía de la Junta de Andalucía basada en los padrones de enero de 2026, un total de 424 de los 785 municipios andaluces —el 54 %, dos más que el año anterior— reunirán menos de 3.000 habitantes en 2027 y serán catalogados con problemas de despoblación. Granada encabeza la lista con 121 localidades, seguida de Almería (68) y Málaga (58), agrupando el 58 % de los casos. Esta clasificación permite a los residentes acceder a ventajas fiscales autonómicas: una deducción incrementada de 400 euros en el IRPF por nacimiento o adopción y tipos reducidos en el impuesto de transmisiones patrimoniales para facilitar el acceso a la vivienda.",
+    "enjeux": "Los datos confirman que la fractura demográfica de la llamada España vaciada también golpea al interior andaluz, pese al empuje poblacional del litoral y de las grandes áreas metropolitanas. Esta dualidad territorial agrava el envejecimiento rural y encarece el mantenimiento de servicios públicos básicos como colegios, consultorios médicos y transporte. Además, el caso abre el debate sobre si las rebajas fiscales bastan para revertir la pérdida de población sin políticas activas de empleo, vivienda y conectividad digital."
+   },
+   "vocab": [
+    [
+     "la despoblación rural",
+     "le dépeuplement rural",
+     "La despoblación rural afecta ya a más de la mitad de los pueblos andaluces."
+    ],
+    [
+     "el padrón municipal",
+     "le registre municipal de population",
+     "Las cifras oficiales del padrón municipal determinan el acceso a las ayudas autonómicas."
+    ],
+    [
+     "las deducciones fiscales",
+     "les déductions fiscales",
+     "El gobierno regional confía en las deducciones fiscales para atraer a familias jóvenes."
+    ],
+    [
+     "la España vaciada",
+     "l'Espagne vidée (zones rurales dépeuplées)",
+     "El fenómeno de la España vaciada exige inversiones sostenidas en infraestructuras y servicios."
+    ],
+    [
+     "la brecha territorial",
+     "la fracture territoriale",
+     "La brecha territorial entre la costa turística y el interior agrícola sigue ampliándose."
+    ],
+    [
+     "el fomento de la natalidad",
+     "le soutien à la natalité",
+     "Las ayudas por nacimiento buscan incentivar el fomento de la natalidad en áreas envejecidas."
+    ]
+   ],
+   "sujets": [
+    "¿Bastan los incentivos fiscales para frenar el declive demográfico de la España vaciada?",
+    "¿Cómo corregir la creciente desigualdad entre las zonas costeras dinámicas y el interior rural en España?"
+   ],
+   "anki": [
+    {
+     "q": "Proporción de municipios andaluces con menos de 3.000 habitantes para 2027",
+     "r": "El C{54 %} (C{424} de C{785} municipios), con incentivos de C{400 €} en el IRPF por nacimiento.\n→ Muestra que la B{España vaciada} supera las dos Castillas y abre el debate sobre la eficacia de las rebajas fiscales."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-espagnol-4",
+   "matiere": "espagnol",
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/ministerio-de-agricultura-declara-emergencia-agricola-en-la-region-metropolitana-por-derrame-de-los-bronces/",
+   "minutes": 3,
+   "titre": "Chili : urgence agricole décrétée près de Santiago après un déversement de la mine de cuivre Los Bronces",
+   "dossier": "contaminacion-minera-agua-chile",
+   "faits": "Le soir du 19 décembre, le ministère chilien de l'Agriculture a décrété l'état d'urgence agricole dans la Région métropolitaine de Santiago à la suite d'un nouveau déversement minier provenant du gisement de cuivre Los Bronces, exploité par Anglo American, dans le ruisseau San Francisco, affluent du fleuve Mapocho. Par mesure de précaution, les autorités ont fermé 19 vannes de captage alimentant l'irrigation agricole afin d'éviter toute contamination des vergers, cultures maraîchères et fourrages, dans l'attente d'analyses d'eau. Le sous-secrétaire Francesco Venezian a indiqué que les moyens et grands exploitants pourraient recourir temporairement aux puits profonds, mais a reconnu la vulnérabilité des petits maraîchers dépendant de retenues limitées. Selon le ministère, les récoltes déjà obtenues ne présentent aucun risque sanitaire grâce à la fermeture rapide des écluses.",
+   "enjeux": "Cet incident illustre le conflit structurel au Chili entre le **modèle extractiviste** — le cuivre restant le premier pilier des exportations — et la **sécurité hydrique** et agricole du bassin de Santiago, déjà fragilisé par plus d'une décennie de mégasécheresse. Sur le plan économique et social, la coupure d'eau frappe de manière asymétrique les petits producteurs face aux grandes exploitations mieux dotées en forages. L'affaire relance les critiques sur la régulation environnementale des **compagnies minières transnationales** situées en amont des zones agricoles et urbaines.",
+   "image": {
+    "url": "https://www.latercera.com/resizer/v2/DXTTRDV7ZJEMVMQNIVJ3YVSYFM.jpg?auth=bf85eb7674ff03c75c38537f65e942e1c00521f8ddd385ea9d3cb38229971461&height=630&width=1200&smart=true",
+    "alt": "Canal d'irrigation et cultures agricoles dans la région métropolitaine au Chili",
+    "credit": "La Tercera",
+    "source": "https://www.latercera.com/nacional/noticia/ministerio-de-agricultura-declara-emergencia-agricola-en-la-region-metropolitana-por-derrame-de-los-bronces/"
+   },
+   "vo": {
+    "titre": "Chile: declaran emergencia agrícola en Santiago tras un nuevo derrame de la mina Los Bronces",
+    "faits": "La noche del 19 de diciembre, el Ministerio de Agricultura decretó emergencia agrícola en la Región Metropolitana ante las restricciones preventivas de riego provocadas por un nuevo derrame minero de Los Bronces —operado por Anglo American— en el estero San Francisco, afluente del río Mapocho. El cierre de 19 bocatomas de riego dejó sin agua a productores de frutales, hortalizas y alfalfa mientras se analizan muestras hídricas. El subsecretario Francesco Venezian señaló que los medianos y grandes agricultores podrían recurrir a pozos profundos, pero admitió la dificultad de auxiliar a los pequeños hortaliceros, dado que el uso de camiones aljibe resulta inviable a gran escala. Con todo, el Gobierno descartó riesgos sanitarios en las cosechas gracias al cierre inmediato de las compuertas.",
+    "enjeux": "El episodio evidencia la tensión estructural de Chile entre su dependencia económica de la gran minería del cobre y la protección de los recursos hídricos y la agricultura en la cuenca de Santiago, golpeada por la sequía prolongada. Asimismo, el corte de suministro revela una asimetría social en el campo: los pequeños agricultores carecen de acceso a aguas subterráneas para amortiguar la crisis. El vertimiento reaviva el debate sobre las responsabilidades ambientales y la fiscalización de las mineras ubicadas en la cabecera de los valles."
+   },
+   "vocab": [
+    [
+     "el derrame minero",
+     "le déversement / la fuite minière",
+     "Un nuevo derrame minero obligó a cerrar preventivamente los canales de riego agrícola."
+    ],
+    [
+     "la bocatoma de riego",
+     "la prise d'eau d'irrigation",
+     "Las autoridades clausuraron diecinueve bocatomas para evitar la contaminación de los cultivos."
+    ],
+    [
+     "la emergencia agrícola",
+     "l'état d'urgence agricole",
+     "El decreto de emergencia agrícola permite movilizar ayudas rápidas para los pequeños productores."
+    ],
+    [
+     "el afluente",
+     "l'affluent",
+     "El estero afectado es un afluente directo del principal río que abastece el valle."
+    ],
+    [
+     "la seguridad hídrica",
+     "la sécurité hydrique",
+     "El conflicto entre minería y agricultura amenaza la seguridad hídrica de la región."
+    ],
+    [
+     "los pozos profundos",
+     "les puits profonds / forages",
+     "Solo las grandes explotaciones disponen de pozos profundos para continuar regando."
+    ]
+   ],
+   "sujets": [
+    "¿Es compatible el peso económico de la minería del cobre en Chile con la protección del agua y de la agricultura?",
+    "¿Cómo repartir de manera justa los costes ambientales del modelo extractivista en América Latina?"
+   ],
+   "anki": [
+    {
+     "q": "Impacto del derrame de la mina Los Bronces en Santiago (19 dic 2026)",
+     "r": "Cierre preventivo de C{19} bocatomas en el río Mapocho y declaración de B{emergencia agrícola} en la Región Metropolitana.\n→ Ilustra el conflicto entre B{extractivismo} cuprífero y seguridad hídrica de los pequeños agricultores."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
+   "minutes": 3,
+   "titre": "Espagne : le Tribunal suprême freine les remboursements massifs sur la taxe sur les carburants",
+   "dossier": "impuesto-hidrocarburos-supremo-espana",
+   "faits": "Le 18 décembre, le Tribunal suprême espagnol a jugé que la déclaration d'illégalité par la justice européenne du volet régional de l'impôt sur les hydrocarbures — mis en place sous l'ancien ministre Cristóbal Montoro — n'ouvre pas un droit automatique à indemnisation pour les entreprises. La haute juridiction exige désormais des sociétés réclamantes (transporteurs, distributeurs ou groupes énergétiques) qu'elles démontrent un préjudice économique direct. Concrètement, elles doivent prouver qu'elles ont absorbé elles-mêmes le surcoût fiscal sans le répercuter sur les prix payés par les consommateurs finaux. Cette jurisprudence limite fortement la vague de recours patrimoniaux qui menaçait les finances publiques espagnoles.",
+   "enjeux": "Cette décision protège le **Trésor public** espagnol d'une facture potentiellement colossale au moment même où l'Espagne doit contenir son déficit face à Bruxelles. Sur le plan économique, le juge applique un raisonnement d'**incidence fiscale** : lorsqu'une taxe indirecte est répercutée sur le client final dans les prix à la pompe, rembourser l'entreprise créerait un **enrichissement sans cause**. L'arrêt illustre aussi les frictions récurrentes entre la **fiscalité autonome** espagnole, le droit de l'Union européenne et la stabilité budgétaire de l'État.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/IOIG3QXVERAEDG7HNL2VQZZXFE.jpg?auth=1fb5c2d03bff5e46c8820c9ae6610606c3afe66513eec76bfa2d446566eabeaa",
+    "alt": "Station-service et prix des carburants en Espagne",
+    "credit": "El País",
+    "source": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html"
+   },
+   "vo": {
+    "titre": "España: el Tribunal Supremo frena las devoluciones automáticas por el impuesto de hidrocarburos",
+    "faits": "El 18 de diciembre, el Tribunal Supremo estableció que la declaración de ilegalidad europea contra el tramo autonómico del impuesto sobre hidrocarburos —introducido durante la etapa de Cristóbal Montoro— no da derecho a indemnizaciones automáticas para las empresas. El alto tribunal obliga ahora a las compañías reclamantes, sobre todo de transporte y energía, a demostrar de forma fehaciente que sufrieron un perjuicio directo. En la práctica, deberán acreditar que asumieron el sobrecoste del tributo y que no lo trasladaron a los consumidores finales en el precio de venta. Este criterio frena una oleada masiva de reclamaciones patrimoniales contra la Hacienda española.",
+    "enjeux": "El fallo alivia las arcas públicas españolas frente a un pasivo judicial multimillonario en un momento de estricta vigilancia fiscal por parte de Bruselas. Desde el punto de vista económico, el Supremo incorpora el principio de traslación impositiva: devolver un impuesto indirecto ya repercutido al consumidor supondría un enriquecimiento injusto para las empresas. Además, la sentencia evidencia la compleja articulación entre la fiscalidad descentralizada de las autonomías y las exigencias jurídicas del mercado único europeo."
+   },
+   "vocab": [
+    [
+     "el impuesto sobre hidrocarburos",
+     "la taxe sur les hydrocarbures",
+     "El tramo autonómico del impuesto sobre hidrocarburos fue anulado por la justicia europea."
+    ],
+    [
+     "repercutir un coste",
+     "répercuter un coût",
+     "Las distribuidoras suelen repercutir los aumentos fiscales en el precio final del carburante."
+    ],
+    [
+     "las arcas públicas",
+     "les caisses publiques / le Trésor public",
+     "Una devolución masiva habría provocado un fuerte agujero en las arcas públicas."
+    ],
+    [
+     "el perjuicio económico",
+     "le préjudice économique",
+     "El demandante debe probar un perjuicio económico real para obtener una compensación."
+    ],
+    [
+     "la reclamación patrimonial",
+     "la demande d'indemnisation auprès de l'État",
+     "Cientos de empresas habían presentado una reclamación patrimonial tras la sentencia europea."
+    ],
+    [
+     "el tramo autonómico",
+     "la part régionale d'un impôt",
+     "La reforma modificó el tramo autonómico del tributo para armonizar los tipos fiscales."
+    ]
+   ],
+   "sujets": [
+    "¿Cómo equilibrar la seguridad jurídica de las empresas con la protección de las finanzas públicas frente a la jurisprudencia europea?",
+    "¿Es compatible el modelo de fiscalidad autonómica española con la armonización fiscal de la Unión Europea?"
+   ],
+   "anki": [
+    {
+     "q": "Condición fijada por el Supremo español para devolver la tasa de hidrocarburos (dic 2026)",
+     "r": "Probar un perjuicio directo demostrando que la empresa B{no repercutió} el impuesto al cliente final.\n→ Aplica el principio económico de B{incidencia fiscal} para proteger las arcas públicas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/cultura/literatura/2026/12/18/6b23ff68e85ece07578b458c.html",
+   "minutes": 3,
+   "titre": "Culture : Eduardo Mendoza remporte le prix Francisco Umbral pour son roman satirique sur Barcelone",
+   "dossier": "premio-umbral-eduardo-mendoza",
+   "faits": "Le 18 décembre, l'écrivain catalan Eduardo Mendoza, âgé de 83 ans, a remporté le prix Francisco Umbral du meilleur livre de l'année 2026 — doté de 12 000 euros — pour son roman *La intriga del funeral inconveniente*. Le jury, réuni à Majadahonda, a salué une intrigue burlesque qui mêle l'humour sarcastique de l'auteur et une galerie de personnages évoluant dans les milieux de pouvoir barcelonais. Dans un entretien à *El Mundo*, le lauréat des prix Cervantes et Princesse des Asturies des Lettres rejette toute lecture moralisatrice : selon lui, la littérature est avant tout un regard lucide sur la réalité, y compris sur la corruption, qu'il qualifie avec ironie de « mal endémique » sans nostalgie d'un passé idéalisé.",
+   "enjeux": "À 83 ans, Eduardo Mendoza reste l'une des figures les plus populaires des lettres hispaniques, après avoir dominé les ventes de la dernière Sant Jordi. Son œuvre incarne une tradition littéraire espagnole qui utilise le **sarcasme**, l'absurde et la chronique urbaine de **Barcelone** pour ausculter les travers de la société, de la Transition démocratique jusqu'à nos jours. Son refus du moralisme et de la crispation politique reflète une vision ouverte, cosmopolite et désacralisée de la culture espagnole contemporaine, à l'opposé de toute nostalgie nationaliste.",
+   "image": {
+    "url": "https://e01-phantom-elmundo.uecdn.es/b8a6dad9ab2f21df0e0125b072d294bb/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975360353885.jpg",
+    "alt": "Portrait de l'écrivain espagnol Eduardo Mendoza",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/cultura/literatura/2026/12/18/6b23ff68e85ece07578b458c.html"
+   },
+   "vo": {
+    "titre": "Cultura: Eduardo Mendoza gana el Premio Francisco Umbral al mejor libro de 2026",
+    "faits": "El 18 de diciembre, el escritor barcelonés Eduardo Mendoza, de 83 años, fue galardonado con el Premio Francisco Umbral al Libro del Año 2026 —dotado con 12.000 euros— por su novela *La intriga del funeral inconveniente*. El jurado, reunido en Majadahonda, destacó cómo la obra combina el humor sarcástico característico del autor con personajes enigmáticos en el escenario de Barcelona y sus redes de poder. En declaraciones a El Mundo, el también Premio Cervantes y Princesa de Asturias rechaza buscar sermones ideológicos en la ficción y defiende la novela como un retrato libre y divertido de la sociedad, incluida la corrupción cotidiana, lejos de cualquier nostalgia.",
+    "enjeux": "A sus 83 años, tras liderar las ventas del último Sant Jordi, Mendoza confirma la vitalidad de una narrativa española que disecciona las élites y la vida urbana mediante la ironía y lo grotesco. Su mirada sobre Barcelona —ciudad que ha convertido en personaje literario desde la Transición— evita el dogmatismo y la crispación actual, reivindicando el humor como herramienta crítica. Además, su perfil cosmopolita, a caballo entre Barcelona y Londres, encarna una España literaria abierta al mundo y reacia a idealizar el pasado."
+   },
+   "vocab": [
+    [
+     "el fallo del jurado",
+     "le verdict du jury",
+     "El fallo del jurado destacó la lucidez satírica y el ritmo de la novela."
+    ],
+    [
+     "la novela satírica",
+     "le roman satirique",
+     "Mendoza utiliza la novela satírica para retratar las debilidades del poder local."
+    ],
+    [
+     "la crispación",
+     "la crispation / la tension",
+     "El escritor lamentó la continua crispación que domina la conversación pública."
+    ],
+    [
+     "el retrato costumbrista",
+     "le tableau de mœurs",
+     "Sus libros mezclan la trama policiaca con un agudo retrato costumbrista de Barcelona."
+    ],
+    [
+     "el galardón literario",
+     "la récompense littéraire",
+     "Este galardón literario se suma a los premios Cervantes y Princesa de Asturias."
+    ],
+    [
+     "ir por libre",
+     "faire cavalier seul / rester indépendant",
+     "El autor asegura que siempre ha preferido ir por libre, sin adscribirse a grupos."
+    ]
+   ],
+   "reperes": [
+    [
+     "La verdad sobre el caso Savolta (1975)",
+     "Premier roman d'Eduardo Mendoza, publié l'année de la mort de Franco ; il inaugure le renouveau du roman espagnol moderne en mêlant intrigue policière, archive historique et critique sociale du patronat barcelonais de 1917."
+    ],
+    [
+     "La ciudad de los prodigios (1986) et Sin noticias de Gurb (1991)",
+     "Deux sommets de son œuvre : une fresque picaresque sur l'ascension de Barcelone entre les Expositions universelles de 1888 et 1929, et un conte extraterrestre hilarant sur la Barcelone pré-olympique de 1992."
+    ],
+    [
+     "Sant Jordi (23 avril)",
+     "Fête catalane du livre et de la rose, moment majeur de l'édition espagnole où auteurs et lecteurs envahissent les Ramblas de Barcelone."
+    ],
+    [
+     "Francisco Umbral (1932–2007)",
+     "Grand chroniqueur et romancier madrilène (*Mortal y rosa*), célèbre pour son style incisif dans *El País* et *El Mundo* ; le prix qui porte son nom récompense depuis 2011 le livre de l'année."
+    ]
+   ],
+   "entretien": "En entretien de personnalité, tu peux amener cette actu naturellement si le jury te demande ce que tu lis ou évoque Barcelone et tes voyages en Espagne : « Je lis souvent en espagnol et je viens de voir qu'Eduardo Mendoza, l'un de mes auteurs préférés sur Barcelone, vient de recevoir à 83 ans le prix Francisco Umbral 2026. » Tu peux défendre l'idée qu'on comprend souvent mieux la société espagnole par l'humour et le regard décalé de romans comme *Sin noticias de Gurb* ou *La ciudad de los prodigios* que par des essais pesants, parce que la satire révèle les contradictions d'un pays sans moralisme. Relie-le à ton goût pour la découverte culturelle et urbaine : visiter Barcelone avec ses romans en tête donne une profondeur historique et sociale à la ville, bien au-delà des clichés touristiques. Si le jury te relance (« Quel autre auteur ou quelle œuvre espagnole vous a marquée ? »), tu peux rebondir sur *La verdad sobre el caso Savolta* (1975) et la manière dont la littérature de la Transition a libéré la parole après le franquisme.",
+   "sujets": [
+    "¿Es el humor una forma más eficaz que la denuncia directa para retratar la sociedad española?",
+    "¿Cómo ha evolucionado la imagen literaria de Barcelona desde la Transición hasta hoy?"
+   ],
+   "anki": [
+    {
+     "q": "Premio ganado por Eduardo Mendoza en diciembre de 2026 y novela premiada",
+     "r": "Premio Francisco Umbral D{2026} (C{12.000 €}) por O{La intriga del funeral inconveniente}.\n→ Sirve para hablar en entrevista de B{Barcelona} y la sátira social desde O{La verdad sobre el caso Savolta} (D{1975})."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Usines de batteries, data centers : « La France peut accueillir des capitaux qui renforcent son appareil productif sans alourdir sa dette »",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/usines-de-batteries-data-centers-la-france-peut-accueillir-des-capitaux-qui-renforcent-son-appareil-productif-sans-alourdir-sa-dette-2268739",
+   "pourquoi": "Montre comment les **investissements directs étrangers** dans les gigafactories et les centres de données permettent de moderniser l'appareil productif français sans creuser la **dette publique**."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "L'adoption par les clients, l'autre vrai risque que fait peser l'IA sur les banques",
+   "url": "https://www.lesechos.fr/finance-marches/banque-assurances/ladoption-par-les-clients-lautre-vrai-risque-que-fait-peser-lia-sur-les-banques-2268765",
+   "pourquoi": "Analyse l'impact de l'**intelligence artificielle** sur l'**intermédiation bancaire**, entre gains d'efficacité pour les services courants et risque d'érosion de la confiance sur le crédit et le patrimoine."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "L'écart entre le salaire brut et le salaire net s'est-il creusé ?",
+   "url": "https://www.lesechos.fr/politique-societe/societe/lecart-entre-le-salaire-brut-et-le-salaire-net-sest-il-creuse-2268807",
+   "pourquoi": "Démonte l'idée reçue d'une explosion des **cotisations salariales** en montrant que le ratio brut/net est quasi stable depuis trente ans et que la perte ressentie vient surtout de l'**inflation** et de la faible dynamique salariale."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
+   "pourquoi": "Dresse le bilan nuancé des plans de **relocalisation** post-Covid dans la pharmacie, utile pour discuter les limites concrètes de la **souveraineté industrielle**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
+   "pourquoi": "Rappelle la dépendance à 100 % aux importations d'uranium malgré la relance nucléaire, un exemple précis de **vulnérabilité des chaînes d'approvisionnement** en matières premières stratégiques."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+   "pourquoi": "Illustre le retour de l'**État actionnaire** dans la **base industrielle de défense** européenne et la recherche d'équilibre franco-allemand."
+  }
+ ]
+}

@@ -17380,6 +17380,417 @@
           ]
         }
       ]
+    },
+    {
+      "id": "exuberance-irrationnelle-shiller",
+      "nom": "Exubérance irrationnelle",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "2000",
+      "auteur": "Robert Shiller",
+      "accroche": "Les marchés financiers forment des bulles durables parce que la psychologie collective et les récits médiatiques amplifient les hausses de prix bien au-delà de la valeur fondamentale.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert Shiller**, *Exubérance irrationnelle* (2000), publié en plein sommet de la bulle des valeurs technologiques, juste avant son retournement.",
+            "L'expression reprend la formule prononcée en 1996 par **Alan Greenspan**, alors président de la Fed. Contre la théorie de l'**efficience informationnelle** des marchés (**Eugene Fama**, 1970), Shiller fonde la **finance comportementale** en montrant que les cours boursiers s'écartent durablement des dividendes futurs actualisés."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Une innovation réelle ou un changement structurel (internet, chemins de fer, intelligence artificielle) déclenche un récit enthousiaste sur des profits futurs illimités.",
+            "La hausse initiale des cours attire de nouveaux épargnants par **mimétisme**, peur de manquer l'occasion et confiance excessive dans la poursuite de la tendance.",
+            "Les médias, les analystes et le crédit abondant entretiennent une **boucle de rétroaction** : plus le prix monte, plus le récit paraît validé, jusqu'à une déconnexion totale mesurable par des ratios comme le **CAPE** (PER corrigé du cycle sur dix ans).",
+            "Lorsque les anticipations se heurtent à des résultats insuffisants ou à un resserrement monétaire, la boucle s'inverse brutalement en krach."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Les marchés financiers ne sont pas toujours autorégulateurs : ils peuvent allouer massivement le capital vers des actifs surévalués sans que l'arbitrage des investisseurs rationnels ne suffise à corriger les prix à court terme.",
+            "En dissertation, cette théorie sert à expliquer la formation des **bulles spéculatives** (valeurs technologiques, immobilier, intelligence artificielle) et à justifier la **surveillance macroprudentielle** des banques centrales."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le ratio CAPE (Shiller-Campbell)",
+              "d": "En rapportant le cours des actions à la moyenne des bénéfices réels sur **dix ans**, Shiller repère les phases de surévaluation extrême avant les crises de 1929 et 2000."
+            },
+            {
+              "t": "La finance narrative (Shiller, 2019)",
+              "d": "Les récits économiques viraux orientent les anticipations et les décisions d'investissement autant que les données comptables."
+            },
+            {
+              "t": "L'effet de richesse inversé",
+              "d": "Quand une bulle éclate, la chute du patrimoine des ménages et des bilans bancaires freine la **consommation** et l'**investissement** réel."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Un niveau élevé du CAPE ou des valorisations boursières ne permet pas de prévoir la date exacte du retournement : une bulle peut enfler pendant plusieurs années.",
+            "De plus, certaines vagues d'euphorie boursière laissent derrière elles des **infrastructures productives** durables (réseaux ferroviaires du XIXe siècle, fibre optique des années 1990) qui finissent par nourrir la croissance."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La bulle internet (1995-2000)",
+              "d": "Valorisations record d'entreprises sans profits avant l'effondrement du Nasdaq en 2000-2002."
+            },
+            {
+              "t": "Les valeurs de l'intelligence artificielle",
+              "d": "Des capitalisations boursières dépassant les milliers de milliards de dollars nourries par l'espoir de gains de productivité futurs."
+            },
+            {
+              "t": "La crise des subprimes (2007-2008)",
+              "d": "Croyance collective que les prix de l'immobilier américain ne pouvaient pas baisser simultanément à l'échelle nationale."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "le concours de beauté pousse les marchés à suivre le mimétisme collectif"
+            },
+            {
+              "sens": "=",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "l'euphorie financière engendre endettement spéculatif et instabilité endogène"
+            },
+            {
+              "sens": "≠",
+              "nom": "Eugene Fama (1970)",
+              "idee": "les prix reflètent rationnellement toute l'information disponible"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joseph Schumpeter (1942)",
+              "idee": "les vagues d'investissement liées aux innovations sont porteuses de croissance de long terme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-push-rosenstein-rodan",
+      "nom": "Théorie du Big Push (grande poussée)",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1943",
+      "auteur": "Paul Rosenstein-Rodan",
+      "accroche": "Un pays pauvre reste bloqué dans une trappe à pauvreté si chaque secteur investit isolément : seule une vague d'investissements massifs et coordonnés crée les débouchés nécessaires à l'industrialisation.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Paul Rosenstein-Rodan**, *« Problems of Industrialisation of Eastern and South-Eastern Europe »* (1943), texte fondateur de l'économie du développement.",
+            "À contre-courant d'une vision graduelle et spontanée de l'industrialisation, Rosenstein-Rodan analyse pourquoi les économies rurales à faible épargne et aux infrastructures insuffisantes peinent à enclencher le décollage industriel par le seul jeu du marché."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Une usine isolée (par exemple de chaussures) ne trouve pas assez de clients solvables dans un pays pauvre, car ses salariés ne dépensent qu'une faible part de leur salaire dans ce seul bien.",
+            "Si, au contraire, l'État ou des capitaux extérieurs financent simultanément de multiples industries et des **infrastructures** (énergie, transports), les salariés de chaque secteur deviennent les clients des autres.",
+            "Ces **externalités pécuniaires** et les **économies d'échelle** rentabilisent l'ensemble des projets, permettant à l'économie de basculer d'un équilibre de sous-développement vers une croissance auto-entretenue."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le sous-développement peut résulter d'un **défaut de coordination** et d'un manque de taille critique plutôt que d'une simple absence de volonté ou de ressources.",
+            "En dissertation, cette théorie justifie le rôle de la **planification**, des **investissements publics** dans les infrastructures et de l'apport massif de **capitaux étrangers** ou d'aide au développement pour sortir d'une trappe à pauvreté."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Ragnar Nurkse (1953) : croissance équilibrée",
+              "d": "Pour briser le **cercle vicieux de la pauvreté** (faible revenu, faible épargne, faible investissement), il faut investir simultanément dans plusieurs branches."
+            },
+            {
+              "t": "Murphy, Shleifer et Vishny (1989)",
+              "d": "Formalisent le Big Push en concurrence imparfaite : deux équilibres coexistent, l'un industriel et l'autre stagnant, selon la coordination des firmes."
+            },
+            {
+              "t": "Albert Hirschman (1958) : croissance déséquilibrée",
+              "d": "Critique le Big Push jugé trop coûteux : mieux vaut cibler quelques secteurs moteurs à forts **effets d'entraînement** en amont et en aval."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Un État aux **institutions faibles** ou miné par la **corruption** risque de gaspiller les capitaux d'un programme massif d'investissements dans des « éléphants blancs » non rentables.",
+            "De plus, recourir massivement à des capitaux ou opérateurs étrangers peut créer une nouvelle **dépendance financière ou technologique** sans transfert de compétences durable."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les Nouvelles Routes de la soie en Afrique",
+              "d": "Investissements chinois massifs dans les ports, chemins de fer, centrales et raffineries pour lever les goulets d'étranglement productifs."
+            },
+            {
+              "t": "Le miracle est-asiatique (Corée du Sud, Taïwan)",
+              "d": "Coordination par l'État des crédits, des infrastructures et des grands groupes industriels dans les années 1960-1980."
+            },
+            {
+              "t": "Les difficultés des pays pétroliers (Nigeria)",
+              "d": "Malgré la rente pétrolière, l'absence d'infrastructures de raffinage et de gouvernance efficace freine la diversification industrielle."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Ragnar Nurkse (1953)",
+              "idee": "seul un investissement simultané brise les cercles vicieux de la pauvreté"
+            },
+            {
+              "sens": "=",
+              "nom": "Walt Rostow (1960)",
+              "idee": "le décollage exige une hausse massive du taux d'investissement productif"
+            },
+            {
+              "sens": "≠",
+              "nom": "Albert Hirschman (1958)",
+              "idee": "privilégier des déséquilibres ciblés plutôt qu'une poussée simultanée coûteuse"
+            },
+            {
+              "sens": "≠",
+              "nom": "William Easterly (2006)",
+              "idee": "les grands plans centralisés échouent faute d'incitations locales et d'institutions fiables"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organisation-scientifique-travail-taylor",
+      "nom": "Organisation scientifique du travail (OST)",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1911",
+      "auteur": "Frederick Winslow Taylor",
+      "accroche": "La rationalisation scientifique des gestes et la double division du travail éliminent la flânerie et maximisent la productivité, mais au prix d'une perte d'autonomie des travailleurs.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Frederick Winslow Taylor**, *La Direction scientifique des entreprises* (*The Principles of Scientific Management*, 1911).",
+            "Ingénieur dans la sidérurgie américaine, Taylor observe que les ouvriers maîtrisent leur rythme de travail et pratiquent une « flânerie systématique ». Il propose de remplacer les savoir-faire empiriques par une méthode scientifique fondée sur le chronométrage, afin de dégager un « **one best way** » (meilleure façon de produire) et de réconcilier patronat et salariés par la hausse des gains."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Division verticale du travail** : séparation stricte entre ceux qui conçoivent, planifient et contrôlent (le bureau des méthodes) et ceux qui exécutent.",
+            "**Division horizontale du travail** : parcellisation de l'activité en tâches simples, élémentaires et répétitives, chronométrées et standardisées.",
+            "**Salaire au rendement** : rémunération indexée sur le respect des cadences pour inciter à l'effort et aligner les intérêts de l'ouvrier et de l'entreprise."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La **productivité du travail** dépend d'abord de l'organisation des processus avant même l'accumulation de machines : on ne compte pas seulement des travailleurs, on optimise chaque tâche. Dans une dissertation sur l'IA, le numérique ou la réforme de l'État, Taylor permet d'analyser comment les nouveaux outils (logiciels, algorithmes, IA agentique) recomposent la frontière entre **conception et exécution**, libèrent des gains de temps massifs et posent la question du contrôle humain."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le fordisme (1913)",
+              "d": "Henry Ford ajoute le **travail à la chaîne**, la standardisation des produits et le *Five Dollar Day* pour soutenir la consommation de masse."
+            },
+            {
+              "t": "Le toyotisme (Ohno)",
+              "d": "À partir des années 1950, Taiichi Ohno assouplit le modèle par le **juste-à-temps**, la polyvalence et la qualité totale."
+            },
+            {
+              "t": "Le néo-taylorisme numérique",
+              "d": "Gestion algorithmique dans les entrepôts, plateformes de livraison ou centres d'appels : retour du chronométrage et du contrôle en temps réel."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'OST sous-estime la fatigue, l'**absentéisme**, le turnover et la perte de sens au travail, comme l'a montré **Georges Friedmann** (*Le Travail en miettes*, 1956). Elle ignore aussi les motivations sociales et la reconnaissance mises en évidence par **Elton Mayo** (effet Hawthorne), ainsi que l'écart irréductible entre travail prescrit et travail réel dans les services relationnels (santé, enseignement, administration)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "IA et fonction publique",
+              "d": "Automatiser les tâches administratives répétitives pour redonner aux agents du temps d'accueil et de décision complexe."
+            },
+            {
+              "t": "Plateformes numériques et logistique",
+              "d": "Livraison à vélo et entrepôts guidés par algorithmes : résurgence d'un contrôle taylorien des cadences."
+            },
+            {
+              "t": "Crise du sens au travail",
+              "d": "Débat sur l'autonomie des salariés, le télétravail et les limites de la standardisation dans les services."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Adam Smith (1776)",
+              "idee": "la division du travail accroît la productivité (manufacture d'épingles), tout en risquant d'abrutir l'ouvrier"
+            },
+            {
+              "sens": "≠",
+              "nom": "Elton Mayo (effet Hawthorne)",
+              "idee": "la productivité dépend du climat social et de la reconnaissance, pas seulement des cadences"
+            },
+            {
+              "sens": "≠",
+              "nom": "Georges Friedmann (1956)",
+              "idee": "le travail en miettes déqualifie et aliène le salarié"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trappe-a-liquidite-krugman",
+      "nom": "Trappe à liquidité et sortie de déflation",
+      "categorie": "monnaie",
+      "type": "Modèle",
+      "annee": "1998",
+      "auteur": "Paul Krugman",
+      "accroche": "Lorsque les taux nominaux butent sur zéro et que les anticipations restent déflationnistes, la banque centrale doit s'engager de façon crédible à tolérer de l'inflation pour faire baisser le taux réel.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Paul Krugman**, « *It's Baaack: Japan's Slump and the Return of the Liquidity Trap* » (*Brookings Papers on Economic Activity*, 1998).",
+            "Alors que le Japon s'enfonce dans la stagnation et la déflation après l'éclatement de sa bulle immobilière et financière au début des années 1990, la Banque du Japon baisse ses taux jusqu'à près de zéro sans parvenir à relancer le crédit ni l'investissement. Krugman réactualise la **trappe à liquidité** keynésienne dans un cadre intertemporel."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Plancher zéro (Zero Lower Bound)** : le taux directeur nominal ne peut pas descendre nettement sous 0 %, car les agents préfèrent détenir de la monnaie liquide.",
+            "**Taux réel trop élevé** : d'après la relation de Fisher ($r = i - \\pi^e$), si les prix baissent ou stagnent ($\\pi^e \\le 0$), le **taux d'intérêt réel** reste positif et freine l'investissement même avec un taux nominal nul.",
+            "**Engagement crédible** : pour sortir du piège sans attendre, la banque centrale doit « s'engager de façon crédible à être irresponsable », c'est-à-dire promettre de maintenir des taux bas longtemps et de laisser remonter l'inflation."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une politique monétaire conventionnelle devient impuissante face à une **déflation** installée si elle ne parvient pas à retourner les **anticipations d'inflation** des ménages et des entreprises. Le modèle explique pourquoi la sortie d'une trappe à liquidité prend des années (et exige un changement de régime durable), tout en montrant que la réussite du ancrage inflationniste oblige ensuite la banque centrale à normaliser prudemment ses taux."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'assouplissement quantitatif (QE)",
+              "d": "Achats massifs de titres par la Banque du Japon (2001), puis la Fed et la BCE après 2008 pour peser sur les taux longs."
+            },
+            {
+              "t": "Les Abenomics (2012)",
+              "d": "Combinaison d'une cible d'inflation de **2 %**, d'une relance budgétaire et de réformes structurelles au Japon pour briser l'attentisme."
+            },
+            {
+              "t": "La « forward guidance »",
+              "d": "Communication des banques centrales s'engageant sur la trajectoire future des taux pour ancrer les anticipations."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose que la banque centrale conserve la **crédibilité** de créer de l'inflation à la demande, alors que le vieillissement démographique et la prudence de l'épargne peuvent rendre les agents insensibles aux signaux monétaires. À l'inverse, une fois l'inflation revenue via un choc importé ou des hausses salariales, sortir trop tard de la politique accommodante expose à une dépréciation du change et à une perte d'ancrage."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Normalisation de la Banque du Japon",
+              "d": "Relèvement progressif des taux japonais après trente ans de taux quasi nuls ou négatifs."
+            },
+            {
+              "t": "Risque déflationniste en Chine",
+              "d": "Comparaison avec la crise immobilière chinoise et la faiblesse de la demande intérieure."
+            },
+            {
+              "t": "Zone euro des années 2010",
+              "d": "Passage au QE de la BCE en 2015 lorsque le taux directeur proche de zéro ne suffisait plus à relancer les prix."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "en trappe à liquidité, la préférence pour la liquidité rend la politique monétaire impuissante"
+            },
+            {
+              "sens": "=",
+              "nom": "Irving Fisher (1933)",
+              "idee": "la déflation alourdit le poids réel des dettes et maintient le taux d'intérêt réel élevé"
+            },
+            {
+              "sens": "≠",
+              "nom": "Finn Kydland et Edward Prescott (1977)",
+              "idee": "l'engagement à tolérer l'inflation heurte la règle de crédibilité anti-inflationniste stricte"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
