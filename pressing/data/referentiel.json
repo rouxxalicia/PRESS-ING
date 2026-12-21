@@ -17791,6 +17791,210 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sudden-stop-calvo",
+      "nom": "Sudden stop (arrêt brutal)",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1998",
+      "auteur": "Guillermo Calvo",
+      "accroche": "Une inversion brutale des flux de capitaux ou de crédit contraint l'économie à un ajustement récessif immédiat.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Guillermo Calvo**, *« Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops »* (*Journal of Applied Economics*, 1998), puis avec **Carmen Reinhart** (2000).",
+            "Formulé après la crise mexicaine de 1994 et la crise asiatique de 1997, le concept désigne un **tarissement soudain et massif des entrées nettes de capitaux** (ou du crédit) vers une économie ou un secteur, souvent déclenché par une perte de confiance sur les marchés financiers internationaux."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "**Phase d'afflux** : pendant l'euphorie, le crédit et les capitaux affluent, gonflant les **déficits courants**, l'endettement et les prix d'actifs.",
+            "**Inversion brutale** : un choc (hausse des taux, défaut, panique mimétique) coupe net l'accès au financement extérieur ou au refinancement.",
+            "**Contraction réelle** : faute de pouvoir financer le déficit, l'économie subit une chute brutale de l'investissement, des faillites et une baisse du **PIB**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Un **choc financier** ne se résorbe pas en douceur par le seul jeu des prix : l'arrêt brutal du crédit détruit simultanément l'offre et la demande, et transforme une vulnérabilité financière en **récession** sévère. D'abord pensé pour les pays émergents endettés en devises étrangères, le mécanisme éclaire aussi les économies avancées lorsqu'un secteur entier dépend de financements concentrés et de valorisations fragiles."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Effet de bilan (Fisher-Calvo)",
+              "d": "La chute du prix des actifs ou de la monnaie dégrade les bilans des emprunteurs et coupe encore davantage le **crédit**."
+            },
+            {
+              "t": "Contagion financière",
+              "d": "Un *sudden stop* dans un pays ou un secteur se propage via les ventes forcées d'actifs (*fire sales*) et le retrait simultané des investisseurs."
+            },
+            {
+              "t": "Coupe-circuits et prêteur en dernier ressort",
+              "d": "Les banques centrales et réserves de change limitent la panique en fournissant de la **liquidité** d'urgence."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La théorie explique bien l'enchaînement de la crise une fois la confiance rompue, mais prévoit mal **le moment exact** du retournement. Elle suppose aussi des frictions financières fortes : dans un pays doté d'une monnaie de réserve et d'une banque centrale crédible, l'intervention du **prêteur en dernier ressort** peut freiner la spirale."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Crises des émergents (1994, 1997)",
+              "d": "Mexique et Asie du Sud-Est frappés par un reflux soudain des capitaux étrangers."
+            },
+            {
+              "t": "Zone euro (2010-2012)",
+              "d": "Arrêt brutal des flux bancaires privés du Nord vers le Sud de la zone euro, enrayé par la BCE."
+            },
+            {
+              "t": "Risque d'arrêt brutal lié à l'IA (2026)",
+              "d": "Un tarissement du **financement circulaire** ou une cybercrise pourrait bloquer l'investissement tech et l'activité."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "l'endettement fragile accumulé dans l'euphorie prépare un retournement brutal"
+            },
+            {
+              "sens": "=",
+              "nom": "Walter Bagehot (1873)",
+              "idee": "la banque centrale doit prêter sans compter contre garanties pour stopper la panique"
+            },
+            {
+              "sens": "≠",
+              "nom": "Eugene Fama (1970)",
+              "idee": "des marchés efficients ajustent les prix sans rupture brutale ni panique irrationnelle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regle-d-hotelling",
+      "nom": "Règle d'Hotelling et ressources épuisables",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "1931",
+      "auteur": "Harold Hotelling",
+      "accroche": "Le propriétaire d'une ressource non renouvelable arbitre entre l'extraire aujourd'hui ou la garder sous terre : à l'équilibre, son prix net doit croître au rythme du taux d'intérêt.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Harold Hotelling**, *« The Economics of Exhaustible Resources »* (*Journal of Political Economy*, 1931).",
+            "Au tournant des années 1930, face aux craintes d'épuisement des gisements miniers et pétroliers, l'économiste américain applique l'**arbitrage intertemporel** à un stock fini. Une ressource laissée dans le sol est un actif financier comme un autre : elle doit rapporter autant qu'un placement sans risque."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un producteur possède un gisement fini de gaz ou de pétrole dont la quantité totale est limitée.",
+            "S'il extrait et vend une tonne aujourd'hui, il place la recette au **taux d'intérêt** réel du marché.",
+            "Pour qu'il accepte de laisser une partie du gisement sous terre pour demain, la **rente de rareté** (prix de vente moins coût d'extraction) doit augmenter au même rythme que ce taux d'intérêt.",
+            "À mesure que la ressource se raréfie et que son prix s'élève, la demande bascule progressivement vers des **technologies de substitution** (énergies renouvelables, nucléaire)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La raréfaction physique d'une ressource n'entraîne pas mécaniquement un effondrement brutal si le **signal-prix** fonctionne : la hausse attendue des prix freine l'extraction présente, incite à la sobriété et rentabilise les énergies alternatives. À l'inverse, geler brutalement les permis d'exploration sans avoir sécurisé de substituts fiables expose l'économie à une **pénurie d'offre** et à des chocs de prix."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La règle de Hartwick (1977)",
+              "d": "Pour assurer la **soutenabilité faible**, les rentes tirées de l'épuisement d'un gisement doivent être intégralement réinvesties dans du capital productif ou humain."
+            },
+            {
+              "t": "Le paradoxe vert (Hans-Werner Sinn, 2008)",
+              "d": "Si les producteurs anticipent des taxes carbone ou des interdictions futures, ils peuvent **accélérer l'extraction** aujourd'hui avant que leurs actifs ne deviennent échoués."
+            },
+            {
+              "t": "Technologies de backstop (Nordhaus, 1973)",
+              "d": "Le prix d'une ressource épuisable finit par plafonner au coût de la **technologie de substitution** inépuisable (solaire, éolien, fusion)."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Historiquement, les prix du pétrole et du gaz n'ont pas suivi une hausse exponentielle régulière : les **découvertes de nouveaux gisements**, le progrès technique (schiste, offshore profond) et la géopolitique des cartels (OPEP) brouillent la trajectoire théorique. Surtout, Hotelling ignore les **externalités climatiques** : la limite pertinente aujourd'hui n'est pas le manque de réserves fossiles sous terre, mais le budget carbone de l'atmosphère."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La crise gazière en Colombie (2026)",
+              "d": "Le gel des permis d'exploration sans substitut électrique robuste face aux sécheresses d'El Niño crée un risque de pénurie dès 2027."
+            },
+            {
+              "t": "Les métaux critiques de la transition",
+              "d": "La flambée du lithium et du cuivre stimule le recyclage et les batteries alternatives."
+            },
+            {
+              "t": "Les fonds souverains norvégien et du Golfe",
+              "d": "Convertir une rente pétrolière ou gazière épuisable en actif financier durable pour les générations futures."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John M. Hartwick (1977)",
+              "idee": "réinvestir la rente des ressources épuisables pour maintenir le capital total constant"
+            },
+            {
+              "sens": "≠",
+              "nom": "Hans-Werner Sinn (2008)",
+              "idee": "annoncer une transition future peut pousser les producteurs à extraire plus vite aujourd'hui"
+            },
+            {
+              "sens": "≠",
+              "nom": "Christian Gollier (2019)",
+              "idee": "la contrainte climatique prime sur la rareté géologique et heurte la « fin du mois »"
+            },
+            {
+              "sens": "≠",
+              "nom": "Rapport Meadows (1972)",
+              "idee": "alerte sur l'épuisement physique des ressources au-delà de la seule régulation par les prix"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
