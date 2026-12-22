@@ -17995,6 +17995,416 @@
           ]
         }
       ]
+    },
+    {
+      "id": "parite-taux-interet-keynes",
+      "nom": "Parité des taux d'intérêt",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1923",
+      "auteur": "John Maynard Keynes",
+      "accroche": "Les capitaux se déplacent vers les devises offrant les taux d'intérêt les plus élevés, liant étroitement écarts de taux et évolution du taux de change.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**John Maynard Keynes**, *La Réforme monétaire* (*A Tract on Monetary Reform*, 1923), au moment où les économies européennes tentent de sortir du chaos monétaire d'après-guerre.",
+            "En régime de changes flottants et de libre circulation des capitaux, les investisseurs comparent le rendement d'un placement dans leur monnaie nationale et celui d'un placement en devise étrangère, compte tenu du **taux de change** anticipé."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Lorsque la banque centrale d'un pays maintient un **taux directeur** supérieur à celui d'une autre zone (par exemple la Fed face à la BCE), les actifs libellés dans sa monnaie deviennent plus rémunérateurs.",
+            "Les capitaux internationaux affluent vers cette devise pour profiter du différentiel de rendement, ce qui provoque son **appréciation** immédiate et la **dépréciation** de l'autre monnaie.",
+            "À l'équilibre (parité non couverte des taux d'intérêt), l'écart de rendement est compensé par la variation anticipée du taux de change à terme, qui annule tout gain d'arbitrage sans risque."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "En économie ouverte, une **banque centrale** ne peut pas fixer ses taux directeurs en ignorant le reste du monde : même en changes flottants, un écart de taux durable pèse directement sur le cours de la monnaie.",
+            "Une devise qui se déprécie renchérit le coût des importations libellées dans la monnaie dominante (énergie, matières premières en dollars), ce qui alimente l'**inflation importée** et réduit les marges de manœuvre de la politique monétaire."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Rudiger Dornbusch (1976)",
+              "d": "Le modèle de **surréaction du change** (*overshooting*) : comme les marchés financiers réagissent plus vite que les prix des biens, le change dépasse son niveau d'équilibre de long terme après un choc monétaire."
+            },
+            {
+              "t": "Robert Mundell et Marcus Fleming (1962)",
+              "d": "Le **triangle d'incompatibilité** : avec des capitaux libres, un pays doit choisir entre autonomie monétaire et stabilité du change."
+            },
+            {
+              "t": "Hélène Rey (2013)",
+              "d": "Le **cycle financier mondial** réduit le trilemme en dilemme : les décisions de la Fed dictent les conditions financières mondiales même en changes flottants."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Dans la réalité, le **carry trade** montre que la parité non couverte est souvent violée à court terme : les devises à taux élevés continuent parfois de s'apprécier longtemps avant un retournement brutal.",
+            "Le taux de change dépend aussi des **primes de risque** politiques et budgétaires, des chocs sur les termes de l'échange (prix du gaz et du pétrole) et du statut de **valeur refuge** du dollar."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La chute de l'euro face au dollar (2026)",
+              "d": "Avec la Fed entre 4 % et 4,25 % contre 2,75 % pour la BCE, les capitaux se portent sur le billet vert et l'euro recule vers 1,07 dollar."
+            },
+            {
+              "t": "Le décrochage du yen (2022-2024)",
+              "d": "Le maintien de taux très bas au Japon face au resserrement de la Fed a entraîné une forte dépréciation du yen et renchéri les importations japonaises."
+            },
+            {
+              "t": "La politique monétaire des émergents",
+              "d": "Quand la Fed relève ses taux, les pays émergents doivent souvent durcir les leurs pour éviter une fuite des capitaux et une crise de change."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Rudiger Dornbusch (1976)",
+              "idee": "prolonge la parité des taux avec la rigidité des prix et la surréaction du change"
+            },
+            {
+              "sens": "=",
+              "nom": "Robert Mundell (1962)",
+              "idee": "formalise l'impact de la mobilité des capitaux sur l'efficacité des politiques économiques"
+            },
+            {
+              "sens": "≠",
+              "nom": "Ronald McKinnon (1982)",
+              "idee": "insiste sur la spéculation et la substitution monétaire qui déconnectent le change des fondamentaux"
+            },
+            {
+              "sens": "≠",
+              "nom": "Gustav Cassel (1918)",
+              "idee": "relie le change de long terme aux écarts d'inflation (parité de pouvoir d'achat) plutôt qu'aux taux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choc-exogene-artus-pastre",
+      "nom": "Chocs exogènes simultanés et résilience productive",
+      "categorie": "politiques",
+      "type": "Notion",
+      "annee": "2020",
+      "auteur": "Patrick Artus et Olivier Pastré",
+      "accroche": "Certaines crises frappent simultanément l'offre et la demande par des chocs extérieurs à la sphère économique, révélant les fragilités structurelles d'un pays.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Patrick Artus et Olivier Pastré**, *L'Économie post-covid* (2020), écrit au moment où les confinements et les ruptures de chaînes d'approvisionnement paralysent simultanément la production et la consommation.",
+            "Contrairement aux crises financières endogènes (comme celle de 2008), ce type de crise naît d'un **choc exogène** (sanitaire, climatique ou géopolitique) qui désorganise en même temps l'appareil productif et le comportement des ménages."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un événement extérieur à l'économie (pandémie, événement climatique extrême, blocage social ou guerre) contraint ou empêche les entreprises de produire et de distribuer : c'est un **choc d'offre négatif**.",
+            "Simultanément, les ménages réduisent ou reportent leurs achats par contrainte physique ou par prudence face à l'incertitude : c'est un **choc de demande négatif**.",
+            "Un pays dont le tissu productif est déjà fragilisé par des **prélèvements obligatoires** élevés, une faible rentabilité des petites entreprises et une forte **dépense publique** absorbe plus difficilement le choc et risque un creusement durable des déficits."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une politique de relance keynésienne classique ne suffit pas face à une crise qui mêle blocage de l'offre et contraction de la demande : il faut distinguer les remèdes conjoncturels de la **soutenabilité** structurelle des entreprises et des finances publiques.",
+            "Les chocs exogènes agissent comme un révélateur des faiblesses accumulées avant la crise : insuffisance de fonds propres des PME, dépendance logistique ou fragilité des commerces de proximité."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Iain Macleod (1965)",
+              "d": "Un choc d'offre négatif persistant (énergie, climat) peut conduire à la **stagflation**, mêlant ralentissement économique et hausse des prix."
+            },
+            {
+              "t": "Nicholas Stern (2006)",
+              "d": "Les chocs climatiques (canicules, inondations) deviennent des facteurs macroéconomiques récurrents dont le coût dépasse celui de la prévention."
+            },
+            {
+              "t": "John Maynard Keynes (1936)",
+              "d": "La baisse de la **demande effective** liée à l'incertitude peut transformer un choc temporaire en récession prolongée sans soutien public."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La critique des auteurs contre le « quoi qu'il en coûte » et la création monétaire sous-estime parfois l'effet protecteur immédiat des **stabilisateurs automatiques** et des aides d'urgence pour éviter les faillites en cascade.",
+            "Tous les chocs ne restent pas purement exogènes : la fréquence des canicules ou des tensions sociales est aussi liée aux choix économiques et environnementaux antérieurs."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La crise du commerce de proximité en France (2026)",
+              "d": "Canicules répétées et manifestations d'automne entraînent jusqu'à 40 % de chute de chiffre d'affaires avant Noël, fragilisant les trésoreries des petits commerçants."
+            },
+            {
+              "t": "La crise sanitaire du Covid-19 (2020)",
+              "d": "Arrêt simultané des chaînes de valeur et de la consommation des services, amorti par les prêts garantis par l'État et le chômage partiel."
+            },
+            {
+              "t": "Le choc énergétique de 2026",
+              "d": "Les tensions au Moyen-Orient provoquent un choc d'offre importé sur les prix de l'énergie tout en amputant le pouvoir d'achat des ménages."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Iain Macleod (1965)",
+              "idee": "montre comment un choc d'offre dégrade simultanément croissance et inflation"
+            },
+            {
+              "sens": "=",
+              "nom": "Nicholas Stern (2006)",
+              "idee": "souligne le coût macroéconomique croissant des chocs climatiques exogènes"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "privilégie le soutien résolu à la demande et la dépense publique pour éviter l'effondrement"
+            },
+            {
+              "sens": "≠",
+              "nom": "Hyman Minsky (1986)",
+              "idee": "explique les grandes crises par l'instabilité financière endogène plutôt que par des chocs extérieurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monnaie-de-credit-ruffini",
+      "nom": "Monnaie de crédit et confiance monétaire",
+      "categorie": "monnaie",
+      "type": "Théorie",
+      "annee": "1996",
+      "auteur": "Pierre-Bruno Ruffini",
+      "accroche": "Toute monnaie moderne est une monnaie de crédit qui ne repose plus sur une valeur intrinsèque, mais sur la confiance dans l'institution qui l'émet.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Pierre-Bruno Ruffini**, *Les Théories monétaires* (1996).",
+            "Avec la fin de la convertibilité métallique, la monnaie a cessé d'être une marchandise dotée d'une valeur propre. Ruffini synthétise l'analyse contemporaine en montrant que tous les moyens de paiement modernes — billets comme dépôts à vue — sont des **créances** inscrites au passif d'institutions financières."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "La **monnaie fiduciaire** (pièces et billets) est une créance sur la **banque centrale**, dont la valeur est garantie par le cours légal et la stabilité des prix.",
+            "La **monnaie scripturale** (dépôts bancaires, cartes, virements) est une créance sur une **banque commerciale** de second rang, créée lors de l'octroi de crédits.",
+            "La circulation fluide de la monnaie suppose une **double confiance** : dans la convertibilité au pair des dépôts en billets et dans la continuité technique des systèmes de paiement."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La monnaie n'est jamais un simple voile technique neutre : sa solidité repose sur la **confiance institutionnelle** et la **résilience des infrastructures** qui assurent la liquidité des créances. Dès que l'accès aux dépôts bancaires ou aux paiements numériques est menacé — crise bancaire, panne électrique ou cyberattaque —, les agents arbitrent immédiatement vers le **billet de banque central**, actif sans risque de contrepartie ni dépendance réseau."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Michel Aglietta et André Orléan (1998)",
+              "d": "Distingue la confiance **méthodique** (routine des paiements), **hiérarchique** (banque centrale) et **éthique** (légitimité politique)."
+            },
+            {
+              "t": "La monnaie numérique de banque centrale (MNBC)",
+              "d": "L'euro numérique vise à offrir un équivalent public du billet dans une économie dématérialisée."
+            },
+            {
+              "t": "Les crypto-actifs sans émetteur souverain",
+              "d": "Leur forte volatilité illustre la difficulté d'instaurer une monnaie sans **prêteur en dernier ressort** ni cours légal."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Qualifier toute monnaie de monnaie de crédit ne signifie pas que la banque centrale contrôle directement la masse monétaire : dans une économie d'endettement, ce sont les **crédits qui font les dépôts** (*diviseur de crédit*). Par ailleurs, la confiance technique dans les paiements numériques ne suffit pas à prévenir l'**érosion du pouvoir d'achat** de la monnaie en cas d'inflation élevée."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Cyberattaques et réserves de liquide (BCE, 2026)",
+              "d": "La recommandation de garder des espèces rappelle que la monnaie scripturale dépend d'infrastructures vulnérables."
+            },
+            {
+              "t": "Le projet d'euro numérique de la BCE",
+              "d": "Réponse publique à la baisse d'usage du cash et à la montée des géants privés du paiement."
+            },
+            {
+              "t": "La faillite de Silicon Valley Bank (2023)",
+              "d": "Un retrait numérique massif montre à quelle vitesse la confiance dans une banque de second rang peut s'effondrer."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Michel Aglietta et André Orléan (1998)",
+              "idee": "la monnaie est une institution sociale fondée sur la confiance hiérarchique"
+            },
+            {
+              "sens": "=",
+              "nom": "Hartley Withers (1909)",
+              "idee": "les crédits font les dépôts : la monnaie scripturale est créée ex nihilo par les banques"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1976)",
+              "idee": "défend la concurrence de monnaies privées contre le monopole d'État"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "district-industriel-marshall",
+      "nom": "District industriel et économies externes",
+      "categorie": "croissance",
+      "type": "Notion",
+      "annee": "1890",
+      "auteur": "Alfred Marshall",
+      "accroche": "La concentration géographique d'entreprises spécialisées engendre des économies d'échelle externes qui rendent le territoire plus productif que la somme de ses firmes.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Alfred Marshall**, *Principes d'économie politique* (*Principles of Economics*, 1890), livre IV.",
+            "En observant les régions industrielles anglaises du XIXe siècle (coutellerie à Sheffield, textile dans le Lancashire), Marshall explique pourquoi de petites et moyennes entreprises concentrées dans un même lieu restent compétitives face aux grandes usines intégrées : elles bénéficient d'**économies externes d'agglomération**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un **bassin de main-d'œuvre qualifiée** se forme localement, ce qui réduit les coûts de recrutement et de formation pour chaque firme.",
+            "Des **fournisseurs et sous-traitants spécialisés** s'installent à proximité pour amortir leurs équipements sur l'ensemble des entreprises du territoire.",
+            "Des **externalités technologiques** diffusent les savoir-faire tacites par les échanges quotidiens : selon Marshall, « les secrets de l'industrie sont dans l'air »."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La compétitivité industrielle et le succès d'une politique de **réindustrialisation** ne dépendent pas uniquement des coûts salariaux ou du capital physique : ils reposent sur un **écosystème local de compétences** et de sous-traitance. Si le bassin de main-d'œuvre qualifiée s'érode par manque de formation ou par départs à la retraite, tout le tissu productif subit des **goulets d'étranglement** durables."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Michael Porter (1990) et les clusters",
+              "d": "Prolonge Marshall en intégrant la rivalité locale et les universités comme moteurs de l'avantage compétitif."
+            },
+            {
+              "t": "Paul Krugman (1991) et la nouvelle économie géographique",
+              "d": "Formalise l'agglomération par les rendements croissants, la taille du marché et les coûts de transport."
+            },
+            {
+              "t": "Les pôles de compétitivité en France (2005)",
+              "d": "Politique publique visant à recréer des synergies entre PME, grands groupes et laboratoires de recherche."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les districts industriels peuvent subir des **effets de congestion** (hausse des salaires, prix du foncier, saturation des infrastructures) et un risque d'**hyperspécialisation** qui rend le territoire vulnérable aux chocs sectoriels, comme l'a montré le déclin des bassins sidérurgiques et textiles européens."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La pénurie de soudeurs dans le nucléaire français (2026)",
+              "d": "Sans reconstitution du bassin de métiers techniques, les chantiers d'EPR2 restent bloqués."
+            },
+            {
+              "t": "Les districts italiens (céramique, cuir, mécanique)",
+              "d": "Modèle emblématique de PME familiales exportatrices coordonnées territorialement."
+            },
+            {
+              "t": "La Silicon Valley ou la « Vallée de la batterie »",
+              "d": "Concentration de talents, de capitaux et de sous-traitants créant un avantage cumulatif."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Paul Krugman (1991)",
+              "idee": "les rendements croissants et les effets d'agglomération concentrent l'industrie"
+            },
+            {
+              "sens": "=",
+              "nom": "Michael Porter (1990)",
+              "idee": "les clusters territoriaux fondent la compétitivité hors-prix des nations"
+            },
+            {
+              "sens": "≠",
+              "nom": "Alfred Weber (1909)",
+              "idee": "insiste davantage sur la minimisation des coûts de transport des matières premières"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

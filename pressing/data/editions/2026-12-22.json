@@ -1,0 +1,1171 @@
+{
+ "date": "2026-12-22",
+ "cards": [
+  {
+   "id": "2026-12-22-esh-1",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/economie/finances-publiques/38313186618483/financement-demographie-et-ia-la-triple-alerte-de-la-cour-des-comptes-sur-lenseignement-superieur",
+   "minutes": 3,
+   "titre": "Enseignement supérieur : la Cour des comptes alerte sur une « crise profonde » de financement et d'efficacité",
+   "dossier": "enseignement-superieur-cour-comptes",
+   "faits": "Dans un rapport publié le 21 décembre 2026, la Cour des comptes qualifie la situation de l'enseignement supérieur français de « crise profonde ». Sur 77 universités recensées en France, 36 se trouvent en difficulté financière : 14 font l'objet d'une procédure formelle de retour à l'équilibre et 22 sont jugées fragiles. La dépense totale consacrée à l'enseignement supérieur atteint pourtant près de 45 milliards d'euros par an, soit 1,5 % du PIB, dont environ deux tiers sont financés par les administrations publiques. La Cour souligne un taux d'échec compris entre 54 % et 60 % en premier cycle, qu'elle décrit comme une « gestion des flux d'étudiants par l'échec ». Elle relève également l'explosion historique des effectifs depuis 1960 et le défi que représentent le retournement démographique à venir et la diffusion de l'intelligence artificielle. Face aux contraintes budgétaires de l'État, les magistrats financiers estiment qu'un réinvestissement public massif n'est pas réaliste et recommandent des réformes structurelles ainsi qu'une revalorisation des filières professionnelles.",
+   "enjeux": "Ce constat met au cœur du débat économique l'efficacité de la dépense d'éducation comme moteur de **croissance endogène** et d'accumulation de **capital humain**. En économie de l'offre, une hausse des dépenses publiques n'accroît la **productivité globale des facteurs** que si elle améliore réellement les qualifications et l'insertion professionnelle des diplômés. Or, un échec massif en licence génère une perte sèche de ressources publiques et freine la mobilité sociale, tout en creusant l'écart entre filières sélectives et universités sous-dotées. La recommandation de la Cour pose ainsi un arbitrage délicat entre **contrainte budgétaire** et investissement d'avenir à l'heure où l'IA transforme les compétences demandées sur le marché du travail. Elle invite à repenser la gouvernance universitaire et l'orientation vers les filières professionnelles pour éviter un déclassement technologique et productif.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/12/21/students-are-working-on-computers-on-september-17-2026-in-a-lecture-hall-at-the-university-of-toulou-1797849507_42e104a0092b646e104a0092b5ae10v_.jpg",
+    "alt": "Étudiants travaillant sur ordinateur dans un amphithéâtre universitaire à Toulouse.",
+    "credit": "latribune.fr",
+    "source": "https://www.latribune.fr/article/economie/finances-publiques/38313186618483/financement-demographie-et-ia-la-triple-alerte-de-la-cour-des-comptes-sur-lenseignement-superieur"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la croissance économique"
+   },
+   "auteurs": [
+    {
+     "nom": "Gary Becker",
+     "ouvrage": "Le Capital humain",
+     "annee": "1964",
+     "ref": "capital-humain-becker",
+     "cours": "1A-croissance",
+     "texte": "Becker montre que l'éducation et la formation constituent un investissement en **capital humain** qui élève la productivité marginale du travail et les revenus futurs. Ici, le taux d'échec élevé en premier cycle révèle un rendement décroissant de cet investissement faute d'adéquation entre formation et besoins productifs. À mobiliser dans un sujet sur la croissance, l'innovation ou l'efficacité des politiques éducatives."
+    },
+    {
+     "nom": "Robert Barro",
+     "ouvrage": "Government Spending in a Simple Model of Endogenous Growth",
+     "annee": "1990",
+     "ref": "depenses-publiques-croissance-barro",
+     "cours": "1A-croissance",
+     "texte": "Barro démontre que les **dépenses publiques productives** (éducation, infrastructures) augmentent le rendement du capital privé, mais que leur financement par l'impôt impose de respecter un taux d'imposition optimal au-delà duquel la croissance ralentit. Le refus de la Cour des comptes de préconiser un réinvestissement public massif illustre cette contrainte fiscale et budgétaire lorsque la dépense atteint déjà 1,5 % du PIB. Utile pour nuancer l'idée qu'il suffit d'augmenter les crédits publics pour stimuler la croissance."
+    }
+   ],
+   "notions": [
+    [
+     "Capital humain",
+     "Ensemble des connaissances, qualifications et compétences accumulées par les individus qui accroissent leur productivité économique."
+    ],
+    [
+     "Croissance endogène",
+     "Croissance auto-entretenue à long terme par l'accumulation de capital physique, humain, technologique et d'infrastructures publiques."
+    ],
+    [
+     "Efficience de la dépense publique",
+     "Capacité de l'État à obtenir les meilleurs résultats économiques et sociaux possibles pour un niveau donné de prélèvements."
+    ],
+    [
+     "Externalités positives",
+     "Effets bénéfiques générés par une activité (comme l'éducation ou la recherche) pour l'ensemble de la société sans compensation marchande directe."
+    ]
+   ],
+   "sujets": [
+    "L'investissement public dans le capital humain suffit-il à garantir la croissance de long terme ?",
+    "Comment concilier assainissement des finances publiques et préparation de l'économie de la connaissance ?"
+   ],
+   "anki": [
+    {
+     "q": "Part des universités françaises en difficulté financière selon la Cour des comptes (décembre 2026)",
+     "r": "C{36 universités sur 77} (dont C{14} sous procédure de retour à l'équilibre et C{22} fragiles), malgré C{45 Md€} par an (C{1,5 %} du PIB).\n→ Illustre les limites d'une B{dépense publique} élevée sans réforme d'efficience. A{Robert Barro}, O{Government Spending in a Simple Model of Endogenous Growth} (D{1990}) : la dépense publique n'est productive que si elle respecte l'équilibre fiscal et optimise le rendement du capital humain."
+    },
+    {
+     "q": "Taux d'échec en premier cycle universitaire pointé par la Cour des comptes (France, 2026)",
+     "r": "Entre C{54 %} et C{60 %} d'échec en premier cycle.\n→ Accroche sur l'accumulation du B{capital humain} et l'inadéquation formation–emploi. A{Gary Becker}, O{Le Capital humain} (D{1964}) : l'éducation n'accroît la productivité que si l'investissement est orienté vers des compétences valorisables."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-esh-2",
+   "matiere": "esh",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602",
+   "minutes": 3,
+   "titre": "Devises : l'euro se dirige vers sa plus forte baisse annuelle depuis plus de dix ans face au dollar",
+   "dossier": "depreciation-euro-dollar",
+   "faits": "Selon une analyse publiée le 21 décembre 2026 par le Financial Times, l'euro est en passe d'enregistrer sur l'année sa plus forte dépréciation face au dollar américain depuis 2015, avec un recul d'environ 9 % autour de 1,07 dollar. La monnaie unique a également cédé près de 4 % face à la livre sterling sur la même période, effaçant la quasi-totalité de ses gains de l'année précédente. Trois facteurs principaux expliquent cette chute selon les stratégistes de marché. D'abord, la dépendance énergétique de la zone euro l'a rendue très vulnérable à la flambée des prix du pétrole et du gaz déclenchée par le conflit au Moyen-Orient. Ensuite, l'écart de politique monétaire creuse le différentiel de rendement : la Réserve fédérale maintient ses taux entre 4 % et 4,25 % face à une croissance américaine soutenue par l'IA, tandis que la BCE reste à 2,75 % avec des anticipations de resserrement limitées. Enfin, la volatilité politique et les inquiétudes budgétaires en France, deuxième économie de la zone euro, ajoutent une prime de risque défavorable à l'euro.",
+   "enjeux": "Cette baisse marquée de l'euro illustre le dilemme classique d'une **politique monétaire** en régime de **changes flottants** lorsque deux zones connaissent des chocs asymétriques. En théorie, une **dépréciation** améliore la **compétitivité-prix** des exportations européennes hors zone euro, mais cet effet positif est ici éclipsé par le renchérissement des importations d'énergie facturées en dollars, qui alimente l'**inflation importée**. L'épisode confirme aussi le rôle dominant du **différentiel de taux d'intérêt** et de la **prime de risque** souveraine dans la détermination des parités de change à court terme. Pour la zone euro, l'incertitude budgétaire d'un grand État membre comme la France se transmet directement au taux de change de la monnaie commune, compliquant l'arbitrage de la BCE entre lutte contre l'inflation et soutien à une croissance déjà atone.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F15888ca4-4fdc-43e6-8af2-8fca121fdb1d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Billets de banque en euros et en dollars illustrant l'évolution du taux de change.",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.2 – La dynamique de la mondialisation financière : balance des paiements, cours de change et SMI"
+   },
+   "auteurs": [
+    {
+     "nom": "John Maynard Keynes",
+     "ouvrage": "La Réforme monétaire",
+     "annee": "1923",
+     "ref": "parite-taux-interet-keynes",
+     "cours": "2A-05-smi-change",
+     "texte": "Keynes formule la **parité des taux d'intérêt** : lorsque les capitaux circulent librement, les écarts de taux directeurs entre deux zones orientent les flux financiers vers la devise la plus rémunératrice. Ici, l'écart entre la Fed (4 à 4,25 %) et la BCE (2,75 %) explique l'attrait du dollar et la chute d'environ 9 % de l'euro. À mobiliser sur tout sujet consacré au taux de change, au SMI ou à l'autonomie des banques centrales."
+    },
+    {
+     "nom": "Robert Mundell et Marcus Fleming",
+     "ouvrage": "Modèle Mundell-Fleming",
+     "annee": "1962",
+     "ref": "modele-mundell-fleming",
+     "cours": "2A-05-smi-change",
+     "texte": "Le modèle montre qu'en changes flottants et libre circulation des capitaux, la politique monétaire reste efficace sur l'activité, mais via des variations du taux de change qui transmettent des chocs extérieurs. La baisse de l'euro montre l'asymétrie du système monétaire international : une dépréciation subie face au dollar renchérit la facture énergétique au lieu de relancer aisément la croissance. Utile pour discuter le triangle d'incompatibilité et le statut international du dollar."
+    }
+   ],
+   "notions": [
+    [
+     "Dépréciation monétaire",
+     "Baisse de la valeur d'une monnaie par rapport à une autre sur le marché des changes en régime de changes flottants."
+    ],
+    [
+     "Inflation importée",
+     "Hausse des prix intérieurs provoquée par le renchérissement des biens importés, notamment de l'énergie, sous l'effet des prix mondiaux ou d'une baisse du change."
+    ],
+    [
+     "Parité des taux d'intérêt",
+     "Relation reliant l'écart de taux d'intérêt entre deux pays aux anticipations d'évolution de leur taux de change."
+    ],
+    [
+     "Prime de risque",
+     "Rendement supplémentaire exigé par les investisseurs pour détenir un actif ou une devise perçus comme plus risqués."
+    ]
+   ],
+   "sujets": [
+    "La baisse du taux de change de l'euro est-elle une chance ou une contrainte pour l'économie européenne ?",
+    "Les banques centrales sont-elles encore pleinement autonomes en régime de changes flottants ?"
+   ],
+   "anki": [
+    {
+     "q": "Recul annuel de l'euro face au dollar fin 2026 et niveau de taux Fed / BCE",
+     "r": "Euro en baisse d'environ C{9 %} en D{2026} (pire année depuis D{2015}), autour de C{1,07 $}, avec la Fed à C{4–4,25 %} contre C{2,75 %} pour la BCE.\n→ Montre l'effet du B{différentiel de taux} et de l'B{inflation importée} sur l'énergie. A{John Maynard Keynes}, O{La Réforme monétaire} (D{1923}) : la parité des taux attire les capitaux vers la devise la mieux rémunérée."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-esh-3",
+   "matiere": "esh",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
+   "minutes": 3,
+   "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
+   "dossier": "argent-liquide-cyberattaques-bce",
+   "faits": "Dans un entretien accordé au quotidien allemand Handelsblatt et relayé par France 24 le 21 décembre 2026, Anneli Tuominen, membre du conseil de surveillance prudentielle de la BCE, a recommandé aux ménages européens de conserver une petite réserve d'argent liquide à domicile. Cette recommandation répond au doublement en un an des incidents informatiques signalés par les banques européennes, passés de 45 à 90 cas, sous l'effet de cyberattaques de plus en plus sophistiquées. La responsable a précisé qu'il ne s'agit ni d'une directive formelle ni d'une inquiétude sur la solvabilité des banques, assurant que les dépôts ne risquent pas de disparaître. L'objectif est de permettre aux citoyens de régler leurs dépenses essentielles en cas d'interruption temporaire des systèmes de paiement numériques ou d'accès aux comptes. Sans fixer de seuil officiel à l'échelle de la zone euro, plusieurs banques centrales nationales, comme aux Pays-Bas ou en Autriche, évoquent à titre indicatif une réserve couvrant environ 72 heures de besoins de base.",
+   "enjeux": "Cette prise de parole rappelle que la monnaie moderne, très largement **dématérialisée** sous forme de monnaie scripturale, repose sur une infrastructure technologique vulnérable. Elle met en évidence le rôle irremplaçable de la **monnaie fiduciaire** (les billets émis par la banque centrale) comme ancrage ultime de la **confiance monétaire** et de la continuité des échanges en situation de crise. À l'heure où l'Union européenne débat de la place du liquide et du futur euro numérique, le risque cyber oblige les régulateurs à concilier innovation financière et **résilience systémique**. L'équilibre reste cependant délicat : recommander la détention de billets ne doit pas déclencher une méfiance généralisée ni fragiliser la **liquidité bancaire** par des retraits massifs.",
+   "image": {
+    "url": "https://s.france24.com/media/display/ae76a140-fd62-11f1-b8c9-dda51d11c6f2/w:1024/p:16x9/AP26355330539208.jpg",
+    "alt": "Billets en euros tenus en main, illustrant le rôle de l'argent liquide en cas de panne numérique.",
+    "credit": "France 24",
+    "source": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : la monnaie et le financement de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Michel Aglietta et André Orléan",
+     "ouvrage": "La monnaie souveraine",
+     "annee": "1998",
+     "ref": "monnaie-souverainete-aglietta-orlean",
+     "cours": "1A-monnaie",
+     "texte": "Aglietta et Orléan montrent que la monnaie repose sur trois confiances emboîtées : la **confiance méthodique** (routine quotidienne des paiements), la **confiance hiérarchique** (garantie par la banque centrale) et la **confiance éthique**. Face aux cyberattaques qui menacent la confiance méthodique dans les paiements électroniques, la BCE réaffirme le rôle protecteur de la monnaie fiduciaire émise par l'autorité centrale. À mobiliser sur les fonctions de la monnaie et l'avenir du cash."
+    },
+    {
+     "nom": "Douglas Diamond et Philip Dybvig",
+     "ouvrage": "Bank Runs, Deposit Insurance, and Liquidity",
+     "annee": "1983",
+     "ref": "course-aux-guichets",
+     "texte": "Diamond et Dybvig modélisent le risque de **ruée bancaire** auto-réalisatrice lorsque les déposants craignent de ne plus pouvoir accéder à leurs liquidités en même temps. Même si les banques sont solvables, une panique liée aux pannes informatiques pourrait provoquer des retraits excessifs, d'où le discours très prudent de la BCE pour rassurer sur la sécurité des dépôts. Utile pour montrer comment les anticipations et l'assurance des dépôts préservent la stabilité financière."
+    }
+   ],
+   "notions": [
+    [
+     "Monnaie fiduciaire",
+     "Monnaie composée des pièces et des billets dont la valeur repose sur la confiance accordée à l'autorité émettrice."
+    ],
+    [
+     "Monnaie scripturale",
+     "Monnaie inscrite sur les comptes bancaires et circulant par virements, cartes ou paiements électroniques."
+    ],
+    [
+     "Risque opérationnel",
+     "Risque de perte résultant de défaillances des systèmes internes, d'erreurs humaines ou d'événements extérieurs comme les cyberattaques."
+    ],
+    [
+     "Confiance hiérarchique",
+     "Confiance des agents dans l'institution supérieure, notamment la banque centrale, chargée de garantir la valeur et la continuité de la monnaie."
+    ]
+   ],
+   "sujets": [
+    "La dématérialisation des paiements rend-elle la monnaie fiduciaire obsolète ?",
+    "Sur quoi repose aujourd'hui la confiance dans la monnaie ?"
+   ],
+   "anki": [
+    {
+     "q": "Évolution des incidents cyber bancaires en Europe et conseil de la BCE (décembre 2026)",
+     "r": "Les incidents signalés par les banques européennes ont doublé en un an (de C{45} à C{90}), incitant la BCE à recommander une petite réserve d'argent liquide.\n→ Montre que la B{monnaie scripturale} dépend des infrastructures et que la B{monnaie fiduciaire} reste un pilier de confiance. A{Michel Aglietta et André Orléan}, O{La monnaie souveraine} (D{1998}) : la confiance hiérarchique sécurise la confiance méthodique."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-esh-4",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
+   "minutes": 3,
+   "titre": "Bus électriques : l'arrêt de Bluebus illustre les difficultés de la filière française des batteries",
+   "dossier": "filiere-batteries-bus-electriques-bollore",
+   "faits": "Le Monde revient le 22 décembre 2026 sur l'arrêt définitif de la production des bus électriques Bluebus du groupe Bolloré sur son site historique d'Ergué-Gabéric, dans le Finistère, annoncé à l'automne 2026 après une quinzaine d'années d'activité. Bien que l'entreprise ait produit environ 700 véhicules, principalement pour la RATP et Île-de-France Mobilités, elle n'a jamais atteint la taille critique nécessaire face aux grands constructeurs européens et internationaux dans un marché très concurrentiel sur les prix. La marque avait déjà été fragilisée au printemps 2022 par deux incendies spontanés à Paris, qui avaient conduit la RATP à immobiliser durablement une large partie de sa flotte. Plus largement, l'échec reflète les coûts colossaux de la filière batteries tout-solide lithium-métal-polymère portée par sa société sœur Blue Solutions. Cette restructuration s'accompagne d'un plan de sauvegarde de l'emploi supprimant plus d'une centaine de postes en Bretagne et d'un projet de reprise partielle de la recherche et développement par le groupe européen Škoda.",
+   "enjeux": "Ce revers industriel met en lumière les obstacles structurels de la **réindustrialisation verte** en France dans les secteurs intensifs en capital. Pour s'imposer sur des marchés technologiques émergents comme les batteries électriques, une entreprise isolée peine à amortir d'immenses **coûts fixes** de recherche et développement sans **économies d'échelle** suffisantes face aux géants asiatiques ou européens. L'épisode montre aussi les risques technologiques liés aux paris industriels de long terme lorsqu'un incident de fiabilité érode la réputation d'une innovation. Il relance enfin le débat sur la **politique industrielle européenne** : comment soutenir l'émergence de champions technologiques sur des filières stratégiques de la transition énergétique sans subir la concurrence de pays disposant de chaînes de valeur plus intégrées.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/21/356/0/4624/2312/644/322/60/0/a7f9a18_upload-1-muldfolfwsqz-20261106tgb9261.jpg",
+    "alt": "Bus électriques en circulation, illustrant la concurrence sur le marché de la mobilité électrique.",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'ouverture des économies depuis le XIXe siècle, évolution et acteurs"
+   },
+   "auteurs": [
+    {
+     "nom": "Philippe Aghion, Nick Bloom, Richard Blundell, Rachel Griffith et Peter Howitt",
+     "ouvrage": "Competition and Innovation: An Inverted-U Relationship",
+     "annee": "2005",
+     "ref": "concurrence-innovation-u-inverse",
+     "cours": "2A-02-ftn",
+     "texte": "Les auteurs montrent que la relation entre concurrence et innovation suit une courbe en **U inversé** : si la rivalité pousse d'abord les firmes à innover, une concurrence trop intense réduit les rentes attendues et décourage ou élimine les acteurs en retard de taille. L'arrêt de Bluebus face à la guerre des prix internationale illustre la vulnérabilité des innovateurs nationaux sous-dimensionnés. À mobiliser dans un sujet sur la concurrence, l'innovation ou la désindustrialisation."
+    },
+    {
+     "nom": "Élie Cohen et Jean-Hervé Lorenzi",
+     "ouvrage": "Politiques industrielles pour l'Europe",
+     "annee": "2000",
+     "ref": "politique-industrielle-cohen-lorenzi",
+     "texte": "Cohen et Lorenzi soulignent que la compétitivité dans les industries de haute technologie exige des **politiques industrielles** coordonnées à l'échelle européenne afin d'atteindre la taille critique et de mutualiser les coûts de R&D. L'incapacité d'un acteur français isolé à imposer seul sa filière de batteries confirme la nécessité de projets coopératifs européens face aux champions asiatiques. Utile pour débattre du rôle de l'État et de l'UE dans la réindustrialisation."
+    }
+   ],
+   "notions": [
+    [
+     "Économies d'échelle",
+     "Baisse du coût unitaire de production permise par l'augmentation du volume produit et l'amortissement des coûts fixes."
+    ],
+    [
+     "Taille critique",
+     "Dimension minimale qu'une entreprise ou une filière doit atteindre pour rester compétitive et rentabiliser ses investissements."
+    ],
+    [
+     "Politique industrielle",
+     "Ensemble des interventions publiques destinées à orienter le développement de secteurs jugés stratégiques ou à corriger des défaillances de marché."
+    ],
+    [
+     "Filière industrielle",
+     "Chaîne complète d'acteurs et d'étapes productives allant de la recherche et des matières premières jusqu'au produit fini."
+    ]
+   ],
+   "sujets": [
+    "L'Europe peut-elle se réindustrialiser grâce à la transition écologique ?",
+    "La taille critique est-elle devenue la condition indispensable de l'innovation industrielle ?"
+   ],
+   "anki": [
+    {
+     "q": "Exemple français d'échec industriel dans la filière des bus électriques et batteries (2026)",
+     "r": "Arrêt définitif de Bluebus (Bolloré) dans le Finistère après environ C{700} bus livrés et plus d'une centaine de suppressions de postes, faute de taille critique.\n→ Illustre les limites d'un acteur national isolé face aux B{économies d'échelle} mondiales. A{Élie Cohen et Jean-Hervé Lorenzi}, O{Politiques industrielles pour l'Europe} (D{2000}) : les filières stratégiques appellent une coordination européenne."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-esh-5",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/agriculture-apres-la-france-sans-usine-voici-venir-la-france-sans-ferme-2268890",
+   "minutes": 3,
+   "titre": "Agriculture : l'érosion des exploitations françaises menace la souveraineté alimentaire",
+   "dossier": "declin-agriculture-souverainete-france",
+   "faits": "Dans une tribune publiée par Les Échos le 21 décembre 2026, Jérôme Ripoull alerte sur un basculement structurel de l'agriculture française en établissant un parallèle entre la désindustrialisation passée et le recul rapide des fermes. Le texte rappelle que la France a perdu plus de 140 000 exploitations agricoles depuis 2010, tandis que le cheptel bovin diminue fortement. Cette contraction de l'appareil productif s'accompagne d'une dépendance croissante aux importations sur des denrées de consommation courante, notamment dans la volaille ainsi que les fruits et légumes. L'auteur met en cause le cumul de contraintes réglementaires nationales et européennes et l'exposition à une concurrence internationale jugée asymétrique. Selon lui, la première puissance agricole de l'Union européenne risque de devenir importatrice nette de son alimentation si les politiques publiques ne inversent pas la tendance.",
+   "enjeux": "Cette analyse pose la question de la **division internationale du travail** appliquée à un secteur stratégique comme l'agriculture. D'un point de vue libéral, reculer sur des productions où les coûts salariaux et réglementaires sont plus élevés permet de gagner en pouvoir d'achat grâce aux importations. Toutefois, l'agriculture remplit aussi des fonctions d'**aménagement du territoire**, de transition écologique et de **souveraineté alimentaire** que le marché seul ne valorise pas. En prépa ESH, ce débat rejoint l'actualité des accords de libre-échange comme le Mercosur et oppose les gains globaux du commerce aux coûts sociaux, territoriaux et stratégiques d'une dépendance alimentaire accrue.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/John_Deere_tractor_between_cabbage_rows.jpg/1280px-John_Deere_tractor_between_cabbage_rows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Tracteur agricole travaillant entre des rangées de cultures dans un champ.",
+    "credit": "Dick Rochester / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Deere_tractor_between_cabbage_rows.jpg"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "David Ricardo",
+     "ouvrage": "Des principes de l'économie politique et de l'impôt",
+     "annee": "1817",
+     "ref": "avantages-comparatifs",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "Ricardo démontre que chaque pays gagne à se spécialiser selon son **avantage comparatif** (son moindre désavantage relatif) et à importer les biens qu'il produit à un coût relatif plus élevé. Cette logique explique pourquoi une économie avancée voit se réduire certains segments agricoles intensifs en main-d'œuvre ou soumis à des coûts normatifs élevés. À mobiliser pour présenter les gains théoriques du libre-échange tout en en soulignant les coûts sectoriels."
+    },
+    {
+     "nom": "Walden Bello",
+     "ouvrage": "Deglobalization: Ideas for a New World Economy",
+     "annee": "2002",
+     "ref": "souverainete-alimentaire-bello",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "Bello plaide pour une **démondialisation** partielle qui recentre la production sur les marchés intérieurs et érige la **souveraineté alimentaire** en objectif prioritaire face à la concurrence mondiale. Sa critique éclaire l'inquiétude suscitée par la disparition de plus de 140 000 fermes françaises et la hausse des importations alimentaires. Utile en nuance pour défendre le maintien d'une base agricole nationale au nom de la sécurité stratégique."
+    }
+   ],
+   "notions": [
+    [
+     "Souveraineté alimentaire",
+     "Capacité d'un État ou d'une région à assurer l'essentiel de son approvisionnement alimentaire et à définir librement sa politique agricole."
+    ],
+    [
+     "Avantage comparatif",
+     "Avantage détenu par un pays sur un bien lorsque son coût d'opportunité de production y est relativement plus faible qu'à l'étranger."
+    ],
+    [
+     "Compétitivité hors-prix",
+     "Capacité à gagner des parts de marché par la qualité, les normes, la marque ou l'innovation plutôt que par le seul niveau des prix."
+    ],
+    [
+     "Dumping environnemental",
+     "Concurrence jugée déloyale fondée sur des normes écologiques ou sanitaires moins contraignantes dans les pays exportateurs."
+    ]
+   ],
+   "sujets": [
+    "Le libre-échange est-il compatible avec la souveraineté alimentaire ?",
+    "La France peut-elle rester une grande puissance agricole dans la mondialisation ?"
+   ],
+   "anki": [
+    {
+     "q": "Recul du nombre d'exploitations agricoles en France depuis 2010 (Les Échos, décembre 2026)",
+     "r": "Plus de C{140 000} fermes ont disparu en France depuis D{2010}, avec un recul du cheptel et une hausse des importations (volaille, fruits et légumes).\n→ Accroche pour un sujet sur le libre-échange ou la B{souveraineté alimentaire}. A{Walden Bello}, O{Deglobalization} (D{2002}) : défend le recentrage vers les marchés intérieurs contre la dépendance alimentaire."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-esh-6",
+   "matiere": "esh",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-france-entre-canicules-et-manifestations-une-ann%C3%A9e-noire-pour-le-commerce-de-proximit%C3%A9",
+   "minutes": 3,
+   "titre": "Commerce de proximité : entre chocs climatiques et manifestations, une chute de 40 % avant Noël",
+   "dossier": "crise-commerce-proximite-france",
+   "faits": "Selon les données de la Chambre de commerce et d'industrie (CCI France) relayées par RFI le 21 décembre 2026, les commerçants de proximité français ont subi une chute de 40 % de leur chiffre d'affaires lors du dernier week-end avant Noël par rapport à la même période de 2025. Cette contre-performance survient au cœur d'une période décisive, les mois de novembre et décembre représentant traditionnellement environ 40 % du chiffre d'affaires annuel des boutiques de centre-ville. Le secteur achève ainsi une année qualifiée de noire, marquée à la fois par les épisodes répétés de canicule durant l'été et par les mouvements sociaux et manifestations de l'automne 2026. Pour soutenir les enseignes fragilisées, le gouvernement a par ailleurs décidé de prolonger d'une semaine les soldes d'hiver à venir. Les fédérations professionnelles s'inquiètent toutefois des difficultés de trésorerie accumulées par de nombreux petits commerces indépendants.",
+   "enjeux": "Cette fragilisation du commerce de proximité illustre la vulnérabilité des services présentiels à la combinaison de **chocs exogènes** climatiques et sociaux. D'un côté, les canicules réduisent la fréquentation des centres-villes et rappellent que le **réchauffement climatique** devient un facteur de volatilité économique directe. De l'autre, les perturbations liées aux manifestations et à un climat anxiogène freinent la **propension à consommer** des ménages et accélèrent le report vers le commerce en ligne. Sur le plan territorial et social, l'effacement des petites boutiques menace l'emploi local non délocalisable et la cohésion des centres-villes, posant la question des aides ciblées à la trésorerie sans dégrader davantage des finances publiques déjà sous tension.",
+   "image": {
+    "url": "https://s.rfi.fr/media/display/67d467d0-fd22-11f1-af0e-b345180e84f4/w:1024/p:16x9/AFP-20261220-widak-heavypol261219-np58N-v1-MidRes-HeavyPoliceDeploymentInParisA.jpg",
+    "alt": "Déploiement policier dans une artère commerçante de Paris lors des manifestations de décembre 2026.",
+    "credit": "RFI",
+    "source": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-france-entre-canicules-et-manifestations-une-ann%C3%A9e-noire-pour-le-commerce-de-proximit%C3%A9"
+   },
+   "programme": {
+    "module": "Module 4 – Déséquilibres, régulation et action publique",
+    "chapitre": "4.1 – Équilibres et déséquilibres macroéconomiques : l'inflation et le chômage"
+   },
+   "auteurs": [
+    {
+     "nom": "Patrick Artus et Olivier Pastré",
+     "ouvrage": "L'Économie post-covid",
+     "annee": "2020",
+     "ref": "choc-exogene-artus-pastre",
+     "cours": "1A-croissance",
+     "texte": "Artus et Pastré montrent que les **chocs exogènes** frappant simultanément l'offre (fermetures, perturbations logistiques) et la demande (report de consommation) révèlent la faible résilience financière d'un tissu de PME déjà contraint par la fiscalité. La chute de 40 % des ventes avant Noël expose la fragilité des trésoreries du commerce indépendant face à l'accumulation de crises extérieures. À mobiliser pour analyser l'impact macroéconomique de chocs non économiques."
+    },
+    {
+     "nom": "Nicholas Stern",
+     "ouvrage": "The Economics of Climate Change (Rapport Stern)",
+     "annee": "2006",
+     "ref": "cout-inaction-climatique-stern",
+     "texte": "Stern démontre que le coût des **événements climatiques extrêmes** pèse de plus en plus sur l'activité économique présente et future, dépassant largement le coût de l'adaptation et de la prévention. L'impact répété des canicules sur la fréquentation commerciale confirme que le changement climatique agit déjà comme un choc macroéconomique sur les services. Utile pour illustrer les coûts économiques concrets du dérèglement climatique."
+    }
+   ],
+   "notions": [
+    [
+     "Choc exogène",
+     "Perturbation économique provoquée par un événement extérieur à la sphère économique, comme une crise climatique, sanitaire ou politique."
+    ],
+    [
+     "Propension à consommer",
+     "Part du revenu disponible que les ménages consacrent à la dépense de consommation plutôt qu'à l'épargne."
+    ],
+    [
+     "Trésorerie",
+     "Ensemble des liquidités immédiatement disponibles dont dispose une entreprise pour faire face à ses dépenses courantes."
+    ],
+    [
+     "Épargne de précaution",
+     "Part du revenu mise de côté par les ménages pour se prémunir contre une incertitude économique ou sociale."
+    ]
+   ],
+   "sujets": [
+    "Les chocs climatiques et sociaux sont-ils devenus des facteurs majeurs des fluctuations économiques ?",
+    "L'État doit-il soutenir la trésorerie des petits commerces face aux crises conjoncturelles ?"
+   ],
+   "anki": [
+    {
+     "q": "Chute du chiffre d'affaires du commerce de proximité avant Noël 2026 et poids de fin d'année (CCI France)",
+     "r": "Baisse de C{40 %} lors du dernier week-end avant Noël par rapport à D{2025}, alors que novembre et décembre pèsent C{40 %} du chiffre d'affaires annuel.\n→ Illustre l'impact combiné des B{chocs exogènes} (canicules, manifestations) sur les PME. A{Patrick Artus et Olivier Pastré}, O{L'Économie post-covid} (D{2020}) : les chocs simultanés d'offre et de demande fragilisent un tissu productif sous-capitalisé."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-anglais-1",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+   "minutes": 3,
+   "titre": "Royaume-Uni : l'essor de l'IA pourrait creuser un trou de 110 milliards de livres dans les finances publiques d'ici 2036",
+   "dossier": "ia-finances-publiques-royaume-uni",
+   "faits": "Selon une étude de l'Institute for Public Policy Research (IPPR) publiée le 22 décembre 2026 et relayée par The Guardian, la diffusion massive de l'intelligence artificielle pourrait provoquer un manque à gagner de 110 milliards de livres par an dans les finances publiques britanniques à l'horizon 2036-2037, dans le scénario le plus pessimiste. Ce choc représenterait une perte de 3 % du PIB, soit davantage que les budgets annuels réunis de la Défense, de l'Intérieur et de l'Énergie. L'IPPR redoute un double effet négatif : d'une part, l'automatisation des emplois de bureau réduirait les recettes d'impôt sur le revenu, de cotisations sociales et de TVA ; d'autre part, les géants américains de l'IA capteraient des centaines de millions de livres de redevances auprès des entreprises britanniques tout en localisant leurs profits dans d'autres juridictions fiscales. L'institut avait déjà estimé que jusqu'à 8 millions d'emplois britanniques pourraient être menacés à terme par l'IA. Pour préserver l'assiette fiscale, le directeur associé de l'IPPR, Carsten Jung, propose d'instaurer une taxe directe sur la consommation de jetons d'IA plutôt que sur les seuls bénéfices déclarés à l'étranger.",
+   "enjeux": "Cette étude éclaire une tension majeure de l'économie numérique : le décalage entre les gains de **productivité** promis par l'IA et la soutenabilité du **modèle fiscal** britannique. Les systèmes fiscaux occidentaux reposent massivement sur la taxation du travail salarié et de la consommation intérieure, deux bases érodées si les algorithmes substituent du capital immatériel étranger aux emplois qualifiés. De plus, l'essor des logiciels américains accentue le risque d'**optimisation fiscale** internationale et de fuite de la valeur ajoutée hors du Royaume-Uni. La piste d'une « taxe sur les jetons » relance le débat sur la **fiscalité numérique** et la régulation des plateformes dominantes, déjà au cœur de la stratégie du gouvernement britannique.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/1818a93a6cfdddd975267b9942aa8146908d511c/455_0_4560_3647/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=d9cab55f8627a22a365f83335973f455",
+    "alt": "Bâtiments de Wall Street à New York, symbolisant les groupes technologiques et financiers américains.",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036"
+   },
+   "vo": {
+    "titre": "UK: AI could blow a £110bn hole in Britain's public finances by 2036, IPPR warns",
+    "faits": "According to a study by the Institute for Public Policy Research (IPPR) reported by The Guardian on 22 December 2026, widespread adoption of artificial intelligence could blow a £110bn annual hole in Britain's public finances by 2036-37 in its worst-case scenario. That shortfall would equate to a 3% hit to GDP, exceeding the combined annual budgets of the Ministry of Defence, the Home Office and the Department for Energy Security and Net Zero. The thinktank warns of a twin blow: automated white-collar job losses would depress income tax, National Insurance and VAT receipts, while US-based AI firms could extract hundreds of millions of pounds in fees from UK businesses and book profits offshore. The IPPR had previously estimated that up to 8 million British jobs could eventually be displaced by AI. To safeguard the tax base, IPPR associate director Carsten Jung urged ministers to consider a direct token tax on spending on AI models rather than relying solely on corporate profit taxes.",
+    "enjeux": "The report highlights a central fiscal dilemma of the digital economy: a growing mismatch between AI-driven productivity gains and the sustainability of the UK tax system. Western welfare states rely heavily on taxing wages and household consumption, two revenue streams exposed to erosion if intangible foreign software replaces domestic white-collar labour. Furthermore, the dominance of US tech giants exacerbates cross-border profit shifting, draining value added out of Britain's fiscal reach. Proposals such as a levy on AI tokens therefore reignite the debate over digital taxation and whether governments can capture technological rents to fund public services."
+   },
+   "vocab": [
+    [
+     "tax base",
+     "l'assiette fiscale",
+     "Governments must adapt their tax base when automation shifts income from wages to intangible assets."
+    ],
+    [
+     "public finances",
+     "les finances publiques",
+     "Rising debt interest and falling tax receipts place severe pressure on British public finances."
+    ],
+    [
+     "to displace workers",
+     "supprimer / remplacer des travailleurs",
+     "Generative software could displace workers in routine administrative and legal roles."
+    ],
+    [
+     "white-collar workers",
+     "les cols blancs / cadres et employés de bureau",
+     "Unlike previous waves of automation, artificial intelligence directly targets white-collar workers."
+    ],
+    [
+     "to channel profits",
+     "transférer / orienter des bénéfices",
+     "Multinational tech groups often channel profits toward low-tax jurisdictions."
+    ],
+    [
+     "tax receipts",
+     "les recettes fiscales",
+     "A slowdown in household consumption quickly weighs on VAT and income tax receipts."
+    ]
+   ],
+   "sujets": [
+    "Should governments tax artificial intelligence to protect public services and the welfare state?",
+    "Can Britain reconcile technological competitiveness with a fair and sustainable tax system?"
+   ],
+   "anki": [
+    {
+     "q": "Projected UK public finances shortfall from AI by 2036–37 (IPPR, December 2026)",
+     "r": "Up to C{£110bn} a year (C{3 %} of GDP) in the worst-case scenario, with up to C{8 million} jobs potentially at risk.\n→ Shows the vulnerability of a B{wage-based tax system} when B{US tech firms} capture rents offshore."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-anglais-2",
+   "matiere": "anglais",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "minutes": 3,
+   "titre": "États-Unis : le Congrès vote à l'unanimité de sévères restrictions à l'exportation de puces IA",
+   "dossier": "restrictions-puces-ue-etats-unis",
+   "suite": "La Chambre des représentants a adopté le texte par 331 voix contre 0, au lendemain du vote unanime du Sénat, plaçant Donald Trump face au risque d'un veto et suscitant une vive protestation de Pékin comme de l'Union européenne.",
+   "faits": "Le 21 décembre 2026, la Chambre des représentants américaine a adopté par 331 voix contre 0, au lendemain d'un vote unanime du Sénat, une vaste loi durcissant les contrôles à l'exportation de semi-conducteurs avancés vers la Chine. Le texte intervient dans le sillage du scandale Nvidia, après les révélations sur des détournements illégaux de puces vers la Chine et l'aveu du PDG Jensen Huang concernant sa liaison avec une femme soupçonnée d'espionnage chinois. La loi fusionne des dispositions de trois projets — l'AI Overwatch Act, le Chip Security Act et le Match Act — et impose des traceurs de géolocalisation sur les puces exportées afin d'en prévenir la contrebande. Elle exige aussi des alliés des États-Unis qu'ils alignent leurs restrictions sur les ventes d'équipements de fabrication de puces vers la Chine, sous peine de perdre l'accès aux composants américains. Pékin a dénoncé un abus de la sécurité nationale et promis des représailles, tandis que l'Union européenne et les Pays-Bas, qui abritent le géant ASML, ont critiqué des mesures extraterritoriales. Donald Trump, partisan d'une approche plus souple avec Nvidia et Pékin, n'a pas encore indiqué s'il promulguerait ou opposerait son veto au texte.",
+   "enjeux": "Ce vote bipartisan massif illustre la **sécurisation géopolitique** des chaînes de valeur technologiques et l'effacement du consensus libéral à Washington. En imposant le **Match Act** et des règles à portée **extraterritoriale**, les États-Unis mettent leurs alliés européens — notamment les Pays-Bas avec ASML, dont la Chine représente environ un cinquième des ventes — devant un dilemme entre alliance stratégique et intérêts industriels. La majorité écrasante au Congrès expose également les divisions internes à la droite américaine, entre un Parlement intransigeant face à Pékin et une Maison-Blanche tentée par les accords bilatéraux. À l'approche de l'expiration de la trêve commerciale sino-américaine en janvier 2027, ce bras de fer accroît le risque de **riposte** chinoise, notamment sur les terres rares.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+    "alt": "Jensen Huang, directeur général de Nvidia, lors d'une conférence sur les puces d'intelligence artificielle.",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+   },
+   "vo": {
+    "titre": "US Congress overwhelmingly passes AI chip export restrictions in wake of Nvidia scandal",
+    "faits": "On 21 December 2026, the US House of Representatives voted 331-0, a day after unanimous Senate passage, to approve sweeping legislation tightening export controls on advanced AI semiconductors to China. The bill follows revelations over the illegal diversion of Nvidia chips to Chinese buyers and CEO Jensen Huang's disclosure of an affair with a businesswoman suspected of being a Chinese spy. Combining provisions from the AI Overwatch Act, the Chip Security Act and the Match Act, the legislation mandates location tracking on exported chips to prevent smuggling. It also requires US allies to match Washington's restrictions on chipmaking equipment sales to China or risk losing access to American components. Beijing condemned the measure as an abuse of national security and threatened countermeasures, while the European Union and the Netherlands—home to key supplier ASML—criticised its extraterritorial reach. Donald Trump, who has previously favoured easing some chip curbs, has not yet indicated whether he will sign or veto the veto-proof bill.",
+    "enjeux": "This overwhelming bipartisan vote underscores the securitisation of global technology supply chains and the collapse of Washington's traditional free-trade consensus. By embedding extraterritorial provisions such as the Match Act, the United States forces European partners—especially the Netherlands and ASML—to choose between geopolitical alignment and commercial access to the Chinese market. The veto-proof margins also expose a growing rift between a hawkish Congress and President Trump's transactional diplomacy toward Xi Jinping. With the US-China trade truce nearing expiry in January 2027, the standoff raises the risk of Chinese retaliation, particularly in critical minerals and rare earths."
+   },
+   "vocab": [
+    [
+     "veto-proof majority",
+     "une majorité à l'épreuve du veto",
+     "With 331 votes in the House and unanimous Senate backing, Congress secured a veto-proof majority."
+    ],
+    [
+     "export controls",
+     "les contrôles à l'exportation",
+     "Washington has expanded export controls to slow China's progress in advanced semiconductors."
+    ],
+    [
+     "extraterritorial measures",
+     "des mesures extraterritoriales",
+     "European leaders regularly denounce extraterritorial measures that penalise allied companies."
+    ],
+    [
+     "to smuggle / smuggling",
+     "faire passer en contrebande / la contrebande",
+     "Lawmakers want location trackers installed on AI chips to curb illegal smuggling."
+    ],
+    [
+     "national security",
+     "la sécurité nationale",
+     "Strategic trade restrictions are increasingly justified on grounds of national security."
+    ],
+    [
+     "retaliation / countermeasures",
+     "les représailles / contre-mesures",
+     "Beijing warned it would adopt countermeasures if Washington restricts its access to key equipment."
+    ]
+   ],
+   "sujets": [
+    "Are US export controls effective at preserving American technological leadership?",
+    "How should the European Union respond to US extraterritorial trade laws?"
+   ],
+   "anki": [
+    {
+     "q": "Vote in US Congress on the AI chip export-control bill (December 2026)",
+     "r": "Passed C{331–0} in the House on D{21 December 2026} after unanimous Senate approval, merging the AI Overwatch, Chip Security and Match Acts.\n→ Shows bipartisan consensus on B{tech decoupling} with China and tensions with EU allies like B{ASML}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-anglais-3",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+   "minutes": 3,
+   "titre": "Australie : une enquête parlementaire dénonce l'exagération politique de la délinquance des mineurs",
+   "dossier": "justice-mineurs-populisme-australie",
+   "faits": "Une commission d'enquête parlementaire multipartite de Nouvelle-Galles du Sud, réunissant députés travaillistes et libéraux, a conclu le 22 décembre 2026 que les responsables politiques et les médias exagèrent régulièrement la délinquance des mineurs à des fins politiques et d'audience. Contrairement au discours sur une prétendue vague de criminalité juvénile, le rapport établit que celle-ci recule depuis deux décennies, après un rebond temporaire post-pandémie. L'enquête montre qu'il n'existe aucune preuve que le durcissement des règles de remise en liberté sous caution adopté par le gouvernement travailliste de Chris Minns en 2024 et étendu en 2025 ait réduit la criminalité. Elle révèle même que de courtes détentions provisoires de moins de 24 heures s'avèrent néfastes et accroissent le risque de récidive. Les parlementaires épinglent aussi la police pour avoir fourni des statistiques erronées, notamment une hausse prétendue de 69 % fondée sur les procédures judiciaires plutôt que sur les faits constatés. La commission recommande de relever l'âge de la responsabilité pénale, aujourd'hui fixé à 10 ans, et de privilégier des structures d'accompagnement plutôt que de grandes prisons pour mineurs.",
+   "enjeux": "Ce rapport met en lumière le mécanisme du **populisme pénal** dans les démocraties contemporaines : sous la pression médiatique, même un gouvernement travailliste adopte des lois répressives symboliques malgré l'absence de résultats empiriques. Il souligne l'enjeu crucial de la **fiabilité des statistiques publiques** dans le débat démocratique, la confusion des chiffres alimentant un sentiment d'insécurité déconnecté des tendances réelles. L'enquête met aussi en évidence les **inégalités sociales** et raciales devant la justice, les jeunes autochtones et les enfants souffrant de handicap ou de violences familiales étant surreprésentés en détention. Pour l'Australie, ce constat relance le débat sur le passage d'une logique purement carcérale à une politique de prévention fondée sur les données.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/1eec1f96d20ff06e4f7657520924191fd55094ad/786_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=13a459ce28222397cfc97ba543c960f5",
+    "alt": "Chris Minns, Premier ministre travailliste de Nouvelle-Galles du Sud en Australie.",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb"
+   },
+   "vo": {
+    "titre": "Australia: NSW inquiry finds politicians routinely exaggerate youth crime for political gain",
+    "faits": "A cross-party parliamentary committee in New South Wales, uniting Labor and Liberal MPs, concluded on 22 December 2026 that politicians and media outlets routinely exaggerate youth crime for political advantage and audience engagement. Contrary to narratives of a juvenile crime wave, the inquiry found that youth offending has been declining for two decades following a brief post-pandemic rebound. The report established that there is no evidence the Minns Labor government's strict bail laws, introduced in 2024 and extended in 2025, have reduced offending. Instead, holding children on short-term remand—often for under 24 hours—was found to be harmful and to increase the likelihood of reoffending. Lawmakers also criticised senior police officers for presenting misleading figures, including a claimed 69% surge based on court actions rather than actual crime incidents. The committee urged the state to raise the age of criminal responsibility from 10 and replace large prison-like detention centres with coordinated support services.",
+    "enjeux": "The report exposes the dynamics of penal populism in modern democracies, where even centre-left governments enact tough-on-crime legislation under media pressure despite a lack of empirical backing. It highlights the critical role of accurate public statistics in democratic debate, as distorted data fuels public fear detached from long-term realities. Moreover, the inquiry underscores deep social and racial disparities in the justice system, noting that First Nations youths and children with disabilities or histories of trauma are disproportionately detained. In Australia, the findings intensify calls to shift from punitive incarceration toward evidence-based prevention and social support."
+   },
+   "vocab": [
+    [
+     "cross-party inquiry",
+     "une enquête parlementaire multipartite",
+     "A cross-party inquiry can hold ministers accountable beyond partisan lines."
+    ],
+    [
+     "age of criminal responsibility",
+     "l'âge de la responsabilité pénale",
+     "Human rights advocates have long urged Australian states to raise the age of criminal responsibility."
+    ],
+    [
+     "remand",
+     "la détention provisoire",
+     "Short periods on remand often disrupt schooling and worsen reoffending rates."
+    ],
+    [
+     "bail laws",
+     "les lois sur la libération sous caution",
+     "Tighter bail laws led to a sharp rise in the number of teenagers held awaiting trial."
+    ],
+    [
+     "to reoffend / reoffending",
+     "récidiver / la récidive",
+     "Rehabilitation programmes are widely seen as more effective at cutting reoffending than prison."
+    ],
+    [
+     "evidence-based policy",
+     "une politique fondée sur les preuves",
+     "Experts called for evidence-based policy rather than sensationalist law-and-order rhetoric."
+    ]
+   ],
+   "sujets": [
+    "Does tough-on-crime rhetoric undermine effective justice policy in democracies?",
+    "How can states address youth crime without worsening social inequalities?"
+   ],
+   "anki": [
+    {
+     "q": "Age of criminal responsibility in New South Wales criticised by cross-party inquiry (December 2026)",
+     "r": "C{10 years old}, deemed far too low by the NSW parliamentary inquiry, which found no evidence that strict bail laws cut youth crime.\n→ Illustrates B{penal populism} vs B{evidence-based policy} and the over-representation of First Nations youths."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-anglais-4",
+   "matiere": "anglais",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+   "minutes": 3,
+   "titre": "États-Unis : le Congrès adopte une loi interdisant les paris sur la mort et la guerre sur les marchés prédictifs",
+   "dossier": "regulation-marches-prediction-etats-unis",
+   "faits": "Le 21 décembre 2026, le Congrès américain a définitivement approuvé le Death Bets Act, un projet de loi bipartisan visant à interdire aux plateformes de marchés prédictifs régulées au niveau fédéral, comme Kalshi et Polymarket, de proposer des paris liés aux guerres, au terrorisme, aux assassinats ou au décès d'une personne. Déjà voté à l'unanimité au Sénat en novembre, le texte doit désormais être promulgué par le président Donald Trump pour s'appliquer aux opérateurs supervisés par la Commodity Futures Trading Commission (CFTC). Cette offensive législative fait suite à plusieurs scandales très médiatisés autour de paris jugés morbides ou entachés de délits d'initiés sur des opérations militaires américaines. En décembre, un militaire américain ayant participé à l'opération de capture de l'ancien président vénézuélien Nicolás Maduro a ainsi été condamné pour fraude électronique après avoir remporté plus de 400 000 dollars sur Polymarket grâce à des informations confidentielles. Des élus ont également demandé à la CFTC d'enquêter sur des transactions suspectes réalisées quelques heures avant l'annonce d'un cessez-le-feu entre les États-Unis et l'Iran. Si ces plateformes brassent aujourd'hui des dizaines de milliards de dollars d'échanges, leurs promoteurs affirment déjà interdire les contrats violents et les opérations d'initiés.",
+   "enjeux": "Cette loi illustre les limites de la **financiarisation** extrême lorsqu'elle transforme des conflits armés ou la vie humaine en actifs spéculatifs. Au-delà de l'enjeu moral, les marchés prédictifs posent un risque majeur d'**aléa moral** et d'**asymétrie d'information** : les responsables militaires ou politiques disposant d'informations classifiées peuvent être tentés d'en tirer profit, menaçant la sécurité nationale. Le texte révèle aussi la difficulté des régulateurs financiers américains, comme la CFTC, à encadrer des plateformes hybrides à la frontière entre finance dérivée, jeux d'argent et information en temps réel. L'adoption bipartisane montre qu'un consensus émerge pour fixer des bornes éthiques et prudentielles à la **dérégulation financière** numérique.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+    "alt": "Illustration du marché prédictif Kalshi visé par la nouvelle législation américaine.",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
+   },
+   "vo": {
+    "titre": "US Congress passes bill banning prediction market bets on death and war",
+    "faits": "On 21 December 2026, the US Congress approved the bipartisan Death Bets Act to bar federally regulated prediction markets such as Kalshi and Polymarket from offering contracts tied to wars, terrorism, assassinations or events expected to depend on a person's death. Having passed the Senate unanimously in November, the bill now awaits President Donald Trump's signature to take effect for firms overseen by the Commodity Futures Trading Commission (CFTC). The legislation follows growing scrutiny over controversial bets and suspected insider trading linked to US military operations. Earlier in December, a US soldier involved in the raid that captured former Venezuelan president Nicolás Maduro was convicted of wire fraud after using classified details to win over $400,000 on Polymarket. Lawmakers have also urged the CFTC to investigate suspicious trades placed hours before a public announcement of a US-Iran ceasefire. Although prediction platforms now facilitate tens of billions of dollars in trades, major operators maintain that violent contracts and insider trading are already barred under their rules.",
+    "enjeux": "The bill underscores the ethical and regulatory boundaries of financialisation when armed conflicts or human lives are turned into tradable contracts. Beyond moral objections, geopolitical prediction markets create acute risks of moral hazard and asymmetric information: officials or military personnel with access to classified intelligence face strong financial incentives to exploit state secrets. The episode also exposes the struggle of US financial regulators like the CFTC to police hybrid platforms straddling derivatives trading and online gambling. Rare bipartisan backing signals a growing willingness in Washington to impose clear guardrails on digital financial innovation."
+   },
+   "vocab": [
+    [
+     "prediction markets",
+     "les marchés prédictifs",
+     "Prediction markets allow users to trade contracts based on the outcome of elections or economic data."
+    ],
+    [
+     "insider trading",
+     "le délit d'initié",
+     "Strict enforcement is essential to prevent insider trading by officials with access to classified briefings."
+    ],
+    [
+     "moral hazard",
+     "l'aléa moral",
+     "Betting on violent conflicts creates dangerous moral hazard when decision-makers can profit from escalation."
+    ],
+    [
+     "outright ban",
+     "une interdiction pure et simple",
+     "Congress opted for an outright ban on war-related contracts rather than voluntary industry guidelines."
+    ],
+    [
+     "wire fraud",
+     "la fraude électronique",
+     "Federal prosecutors secured a conviction for wire fraud after tracing profits back to leaked military plans."
+    ],
+    [
+     "regulatory scrutiny",
+     "la surveillance / l'examen réglementaire",
+     "Rapid growth in online betting platforms has triggered heightened regulatory scrutiny from Washington."
+    ]
+   ],
+   "sujets": [
+    "Should prediction markets be banned from offering contracts on political and geopolitical events?",
+    "How can US regulators prevent insider trading in emerging digital financial markets?"
+   ],
+   "anki": [
+    {
+     "q": "US bill passed to curb prediction markets and scandal behind it (December 2026)",
+     "r": "The B{Death Bets Act} bans CFTC-regulated bets on death and war, after a soldier won over C{$400,000} on Polymarket using secret details of the Maduro raid.\n→ Highlights B{insider trading} and B{moral hazard} risks in unregulated digital finance."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-anglais-5",
+   "matiere": "anglais",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602",
+   "minutes": 3,
+   "titre": "Inde : la Bourse efface ses pertes de 2026 grâce au repli des investisseurs hors de l'IA",
+   "dossier": "marches-inde-rotation-anti-ia",
+   "faits": "Selon le Financial Times du 22 décembre 2026, les marchés actions indiens ont effacé l'intégralité de leurs pertes accumulées depuis le début de l'année, portés par un mouvement qualifié de rotation « anti-IA ». Longtemps à la traîne en 2026 alors que les capitaux mondiaux se concentraient sur les valeurs technologiques et de semi-conducteurs en Asie du Nord-Est comme Taïwan ou la Corée du Sud, l'indice élargi Nifty 500 avait chuté jusqu'à 14 % plus tôt dans l'année sous l'effet des tensions au Moyen-Orient et de l'affaiblissement de la roupie. Depuis les élections américaines de mi-mandat en novembre, la remise en question de la valorisation excessive du boom de l'intelligence artificielle a déclenché un vaste rééquilibrage des portefeuilles. Parce que la Bourse indienne compte peu de valeurs directement liées à l'IA et reste dominée par la banque, la finance et la consommation intérieure, elle fait désormais figure de valeur refuge. Les investisseurs étrangers ont ainsi injecté un montant record de plus de 17 milliards de dollars en novembre, soutenus également par le repli du pétrole et la solidité des bénéfices des entreprises.",
+   "enjeux": "Ce retournement illustre le poids des **flux de capitaux internationaux** et des effets de rotation sectorielle dans la dynamique des économies émergentes. Alors que l'IA concentre une part historique des valorisations boursières mondiales, la moindre crainte de bulle pousse les gérants à rechercher de la **diversification** vers des marchés portés par la demande domestique. Pour l'Inde, ce regain d'attractivité montre à la fois les atouts d'un grand marché intérieur peu exposé aux chocs technologiques américains et sa sensibilité persistante aux **termes de l'échange** énergétiques en tant qu'importateur net de pétrole. L'épisode rappelle enfin que la stabilité macroéconomique des pays émergents dépend autant de leurs fondamentaux internes que des cycles d'appétit pour le risque dictés par Wall Street.",
+   "image": {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffac3c24b-0e7e-4e26-b9c6-d347c2bbd43c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "alt": "Salle de marché et place financière illustrant les flux de capitaux vers les actions indiennes.",
+    "credit": "Financial Times",
+    "source": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602"
+   },
+   "vo": {
+    "titre": "Indian stocks erase 2026 losses as global investors rotate into 'anti-AI trade'",
+    "faits": "According to the Financial Times on 22 December 2026, Indian equity markets have reversed all of their losses for the year, buoyed by a global portfolio shift dubbed the 'anti-AI trade'. For most of 2026, India lagged behind North Asian peers such as Taiwan and South Korea as global funds chased semiconductor and artificial intelligence stocks, while the Nifty 500 fell as much as 14% amid Middle East energy disruptions and a weaker rupee. Following the US midterm elections in November, mounting doubts over the sustainability of the AI rally triggered a sharp rotation out of crowded tech bets. Because Indian benchmarks contain few pure AI names and are heavily weighted toward domestic banking, financial services and consumer goods, they unexpectedly became a haven for diversification. Foreign investors poured a record of more than $17bn into Indian equities in November alone, aided by easing crude oil prices and resilient corporate earnings.",
+    "enjeux": "This rebound illustrates how global capital flows and sector rotation shape financial conditions across emerging economies. With artificial intelligence accounting for an extraordinary share of global market capitalisation, any fear of a tech bubble drives fund managers to seek diversification in domestically oriented markets. For India, the turnaround highlights both the resilience of a large internal consumer market and its enduring vulnerability to energy price swings as a major oil importer. Ultimately, the episode underscores that emerging-market stability still hinges heavily on risk cycles originating in Western financial centres."
+   },
+   "vocab": [
+    [
+     "portfolio rotation",
+     "une rotation de portefeuille",
+     "Concerns over lofty tech valuations prompted a rapid portfolio rotation toward defensive domestic stocks."
+    ],
+    [
+     "foreign inflows",
+     "les entrées de capitaux étrangers",
+     "Record foreign inflows helped stabilise the rupee and lift Mumbai's benchmark indices."
+    ],
+    [
+     "safe haven",
+     "une valeur refuge",
+     "Investors treated domestically driven markets as a safe haven during the global tech sell-off."
+    ],
+    [
+     "corporate earnings",
+     "les bénéfices des entreprises",
+     "Solid corporate earnings reassured international funds about India's underlying growth momentum."
+    ],
+    [
+     "emerging markets",
+     "les marchés émergents",
+     "Global monetary conditions strongly influence capital allocation across emerging markets."
+    ],
+    [
+     "benchmark index",
+     "un indice de référence",
+     "Banking and consumer shares make up the bulk of India's main benchmark index."
+    ]
+   ],
+   "sujets": [
+    "Does India's reliance on domestic demand protect it from global financial turbulence?",
+    "Are global stock markets overly concentrated in artificial intelligence companies?"
+   ],
+   "anki": [
+    {
+     "q": "Record foreign equity inflows into India during the 'anti-AI trade' (November 2026)",
+     "r": "More than C{$17bn} in D{November 2026}, helping the Nifty 500 erase a C{14 %} drop earlier in the year.\n→ Shows how B{portfolio diversification} away from crowded US/Asian AI stocks benefits domestically driven emerging markets."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-espagnol-1",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+   "minutes": 3,
+   "titre": "Espagne : Madrid a assumé près d'un tiers de la dépense budgétaire européenne face à la crise énergétique de 2026",
+   "dossier": "gasto-energetico-espana-ue",
+   "faits": "Selon des données du centre d'analyse Bruegel publiées par El País le 22 décembre 2026, l'Espagne a consacré 12 milliards d'euros entre février et octobre 2026 pour amortir la flambée des prix de l'énergie provoquée par le conflit au Moyen-Orient et le blocage du détroit d'Ormuz. Ce montant représente près d'un tiers des 40,76 milliards d'euros mobilisés par l'ensemble de l'Union européenne et du Royaume-Uni. Rapporté à la richesse nationale, l'effort espagnol atteint 0,7 % du PIB, le ratio le plus élevé d'Europe devant la Bulgarie (0,6 %), alors que l'Allemagne et la France sont restées sous les 0,1 % du PIB. Près de 75 % des aides déployées par Madrid ont pris la forme de baisses fiscales généralisées sur la TVA, les carburants et l'électricité, sans critère de revenu. Le rapport Bruegel souligne que ce choix contredit les recommandations de la Commission européenne et de la BCE en faveur d'aides ciblées, et que près de 75 % des fonds européens ont fini par subventionner les énergies fossiles. Le 21 décembre, le gouvernement sortant a encore prolongé ces dispositifs pour le mois de janvier, laissant à la future majorité PP–Vox le soin de décider de leur maintien.",
+   "enjeux": "Ce bilan met en lumière le dilemme budgétaire et écologique auquel sont confrontés les gouvernements européens face à un **choc d'offre énergétique**. En privilégiant des **baisses d'impôts non ciblées** plutôt que des transferts réservés aux ménages modestes, l'Espagne a protégé le pouvoir d'achat immédiat au prix d'un coût budgétaire élevé qui alimente les tensions sur le déficit public. Sur le plan environnemental, subventionner les carburants freine l'incitation par les prix à réduire la consommation d'hydrocarbures et entre en contradiction avec les objectifs de **transition écologique**. Politiquement, cette prolongation d'un mois illustre les frictions budgétaires de l'alternance en Espagne, plaçant le futur exécutif devant un choix impopulaire entre rigueur financière et retrait des boucliers tarifaires.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f",
+    "alt": "Station-service en Espagne, illustrant le coût des aides fiscales face à la crise énergétique de 2026.",
+    "credit": "El País",
+    "source": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html"
+   },
+   "vo": {
+    "titre": "España asume casi un tercio de todo el gasto fiscal europeo contra la crisis energética de 2026",
+    "faits": "Según los datos del centro de estudios Bruegel publicados por El País el 22 de diciembre de 2026, España destinó 12.000 millones de euros entre febrero y octubre de 2026 a paliar la subida de los precios energéticos causada por el conflicto en Oriente Próximo y el cierre del estrecho de Ormuz. Esta cifra supone casi un tercio de los 40.760 millones movilizados por el conjunto de la Unión Europea y el Reino Unido. En relación con su economía, el esfuerzo español equivale al 0,7 % del PIB, el porcentaje más elevado del bloque por delante de Bulgaria (0,6 %), mientras que Alemania y Francia no alcanzaron el 0,1 %. Casi el 75 % de las ayudas españolas consistieron en rebajas fiscales generalizadas del IVA y de los impuestos sobre combustibles y electricidad, sin criterios de renta. Bruegel advierte que este enfoque contraviene las recomendaciones de la Comisión Europea y del BCE de focalizar el apoyo, y calcula que cerca del 75 % del presupuesto europeo terminó incentivando el consumo de combustibles fósiles. Este lunes, el Ejecutivo en funciones prorrogó las medidas durante enero para dejar la decisión final en manos de la nueva mayoría de PP y Vox.",
+    "enjeux": "Este balance refleja el dilema presupuestario y climático que afrontan los gobiernos europeos ante un choque de oferta energético. Al optar por rebajas tributarias indiscriminadas en lugar de ayudas directas a los hogares vulnerables, España amortiguó el impacto social inmediato a costa de un elevado desgaste fiscal que complica la reducción del déficit. Desde el punto de vista ambiental, abaratar artificialmente los hidrocarburos reduce la señal de precios necesaria para acelerar la descarbonización y contradice las metas climáticas europeas. En el plano político, la prórroga transitoria traslada al futuro gobierno la disyuntiva entre consolidación fiscal o retirada de unos escudos populares."
+   },
+   "vocab": [
+    [
+     "el gasto fiscal",
+     "la dépense budgétaire / fiscale",
+     "El gasto fiscal destinado a contener la energía disparó el desequilibrio de las cuentas públicas."
+    ],
+    [
+     "las medidas no focalizadas",
+     "les mesures non ciblées",
+     "Los organismos europeos desaconsejan las medidas no focalizadas por su elevado coste y escasa equidad."
+    ],
+    [
+     "amortiguar el impacto",
+     "amortir l'impact",
+     "El gobierno aprobó subvenciones urgentes para amortiguar el impacto de la inflación en las familias."
+    ],
+    [
+     "los combustibles fósiles",
+     "les énergies fossiles",
+     "Mantener bajas las tasas sobre los combustibles fósiles retrasa los objetivos de transición ecológica."
+    ],
+    [
+     "la rebaja tributaria",
+     "la baisse d'impôts",
+     "La rebaja tributaria sobre la electricidad benefició por igual a todos los consumidores."
+    ],
+    [
+     "el Ejecutivo en funciones",
+     "le gouvernement sortant / expédiant les affaires courantes",
+     "El Ejecutivo en funciones evitó adoptar reformas de largo alcance antes del traspaso de poderes."
+    ]
+   ],
+   "sujets": [
+    "¿Deben los Estados intervenir con rebajas fiscales generalizadas ante las crisis energéticas?",
+    "¿Son compatibles los escudos sociales contra la inflación con la transición ecológica?"
+   ],
+   "anki": [
+    {
+     "q": "Gasto de España contra la crisis energética de 2026 en porcentaje del PIB y del total europeo (Bruegel)",
+     "r": "C{12.000 millones €} (C{0,7 % del PIB}, casi un tercio de los C{40.760 M€} movilizados en la UE y el Reino Unido), con casi un C{75 %} en ayudas no focalizadas.\n→ Muestra el dilema entre B{escudo social inmediato}, B{sostenibilidad fiscal} y objetivos climáticos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-espagnol-2",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261221/11714177/solar-fotovoltaica-lidera-primera-vez-mix-electrico-anual-espana.html",
+   "minutes": 3,
+   "titre": "Espagne : le solaire photovoltaïque devient pour la première fois la première source d'électricité du pays",
+   "dossier": "transicion-energetica-solar-espana",
+   "faits": "Selon les estimations de Red Eléctrica publiées le 21 décembre 2026 par La Vanguardia, l'énergie solaire photovoltaïque deviendra pour la première fois en 2026 la principale source de production annuelle du mix électrique espagnol, avec 21,3 % du total (près de 25 % en incluant l'autoconsommation). La production solaire atteindra près de 61 TWh sur l'année, en hausse de 19,9 % par rapport à 2025, devant l'éolien (20,5 %), le nucléaire (18,8 %), le gaz à cycle combiné (18 %) et l'hydraulique (10,8 %), tandis que le charbon tombe à 0,2 %. Dans l'ensemble, les énergies renouvelables atteignent un record historique de 159 TWh, soit 55,6 % de la production (57,6 % avec l'autoconsommation), et la production décarbonée approche 75 %. Parallèlement, 7,8 GW de nouvelles capacités renouvelables ont été mis en service en 2026 et plus de 10 TWh ont été intégrés grâce au stockage par batteries et au pompage hydraulique (+11 % sur un an). L'Espagne enregistre aussi pour la cinquième année consécutive un solde électrique exportateur d'environ 18 TWh, alors que la demande intérieure progresse de 2,7 %.",
+   "enjeux": "Cette percée historique fait de l'Espagne un laboratoire de la **transition énergétique** en Europe du Sud, démontrant comment l'ensoleillement et les investissements massifs peuvent transformer un pays historiquement importateur d'hydrocarbures en exportateur net d'électricité. Disposer d'une électricité abondante et décarbonée constitue un atout majeur de **compétitivité industrielle** pour attirer des projets technologiques et réduire l'exposition aux chocs pétroliers et gaziers. Cependant, la forte part d'énergies intermittentes rend désormais décisifs les investissements dans le **stockage** par batteries et dans les interconnexions électriques avec le reste de l'Union européenne. Le contraste entre cette avancée renouvelable et le coût des aides aux carburants fossiles souligne les contradictions de la politique énergétique espagnole.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/image_1920_1080/uploads/2026/09/20/6ab0106f93d9b.jpeg",
+    "alt": "Centrale solaire photovoltaïque en Espagne produisant de l'électricité renouvelable.",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20261221/11714177/solar-fotovoltaica-lidera-primera-vez-mix-electrico-anual-espana.html"
+   },
+   "vo": {
+    "titre": "La energía solar fotovoltaica lidera por primera vez el 'mix' eléctrico anual de España",
+    "faits": "Según las estimaciones de Red Eléctrica recogidas por La Vanguardia el 21 de diciembre de 2026, la energía solar fotovoltaica se convertirá por primera vez en 2026 en la principal tecnología del 'mix' eléctrico anual español, aportando el 21,3 % del total (casi el 25 % si se incluye el autoconsumo). La generación solar rondará los 61 TWh, un 19,9 % más que en 2025, por delante de la eólica (20,5 %), la nuclear (18,8 %), los ciclos combinados de gas (18 %) y la hidráulica (10,8 %), mientras el carbón cae al 0,2 %. En conjunto, las renovables marcarán un máximo histórico de 159 TWh, equivalentes al 55,6 % de la producción (57,6 % con autoconsumo), y la electricidad libre de CO2 alcanzará cerca del 75 %. Durante el año se han conectado 7,8 GW de nueva potencia verde y se han integrado más de 10 TWh mediante almacenamiento en baterías y bombeo hidráulico (+11 % interanual). España encadena así su quinto año consecutivo como exportadora neta de electricidad, con un saldo cercano a los 18 TWh pese al repunte del 2,7 % de la demanda.",
+    "enjeux": "Este hito consolida a España como un referente europeo en la transición energética, al demostrar cómo el recurso solar y la inversión privada pueden convertir a un importador tradicional de hidrocarburos en exportador neto de electricidad. Contar con energía abundante y descarbonizada ofrece una ventaja estratégica de competitividad industrial para atraer inversiones y reducir la vulnerabilidad ante las crisis geopolíticas del gas y el petróleo. No obstante, el peso creciente de fuentes intermitentes convierte en prioritario el despliegue del almacenamiento y la ampliación de las interconexiones eléctricas con Francia y el resto de la Unión Europea."
+   },
+   "vocab": [
+    [
+     "el mix eléctrico",
+     "le mix électrique",
+     "La rápida expansión de la energía solar ha transformado por completo el mix eléctrico español."
+    ],
+    [
+     "el autoconsumo",
+     "l'autoconsommation",
+     "El autoconsumo en viviendas e industrias ayuda a reducir la factura eléctrica."
+    ],
+    [
+     "el almacenamiento en baterías",
+     "le stockage par batteries",
+     "El almacenamiento en baterías resulta imprescindible para gestionar la intermitencia de la energía solar."
+    ],
+    [
+     "el saldo exportador",
+     "le solde exportateur",
+     "España mantuvo un saldo exportador récord gracias al abaratamiento de su generación renovable."
+    ],
+    [
+     "la capacidad instalada",
+     "la capacité installée",
+     "Más del 70 % de la capacidad instalada en el país corresponde ya a tecnologías limpias."
+    ],
+    [
+     "las fuentes intermitentes",
+     "les sources intermittentes",
+     "La integración de las fuentes intermitentes exige modernizar las redes de transporte."
+    ]
+   ],
+   "sujets": [
+    "¿Puede la transición energética convertirse en el principal motor de reindustrialización de España?",
+    "¿Qué retos técnicos y económicos plantea el predominio de las energías renovables en Europa?"
+   ],
+   "anki": [
+    {
+     "q": "Peso de la energía solar y de las renovables en el mix eléctrico español en 2026 (Red Eléctrica)",
+     "r": "La solar lidera por primera vez con el C{21,3 %} (casi C{25 %} con autoconsumo) y las renovables alcanzan un récord del C{55,6 %} (C{57,6 %} con autoconsumo), con saldo exportador de C{18 TWh}.\n→ Demuestra la B{soberanía energética eléctrica} de España y el reto pendiente del B{almacenamiento} e interconexiones."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-espagnol-3",
+   "matiere": "espagnol",
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/castilla-y-leon/politica/pp-vox-piden-empadronamiento-10-anos-espana-compra-viviendas-proteccion-castilla-leon_1_13750792.html",
+   "minutes": 3,
+   "titre": "Espagne : PP et Vox exigent dix ans de résidence pour acheter un logement social en Castille-et-León",
+   "dossier": "vivienda-empadronamiento-castilla-leon",
+   "faits": "Le 21 décembre 2026, les groupes parlementaires du Partido Popular et de Vox aux Cortes de Castille-et-León ont déposé une proposition de loi modifiant la loi régionale sur le logement de 2010. Le texte impose désormais d'être enregistré sur les listes municipales (empadronamiento) en Espagne depuis au moins dix ans pour acheter un logement de protection publique, et cinq ans pour en louer un. L'attribution abandonne le tirage au sort au profit d'un barème privilégiant un « enracinement réel et durable », tout en exigeant d'être à jour fiscalement et de ne posséder aucun bien immobilier en Espagne ou à l'étranger. Vox assume d'ignorer les avertissements de la Commission européenne en invoquant l'article 47 de la Constitution espagnole sur le droit des Espagnols au logement, tandis que le PP défend l'analogie avec les conditions de résidence des pensions non contributives. La réforme autorise également les propriétaires participant au programme d'aide à la location à fixer des loyers jusqu'à 20 % au-dessus du prix légal de référence, contre un plafonnement strict jusqu'ici.",
+   "enjeux": "Cette initiative illustre l'émergence d'une **préférence locale et nationale** dans les politiques sociales des exécutifs régionaux associant la droite et l'extrême droite en Espagne. En restreignant l'accès au **logement social** par des durées de résidence longues, le texte cible implicitement les populations immigrées récentes au risque de fragiliser leur intégration socio-économique. Sur le plan juridique, cette mesure se heurte au principe européen de **non-discrimination** et de libre circulation des travailleurs au sein de l'Union européenne. Par ailleurs, la hausse de 20 % du plafond des loyers conventionnés traduit une orientation plus favorable aux bailleurs privés, au cœur du débat espagnol sur la régulation face à la **crise du logement**.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/9df5c440-e3fc-42e5-8a8e-0b47e5f87480_facebook-aspect-ratio-1200-675_default_0_x1235y463.jpg",
+    "alt": "Les porte-parole du PP et de Vox présentant leur proposition de loi sur le logement en Castille-et-León.",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/castilla-y-leon/politica/pp-vox-piden-empadronamiento-10-anos-espana-compra-viviendas-proteccion-castilla-leon_1_13750792.html"
+   },
+   "vo": {
+    "titre": "PP y Vox exigen diez años de empadronamiento para comprar vivienda protegida en Castilla y León",
+    "faits": "El 21 de diciembre de 2026, los grupos parlamentarios del Partido Popular y de Vox en las Cortes de Castilla y León registraron una proposición de ley para reformar la Ley de Vivienda autonómica de 2010. La iniciativa exige acreditar al menos diez años de empadronamiento en España para adquirir una vivienda de protección pública y cinco años para acceder a su alquiler. El texto sustituye el sorteo por un baremo que prioriza el «arraigo real y duradero», al tiempo que requiere estar al corriente de las obligaciones fiscales y no poseer ninguna propiedad en España ni en el extranjero. Vox restó importancia a las advertencias de la Comisión Europea apelando al artículo 47 de la Constitución, mientras el PP equiparó estos plazos con los exigidos para las pensiones no contributivas. Además, la reforma permite a los caseros adheridos al programa de fomento del alquiler fijar rentas hasta un 20 % por encima del precio legal de referencia, rompiendo el tope vigente hasta ahora.",
+    "enjeux": "Esta propuesta refleja el avance de criterios de preferencia territorial y nacional en las políticas sociales impulsadas por coaliciones o pactos entre la derecha y la extrema derecha en España. Al endurecer el acceso a la vivienda protegida mediante largos periodos de residencia, la medida penaliza de hecho a los trabajadores recién llegados y a la población migrante, dificultando su arraigo y la cohesión social. Jurídicamente, el requisito choca con las normas comunitarias sobre igualdad de trato y libre circulación en el mercado único europeo. Asimismo, la flexibilización al alza de los alquileres protegidos evidencia un giro hacia incentivos de mercado para propietarios privados frente a la crisis habitacional."
+   },
+   "vocab": [
+    [
+     "el empadronamiento",
+     "l'inscription sur le registre municipal de résidence",
+     "El certificado de empadronamiento es obligatorio para acceder a numerosos servicios públicos locales."
+    ],
+    [
+     "la vivienda de protección pública",
+     "le logement social / à loyer modéré",
+     "La escasez de vivienda de protección pública dificulta la emancipación de los jóvenes."
+    ],
+    [
+     "el arraigo",
+     "l'enracinement / l'ancrage",
+     "Algunos partidos utilizan el concepto de arraigo para restringir las ayudas sociales."
+    ],
+    [
+     "el sorteo",
+     "le tirage au sort",
+     "La adjudicación por sorteo garantizaba igualdad de oportunidades entre los solicitantes."
+    ],
+    [
+     "el precio de referencia",
+     "le prix / loyer de référence",
+     "Elevar el precio de referencia busca atraer a más propietarios al parque de alquiler asequible."
+    ],
+    [
+     "la proposición de ley",
+     "la proposition de loi",
+     "Los grupos parlamentarios presentaron una proposición de ley para modificar el marco vigente."
+    ]
+   ],
+   "sujets": [
+    "¿Es legítimo exigir años de residencia para acceder a la vivienda social y a las ayudas públicas?",
+    "¿Qué respuestas son más eficaces frente a la crisis de acceso a la vivienda en España?"
+   ],
+   "anki": [
+    {
+     "q": "Requisitos de empadronamiento propuestos por PP y Vox para la vivienda protegida en Castilla y León (2026)",
+     "r": "C{10 años} de empadronamiento para comprar vivienda protegida, C{5 años} para alquilarla y subida de hasta el C{20 %} sobre el precio de referencia del alquiler.\n→ Ilustra el giro hacia la B{preferencia territorial} y las tensiones con el principio europeo de B{no discriminación}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/politica/gobierno/colombia-y-el-salvador-firmaron-acuerdo-comercial-ministro-del-comercio-hizo-el-anuncio-y-detallo-que-pacto-beneficia-a-mas-de-40-productos-3611030",
+   "minutes": 3,
+   "titre": "Amérique latine : la Colombie et le Salvador signent un accord commercial couvrant 46 lignes de produits",
+   "dossier": "acuerdo-comercial-colombia-el-salvador",
+   "faits": "Le 21 décembre 2026 à San Salvador, les gouvernements de la Colombie et du Salvador ont signé un nouvel accord d'approfondissement tarifaire, formalisé sous la Décision n° 19 du traité de libre-échange avec le Triangle du Nord. Annoncé par le ministre colombien du Commerce, Mauricio Gómez Amín, et son homologue salvadorienne María Luisa Hayem, le pacte octroie des préférences douanières à 46 lignes de produits colombiennes. Dès son entrée en vigueur prévue en 2027, 16 catégories de biens — dont le café préparé, les sauces, les préparations céréalières et certains emballages ou véhicules utilitaires — entreront au Salvador avec des droits de douane nuls. Les 30 autres lignes, parmi lesquelles le café soluble, les produits laitiers et les emballages en papier et carton, bénéficieront d'un démantèlement tarifaire progressif sur trois à dix ans. Les deux pays ont également programmé des missions d'entreprises réciproques au premier semestre 2027 afin de stimuler les investissements croisés et la création d'emplois.",
+   "enjeux": "Cet accord illustre la vitalité du **régionalisme sud-américain et mésoaméricain** à l'heure où le commerce mondial se fragmente sous l'effet des droits de douane américains. En abaissant les barrières bilatérales sur des produits agro-industriels transformés plutôt que sur les seules matières premières, la Colombie cherche à diversifier ses débouchés et à monter en gamme dans les **chaînes de valeur régionales**. L'entente entre le gouvernement conservateur colombien et l'exécutif salvadorien montre également que la **coopération commerciale pragmatique** progresse entre économies voisines complémentaires. À l'échelle du continent, ces accords ciblés complètent les grandes négociations comme l'Alliance du Pacifique ou les rapprochements face au protectionnisme de Washington.",
+   "image": {
+    "url": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/21/6b299a89a7c97.png",
+    "alt": "Annonce de l'accord commercial entre la Colombie et le Salvador par le ministre du Commerce.",
+    "credit": "El Tiempo",
+    "source": "https://www.eltiempo.com/politica/gobierno/colombia-y-el-salvador-firmaron-acuerdo-comercial-ministro-del-comercio-hizo-el-anuncio-y-detallo-que-pacto-beneficia-a-mas-de-40-productos-3611030"
+   },
+   "vo": {
+    "titre": "Colombia y El Salvador firman un acuerdo comercial que beneficia a 46 líneas de productos",
+    "faits": "El 21 de diciembre de 2026 en San Salvador, los gobiernos de Colombia y El Salvador suscribieron un acuerdo de ampliación arancelaria, formalizado mediante la Decisión n.º 19 del Tratado de Libre Comercio con el Triángulo Norte. Según anunciaron el ministro colombiano de Comercio, Mauricio Gómez Amín, y su homóloga salvadoreña, María Luisa Hayem, el pacto concede preferencias aduaneras a 46 líneas de productos colombianos. Desde su entrada en vigor en 2027, 16 categorías —entre ellas café preparado, salsas, preparados de cereales, plásticos y ciertos vehículos de carga— accederán al mercado salvadoreño con arancel cero inmediato. Las otras 30 partidas, incluidos el café instantáneo, productos lácteos y envases de papel y cartón, contarán con una desgravación gradual en plazos de entre tres y diez años. Ambos países acordaron además organizar misiones empresariales recíprocas durante el primer semestre de 2027 para impulsar la inversión y el empleo.",
+    "enjeux": "Este convenio demuestra el dinamismo del regionalismo latinoamericano en un contexto marcado por la fragmentación del comercio internacional y las presiones arancelarias de Estados Unidos. Al reducir las barreras sobre bienes agroindustriales y manufacturados con mayor valor añadido, Colombia busca diversificar sus exportaciones y superar la tradicional dependencia de las materias primas. El entendimiento refleja también la apuesta por una integración económica pragmática entre mercados vecinos complementarios. En la región, estos acuerdos bilaterales refuerzan las cadenas productivas intrarregionales frente a la incertidumbre del sistema multilateral."
+   },
+   "vocab": [
+    [
+     "las preferencias arancelarias",
+     "les préférences tarifaires / douanières",
+     "Las preferencias arancelarias facilitan el acceso de las pymes exportadoras a los mercados vecinos."
+    ],
+    [
+     "la desgravación gradual",
+     "le démantèlement tarifaire progressif",
+     "La desgravación gradual protege temporalmente a los sectores nacionales más sensibles."
+    ],
+    [
+     "el arancel cero",
+     "les droits de douane nuls",
+     "Dieciséis grupos de productos agroalimentarios gozarán de arancel cero desde la entrada en vigor del tratado."
+    ],
+    [
+     "las misiones empresariales",
+     "les missions commerciales d'entreprises",
+     "Las misiones empresariales permiten identificar socios locales y ampliar las inversiones."
+    ],
+    [
+     "el comercio intrarregional",
+     "le commerce intrarégional",
+     "América Latina busca fortalecer el comercio intrarregional ante las tensiones con Washington."
+    ],
+    [
+     "el valor añadido",
+     "la valeur ajoutée",
+     "Exportar alimentos procesados genera mayor valor añadido que vender materias primas sin transformar."
+    ]
+   ],
+   "sujets": [
+    "¿Es la integración comercial intrarregional la mejor respuesta de América Latina ante el proteccionismo mundial?",
+    "¿Cómo pueden las economías latinoamericanas diversificar sus exportaciones más allá de las materias primas?"
+   ],
+   "anki": [
+    {
+     "q": "Alcance del acuerdo comercial Colombia–El Salvador firmado en diciembre de 2026",
+     "r": "Beneficia a C{46 líneas de productos} (C{16} con arancel cero inmediato desde D{2027} y C{30} con desgravación en C{3 a 10 años}) bajo el TLC con el Triángulo Norte.\n→ Ilustra la diversificación exportadora de B{bienes agroindustriales} y el dinamismo del B{comercio intrarregional}."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/nacion/alistan-iniciativa-contra-la-apropiacion-ilegal-de-tierras/",
+   "minutes": 3,
+   "titre": "Mexique : Claudia Sheinbaum prépare une loi de confiscation des biens acquis illégalement par des élus",
+   "dossier": "anticorrupcion-extincion-dominio-mexico",
+   "faits": "Lors de sa conférence de presse du 21 décembre 2026 à Tepic, dans l'État de Nayarit, la présidente mexicaine Claudia Sheinbaum a annoncé la préparation d'une réforme législative pour 2027 visant à renforcer la restitution au public des biens détournés par des responsables politiques. Le projet repose sur un mécanisme élargi d'« extinction de domaine » permettant à l'État de confisquer définitivement les terres et actifs publics appropriés illégalement, une fois la fraude établie par un juge. La cheffe de l'État a souligné qu'une simple peine de prison ne suffit pas si les anciens responsables conservent les fruits de la corruption à leur sortie, citant le précédent historique de Raúl Salinas. Le gouverneur du Nayarit, Miguel Ángel Navarro Quintero, a indiqué que son État avait déjà récupéré environ 1,15 million de mètres carrés de terrains littoraux à très forte valeur foncière détournés via le fonds public Bahía de Banderas, avec l'appui d'une coopération judiciaire au Canada et au Royaume-Uni. Le gouvernement fédéral a parallèlement réaffirmé l'accès libre et public aux plages dans le cadre d'un plan d'aménagement touristique.",
+   "enjeux": "Cette initiative place la lutte contre l'**impunité** et la **corruption patrimoniale** au cœur du mandat de Claudia Sheinbaum, dans un pays où le détournement de foncier touristique a longtemps enrichi des réseaux politiques locaux. Sur le plan économique et institutionnel, la récupération des actifs publics illustre l'importance de la sécurité des **droits de propriété** et de l'État de droit pour limiter la capture de rentes foncières. Toutefois, l'usage accru de l'extinction de domaine suscite aussi des débats juridiques au Mexique sur les garanties procédurales face au pouvoir exécutif. La défense du littoral public face à la privatisation reflète enfin la volonté du gouvernement d'encadrer la rente immobilière et touristique au nom de l'intérêt général.",
+   "image": {
+    "url": "https://www.eluniversal.com.mx/resizer/v2/L3HXIHS4QRHY7DXDQJU475YS5U.jpg?auth=6291bffd40fad0fe94452945ac5143e6c994f48260af9563753e1735d668bad5",
+    "alt": "La présidente mexicaine Claudia Sheinbaum lors d'un déplacement officiel dans l'État de Nayarit.",
+    "credit": "El Universal",
+    "source": "https://www.eluniversal.com.mx/nacion/alistan-iniciativa-contra-la-apropiacion-ilegal-de-tierras/"
+   },
+   "vo": {
+    "titre": "México: Claudia Sheinbaum alista una iniciativa de extinción de dominio contra el despojo ilegal de tierras",
+    "faits": "Durante su conferencia del 21 de diciembre de 2026 en Tepic (Nayarit), la presidenta de México, Claudia Sheinbaum, anunció que prepara una iniciativa legislativa para 2027 destinada a recuperar los bienes apropiados ilícitamente por funcionarios públicos. La propuesta contempla un esquema reforzado de extinción de dominio para que el Estado confisque de forma definitiva tierras y recursos desviados, una vez demostrada la ilegalidad ante un juez. Sheinbaum subrayó que las penas de cárcel resultan insuficientes si los implicados conservan las riquezas sustraídas al quedar en libertad, evocando casos emblemáticos como el de Raúl Salinas. Por su parte, el gobernador de Nayarit, Miguel Ángel Navarro Quintero, señaló que su administración ha logrado restituir alrededor de 1,15 millones de metros cuadrados de terrenos turísticos de altísima plusvalía vinculados al desvío del Fideicomiso Bahía de Banderas, mediante cooperación internacional con Canadá y el Reino Unido. El Ejecutivo federal reiteró además la defensa del libre acceso a las playas públicas dentro de un nuevo plan de ordenamiento turístico.",
+    "enjeux": "Esta reforma sitúa el combate contra la impunidad y la corrupción patrimonial en el centro de la agenda institucional de Sheinbaum, en un país históricamente golpeado por el acaparamiento de suelo público y rentas turísticas. Desde una perspectiva económica, el fortalecimiento del Estado de derecho y la recuperación de activos públicos buscan frenar la captura de rentas por redes clientelares locales. Sin embargo, la ampliación de la extinción de dominio reabre también debates jurídicos en torno a las garantías procesales frente a las facultades del poder público. Asimismo, la protección del carácter público de las playas refleja la voluntad estatal de regular el desarrollo inmobiliario frente a la especulación."
+   },
+   "vocab": [
+    [
+     "la extinción de dominio",
+     "la confiscation civile / perte de propriété des biens illicites",
+     "La extinción de dominio permite al Estado recuperar patrimonios procedentes de la corrupción."
+    ],
+    [
+     "el desvío de recursos",
+     "le détournement de fonds ou de ressources",
+     "Las auditorías estatales detectaron un grave desvío de recursos en el fondo turístico regional."
+    ],
+    [
+     "la impunidad",
+     "l'impunité",
+     "Acabar con la impunidad exige no solo condenas penales, sino también la restitución de lo robado."
+    ],
+    [
+     "la plusvalía",
+     "la plus-value",
+     "Los terrenos costeros adquirieron una enorme plusvalía gracias al auge turístico de la zona."
+    ],
+    [
+     "el Estado de derecho",
+     "l'État de droit",
+     "La seguridad jurídica y el Estado de derecho resultan indispensables para atraer inversiones limpias."
+    ],
+    [
+     "la utilidad pública",
+     "l'utilité publique",
+     "Los predios recuperados serán destinados a proyectos de utilidad pública y acceso ciudadano."
+    ]
+   ],
+   "sujets": [
+    "¿Bastan las reformas legales para erradicar la corrupción y la impunidad en México?",
+    "¿Cómo conciliar el desarrollo turístico con la preservación de los bienes públicos y el territorio?"
+   ],
+   "anki": [
+    {
+     "q": "Iniciativa anticorrupción anunciada por Claudia Sheinbaum y balance en Nayarit (diciembre 2026)",
+     "r": "Reforma de B{extinción de dominio} prevista para D{2027} para devolver tierras robadas por exfuncionarios; Nayarit ya recuperó C{1,15 millones de m²} del Fideicomiso Bahía de Banderas.\n→ Ilustra el reto de fortalecer el B{Estado de derecho} frente a la captura de rentas inmobiliarias."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "El País",
+   "url": "https://elpais.com/cultura/2026-12-22/la-romeria-china-de-carla-simon.html",
+   "minutes": 3,
+   "titre": "Culture : Carla Simón présente son film « Romería » en Chine lors d'une rétrospective de son œuvre",
+   "dossier": "cine-carla-simon-romeria",
+   "faits": "Selon El País du 22 décembre 2026, la réalisatrice catalane Carla Simón effectue jusqu'au 28 décembre sa première tournée en Chine — entre Pékin, Changsha et Shanghai — avec une rétrospective intitulée « L'Archéologie de la lumière du soleil ». Elle a conclu son étape pékinoise par la projection à l'Instituto Cervantes de son dernier long-métrage, Romería, devant une salle comble de spectateurs enthousiastes, après avoir rempli des salles allant jusqu'à 650 places au sein de la cinémathèque nationale chinoise. Ce film achève la trilogie familiale de la cinéaste récompensée par l'Ours d'or à Berlin pour Alcarràs en 2022. Romería propose une reconstitution libre de l'histoire de ses parents, morts du sida à la suite de leur addiction à l'héroïne durant son enfance. Carla Simón a souligné lors du débat que le film n'a pu être projeté en Chine que dans le cadre du centre culturel espagnol, rappelant que la question du sida reste marquée par le tabou et la stigmatisation tant en Chine que dans l'Espagne des années 1980.",
+   "enjeux": "Cette tournée met en lumière la vitalité du **nouveau cinéma d'auteur espagnol**, porté par une génération de réalisatrices qui renouvellent le regard sur l'intimité, la ruralité et la mémoire sociale. À travers Romería, Carla Simón affronte l'un des angles morts les plus douloureux de l'Espagne post-franquiste : la crise de l'héroïne et du sida des années 1980, qui a fauché toute une jeunesse en marge du récit triomphal de la Transition et de la Movida. Le succès rencontré à Pékin témoigne aussi du rayonnement international croissant de la **culture hispanique** et du rôle diplomatique de l'Instituto Cervantes, capable de faire circuler des œuvres engagées là où certains sujets demeurent sensibles.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/GLWTHOM2X5PM3PZ5MC5KGOFATU.jpg?auth=ed6a5716b50f92b56ea8f93cc39c4fdbf58d449557d074fb16d34c9705a4031b",
+    "alt": "La cinéaste espagnole Carla Simón lors d'une rencontre avec le public à Pékin.",
+    "credit": "El País",
+    "source": "https://elpais.com/cultura/2026-12-22/la-romeria-china-de-carla-simon.html"
+   },
+   "vo": {
+    "titre": "Carla Simón lleva «Romería» y una retrospectiva de su obra por primera vez a China",
+    "faits": "Según informó El País el 22 de diciembre de 2026, la cineasta catalana Carla Simón realiza hasta el 28 de diciembre su primera gira por China —con paradas en Pekín, Changsha y Shanghái— a través de una retrospectiva titulada «La arqueología de la luz del sol». Su estancia en la capital china culminó con la proyección en el Instituto Cervantes de su último largometraje, Romería, ante un auditorio abarrotado, tras haber llenado salas de hasta 650 butacas en el Archivo Cinematográfico de China. Con esta película, la ganadora del Oso de Oro de Berlín en 2022 por Alcarràs cierra su trilogía familiar. Romería reconstruye de forma libre la historia de sus padres, fallecidos a causa del sida tras su adicción a la heroína cuando ella era niña. Durante el coloquio, la directora destacó que la cinta solo pudo exhibirse en el centro cultural español, subrayando cómo el estigma en torno al sida persiste en muchos países pese a sus distintos contextos sociales.",
+    "enjeux": "Esta gira refleja la pujanza del nuevo cine de autor español, encabezado por una generación de directoras que exploran la memoria íntima, el mundo rural y las fracturas sociales contemporáneas. Con Romería, Carla Simón aborda una herida silenciada de la España posfranquista: la epidemia de heroína y sida de los años ochenta, que golpeó a toda una generación al margen de la imagen festiva de la Movida. Además, la cálida acogida del público chino evidencia la proyección global de la cultura española y la labor estratégica del Instituto Cervantes como espacio de diálogo y libertad artística en el extranjero."
+   },
+   "vocab": [
+    [
+     "el cine de autor",
+     "le cinéma d'auteur",
+     "El cine de autor español goza de un creciente prestigio en los grandes festivales internacionales."
+    ],
+    [
+     "el largometraje",
+     "le long-métrage",
+     "Su primer largometraje fue aclamado por su sensibilidad autobiográfica y su realismo."
+    ],
+    [
+     "la retrospectiva",
+     "la rétrospective",
+     "La filmoteca organizó una retrospectiva completa para repasar la trayectoria de la directora."
+    ],
+    [
+     "el tabú social",
+     "le tabou social",
+     "El arte permite romper el tabú social que rodeó durante décadas a ciertas enfermedades."
+    ],
+    [
+     "la estigmatización",
+     "la stigmatisation",
+     "La directora denunció la estigmatización sufrida por las familias afectadas por la droga en los años ochenta."
+    ],
+    [
+     "la proyección internacional",
+     "le rayonnement international",
+     "La labor del Instituto Cervantes refuerza la proyección internacional del cine en lenguas hispánicas."
+    ]
+   ],
+   "reperes": [
+    [
+     "La trilogie de Carla Simón (2017–2026)",
+     "Composée d'Estiu 1993 (Goya de la meilleure nouvelle réalisatrice), d'Alcarràs (Ours d'or à Berlin en 2022, premier film en catalan à remporter ce prix) et de Romería, son œuvre mêle intimité familiale, lumière estivale et mémoire sociale."
+    ],
+    [
+     "L'autre face des années 1980 en Espagne",
+     "Derrière l'effervescence culturelle de la Movida madrileña et la modernisation post-franquiste, l'Espagne des années 1980 a été durement frappée par l'épidémie d'héroïne et du sida, longtemps restée un tabou dans la mémoire collective."
+    ],
+    [
+     "Le renouveau des réalisatrices espagnoles",
+     "Avec Isabel Coixet, Icíar Bollaín puis une jeune génération portée par Carla Simón, Pilar Palomero ou Alauda Ruiz de Azúa, le cinéma espagnol contemporain s'est imposé dans les grands festivals européens."
+    ],
+    [
+     "L'Instituto Cervantes et la diplomatie culturelle",
+     "Fondé en 1991 pour promouvoir l'espagnol et les cultures hispaniques dans le monde, cet équivalent de l'Institut français joue un rôle clé pour diffuser des œuvres d'auteur à l'étranger."
+    ]
+   ],
+   "entretien": "En entretien de personnalité, je peux amener ce sujet naturellement en parlant de mon goût pour l'Espagne et le cinéma : « J'ai suivi la tournée de la cinéaste catalane Carla Simón en Chine avec son film Romería, qui clôt la trilogie entamée avec Estiu 1993 et Alcarràs. » Ce que je défends, c'est que son cinéma montre l'Espagne loin des clichés touristiques : une lumière estivale très douce pour aborder des sujets graves comme le déracinement rural ou la mémoire refoulée de l'héroïne et du sida dans les années 1980, à l'opposé du folklore ou de la seule Movida festive. Cet angle résonne aussi avec ma sensibilité pour la création et les voyages, car j'apprécie les œuvres qui rendent tangible l'atmosphère d'un territoire, comme la Catalogne rurale d'Alcarràs ou la Galice de Romería, tout en parlant à des publics aussi éloignés que celui de Pékin. Si le jury me demande : « Pourquoi vous intéresser à une cinéaste plutôt intimiste qu'à un grand réalisateur classique comme Almodóvar ? », je répondrai qu'Almodóvar incarne l'exubérance de la Transition démocratique, tandis que Carla Simón incarne la relève contemporaine qui filme les conséquences silencieuses de cette époque sur les familles ordinaires.",
+   "sujets": [
+    "¿Cómo contribuye el cine de autor español a recuperar la memoria social de la España contemporánea?",
+    "¿Qué papel desempeña la diplomacia cultural en la proyección internacional de un país?"
+   ],
+   "anki": [
+    {
+     "q": "Trilogía familiar de Carla Simón culminada con «Romería» (2026)",
+     "r": "Compuesta por O{Estiu 1993}, O{Alcarràs} (Oso de Oro en Berlín D{2022}) y O{Romería} (sobre sus padres y el estigma de la heroína y el sida en la España de los D{años 80}).\n→ Referente clave para hablar de B{cine español contemporáneo} y B{memoria social} más allá de los tópicos."
+    }
+   ]
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "Impôts, taxes, cotisations : la lourde facture qui s'annonce pour les entreprises",
+   "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/impots-taxes-cotisations-la-lourde-facture-qui-sannonce-pour-les-entreprises-2268879",
+   "pourquoi": "Analyse comment les surtaxes sur les bénéfices et le rabot des allègements de cotisations alourdissent le **coût du travail** et pèsent sur la **compétitivité** des entreprises françaises."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Nucléaire : l'écart qui ne se referme pas entre l'ambition d'EDF et sa production réelle",
+   "url": "https://www.lesechos.fr/industrie-services/energie-environnement/nucleaire-lecart-qui-ne-se-referme-pas-entre-lambition-dedf-et-sa-production-reelle-2269061",
+   "pourquoi": "Éclaire les limites industrielles du parc nucléaire français (prévisions recalées autour de 358–362 TWh contre 400 TWh visés) face à la modulation imposée par les renouvelables et à l'enjeu de **souveraineté énergétique**."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Plus de flexibilité, intervention de l'Etat… Les Européens à la recherche de solutions pour profiter de l'IA",
+   "url": "https://www.lesechos.fr/monde/europe/plus-de-flexibilite-intervention-de-letat-les-europeens-a-la-recherche-de-solutions-pour-profiter-de-lia-2268958",
+   "pourquoi": "Expose le dilemme européen entre **régulation** (AI Act) et soutien public à l'innovation pour éviter le décrochage technologique face aux États-Unis et à la Chine."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
+   "pourquoi": "Tribune d'économistes du Public Finance Lab qui montre les limites économiques et sociales d'une austérité uniforme à l'horizon 2032 et défend une **consolidation budgétaire** ciblée."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
+   "pourquoi": "Interroge la contradiction entre l'essor énergivore des infrastructures d'**intelligence artificielle** et la sobriété nécessaire à la **transition écologique**, illustrant le risque d'**effet rebond**."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
+   "pourquoi": "Détaille comment le PLFSS modifie le partage financier entre Sécurité sociale et collectivités locales face au défi structurel du **vieillissement démographique**."
+  }
+ ]
+}
