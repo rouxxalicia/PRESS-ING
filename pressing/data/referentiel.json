@@ -18405,6 +18405,322 @@
           ]
         }
       ]
+    },
+    {
+      "id": "limites-croissance-meadows",
+      "nom": "Les limites à la croissance (Rapport Meadows)",
+      "categorie": "croissance",
+      "type": "Modèle",
+      "annee": "1972",
+      "auteur": "Donella Meadows, Dennis Meadows, Jørgen Randers et William Behrens (Club de Rome)",
+      "accroche": "Une croissance matérielle exponentielle dans un monde aux ressources finies finit par heurter des plafonds écologiques et provoquer un effondrement si les trajectoires ne sont pas infléchies.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Donella et Dennis Meadows** et al., *Les Limites à la croissance* (*The Limits to Growth*, 1972), commandé par le **Club de Rome** et simulé au MIT grâce au modèle **World3**.",
+            "Le rapport réactualise l'intuition de **Thomas Malthus** (1798) à l'ère industrielle : la dynamique combinée de la croissance démographique, de la production industrielle, de l'épuisement des ressources non renouvelables et de la pollution finit par se heurter à la finitude physique de la planète."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Cinq variables interagissent par boucles de rétroaction : population, production industrielle, production agricole, ressources non renouvelables et pollution.",
+            "Tant que l'extraction et la croissance industrielle augmentent de façon exponentielle, l'épuisement des gisements et la hausse des coûts d'extraction finissent par absorber une part croissante du capital disponible.",
+            "Au-delà d'un seuil de dépassement (**overshoot**), le manque de ressources ou l'accumulation des pollutions entraîne un recul brutal de la production industrielle, agricole et de la population, sauf transition précoce vers un état d'équilibre."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le modèle montre que le **progrès technique** seul ne suffit pas s'il se contente de repousser temporairement les pénuries tout en maintenant une croissance matérielle exponentielle : plus le dépassement dure, plus l'ajustement final est brutal.",
+            "En dissertation, il sert à critiquer l'illusion d'une croissance illimitée et à justifier des politiques de **sobriété**, de **prolongation de la durée de vie** des biens et de **soutenabilité forte**."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'effet rebond (Jevons, 1865)",
+              "d": "Les gains d'efficacité énergétique ou matérielle baissent le coût d'usage et stimulent souvent la consommation globale au lieu de la réduire."
+            },
+            {
+              "t": "Les limites planétaires (Rockström et al., 2009)",
+              "d": "Prolongement contemporain identifiant neuf seuils biophysiques (climat, biodiversité, azote…) à ne pas franchir."
+            },
+            {
+              "t": "La théorie du donut (Kate Raworth, 2012)",
+              "d": "Concilier un **plancher social** (besoins essentiels) et un **plafond écologique** inspiré des limites planétaires."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Les économistes néoclassiques comme **Robert Solow** et **William Nordhaus** ont reproché au modèle World3 de sous-estimer le rôle du **système des prix** (la rareté fait monter les prix, ce qui incite à économiser et à innover) et la **substituabilité** entre ressources naturelles et capital technique.",
+            "Le rapport ne détaille pas non plus comment répartir socialement les efforts entre pays riches et pays en développement ni entre classes sociales."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La dépendance aux métaux critiques",
+              "d": "L'électrification multiplie la demande de lithium, de cobalt et de cuivre, rappelant la contrainte physique des gisements."
+            },
+            {
+              "t": "L'économie de la fonctionnalité",
+              "d": "Vendre l'usage plutôt que le volume de produits permet de réduire l'empreinte matière sans renoncer au service rendu."
+            },
+            {
+              "t": "Les débats sur la « croissance verte »",
+              "d": "Permet d'opposer les partisans du découplage technologique aux défenseurs d'une sobriété planifiée."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Nicholas Georgescu-Roegen (1971)",
+              "idee": "la loi de l'entropie impose une limite physique irréversible à l'économie"
+            },
+            {
+              "sens": "=",
+              "nom": "Timothée Parrique (2023)",
+              "idee": "un découplage absolu et global entre PIB et pressions écologiques est impossible"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Solow (1974)",
+              "idee": "le capital physique et humain peut se substituer au capital naturel (soutenabilité faible)"
+            },
+            {
+              "sens": "≠",
+              "nom": "Philippe Aghion",
+              "idee": "l'innovation verte orientée par le prix du carbone permet de concilier croissance et climat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soutenabilite-faible-solow",
+      "nom": "Soutenabilité faible et substituabilité des capitaux",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1974",
+      "auteur": "Robert Solow",
+      "accroche": "Une économie reste soutenable si la baisse du capital naturel est compensée par une hausse équivalente du capital physique, humain ou technologique.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert Solow**, *« Intergenerational Equity and Exhaustible Resources »* (*Review of Economic Studies*, 1974), en réponse directe aux thèses pessimistes du rapport **Meadows** (1972).",
+            "Solow applique les outils de la croissance néoclassique aux **ressources épuisables** pour définir à quelle condition les générations futures peuvent conserver un niveau de bien-être au moins égal à celui des générations présentes."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Le stock de richesse transmis aux générations futures comprend le **capital naturel**, le **capital physique** (machines, infrastructures) et le **capital humain et technologique**.",
+            "Ces formes de capital sont supposées **substituables** : on peut consommer une ressource non renouvelable si le progrès technique permet de produire autant avec moins de matière.",
+            "La trajectoire est soutenable tant que la valeur totale du stock de capital agrégé ne diminue pas d'une génération à l'autre."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La soutenabilité faible fonde l'optimisme de la **croissance verte** : l'épuisement d'une matière première n'est pas fatal si les gains de productivité, l'innovation et le recyclage compensent sa raréfaction.",
+            "En dissertation, cette thèse permet d'expliquer pourquoi les politiques privilégient souvent le signal-prix et l'investissement en R&D plutôt que le rationnement ou la décroissance."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La règle de Hartwick (1977)",
+              "d": "Pour maintenir une consommation constante, toutes les rentes tirées des ressources épuisables doivent être réinvesties en capital reproductible."
+            },
+            {
+              "t": "L'épargne nette ajustée (Banque mondiale)",
+              "d": "Indicateur mesurant la soutenabilité faible en retranchant l'épuisement des ressources et les dommages environnementaux de l'épargne nationale."
+            },
+            {
+              "t": "La soutenabilité forte (Herman Daly)",
+              "d": "Approche concurrente affirmant que le capital naturel est **complémentaire** et non substituable au capital produit."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'hypothèse de **substituabilité parfaite** échoue dès que des fonctions vitales de la biosphère (climat stable, biodiversité, cycle de l'eau) atteignent des seuils irréversibles qu'aucune machine ne peut remplacer.",
+            "De plus, même quand des substituts techniques existent (métaux critiques pour la transition énergétique), leur déploiement crée de nouvelles dépendances géographiques et environnementales."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La transition énergétique et les métaux rares",
+              "d": "Remplacer le pétrole par des batteries substitue du capital technologique aux fossiles, mais crée une tension sur le lithium et le cuivre."
+            },
+            {
+              "t": "Les fonds souverains des pays pétroliers",
+              "d": "La Norvège convertit sa rente pétrolière en actifs financiers et productifs durables conformément à cette logique."
+            },
+            {
+              "t": "L'économie circulaire et le réemploi",
+              "d": "Montre les limites d'une substitution purement technique si les modèles économiques linéaires encouragent l'obsolescence."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "John M. Hartwick (1977)",
+              "idee": "réinvestir la rente des ressources épuisables maintient le capital total constant"
+            },
+            {
+              "sens": "=",
+              "nom": "William Nordhaus",
+              "idee": "un prix du carbone optimal suffit à orienter le progrès technique vers des substituts propres"
+            },
+            {
+              "sens": "≠",
+              "nom": "Herman Daly",
+              "idee": "le capital naturel et le capital physique sont complémentaires, pas substituables"
+            },
+            {
+              "sens": "≠",
+              "nom": "Rapport Meadows (1972)",
+              "idee": "le progrès technique ne fait que retarder les plafonds physiques sans sobriété"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loi-des-debouches-say",
+      "nom": "Loi des débouchés",
+      "categorie": "fondamentaux",
+      "type": "Loi",
+      "annee": "1803",
+      "auteur": "Jean-Baptiste Say",
+      "accroche": "En produisant des biens, l'économie distribue exactement les revenus nécessaires pour les acheter : l'offre crée sa propre demande.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Jean-Baptiste Say**, *Traité d'économie politique* (1803), livre I, chapitre 15 « Des débouchés ».",
+            "Dans la continuité d'**Adam Smith**, Say s'oppose aux **mercantilistes** qui craignaient un manque de débouchés intérieurs et cherchaient à accumuler de l'or par les exportations. Il formule la célèbre formule : « les produits s'échangent contre des produits », car la monnaie n'est qu'un **voile** intermédiaire qui facilite les échanges."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Pour produire un bien, une entreprise rémunère le **travail** (salaires), le **capital** (intérêts, dividendes) et la **terre** (rentes).",
+            "La valeur totale de la production est donc strictement égale à la somme des **revenus distribués**.",
+            "Si les agents dépensent intégralement leurs revenus — soit en **consommation**, soit en **épargne** immédiatement réinvestie — la **demande globale** équivaut toujours à l'offre globale : une crise générale de surproduction est impossible."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La loi de Say est le socle théorique de toutes les **politiques de l'offre** : pour stimuler l'activité et l'emploi, il faut lever les freins à la production (baisse des coûts, dérégulation, incitation à l'investissement et à l'épargne), la demande suivant mécaniquement. Elle justifie aussi le **libre-échange** : plus les pays voisins produisent et s'enrichissent, plus ils offrent de débouchés à nos propres exportations."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Loi de Walras (1874)",
+              "d": "En équilibre général, si *n−1* marchés sont à l'équilibre, le *n*-ième l'est aussi : la valeur totale des offres égale celle des demandes."
+            },
+            {
+              "t": "Théorème de Schmidt (1974)",
+              "d": "« Les profits d'aujourd'hui sont les investissements de demain et les emplois d'après-demain » : traduction moderne de la priorité à l'offre."
+            },
+            {
+              "t": "L'économie de l'offre (années 1980)",
+              "d": "Reagan et Thatcher puis les réformes européennes s'appuient sur la baisse des prélèvements obligatoires pour stimuler l'initiative productive."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La loi de Say suppose que toute épargne se transforme immédiatement en investissement et que la monnaie n'est jamais demandée pour elle-même. **John Maynard Keynes** (1936) renverse cette causalité : les ménages peuvent **thésauriser** par **préférence pour la liquidité**, créant une insuffisance durable de la **demande effective** et un **équilibre de sous-emploi**. De son côté, **Karl Marx** souligne qu'en économie monétaire, la séparation entre vente et achat ouvre la possibilité de crises de surproduction."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les politiques de l'offre en France (2017-2026)",
+              "d": "Baisses d'impôts de production et réformes du marché du travail pour restaurer la compétitivité, contestées face à l'atonie de la demande."
+            },
+            {
+              "t": "La crise de 1929 et le New Deal",
+              "d": "L'effondrement de la demande et la thésaurisation ont mis en échec l'ajustement automatique postulé par les classiques."
+            },
+            {
+              "t": "La surcapacité industrielle chinoise",
+              "d": "Une offre intérieure excédentaire faute de consommation des ménages oblige Pékin à exporter massivement vers le reste du monde."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Helmut Schmidt (1974)",
+              "idee": "la restauration des profits et de l'offre commande l'investissement et l'emploi futurs"
+            },
+            {
+              "sens": "=",
+              "nom": "Arthur Laffer (1979)",
+              "idee": "baisser les impôts stimule l'offre de travail et de capital et relance l'activité"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "c'est la demande effective anticipée qui détermine le niveau de production et d'emploi"
+            },
+            {
+              "sens": "≠",
+              "nom": "Thomas Robert Malthus (1820)",
+              "idee": "un excès d'épargne des riches peut provoquer une insuffisance de consommation et une stagnation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
