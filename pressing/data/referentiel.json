@@ -18721,6 +18721,111 @@
           ]
         }
       ]
+    },
+    {
+      "id": "defection-prise-de-parole-hirschman",
+      "nom": "Défection et prise de parole (Exit, Voice, Loyalty)",
+      "categorie": "societe",
+      "type": "Théorie",
+      "annee": "1970",
+      "auteur": "Albert O. Hirschman",
+      "accroche": "Face au déclin d'une organisation ou d'un service public, les individus choisissent entre partir (« défection ») ou protester (« prise de parole »), arbitrage modulé par leur loyauté.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Albert O. Hirschman**, *Défection et prise de parole* (*Exit, Voice, and Loyalty*), 1970.",
+            "L'économiste s'interroge initialement sur les raisons pour lesquelles des organisations (entreprises publiques, services ferroviaires, administrations, partis politiques) se dégradent sans disparaître immédiatement. Il réunit l'analyse économique du marché (la fuite du client) et la science politique (la protestation du citoyen)."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Lorsqu'une organisation perd en qualité ou dégrade les conditions offertes, deux signaux d'alerte existent : l'**exit** (la défection : démissionner, changer de fournisseur, s'expatrier) et la **voice** (la prise de parole : voter aux élections professionnelles, faire grève, négocier).",
+            "Sur un marché concurrentiel pur, l'**exit** domine : le mécanisme des prix et de la concurrence sanctionne l'inefficacité par la perte de clients ou de salariés.",
+            "Dans les situations de **monopole**, de service public ou de fort coût de sortie, la défection est difficile ou coûteuse : la **voice** devient le principal vecteur de correction des dysfonctionnements.",
+            "La **loyauté** (attachement aux valeurs, au statut ou à l'institution) retarde la défection et encourage la prise de parole pour réformer l'organisation de l'intérieur, à condition qu'elle reste écoutée."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette grille montre que la contestation sociale ou la hausse de la participation syndicale n'est pas nécessairement un signe de blocage : la **prise de parole** est un mécanisme d'information précieux qui permet à une institution ou à un État de corriger ses défaillances avant qu'une **défection massive** (fuite des talents, pénurie de recrutements, abstention définitive) ne devienne irréversible."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Concurrence publique et fuite des meilleurs (effet d'éviction)",
+              "d": "Si la défection vers le privé est facile (école, santé), les usagers les plus exigeants partent en premier, privant le service public de leur **voice** et accélérant sa dégradation."
+            },
+            {
+              "t": "Loyauté et silence contraint",
+              "d": "Quand la prise de parole est ignorée durablement malgré une forte loyauté, les agents finissent par recourir à une **défection silencieuse** (désengagement au travail, démissions)."
+            },
+            {
+              "t": "Application aux États et à la fiscalité",
+              "d": "Prolonge le modèle du **vote avec les pieds** de Tiebout : face à une hausse d'impôts ou une perte de confiance, les ménages ou entreprises mobiles arbitrent entre protestation politique et mobilité."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Hirschman suppose que les acteurs disposent d'une réelle capacité d'organisation pour faire entendre leur **voice**, ce qui néglige le problème du **passager clandestin** analysé par **Mancur Olson** (1965) : protester a un coût individuel alors que les gains profitent à tous. Par ailleurs, une prise de parole polarisée peut paralyser la décision publique sans produire de réforme."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Crise d'attractivité de la fonction publique",
+              "d": "Montée de la colère et de la participation syndicale (voice) doublée d'une hausse des démissions et de difficultés de recrutement (exit) dans l'enseignement ou l'hôpital."
+            },
+            {
+              "t": "Débat sur le chèque éducation",
+              "d": "Faciliter l'exit des familles vers le privé risque d'affaiblir la mobilisation collective pour améliorer l'école publique."
+            },
+            {
+              "t": "Fuite des cerveaux et des capitaux",
+              "d": "Exil fiscal ou départ des chercheurs et entrepreneurs (exit) lorsque la fiscalité ou l'environnement réglementaire est jugé défavorable."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Charles Tiebout (1956)",
+              "idee": "le « vote avec les pieds » formalise l'exit territorial entre collectivités"
+            },
+            {
+              "sens": "≠",
+              "nom": "Mancur Olson (1965)",
+              "idee": "l'action collective (voice) échoue souvent à cause du passager clandestin"
+            },
+            {
+              "sens": "=",
+              "nom": "George Akerlof et Janet Yellen (1990)",
+              "idee": "un salaire jugé injuste provoque démobilisation et baisse de l'effort"
+            },
+            {
+              "sens": "≠",
+              "nom": "Milton Friedman (1962)",
+              "idee": "privilégie la concurrence et le libre choix (exit via le marché) sur la régulation collective"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
