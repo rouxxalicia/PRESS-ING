@@ -18826,6 +18826,110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rendements-decroissants-recherche-bloom",
+      "nom": "Rendements décroissants de la recherche et coût des idées",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "2020",
+      "auteur": "Nicholas Bloom, Charles I. Jones, John Van Reenen et Michael Webb",
+      "accroche": "Trouver de nouvelles idées exige toujours plus de chercheurs et de capitaux, car la productivité de la recherche tend à diminuer.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Nicholas Bloom, Charles I. Jones, John Van Reenen et Michael Webb**, *« Are Ideas Getting Harder to Find? »*, publié dans *American Economic Review* (**2020**).",
+            "Les modèles de **croissance endogène** (Paul Romer, 1990 ; Philippe Aghion et Peter Howitt, 1992) supposaient qu'une hausse du nombre de chercheurs accélérait durablement la croissance de la **productivité globale des facteurs (PGF)**. Bloom et ses coauteurs testent cette hypothèse sur plusieurs secteurs américains (semi-conducteurs, agriculture, santé) depuis les années 1930."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Aux États-Unis, l'effort de **recherche et développement (R&D)** et le nombre effectif de chercheurs ont été multipliés par **plus de vingt** depuis 1930.",
+            "Pourtant, la croissance tendancielle de la **productivité** n'a pas accéléré : maintenir la loi de Moore dans les semi-conducteurs ou les gains de rendement agricole demande sans cesse davantage d'ingénieurs et de dépenses.",
+            "Les idées les plus accessibles ayant déjà été découvertes, la frontière scientifique devient plus complexe et la **productivité de la recherche** subit des **rendements décroissants**."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'augmentation des dépenses de **R&D** ne garantit pas automatiquement une accélération de la croissance : elle sert parfois d'abord à **empêcher le ralentissement** de la productivité. C'est un outil clé pour discuter du **décrochage technologique** européen, du coût colossal de la recherche de pointe (IA fondamentale, quantique, pharmacie) et de la nécessité de **mutualiser** les talents et les capitaux publics-privés."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La stagnation séculaire (Robert Gordon, 2016)",
+              "d": "Les grandes innovations des XIXe-XXe siècles (électricité, moteur à combustion) seraient plus transformatrices que les TIC actuelles."
+            },
+            {
+              "t": "L'effet « épaules des géants » (Paul Romer, 1990)",
+              "d": "À l'inverse, chaque découverte peut ouvrir de nouveaux champs d'application si la science fondamentale diffuse largement."
+            },
+            {
+              "t": "L'IA comme outil de découverte",
+              "d": "Certains économistes espèrent que l'intelligence artificielle inverse la baisse de productivité de la recherche en accélérant les essais en laboratoire."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'étude mesure surtout la recherche incrémentale au sein de secteurs matures et peut sous-estimer les **ruptures transversales** capables de créer de nouveaux marchés. Elle ne prend pas non plus pleinement en compte l'amélioration qualitative de biens numériques gratuits ni l'effet possible de l'**IA générative** sur la productivité future des chercheurs."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La course à l'IA fondamentale",
+              "d": "Mistral AI crée une équipe dédiée aux sciences fondamentales face aux milliards investis par OpenAI et Anthropic."
+            },
+            {
+              "t": "Les semi-conducteurs et la loi de Moore",
+              "d": "Chaque nouvelle génération de gravure exige des investissements de R&D et des usines ASML de plus en plus coûteuses."
+            },
+            {
+              "t": "La recherche pharmaceutique",
+              "d": "Le nombre de nouveaux médicaments approuvés par milliard de dollars investi en R&D a fortement reculé sur le long terme (loi d'Eroom)."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Robert Gordon (2016)",
+              "idee": "les gains de productivité de la troisième révolution industrielle sont plus limités que par le passé"
+            },
+            {
+              "sens": "≠",
+              "nom": "Paul Romer (1990)",
+              "idee": "les idées sont non rivales et peuvent générer une croissance endogène auto-entretenue"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joel Mokyr (2016)",
+              "idee": "le progrès scientifique cumulatif et la science ouverte entretiennent le dynamisme de l'innovation"
+            },
+            {
+              "sens": "≠",
+              "nom": "Philippe Aghion, Simon Bunel et Xavier Jaravel",
+              "idee": "l'IA peut relancer la productivité globale si la concurrence et la diffusion des compétences suivent"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
