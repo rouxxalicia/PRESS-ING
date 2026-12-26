@@ -18930,6 +18930,218 @@
           ]
         }
       ]
+    },
+    {
+      "id": "revenu-permanent-friedman",
+      "nom": "Théorie du revenu permanent",
+      "categorie": "fondamentaux",
+      "type": "Théorie",
+      "annee": "1957",
+      "auteur": "Milton Friedman",
+      "accroche": "Les ménages déterminent leur consommation non sur leur revenu immédiat, mais sur le revenu moyen qu'ils anticipent sur l'ensemble de leur existence.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Milton Friedman**, *Une théorie de la fonction de consommation* (*A Theory of the Consumption Function*, 1957).",
+            "En 1936, **Keynes** formulait la loi psychologique fondamentale : la consommation dépend du revenu courant, et la **propension moyenne à consommer** baisse quand le revenu augmente. Or les séries statistiques de **Simon Kuznets** montrent qu'à long terme la part consommée du revenu reste stable. Friedman résout ce paradoxe en distinguant deux composantes du revenu."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Chaque ménage décompose son revenu total en un **revenu permanent** (revenu régulier anticipé sur longue période selon son capital humain et son patrimoine) et un **revenu transitoire** (prime exceptionnelle, gain imprévu, choc temporaire).",
+            "Les ménages cherchent à **lisser leur consommation** dans le temps : ils consomment une part stable de leur seul revenu permanent.",
+            "Tout gain ou perte jugé **temporaire** est presque intégralement **épargné** (ou absorbé par la désépargne), afin de stabiliser le niveau de vie.",
+            "Plus l'incertitude sur l'avenir économique (emploi, retraites, immobilier) est forte, plus l'**épargne de précaution** augmente au détriment de la consommation immédiate."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Une **relance budgétaire ponctuelle** (chèque énergie, prime exceptionnelle, baisse temporaire d'impôt) a un effet très limité sur la demande globale : les ménages l'épargnent s'ils pensent que leur revenu permanent n'a pas changé ou que les impôts remonteront ensuite.",
+            "La théorie explique aussi pourquoi les pays où la **protection sociale** est faible ou l'avenir incertain (comme en Chine avec le chômage des jeunes et la crise immobilière) affichent un taux d'épargne très élevé et une consommation atone."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Théorie du cycle de vie (Modigliani, 1954)",
+              "d": "Complément direct : les ménages s'endettent jeunes, épargnent à l'âge actif et désépargnent à la retraite pour lisser leur consommation."
+            },
+            {
+              "t": "Équivalence ricardienne (Barro, 1974)",
+              "d": "Prolongement budgétaire : une relance par la dette pousse les ménages à épargner en prévision de hausses d'impôts futures."
+            },
+            {
+              "t": "Contraintes de liquidité (Hall, 1978)",
+              "d": "Les ménages modestes ne peuvent pas toujours emprunter pour lisser leur consommation : ils restent contraints par leur revenu courant."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle suppose des ménages parfaitement **rationnels**, capables d'anticiper leurs revenus futurs et ayant librement accès au crédit. Dans la réalité, les ménages modestes subissent des **contraintes de liquidité** et consomment immédiatement toute hausse de revenu, ce qui redonne de l'efficacité aux transferts ciblés."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "L'atonie de la consommation en Chine",
+              "d": "La baisse des prix immobiliers réduit la richesse anticipée des ménages chinois, qui renforcent leur épargne de précaution."
+            },
+            {
+              "t": "Les chèques pouvoir d'achat en Europe",
+              "d": "Les aides ponctuelles contre l'inflation soutiennent moins la consommation durable qu'une hausse pérenne des salaires."
+            },
+            {
+              "t": "L'épargne Covid en 2020-2021",
+              "d": "L'incertitude sanitaire et économique a gonflé l'épargne de précaution malgré les dispositifs de soutien public."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Franco Modigliani (1954)",
+              "idee": "même logique de lissage de la consommation sur l'ensemble de la vie"
+            },
+            {
+              "sens": "=",
+              "nom": "Robert Barro (1974)",
+              "idee": "les anticipations d'impôts futurs neutralisent la relance par déficit"
+            },
+            {
+              "sens": "≠",
+              "nom": "John Maynard Keynes (1936)",
+              "idee": "la consommation dépend d'abord du revenu courant, justifiant la relance budgétaire"
+            },
+            {
+              "sens": "≠",
+              "nom": "James Duesenberry (1949)",
+              "idee": "la consommation dépend aussi du niveau de vie du groupe social (effet d'imitation)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "courbe-de-kuznets",
+      "nom": "Courbe de Kuznets",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1955",
+      "auteur": "Simon Kuznets",
+      "accroche": "Au cours du développement économique, les inégalités de revenus augmentent d'abord avec l'industrialisation avant de diminuer spontanément lorsque le pays s'enrichit.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Simon Kuznets**, « Economic Growth and Income Inequality » (*American Economic Review*, 1955).",
+            "En étudiant l'évolution des revenus aux États-Unis, au Royaume-Uni et en Allemagne entre la fin du XIXe siècle et les années 1950, Kuznets observe que l'industrialisation commence par creuser les écarts avant de les resserrer : il représente cette trajectoire par une **courbe en U inversé**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Au décollage économique, la main-d'œuvre quitte une **agriculture peu productive** pour rejoindre un **secteur industriel moderne** plus productif et mieux rémunéré.",
+            "Les écarts de revenus se creusent entre travailleurs urbains et ruraux, entre territoires intégrés au commerce mondial et zones enclavées, ainsi qu'entre **profits et salaires**.",
+            "À un stade plus avancé, l'exode rural s'achève, l'éducation se diffuse et les **salaires qualifiés** progressent tandis que les institutions démocratiques favorisent la **redistribution**.",
+            "Les inégalités finissent par refluer : la croissance semble alors devenir naturellement plus égalitaire."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La courbe permet d'expliquer pourquoi les **pays émergents** en phase d'industrialisation rapide (comme la Chine depuis 1980) connaissent à la fois une chute spectaculaire de l'extrême pauvreté et une forte hausse de l'**indice de Gini**.",
+            "Mais les travaux récents montrent que la baisse des inégalités n'a rien d'automatique : elle dépend des **institutions**, de l'éducation et des politiques fiscales."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Thomas Piketty (*Le Capital au XXIe siècle*, 2013)",
+              "d": "Réfutation empirique : la baisse des inégalités observée par Kuznets vient des chocs des guerres et de la fiscalité progressive, non d'une loi économique naturelle."
+            },
+            {
+              "t": "Branko Milanovic (*Inégalités mondiales*, 2016)",
+              "d": "Propose des « vagues de Kuznets » successives : le progrès technique et la mondialisation relancent périodiquement les inégalités dans les pays riches."
+            },
+            {
+              "t": "Courbe environnementale de Kuznets (Grossman et Krueger, 1991)",
+              "d": "Transposition écologique : la pollution augmenterait au début du développement avant de baisser grâce au tertiaire et aux technologies propres — thèse très discutée pour le CO₂."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "La courbe de Kuznets échoue à expliquer le **retournement à la hausse des inégalités** depuis les années 1980 dans les économies avancées (États-Unis, Royaume-Uni) ainsi que leur persistance dans plusieurs grands pays émergents (Brésil, Afrique du Sud, Chine). La croissance seule ne garantit pas la cohésion sociale."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les inégalités en Chine depuis les réformes de Deng Xiaoping",
+              "d": "Sortie de 800 millions de personnes de la pauvreté mais fort creusement entre littoral exportateur et provinces intérieures."
+            },
+            {
+              "t": "Les limites du concept d'émergence dans les BRICS+",
+              "d": "Plusieurs économies émergentes restent piégées dans de fortes inégalités malgré des décennies de croissance."
+            },
+            {
+              "t": "Le retour des inégalités dans les pays de l'OCDE",
+              "d": "Progrès technique biaisé et mondialisation contredisent l'idée d'une baisse irréversible des écarts de revenus."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Arthur Lewis (1954)",
+              "idee": "le transfert de main-d'œuvre d'un secteur traditionnel vers un secteur moderne transforme les revenus"
+            },
+            {
+              "sens": "≠",
+              "nom": "Thomas Piketty (2013)",
+              "idee": "quand r > g, le patrimoine concentre les richesses ; seules les politiques publiques réduisent les inégalités"
+            },
+            {
+              "sens": "≠",
+              "nom": "Branko Milanovic (2016)",
+              "idee": "les inégalités évoluent par vagues successives plutôt que le long d'une seule courbe en cloche"
+            },
+            {
+              "sens": "≠",
+              "nom": "François Bourguignon (2012)",
+              "idee": "baisse des inégalités entre pays depuis 1990 mais hausse interne dans la majorité des États"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
