@@ -19142,6 +19142,305 @@
           ]
         }
       ]
+    },
+    {
+      "id": "retraite-repartition-samuelson",
+      "nom": "Rendement de la répartition (règle d'Aaron-Samuelson)",
+      "categorie": "politiques",
+      "type": "Modèle",
+      "annee": "1958",
+      "auteur": "Paul Samuelson",
+      "accroche": "Dans un système par répartition, le rendement implicite des cotisations dépend du taux de croissance de la masse salariale (démographie et productivité), et non du taux d'intérêt financier.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Paul Samuelson**, *« An Exact Consumption-Loan Model of Interest with or without the Social Contrivance of Money »* (1958), formalisé ensuite par **Henry Aaron** (1966) sous le nom de théorème d'Aaron-Samuelson.",
+            "Samuelson modélise une économie à générations imbriquées (jeunes actifs, retraités) où l'État joue le rôle de **contrat social intergénérationnel** : les cotisations des actifs d'aujourd'hui financent directement les pensions des retraités d'aujourd'hui."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Chaque génération active verse une part de son **salaire** pour payer les pensions de la génération précédente sans accumuler de capital financier.",
+            "À la période suivante, sa propre retraite sera financée par une cohorte d'actifs dont la taille a varié au taux démographique *n* et dont le salaire réel a crû au rythme de la productivité *g*.",
+            "Le **rendement implicite** de la répartition vaut donc *n + g* (croissance de la masse salariale) ; il est supérieur à la **capitalisation** tant que *n + g > r* (taux d'intérêt réel), et inférieur lorsque *r > n + g*."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le modèle éclaire le choix entre **répartition** et **capitalisation** face au **vieillissement démographique** : pendant les Trente Glorieuses, une forte natalité (*n* élevé) et de rapides gains de productivité (*g* fort) rendaient la répartition très avantageuse.",
+            "Lorsque la fécondité baisse et que les rendements financiers *r* dépassent la croissance économique *n + g* (comme l'illustre la règle *r > g* de Piketty), la capitalisation offre un rendement individuel plus élevé, mais au prix d'un **coût de transition** majeur (la génération pivot doit payer deux fois) et d'une exposition au risque de marché."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le coût de double contribution",
+              "d": "Passer de la répartition à la capitalisation oblige les actifs en place à financer les pensions en cours tout en épargnant pour les leurs."
+            },
+            {
+              "t": "Martin Feldstein (1974)",
+              "d": "Une retraite par répartition généreuse réduit l'**épargne privée** des ménages, ce qui peut freiner l'accumulation de capital et la croissance."
+            },
+            {
+              "t": "Risque démographique vs risque financier",
+              "d": "La répartition est vulnérable à la baisse du ratio actifs/retraités ; la capitalisation est exposée aux **krachs boursiers** et à l'inflation."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Une comparaison purement financière ignore la fonction de **solidarité intragénérationnelle** (droits familiaux, pensions de réversion, validation des périodes de chômage) qu'assure la répartition.",
+            "De plus, selon le théorème de **Nicholas Barr**, les deux systèmes dépendent en dernier ressort de la production réelle future : si la population active diminue fortement, même des fonds de pension capitalisés subissent une baisse de rendement ou une inflation des actifs."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Débat sur la capitalisation en France",
+              "d": "Évaluer les projets politiques d'introduction d'un pilier par capitalisation face au vieillissement et au déficit public."
+            },
+            {
+              "t": "Les fonds de pension anglo-saxons",
+              "d": "Comparer le modèle beveridgien ou mixte (États-Unis, Royaume-Uni, Pays-Bas) au système français par répartition."
+            },
+            {
+              "t": "Réformes paramétriques (âge légal, durée de cotisation)",
+              "d": "Montrer pourquoi les États relèvent l'âge de départ pour compenser la baisse du ratio *n* et préserver l'équilibre financier."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Franco Modigliani (1954)",
+              "idee": "le cycle de vie lie âge actif, épargne et désépargne à la retraite"
+            },
+            {
+              "sens": "=",
+              "nom": "Thomas Piketty (2013)",
+              "idee": "r > g rend la détention de capital plus rémunératrice que la croissance salariale"
+            },
+            {
+              "sens": "≠",
+              "nom": "Martin Feldstein (1974)",
+              "idee": "la répartition évince l'épargne et réduit le stock de capital national"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retraite-repartition-capitalisation",
+      "nom": "Retraite par répartition et retraite par capitalisation",
+      "categorie": "politiques",
+      "type": "Modèle",
+      "annee": "1958",
+      "auteur": "Paul Samuelson et Henry Aaron",
+      "accroche": "Selon la règle d'Aaron-Samuelson, la répartition est plus avantageuse que la capitalisation lorsque la croissance des revenus du travail dépasse le taux d'intérêt réel.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Paul Samuelson**, *An Exact Consumption-Loan Model of Interest* (1958), puis **Henry Aaron**, « The Social Insurance Paradox » (1966).",
+            "Après 1945, la plupart des pays européens ont adopté des systèmes de **retraite par répartition**, où les cotisations des actifs financent immédiatement les pensions des retraités. À l'inverse, la **capitalisation** consiste pour chaque individu à épargner sur des marchés financiers pour sa propre retraite future."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Dans un système par **répartition**, le rendement implicite des cotisations dépend du taux de croissance de la masse salariale (**g + n**, soit croissance de la productivité + croissance démographique).",
+            "Dans un système par **capitalisation**, le rendement dépend du **taux d'intérêt réel (r)** et de la rentabilité des actifs financiers détenus.",
+            "**Théorème d'Aaron-Samuelson** : si **g + n > r**, la répartition offre un rendement supérieur ; si **r > g + n** (vieillissement démographique, croissance faible), la capitalisation devient financièrement plus rentable."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Le choix entre répartition et capitalisation n'est pas purement idéologique : il dépend de l'équilibre entre **démographie**, **productivité** et **rendement du capital**. La répartition assure une **solidarité intergénérationnelle** et protège contre l'inflation et les krachs boursiers, mais elle est fragilisée par le recul du ratio cotisants/retraités. La capitalisation dope l'épargne longue et l'investissement productif, mais expose les retraités au **risque financier** et coûte cher lors de la transition (les actifs doivent payer deux fois : pour les retraités actuels et pour leur propre fonds)."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La double charge de la transition",
+              "d": "Passer de la répartition à la capitalisation oblige une génération d'actifs à **financer les pensions en cours** tout en épargnant pour elle-même."
+            },
+            {
+              "t": "Le modèle à trois piliers",
+              "d": "Préconisé par la Banque mondiale : combiner répartition publique, épargne professionnelle collective et capitalisation individuelle."
+            },
+            {
+              "t": "Martin Feldstein (1974)",
+              "d": "Montre que des retraites publiques généreuses peuvent évincer l'épargne privée et réduire l'accumulation de capital."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Même dans un système par **capitalisation**, les retraités consomment des biens produits par les actifs présents : si la population active diminue fortement, l'afflux de retraits sur les marchés financiers peut faire baisser le prix des actifs (« risque de liquidation »). Aucun système n'échappe donc totalement au **choc démographique**."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le débat français sur un pilier de capitalisation",
+              "d": "Relancé pour 2027 afin de compléter une répartition sous tension démographique sans alourdir le coût du travail."
+            },
+            {
+              "t": "La réforme des retraites en France (2023)",
+              "d": "Recul de l'âge légal à 64 ans pour préserver l'équilibre financier de la répartition."
+            },
+            {
+              "t": "Le modèle néerlandais ou suédois",
+              "d": "Systèmes mixtes associant comptes notionnels ou répartition de base et puissants fonds de pension."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Franco Modigliani (cycle de vie)",
+              "idee": "les ménages épargnent pendant la vie active pour lisser leur consommation à la retraite"
+            },
+            {
+              "sens": "=",
+              "nom": "Philippe Aghion (2016)",
+              "idee": "l'allongement de la durée de vie stimule l'épargne longue et l'investissement"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Castel (1995)",
+              "idee": "la propriété sociale collective protège mieux les salariés sans patrimoine que la finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maladie-des-couts-baumol",
+      "nom": "Maladie des coûts (effet Baumol)",
+      "categorie": "croissance",
+      "type": "Effet",
+      "annee": "1966",
+      "auteur": "William Baumol et William Bowen",
+      "accroche": "Dans les services et la culture, la productivité progresse peu mais les salaires suivent ceux de l'industrie, ce qui fait structurellement grimper leurs coûts relatifs.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**William Baumol** et **William Bowen**, *Performing Arts: The Economic Dilemma* (1966).",
+            "En étudiant le financement du spectacle vivant (un quatuor à cordes de Mozart demande toujours quatre musiciens et autant de temps qu'au XVIIIe siècle), les auteurs expliquent pourquoi les prix des **services intensifs en travail** augmentent plus vite que l'inflation générale."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'économie se divise entre un **secteur progressif** (industrie, numérique), où les gains de productivité sont rapides, et un **secteur stagnant** (soins, éducation, culture), où la substitution du capital au travail est difficile.",
+            "Les gains de productivité dans l'industrie permettent d'y augmenter les **salaires** sans hausse des prix.",
+            "Pour retenir leur main-d'œuvre, les services doivent aligner leurs rémunérations sur l'industrie malgré une productivité quasi stable : leurs **coûts unitaires** et leurs prix relatifs augmentent durablement."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "L'effet Baumol explique trois phénomènes majeurs : la **désindustrialisation** mesurée en valeur (la part des services dans le PIB et la dépense publique croît mécaniquement), l'**inflation structurelle des services** (santé, éducation, culture) et la tentation permanente de substituer le numérique ou l'**IA générative** au travail humain pour briser cette contrainte de coûts."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "La tertiarisation des économies",
+              "d": "L'emploi bascule vers les services précisément parce que la productivité y augmente moins vite que dans l'industrie."
+            },
+            {
+              "t": "Le soutien public à la culture et aux soins",
+              "d": "Sans subventions ou financement socialisé, l'accès aux services touchés par l'effet Baumol deviendrait prohibitif."
+            },
+            {
+              "t": "L'IA dans les services",
+              "d": "En automatisant une part de la création ou de l'administratif, l'IA cherche à introduire des gains de productivité dans des secteurs jusque-là protégés."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Certains services (télécoms, logistique, finance, audiovisuel numérisé) connaissent de très forts gains de productivité et échappent au secteur « stagnant ». De plus, la hausse du coût des services s'accompagne souvent d'une **hausse de la qualité** (espérance de vie, personnalisation), mal mesurée par la statistique."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Les mini-séries chinoises générées par IA",
+              "d": "L'IA divise par dix le coût et le temps de production audiovisuelle, contournant la maladie des coûts au prix d'une standardisation."
+            },
+            {
+              "t": "La hausse des dépenses de santé et d'éducation",
+              "d": "Croissance tendancielle des budgets publics dans les pays vieillissants sans dérive budgétaire particulière."
+            },
+            {
+              "t": "L'inflation des services dans la zone euro",
+              "d": "Résistance de l'inflation sous-jacente dans les services par rapport aux biens manufacturés."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Robert Rowthorn et Ramana Ramaswamy",
+              "idee": "la désindustrialisation résulte des écarts de productivité entre industrie et services"
+            },
+            {
+              "sens": "≠",
+              "nom": "Robert Solow (1987)",
+              "idee": "le numérique tarde à apparaître dans les gains de productivité des services"
+            },
+            {
+              "sens": "=",
+              "nom": "Jean Fourastié (1949)",
+              "idee": "le progrès technique est faible dans le secteur tertiaire, qui absorbe l'emploi"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
