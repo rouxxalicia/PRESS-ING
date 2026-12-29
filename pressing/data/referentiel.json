@@ -19441,6 +19441,110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "emplois-nomades-sedentaires-giraud",
+      "nom": "Emplois nomades, emplois sédentaires et industrialisation",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "2015",
+      "auteur": "Pierre-Noël Giraud",
+      "accroche": "Le développement économique suppose de capter des emplois nomades compétitifs, notamment industriels, qui tirent ensuite la demande d'emplois sédentaires sur le territoire.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Pierre-Noël Giraud**, *L'homme inutile. Du bon usage de l'économie* (2015), dans le prolongement de ses travaux dans *L'Inégalité du monde* (1996).",
+            "Face à la mondialisation productive, l'économiste distingue deux grandes catégories d'emplois au sein d'un territoire : les **emplois nomades**, exposés à la concurrence internationale, et les **emplois sédentaires**, abrités des échanges extérieurs. La dynamique de croissance d'un pays dépend de sa capacité à attirer et conserver des emplois nomades générateurs de revenus."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les **emplois nomades** produisent des biens et services échangeables à l'échelle mondiale (industrie manufacturière, ingénierie, finance, matières premières transformées) et sont en concurrence directe avec d'autres territoires.",
+            "Les revenus distribués par ces emplois nomades sont dépensés localement dans les **emplois sédentaires** (commerce, artisanat, construction, santé, enseignement), qui créent un effet d'entraînement sur tout le territoire.",
+            "Dans les pays en développement, notamment en **Afrique subsaharienne**, l'absence de tissu manufacturier laisse la main-d'œuvre cantonnée à l'exportation de produits primaires bruts et à de petits emplois sédentaires peu productifs.",
+            "Lorsque le coût du travail augmente en Asie, le décollage passe par l'implantation d'industries intensives en main-d'œuvre capables de transformer les ressources sur place et de remonter dans les chaînes de valeur."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Cette grille d'analyse montre qu'un territoire ne peut se développer durablement par les seuls services locaux ou par la simple exportation de matières premières brutes : il doit développer une **base productive compétitive** capable d'exporter ou de substituer des biens fabriqués localement aux importations. Pour l'Afrique subsaharienne, l'enjeu consiste à capter des **industries intensives en main-d'œuvre** et à lever les goulots d'étranglement (énergie, financement, formation) qui empêchent l'émergence d'emplois nomades industriels."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Piège des « hommes inutiles »",
+              "d": "Sans emploi nomade compétitif ni redistribution suffisante, une part croissante de la population active reste marginalisée dans la précarité ou l'informel."
+            },
+            {
+              "t": "Remontée des chaînes de valeur",
+              "d": "Passer de l'exportation de fèves ou de minerais bruts à leur **transformation locale** multiplie les emplois industriels et la valeur ajoutée captée."
+            },
+            {
+              "t": "Effet multiplicateur local",
+              "d": "Un emploi industriel nomade crée indirectement plusieurs **emplois sédentaires** dans les services, le transport et la consommation locale."
+            },
+            {
+              "t": "Compétitivité des infrastructures",
+              "d": "Sans électricité fiable, logistique et accès au crédit, le bas coût du travail ne suffit pas à attirer les ateliers et usines."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'industrialisation par les coûts salariaux bas ne garantit ni des conditions de travail décentes ni une **transition écologique** maîtrisée. Par ailleurs, l'automatisation croissante de l'industrie réduit le contenu en emploi des usines, ce qui rend le rattrapage manufacturier plus difficile pour les pays africains que pour les dragons asiatiques dans les années 1970-1990."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Transformation du cacao en Afrique de l'Ouest et centrale",
+              "d": "Moins de 2 % du cacao camerounais est transformé en chocolat sur place, privant le pays d'emplois nomades à forte valeur ajoutée."
+            },
+            {
+              "t": "Zones industrielles en Éthiopie ou au Maroc",
+              "d": "Attirer le textile et l'automobile délocalisés d'Asie ou d'Europe pour enclencher l'industrialisation."
+            },
+            {
+              "t": "Désindustrialisation en Europe",
+              "d": "La perte d'emplois nomades industriels fragilise les bassins d'emploi et les services sédentaires locaux."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Raúl Prebisch et Hans Singer (1949)",
+              "idee": "l'exportation de produits primaires bruts enferme le Sud dans une dépendance asymétrique"
+            },
+            {
+              "sens": "=",
+              "nom": "Enrico Moretti (2012)",
+              "idee": "chaque emploi exposé à la concurrence mondiale génère plusieurs emplois locaux"
+            },
+            {
+              "sens": "≠",
+              "nom": "Dani Rodrik (2016)",
+              "idee": "la désindustrialisation précoce et l'automatisation ferment la voie industrielle classique aux pays pauvres"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
