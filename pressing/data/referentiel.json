@@ -19545,6 +19545,214 @@
           ]
         }
       ]
+    },
+    {
+      "id": "stagnation-seculaire-gordon",
+      "nom": "Plateau technologique et « grande vague » de croissance",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "2000 · 2016",
+      "auteur": "Robert Gordon",
+      "accroche": "La forte croissance des années 1870-1970 était une « grande vague » exceptionnelle liée à l'électricité et au moteur à explosion ; les technologies numériques actuelles ont un impact bien moindre sur la productivité globale.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Robert J. Gordon**, « Does the \"New Economy\" Measure Up to the Great Inventions of the Past? » (*Journal of Economic Perspectives*, 2000), prolongé dans *The Rise and Fall of American Growth* (2016).",
+            "Alors que l'euphorie de la « nouvelle économie » numérique laisse espérer un rebond durable de la croissance américaine à la fin des années 1990, Gordon compare la révolution informatique aux **grandes inventions de la deuxième révolution industrielle** (électricité, eau courante, moteur à combustion, chimie). Il en conclut que les innovations récentes transforment davantage les loisirs que l'efficacité productive de l'ensemble de l'économie."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Les **inventions de la période 1870-1970** (électrification, transports rapides, médecine, assainissement) ont bouleversé d'un coup la santé, l'espérance de vie, l'urbanisation et la productivité du travail.",
+            "Une fois ces sauts uniques réalisés et diffusés dans toute la société, les économies développées atteignent un **plateau technologique** : les innovations suivantes, centrées sur le numérique, la communication et le divertissement, améliorent moins la productivité globale.",
+            "En parallèle, des **vents contraires structurels** (vieillissement démographique, stagnation du niveau éducatif, inégalités, dette publique et transition énergétique) freinent la croissance du PIB par habitant, expliquant la **stagnation séculaire** du côté de l'offre."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "La thèse de Gordon permet de **relativiser les promesses d'un retour automatique à une forte croissance** grâce à une nouvelle technologie comme le numérique ou l'intelligence artificielle. Elle explique pourquoi des dépenses massives en R&D et en informatique peuvent coexister avec une **croissance faible de la productivité globale des facteurs** et oblige à distinguer les innovations qui améliorent la qualité de vie de celles qui démultiplient la production par heure travaillée."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Larry Summers (2013)",
+              "d": "Réactive la **stagnation séculaire** du côté de la demande : excès d'épargne chronique et taux d'intérêt réel d'équilibre négatif."
+            },
+            {
+              "t": "Nicholas Bloom et al. (2020)",
+              "d": "Montrent que les **idées deviennent plus difficiles à trouver** : la productivité de la recherche décline malgré la hausse du nombre de chercheurs."
+            },
+            {
+              "t": "Erik Brynjolfsson et Andrew McAfee (2014)",
+              "d": "À l'opposé de Gordon, défendent un « **second âge de la machine** » où l'IA et la robotique finissent par doper la productivité après un délai de diffusion."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "L'approche de Gordon peut sous-estimer le **temps de diffusion** propre aux technologies à usage général (comme l'a montré Paul David pour l'électricité, qui a mis plusieurs décennies avant de transformer l'usine) et les gains qualitatifs difficiles à capter dans les statistiques de PIB (services numériques gratuits, santé)."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "IA et statistiques de productivité",
+              "d": "Expliquer pourquoi le boom des investissements dans l'IA ne se traduit pas encore par une accélération nette du PIB."
+            },
+            {
+              "t": "Ralentissement de long terme en Europe et aux États-Unis",
+              "d": "Comparer la croissance des Trente Glorieuses à la faible croissance tendancielle des années 2000-2020."
+            },
+            {
+              "t": "Débat sur les rendements de l'innovation",
+              "d": "Confronter techno-optimistes (Schumpeter, Aghion) et techno-pessimistes (Gordon, Bloom) sur le potentiel de la croissance future."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Nicholas Bloom et al. (2020)",
+              "idee": "rendements décroissants de la recherche : il faut de plus en plus de moyens pour obtenir la même croissance"
+            },
+            {
+              "sens": "=",
+              "nom": "Robert Solow (1987)",
+              "idee": "paradoxe de Solow : les technologies numériques tardent à apparaître dans la productivité mesurée"
+            },
+            {
+              "sens": "≠",
+              "nom": "Joseph Schumpeter (1939)",
+              "idee": "les grappes d'innovations relancent périodiquement des cycles longs d'expansion"
+            },
+            {
+              "sens": "≠",
+              "nom": "Philippe Aghion (2005)",
+              "idee": "à la frontière technologique, la concurrence et l'innovation continue soutiennent la croissance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rattrapage-gerschenkron",
+      "nom": "Avantage du retard et rattrapage économique",
+      "categorie": "croissance",
+      "type": "Théorie",
+      "annee": "1962",
+      "auteur": "Alexander Gerschenkron",
+      "accroche": "Plus un pays démarre son industrialisation tardivement, plus il peut importer les technologies les plus avancées et compenser le manque d'épargne privée par des institutions de substitution comme les banques mixtes ou l'État.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Alexander Gerschenkron**, *Economic Backwardness in Historical Perspective* (1962).",
+            "Contre la vision linéaire de **Walt Rostow** (1960), selon laquelle tous les pays doivent franchir les mêmes étapes du développement, l'historien économique montre à partir des cas britannique, allemand et russe du XIXe siècle que les retardataires n'imitent pas le pionnier : ils inventent des **stratégies institutionnelles de contournement**."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "Un pays en retard dispose d'un **avantage du retard** (*advantage of backwardness*) : il peut adopter directement les technologies et procédés déjà mis au point par les pays leaders sans supporter les coûts de leur invention.",
+            "Pour mobiliser d'un coup les capitaux nécessaires aux industries lourdes et aux infrastructures, le retardataire substitue aux marchés privés embryonnaires des **institutions de financement spécifiques** : **banques universelles/mixtes** dans une économie modérément en retard (Allemagne), puis **budget de l'État** et planification publique dans un pays très en retard (Russie, Japon Meiji).",
+            "Ce rattrapage s'appuie sur de grandes unités industrielles à forte intensité capitalistique et sur une idéologie mobilisatrice (nationalisme économique, souveraineté)."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Gerschenkron justifie le **rôle actif de l'État et du système bancaire** dans le décollage industriel et les politiques de rattrapage technologique contemporaines (Asie de l'Est, Chine). Il montre qu'il n'existe pas un modèle institutionnel unique du capitalisme : l'intervention publique et les banques publiques peuvent pallier les défaillances des marchés financiers privés tant que le pays est loin de la frontière technologique."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Philippe Aghion et Peter Howitt (2005)",
+              "d": "Formalisent la distinction entre **économie d'imitation/rattrapage** (où la concentration et l'État aident) et **économie de frontière** (où concurrence et recherche fondamentale priment)."
+            },
+            {
+              "t": "Alice Amsden (1989) et Ha-Joon Chang (2002)",
+              "d": "Montrent comment la Corée du Sud et Taïwan ont utilisé subventions ciblées, crédit dirigé et protection commerciale pour « fausser les prix » et bâtir des champions."
+            },
+            {
+              "t": "Piège du revenu intermédiaire",
+              "d": "Une fois le rattrapage achevé, les institutions qui ont réussi l'accumulation extensive peinent parfois à stimuler l'innovation de rupture."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle de Gerschenkron explique comment **rattraper** grâce à l'imitation et au crédit dirigé, mais non comment **conserver le leadership** une fois la frontière technologique atteinte : l'intervention publique massive peut alors générer des **surcapacités**, une mauvaise allocation du capital et du clientélisme."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Planification industrielle chinoise (IA, semi-conducteurs, énergie)",
+              "d": "Illustrer la mobilisation coordonnée des capitaux publics, des collectivités locales et des infrastructures bon marché."
+            },
+            {
+              "t": "Industrialisation de l'Allemagne et du Japon au XIXe siècle",
+              "d": "Comparer le rôle des banques mixtes (Konzern) et de l'État Meiji au modèle britannique plus décentralisé."
+            },
+            {
+              "t": "Débat sur les politiques industrielles européennes",
+              "d": "Questionner la pertinence d'un pilotage étatique fort (France 2030, IPCEI) face aux règles de concurrence."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Friedrich List (1841)",
+              "idee": "un pays retardataire a besoin de l'action de l'État pour protéger et hisser son industrie au niveau du leader"
+            },
+            {
+              "sens": "=",
+              "nom": "Philippe Aghion et Peter Howitt (2005)",
+              "idee": "le rattrapage appelle des institutions adaptées (grandes firmes, financement public), différentes de la frontière"
+            },
+            {
+              "sens": "≠",
+              "nom": "Walt Rostow (1960)",
+              "idee": "toutes les sociétés suivent une séquence uniforme de cinq étapes de croissance"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1945)",
+              "idee": "la planification centrale échoue faute d'agréger l'information dispersée que seuls les prix libres transmettent"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
