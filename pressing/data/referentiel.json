@@ -19753,6 +19753,111 @@
           ]
         }
       ]
+    },
+    {
+      "id": "trilemme-politique-rodrik",
+      "nom": "Trilemme politique de la mondialisation",
+      "categorie": "commerce",
+      "type": "Modèle",
+      "annee": "2011",
+      "auteur": "Dani Rodrik",
+      "accroche": "On ne peut pas combiner simultanément intégration économique profonde, souveraineté nationale et vie démocratique : il faut toujours sacrifier l'un des trois.",
+      "blocs": [
+        {
+          "titre": "D'où ça vient",
+          "type": "texte",
+          "paras": [
+            "**Dani Rodrik**, *The Globalization Paradox* (*La Mondialisation sur la sellette*, 2011).",
+            "À rebours des défenseurs d'une **hypermondialisation** supposée neutre, l'économiste montre que l'ouverture commerciale et financière ne se limite plus aux droits de douane : elle touche aux normes sociales, fiscales, environnementales et sanitaires, qui relèvent directement des choix démocratiques."
+          ]
+        },
+        {
+          "titre": "Le mécanisme",
+          "type": "etapes",
+          "items": [
+            "L'**hypermondialisation** exige l'harmonisation des règles nationales pour supprimer tout obstacle réglementaire aux échanges et aux capitaux.",
+            "Si l'on maintient à la fois l'**État-nation** et la **démocratie**, les électeurs peuvent refuser ces règles communes, ce qui bloque l'intégration profonde : c'est le compromis de **Bretton Woods** (intégration modérée).",
+            "Si l'on veut l'intégration profonde avec l'État-nation, il faut contraindre les choix politiques internes à suivre la discipline des marchés : Rodrik appelle cela la **camisole dorée** (*golden straitjacket*).",
+            "Si l'on veut combiner intégration profonde et démocratie, il faut transférer le pouvoir politique au niveau supranational (fédéralisme mondial ou européen) et donc dépasser l'État-nation."
+          ]
+        },
+        {
+          "titre": "Ce que ça permet de montrer",
+          "type": "texte",
+          "paras": [
+            "Les tensions politiques contemporaines — montée du souverainisme, rejet de traités commerciaux ou paralysie des institutions européennes — ne sont pas de simples « erreurs de communication » : elles traduisent un **conflit structurel** entre les exigences d'un marché intégré et la légitimité des scrutins nationaux. Pour préserver la démocratie, Rodrik plaide pour une mondialisation « intelligente », plus modérée, qui laisse aux États des marges de manœuvre réglementaires et fiscales."
+          ]
+        },
+        {
+          "titre": "Les prolongements à connaître",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le compromis de Bretton Woods (1944-1971)",
+              "d": "Contrôle des capitaux et ouverture commerciale progressive : la **démocratie nationale** garde la main sur l'État-providence."
+            },
+            {
+              "t": "La camisole dorée (Thomas Friedman / Rodrik)",
+              "d": "Dans les années 1990-2000, tous les gouvernements convergent vers la déréglementation et l'austérité pour rassurer les marchés."
+            },
+            {
+              "t": "Le triangle d'incompatibilité de Mundell (1962)",
+              "d": "Même logique d'impossibilité à trois sommets appliquée aux **régimes de change**, à la mobilité des capitaux et à la politique monétaire."
+            }
+          ]
+        },
+        {
+          "titre": "Ce que ça ne dit pas",
+          "type": "texte",
+          "paras": [
+            "Le modèle ne tranche pas quel sommet il faut privilégier ni à quelle échelle la démocratie est la plus efficace. Dans l'Union européenne, certains économistes estiment que le **fédéralisme budgétaire** permet de concilier marché unique et légitimité politique, tandis que les pays de petite taille soulignent qu'un repli sur l'État-nation réduit leur poids face aux grandes puissances."
+          ]
+        },
+        {
+          "titre": "Où l'utiliser",
+          "type": "cartes",
+          "items": [
+            {
+              "t": "Le Brexit (2016) et l'euroscepticisme",
+              "d": "Le slogan « Take Back Control » illustre le refus d'arbitrer en faveur de la gouvernance supranationale."
+            },
+            {
+              "t": "L'opposition à l'accord UE-Mercosur",
+              "d": "Les normes agricoles et environnementales votées au niveau national entrent en tension avec l'ouverture commerciale."
+            },
+            {
+              "t": "La concurrence fiscale en Europe",
+              "d": "Sans harmonisation fédérale, le marché unique des capitaux limite la capacité de chaque État à taxer le capital."
+            }
+          ]
+        },
+        {
+          "titre": "Dialogue",
+          "type": "liens",
+          "items": [
+            {
+              "sens": "=",
+              "nom": "Karl Polanyi (1944)",
+              "idee": "le marché autorégulateur désencastré provoque une contre-réaction protectrice de la société"
+            },
+            {
+              "sens": "=",
+              "nom": "Robert Mundell (1962)",
+              "idee": "même structure de trilemme impossible appliquée à la politique monétaire internationale"
+            },
+            {
+              "sens": "≠",
+              "nom": "Bela Balassa (1961)",
+              "idee": "l'intégration régionale est un processus graduel et fonctionnel générateur de bien-être"
+            },
+            {
+              "sens": "≠",
+              "nom": "Friedrich Hayek (1944)",
+              "idee": "une fédération interétatique protège la liberté économique contre les excès interventionnistes des États"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

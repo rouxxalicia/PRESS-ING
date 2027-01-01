@@ -1,0 +1,734 @@
+{
+ "date": "2027-01-01",
+ "cards": [
+  {
+   "id": "2027-01-01-esh-1",
+   "matiere": "esh",
+   "source": "Alternatives économiques",
+   "url": "https://www.alternatives-economiques.fr/du-champ-a-l-assiette-le-vrai-prix-de-l-alimentation-des-francais_31-12-2026",
+   "minutes": 3,
+   "titre": "Alimentation en France : 67 milliards d'euros d'argent public payés en plus des courses",
+   "dossier": "cout-cache-alimentation-france",
+   "faits": "Dans une analyse publiée le 31 décembre 2026, Alternatives économiques revient sur les travaux du Bureau d'analyse sociétale d'intérêt collectif (Basic) consacrés au « coût caché » du système alimentaire français. Bien que la filière ait généré plus de 288 milliards d'euros de ventes et 70 milliards d'exportations en 2021, pour environ 30 milliards de bénéfices cumulés, les ménages subissent un « triple passage en caisse ». D'abord en magasin, où le coût agricole et de fabrication ne représente qu'une part minoritaire du prix final dans neuf cas sur dix, derrière les marges, le marketing et la distribution. Ensuite par l'impôt pour réparer au moins 19 milliards d'euros d'impacts négatifs : près de 12 milliards pris en charge par la Sécurité sociale pour les maladies liées aux produits ultra-transformés, plus de 3 milliards de compensations des bas revenus et 4 milliards contre les pollutions agricoles. Enfin, les contribuables financent 48 milliards d'euros de soutiens publics (exonérations de cotisations sur les bas salaires, aides fiscales, PAC et restauration collective), soit 67 milliards d'argent public au total. Selon l'étude, les acteurs de l'agro-industrie conventionnelle captent treize fois plus d'aides que les filières alternatives comme le bio.",
+   "enjeux": "Ce constat met en lumière une double **défaillance de marché** dans les **chaînes de valeur** agroalimentaires : les prix affichés en supermarché n'intègrent pas les **externalités négatives** sanitaires et environnementales, qui sont socialisées via la dépense publique et la Sécurité sociale. Parallèlement, la standardisation des matières premières agricoles soumet les producteurs à la concurrence internationale et comprime leurs revenus, tandis que les groupes agroalimentaires et la grande distribution captent la valeur ajoutée en aval par la marque et la publicité. Le paradoxe des **subventions publiques** est particulièrement saillant pour les finances publiques : les 48 milliards d'euros d'aides dépassent les bénéfices cumulés du secteur et soutiennent avant tout un modèle productiviste dont l'État doit ensuite financer la réparation. À l'heure des débats sur la **souveraineté alimentaire** et les lois agricoles (loi d'orientation, loi Duplomb en 2025, loi d'urgence en 2026), la question centrale devient celle de la conditionnalité des aides et de l'orientation vers une **transition écologique** économiquement viable pour les agriculteurs.",
+   "image": {
+    "url": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/hs134-assiette_Web.jpg.webp?itok=ZNdxH657",
+    "alt": "Illustration autour de l'alimentation et du coût réel des produits agricoles en France",
+    "credit": "Alternatives économiques",
+    "source": "https://www.alternatives-economiques.fr/du-champ-a-l-assiette-le-vrai-prix-de-l-alimentation-des-francais_31-12-2026"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Arthur Cecil Pigou",
+     "ouvrage": "L'Économie du bien-être",
+     "annee": "1920",
+     "ref": "externalites-pigou",
+     "cours": "2A-03-gouvernance",
+     "texte": "Pigou montre que les **défaillances de marché** — notamment les **externalités négatives** — créent un écart entre coût privé et coût social, ce qui justifie l'intervention de l'État. Ici, les 19 milliards d'euros de coûts sanitaires et environnementaux non reflétés dans les prix alimentaires retombent sur la collectivité. À mobiliser dans tout sujet sur l'écologie, la santé publique ou le rôle de la fiscalité correctrice face aux limites du marché."
+    },
+    {
+     "nom": "Stan Shih",
+     "ouvrage": "La courbe du sourire",
+     "annee": "1992",
+     "ref": "courbe-du-sourire-shih",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "Shih établit que dans une **chaîne de valeur**, la **valeur ajoutée** se concentre en amont (R&D) et surtout en aval (marketing, marque, distribution), tandis que le maillon central ou primaire en capte très peu. Dans l'agroalimentaire français, le prix de la matière première agricole reste écrasé par la concurrence internationale alors que les marges et le marketing forment l'essentiel du prix payé par le consommateur. À mobiliser pour expliquer le partage asymétrique de la valeur dans les filières productives."
+    }
+   ],
+   "notions": [
+    ["Externalité négative", "Effet nuisible d'une activité économique sur des tiers (santé, environnement) qui n'est pas pris en compte par les prix de marché."],
+    ["Chaîne de valeur", "Ensemble des étapes de conception, production, transformation et commercialisation qui créent et répartissent la valeur d'un bien."],
+    ["Défaillance de marché", "Situation dans laquelle le mécanisme des prix ne permet pas une allocation optimale des ressources (externalités, biens collectifs, asymétries)."],
+    ["Souveraineté alimentaire", "Capacité d'un pays ou d'un ensemble régional à assurer son approvisionnement alimentaire de façon durable et autonome."]
+   ],
+   "sujets": [
+    "Le marché peut-il garantir à lui seul une alimentation durable et équitable ?",
+    "Les aides publiques agricoles constituent-elles un soutien efficace à la compétitivité ?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-esh-2",
+   "matiere": "esh",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/conjoncture/donald-trump-annonce-des-nouveaux-droits-de-douane-de-15-sur-l-importation-de-cuivre-raffine-20261231",
+   "minutes": 3,
+   "titre": "Cuivre raffiné : les États-Unis instaurent des droits de douane de 15 % dès le 1er janvier",
+   "dossier": "droits-douane-cuivre-us",
+   "faits": "Le président américain Donald Trump a signé le 30 décembre 2026 un décret instaurant un droit de douane de 15 % sur les importations de cuivre raffiné à compter du 1er janvier 2027. Le texte prévoit également un doublement de cette taxe à 30 % au 1er janvier 2028, ainsi que l'ouverture de négociations avec les partenaires commerciaux de Washington pour réguler les importations d'articles en cuivre. La décision met fin à plusieurs mois d'incertitude depuis le lancement d'une enquête de sécurité nationale sur cette filière stratégique. La réaction des marchés des matières premières a été immédiate : le cours du cuivre à Londres a bondi de 9,02 % (autour de 12 800 dollars la tonne) et les contrats à terme de Shanghai ont atteint leur plafond quotidien de hausse (+9 %). L'anticipation de cette barrière tarifaire avait déjà poussé les négociants à accumuler des stocks aux États-Unis pendant près de deux ans, créant des tensions d'approvisionnement en Chine, premier consommateur mondial.",
+   "enjeux": "Cette mesure illustre le basculement du **protectionnisme** américain vers les **intrants industriels** et les **métaux critiques**, indispensables à l'électrification, aux réseaux électriques, aux centres de données et à la défense. En invoquant la **sécurité nationale**, Washington s'affranchit des règles multilatérales de l'OMC et cherche à relocaliser la capacité de raffinage sur son sol. Toutefois, un droit de douane sur un bien intermédiaire comme le cuivre crée un arbitrage délicat : s'il protège les producteurs miniers et raffineurs domestiques, il renchérit immédiatement les coûts de production de toute l'industrie manufacturière américaine située en aval (automobile, BTP, équipements électriques). Sur le plan mondial, l'effet de **stockage préventif** et de **détournement des flux** fragmente les chaînes d'approvisionnement entre zones géopolitiques et alimente une nouvelle poussée inflationniste sur les matières premières.",
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/31/f704d6738437cddf08ca311f388d252414d65e8eecd1bfe7f7fdb29a796747b4.JPG",
+    "alt": "Bobines et lingots de cuivre industriel dans une usine métallurgique",
+    "credit": "Le Figaro",
+    "source": "https://www.lefigaro.fr/conjoncture/donald-trump-annonce-des-nouveaux-droits-de-douane-de-15-sur-l-importation-de-cuivre-raffine-20261231"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : l'analyse économique des échanges internationaux"
+   },
+   "auteurs": [
+    {
+     "nom": "Friedrich List",
+     "ouvrage": "Système national d'économie politique",
+     "annee": "1841",
+     "ref": "protectionnisme-educateur",
+     "cours": "1A-inegalites-developpement",
+     "texte": "List défend un **protectionnisme éducateur**, ciblé et temporaire, pour permettre à des industries stratégiques d'acquérir les économies d'échelle et l'apprentissage nécessaires face à des concurrents étrangers. Washington reprend cette logique de puissance productive pour le raffinage du cuivre, tout en s'en écartant car les États-Unis sont déjà une économie mature. À mobiliser pour discuter les justifications industrielles et stratégiques des barrières douanières."
+    },
+    {
+     "nom": "Joseph François et Laura Baughman",
+     "ouvrage": "The Unintended Consequences of US Steel Import Tariffs",
+     "annee": "2003",
+     "ref": "effets-pervers-protectionnisme",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "François et Baughman montrent que les droits de douane américains sur l'acier en 2002 ont détruit environ 200 000 emplois dans les **industries utilisatrices** en aval, soit davantage que l'ensemble des effectifs de la sidérurgie américaine. Appliquée au cuivre raffiné, cette analyse souligne que taxer un **bien intermédiaire** pénalise la compétitivité-prix des secteurs qui l'incorporent. À mobiliser systématiquement pour critiquer le protectionnisme sur les intrants."
+    }
+   ],
+   "notions": [
+    ["Protectionnisme", "Politique commerciale visant à limiter les importations (droits de douane, quotas, normes) pour protéger les producteurs nationaux."],
+    ["Bien intermédiaire (intrant)", "Bien utilisé dans le processus de production d'un autre bien, dont le renchérissement pèse sur la compétitivité aval."],
+    ["Métaux critiques", "Matières premières minérales indispensables aux transitions énergétique et numérique dont l'offre est concentrée ou risquée."],
+    ["Détournement de trafic", "Réorientation des flux commerciaux vers des partenaires ou marchés moins taxés sous l'effet de barrières tarifaires sélectives."]
+   ],
+   "sujets": [
+    "Le retour du protectionnisme permet-il de réindustrialiser une économie avancée ?",
+    "La souveraineté sur les matières premières stratégiques remet-elle en cause le libre-échange ?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-esh-3",
+   "matiere": "esh",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/economie/23629238064244/hauts-de-france-autour-de-10-de-chomage-un-bilan-negatif-sur-lemploi-en-2026",
+   "minutes": 3,
+   "titre": "Hauts-de-France : 9,7 % de chômage et recul de l'emploi salarié en 2026",
+   "dossier": "chomage-regional-hauts-france",
+   "faits": "Selon les données de l'Insee relayées par La Tribune le 31 décembre 2026, les Hauts-de-France restent la région métropolitaine au taux de chômage le plus élevé, à 9,7 % au troisième trimestre 2026, loin devant la moyenne nationale hors Mayotte (8,2 %) et devant l'Occitanie (9,4 %), PACA (8,5 %) ou l'Île-de-France (8,1 %). Sur un an, l'emploi salarié régional a reculé de 0,6 % (−13 300 postes, pour un total de 2,14 millions d'emplois), soit une contraction deux fois plus marquée qu'à l'échelle nationale (−0,3 %). Les pertes se concentrent dans l'agriculture (−7 %), la construction (−2,1 %) et l'industrie (−1,4 %), tandis que les services marchands et non marchands reculent de 0,3 %. Seul l'emploi intérimaire progresse de 2 % dans la région (contre +0,4 % au niveau national), signe d'un attentisme des employeurs. Le nombre d'inscrits à France Travail atteint 205 620 demandeurs en catégorie A et 395 840 en catégories A, B et C (+0,1 % sur un an).",
+   "enjeux": "Ces chiffres révèlent l'ancrage d'un **chômage structurel** différencié selon les territoires, malgré les efforts de réindustrialisation dans les anciens bassins miniers et manufacturiers. Le recul continu de l'emploi industriel (−1,4 %) et la montée de l'**intérim** (+2 %) illustrent la segmentation du **marché du travail** : face aux incertitudes conjoncturelles et aux chocs sectoriels, les entreprises ajustent leurs effectifs par des contrats courts plutôt que par des embauches pérennes. Sur le plan macroéconomique, l'écart persistant entre les Hauts-de-France et la moyenne nationale souligne le rôle de la **mobilité géographique**, de l'**adéquation des qualifications** et des **effets d'agglomération** dans les trajectoires régionales. Enfin, l'existence de 395 840 inscrits en catégories A, B et C contre 205 620 en seule catégorie A rappelle l'importance du **sous-emploi** et du halo autour du chômage au sens du BIT.",
+   "image": {
+    "url": "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/09/23/lille-lance-un-appel-a-projets-aux-associations-locales-pour-l-edition-2027-de-lille-neige-1790162034_4327c3e793ba67727c3e793ba6b27cv_.jpg",
+    "alt": "Vue urbaine de Lille dans les Hauts-de-France",
+    "credit": "latribune.fr",
+    "source": "https://www.latribune.fr/article/economie/23629238064244/hauts-de-france-autour-de-10-de-chomage-un-bilan-negatif-sur-lemploi-en-2026"
+   },
+   "programme": {
+    "module": "Module 1 – Les fondements de l'économie et de la sociologie",
+    "chapitre": "1.1 – Les fondements de l'économie : les acteurs et les grandes fonctions de l'économie"
+   },
+   "auteurs": [
+    {
+     "nom": "Olivier Blanchard et Lawrence Summers",
+     "ouvrage": "Hysteresis and the European Unemployment Problem",
+     "annee": "1986",
+     "ref": "effet-hysterese-blanchard-summers",
+     "cours": "1A-hpe",
+     "texte": "Blanchard et Summers démontrent que le chômage de longue durée dégrade le capital humain et l'employabilité des travailleurs : une hausse **conjoncturelle** du chômage finit ainsi par devenir **structurelle**. Dans les Hauts-de-France, les destructions d'emplois industriels et agricoles risquent de nourrir cet effet d'hystérèse si la reconversion et la formation tardent. À mobiliser pour justifier des politiques actives de l'emploi rapides et ciblées."
+    },
+    {
+     "nom": "Paul Krugman",
+     "ouvrage": "Geography and Trade",
+     "annee": "1991",
+     "ref": "clusters-agglomeration-krugman",
+     "cours": "2A-02-ftn",
+     "texte": "Krugman explique que les **rendements croissants** et les **économies d'agglomération** poussent les activités à forte valeur ajoutée à se concentrer dans les pôles déjà denses, créant une polarisation centre-périphérie. Ce mécanisme éclaire le décrochage persistant de certains bassins régionaux par rapport aux grandes métropoles de services, malgré les politiques de rééquilibrage territorial. À mobiliser sur les thèmes de la géographie économique et des inégalités territoriales."
+    }
+   ],
+   "notions": [
+    ["Effet d'hystérèse", "Mécanisme par lequel un choc temporaire de chômage provoque une hausse durable du chômage d'équilibre par perte de compétences."],
+    ["Chômage structurel", "Chômage de long terme lié aux déséquilibres durables entre offre et demande de travail (qualifications, localisation, institutions)."],
+    ["Dualisme du marché du travail", "Segmentation entre emplois stables protégés (CDI) et emplois précaires servant de variable d'ajustement (intérim, CDD courts)."],
+    ["Économies d'agglomération", "Gains de productivité tirés par les entreprises de la proximité géographique avec d'autres firmes, fournisseurs et bassins de main-d'œuvre qualifiée."]
+   ],
+   "sujets": [
+    "Le chômage en France est-il avant tout un problème d'attractivité territoriale ?",
+    "Comment expliquer la persistance des écarts régionaux sur le marché du travail ?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-esh-4",
+   "matiere": "esh",
+   "source": "Les Échos",
+   "url": "https://www.lesechos.fr/pme-regions/grand-est/lecotaxe-alsacienne-entre-en-vigueur-ce-1er-janvier-2269909",
+   "minutes": 3,
+   "titre": "Alsace : entrée en vigueur du R-Pass, première écotaxe régionale sur les poids lourds",
+   "dossier": "ecotaxe-alsacienne-r-pass",
+   "faits": "Le 1er janvier 2027, la Collectivité européenne d'Alsace (CeA) met en service le dispositif « R-Pass », première écotaxe régionale pour les poids lourds en France. La redevance vise les véhicules de transport de marchandises de plus de 3,5 tonnes, français comme étrangers, sur environ 200 kilomètres d'axes routiers non concédés, principalement l'autoroute A35 et une partie de l'A36. Le tarif, modulé selon la distance, le poids et la norme d'émissions polluantes Euro, s'élève en moyenne à environ 15 centimes d'euro par kilomètre (de 7,1 à 34,5 centimes selon les caractéristiques du camion), avec un abattement de 13 % pour les abonnés réguliers. Contrôlé par des portiques automatiques, le dispositif vise à freiner le « pur transit » des camions internationaux qui contournaient la taxe allemande LKW-Maut sur l'autre rive du Rhin. La collectivité attend environ 50 millions d'euros de recettes annuelles pour entretenir les infrastructures et financer le report modal, face à une vive opposition des fédérations de transporteurs routiers.",
+   "enjeux": "Treize ans après l'abandon de l'écotaxe nationale en 2013-2014, le R-Pass relance le débat sur la **fiscalité écologique** et le principe **pollueur-payeur** à l'échelle locale. L'enjeu est double : internaliser les **externalités négatives** du transport routier (émissions, bruit, usure des chaussées) tout en corrigeant une asymétrie frontalière, puisque la taxe allemande poussait les camions à se déporter vers l'Alsace gratuite. Toutefois, la mesure illustre la tension classique entre impératif environnemental et **compétitivité-prix** des entreprises locales : les transporteurs routiers et chargeurs redoutent un surcoût logistique non répercutable sur leurs clients, susceptible d'éroder leurs marges. La réussite politique et économique du dispositif dépendra donc de la transparence de l'affectation des recettes au **report modal** et de l'existence d'alternatives ferroviaires ou fluviales crédibles.",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Highway_A6_Trucks_1.jpg/1280px-Highway_A6_Trucks_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Poids lourds circulant sur une autoroute française",
+    "credit": "Lionel Allorge / Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Highway_A6_Trucks_1.jpg"
+   },
+   "programme": {
+    "module": "Module 2 – Croissance et développement",
+    "chapitre": "2.1 – La croissance et le développement depuis le XIXe siècle : la soutenabilité de la croissance et du développement"
+   },
+   "auteurs": [
+    {
+     "nom": "Christian Gollier",
+     "ouvrage": "Le climat après la fin du mois",
+     "annee": "2019",
+     "ref": "double-dividende-gollier",
+     "cours": "1A-soutenabilite",
+     "texte": "Gollier analyse le conflit entre « fin du monde » et « fin du mois » : une **taxe carbone** ou écologique échoue politiquement si ses coûts pèsent sans compensation sur les ménages et acteurs exposés. En fléchant les 50 millions d'euros du R-Pass vers les infrastructures et le report modal tout en modulant l'abattement pour les trajets locaux fréquents, la collectivité cherche un **double dividende** environnemental et économique. À mobiliser sur l'acceptabilité de la transition."
+    },
+    {
+     "nom": "Charles Tiebout",
+     "ouvrage": "A Pure Theory of Local Expenditures",
+     "annee": "1956",
+     "ref": "concurrence-fiscale-tiebout",
+     "cours": "2A-01-mondialisation-commerciale",
+     "texte": "Tiebout montre que les agents mobiles arbitrent entre territoires selon le couple fiscalité-services publics (« **vote avec les pieds** »). Ici, le différentiel de taxation entre l'Allemagne (LKW-Maut) et la France avait précisément déclenché un report massif de poids lourds sur l'A35 gratuite, que le R-Pass entend corriger. À mobiliser pour expliquer comment la mobilité spatiale limite ou contraint les politiques fiscales locales."
+    }
+   ],
+   "notions": [
+    ["Principe pollueur-payeur", "Règle selon laquelle les coûts de prévention et de réparation des pollutions doivent être supportés par celui qui les cause."],
+    ["Double dividende", "Double gain attendu d'une taxe écologique : réduire les émissions tout en finançant la baisse d'autres impôts ou des investissements utiles."],
+    ["Report modal", "Transfert des flux de marchandises ou de voyageurs d'un mode polluant (la route) vers des modes plus sobres (rail, voie d'eau)."],
+    ["Arbitrage réglementaire", "Comportement d'acteurs mobiles qui déplacent leurs flux vers les territoires à fiscalité ou normes moins contraignantes."]
+   ],
+   "sujets": [
+    "La fiscalité écologique peut-elle être socialement et économiquement acceptable en Europe ?",
+    "À quelle échelle territoriale faut-il mener les politiques de transition écologique ?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-esh-5",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
+   "minutes": 3,
+   "titre": "Fraude fiscale : Bercy ouvre une « cellule de dégrisement » pour régulariser les actifs cachés",
+   "dossier": "regularisation-fiscale-cryptos-france",
+   "faits": "À compter du 1er janvier 2027, le ministère de l'Économie et des Finances ouvre pour une durée d'un an un dispositif exceptionnel de régularisation fiscale destiné aux contribuables souhaitant déclarer spontanément leurs actifs cachés. Ce guichet, surnommé « cellule de dégrisement », cible à la fois les avoirs détenus à l'étranger et, fait nouveau par son ampleur, les comptes et plus-values en cryptomonnaies non déclarés. En contrepartie d'une démarche volontaire avant tout contrôle, les contribuables bénéficient de pénalités réduites, sur le modèle de la cellule mise en place entre 2013 et 2017. Le gouvernement espère ainsi recouvrer environ 1 milliard d'euros de recettes fiscales supplémentaires sur l'année pour contribuer au redressement des comptes publics. Cette ouverture coïncide avec le durcissement des contrôles fiscaux et l'extension des obligations internationales de transparence sur les crypto-actifs.",
+   "enjeux": "Cette initiative illustre l'adaptation de la **souveraineté fiscale** des États à la numérisation et à la mobilité du capital. Si la « cellule de dégrisement » de 2013-2017 avait profité de la fin du secret bancaire traditionnel, l'essor des **crypto-actifs** et portefeuilles décentralisés a recréé de nouvelles zones d'opacité difficiles à tracer pour l'administration. Pour Bercy, le dispositif repose sur un calcul pragmatique de **recouvrement fiscal** : inciter les fraudeurs à se déclarer à moindre coût administratif avant que les échanges automatiques de données (directive européenne DAC8) ne les rendent détectables. Toutefois, ces guichets de repentance soulèvent un débat d'économie politique autour du **consentement à l'impôt** et de l'**équité fiscale** : accorder une clémence sur les majorations à des détenteurs de patrimoine dissimulé peut être perçu comme une prime à la fraude par les contribuables honnêtes.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/138fbae_upload-1-jwhsykbz4r6i-jmug261216056.jpg",
+    "alt": "Façade du ministère de l'Économie et des Finances à Bercy à Paris",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : régionalisation, gouvernance et régulations internationales"
+   },
+   "auteurs": [
+    {
+     "nom": "Gabriel Zucman",
+     "ouvrage": "La richesse cachée des nations",
+     "annee": "2013",
+     "ref": "paradis-fiscaux-zucman",
+     "cours": "2A-03-gouvernance",
+     "texte": "Zucman montre que la dissimulation d'actifs dans les juridictions opaques érode l'assiette fiscale des États et creuse les inégalités, appelant à une **coopération fiscale internationale** contraignante (cadastre financier, échange automatique d'informations). Une cellule de régularisation ne produit de recettes durables (1 milliard d'euros visé ici) que si la menace crédible de détection grâce aux échanges de données sur les crypto-actifs dissuade la fuite. À mobiliser sur la fiscalité du capital et les paradis fiscaux."
+    },
+    {
+     "nom": "Friedrich Hayek",
+     "ouvrage": "Pour une vraie concurrence des monnaies",
+     "annee": "1976",
+     "ref": "concurrence-des-monnaies",
+     "texte": "Hayek défend l'émergence de **monnaies privées** concurrentes pour discipliner les États et contourner leur monopole monétaire. Si les **cryptomonnaies** prolongent cette intuition décentralisée, leur utilisation pour dissimuler des plus-values montre que la concurrence monétaire sans régulation complique la collecte de l'impôt et pousse les États à réaffirmer leur contrôle fiscal. À mobiliser pour confronter souveraineté étatique et actifs numériques."
+    }
+   ],
+   "notions": [
+    ["Fraude fiscale", "Contournement illégal des obligations fiscales par dissimulation de revenus ou d'actifs, à distinguer de l'optimisation légale."],
+    ["Consentement à l'impôt", "Acceptation légitime du prélèvement fiscal par les citoyens, qui repose sur l'équité perçue du système et l'usage des fonds publics."],
+    ["Crypto-actifs", "Actifs numériques reposant sur une technologie de registre distribué (blockchain), difficiles à tracer hors plateformes régulées."],
+    ["Échange automatique d'informations", "Mécanisme de coopération internationale obligeant les intermédiaires financiers à transmettre au fisc les comptes détenus à l'étranger."]
+   ],
+   "sujets": [
+    "Les États peuvent-ils encore lutter efficacement contre la fraude fiscale à l'ère du numérique ?",
+    "Faut-il privilégier l'incitation ou la sanction pour renforcer le consentement à l'impôt ?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-esh-6",
+   "matiere": "esh",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html",
+   "minutes": 3,
+   "titre": "Union européenne : la machine décisionnelle se grippe face à la montée de l'euroscepticisme",
+   "dossier": "gouvernance-ue-euroscepticisme",
+   "faits": "Dans un article publié le 1er janvier 2027, Le Monde analyse l'enrayement croissant du processus décisionnel de l'Union européenne à l'orée d'une année électorale décisive. Après les législatives espagnoles de novembre 2026, sept autres États membres doivent organiser des scrutins nationaux au cours de l'année 2027, dans un climat marqué par le niveau élevé des partis populistes et eurosceptiques dans les sondages. Sous la pression de ces échéances internes et du resserrement des marges budgétaires, les gouvernements peinent à forger des compromis à Bruxelles sur les grands dossiers politiques, commerciaux et financiers. L'article souligne que l'équilibre institutionnel européen, déjà éprouvé par le fonctionnement à Vingt-Sept et l'usage des vetos nationaux sur les sujets régaliens, tend à privilégier le report des réformes plutôt que l'approfondissement de l'intégration.",
+   "enjeux": "Cette paralysie illustre le déficit d'**intégration politique** d'une Union européenne qui a poussé très loin son **intégration économique** (marché unique, union monétaire) sans se doter d'une souveraineté démocratique et budgétaire unifiée. Sur le plan économique, l'incapacité à décider vite ralentit la réponse aux défis identifiés par les rapports Letta et Draghi : financement de la **transition écologique**, de la **défense commune**, du rattrapage en **productivité** et de la politique industrielle face aux États-Unis et à la Chine. L'enjeu central est celui de la **gouvernance européenne** : l'élargissement de la règle de la majorité qualifiée se heurte au refus des États jaloux de leur souveraineté, tandis que la montée de l'euroscepticisme révèle le coût politique d'une intégration perçue comme contraignante pour les préférences nationales.",
+   "image": {
+    "url": "https://img.lemde.fr/2026/12/31/568/0/6815/3407/644/322/60/0/6131bf0_upload-1-h7wr0ily8kkj-afp-20261016-d3ga67c-v1-highres-belgiumeudiplomacy.jpg",
+    "alt": "Bâtiments des institutions européennes à Bruxelles avec les drapeaux de l'Union européenne",
+    "credit": "Le Monde",
+    "source": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html"
+   },
+   "programme": {
+    "module": "Module 3 – La mondialisation économique et financière",
+    "chapitre": "3.1 – La dynamique de la mondialisation économique : régionalisation, gouvernance et régulations internationales"
+   },
+   "auteurs": [
+    {
+     "nom": "Bela Balassa",
+     "ouvrage": "The Theory of Economic Integration",
+     "annee": "1961",
+     "ref": "etapes-integration-balassa",
+     "cours": "2A-04-regionalisation",
+     "texte": "Balassa modélise l'**intégration régionale** comme une progression en cinq étapes, de la zone de libre-échange à l'union économique et monétaire puis à l'intégration politique. La situation actuelle de l'UE montre que le passage du marché unique à une véritable **union politique et budgétaire** n'a rien d'automatique lorsque les préférences nationales divergent. À mobiliser pour situer les blocages institutionnels européens sur l'échelle de l'intégration."
+    },
+    {
+     "nom": "Dani Rodrik",
+     "ouvrage": "The Globalization Paradox",
+     "annee": "2011",
+     "ref": "trilemme-politique-rodrik",
+     "texte": "Rodrik formule le **trilemme politique** selon lequel on ne peut combiner simultanément intégration économique profonde, souveraineté nationale et vie démocratique. Les blocages de l'UE face à l'euroscepticisme illustrent ce dilemme : sans saut fédéral démocratique, les électorats nationaux rejettent des décisions supranationales perçues comme imposées d'en haut. À mobiliser pour expliquer le retour des souverainismes en Europe."
+    }
+   ],
+   "notions": [
+    ["Intégration régionale", "Processus par lequel des États voisins réduisent leurs barrières économiques et harmonisent leurs règles ou politiques."],
+    ["Trilemme de Rodrik", "Incompatibilité entre intégration économique profonde, maintien de l'État-nation et pleine souveraineté démocratique."],
+    ["Gouvernance européenne", "Ensemble des règles et institutions (Conseil, Commission, Parlement) permettant de prendre des décisions collectives dans l'UE."],
+    ["Majorité qualifiée", "Mode de vote au Conseil de l'UE (55 % des États représentant 65 % de la population) qui évite le blocage par un veto isolé."]
+   ],
+   "sujets": [
+    "L'Union européenne peut-elle approfondir son intégration économique sans fédéralisme politique ?",
+    "La montée des souverainismes remet-elle en cause le modèle d'intégration régionale européen ?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-anglais-1",
+   "matiere": "anglais",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+   "minutes": 3,
+   "titre": "Royaume-Uni : endettement énergétique record avant une hausse de 26 % des factures",
+   "dossier": "precarite-energetique-royaume-uni",
+   "faits": "Selon The Guardian du 1er janvier 2027, l'association britannique Citizens Advice a aidé un nombre record de ménages confrontés à des impayés d'énergie en 2026 : plus de 100 000 personnes ont sollicité son aide, soit une hausse de 15,7 % sur un an et de 11 % par rapport au précédent record de 2024. Cette annonce intervient le jour même de l'entrée en vigueur du nouveau plafond tarifaire du régulateur Ofgem, qui augmente les factures d'énergie domestique de 26 % pour les foyers en tarif variable en Angleterre, au Pays de Galles et en Écosse. D'après la presse britannique, cette flambée reflète le renchérissement du gaz de gros lié au conflit en Iran, portant la facture annuelle type à plus de 2 160 livres. Citizens Advice redoute une vague de détresse chez les ménages équipés de compteurs à prépaiement, souvent les plus modestes. Pour amortir le choc hivernal, le gouvernement britannique verse à partir de lundi une aide ponctuelle de 100 livres à plus de 20 millions de foyers.",
+   "enjeux": "Cette crise illustre la persistance de la **précarité énergétique** (*fuel poverty*) et du choc du **coût de la vie** au Royaume-Uni, cinq ans après la crise gazière de 2022. En rendant l'énergie essentielle fortement sensible aux **chocs géopolitiques** sur le gaz naturel, la structure du mix britannique — encore très dépendante du gaz pour le chauffage et l'électricité — agit comme une taxe régressive sur les ménages modestes. Les **compteurs à prépaiement** accentuent cette vulnérabilité, car les foyers en difficulté risquent l'auto-coupure en plein hiver lorsque leur crédit s'épuise. Sur le plan politique et budgétaire, le versement forfaitaire de 100 livres révèle les limites des **aides ponctuelles non ciblées** : coûteuses pour les finances publiques, elles ne corrigent ni l'endettement accumulé des ménages ni la faible isolation du parc immobilier britannique.",
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/8b24427436e772250b7e4ae2b347a1bae80f49c8/286_0_2701_2162/master/2701.jpg?width=140&quality=85&auto=format&fit=max&s=ff7b2e809415488eeaf5ff29404e96f5",
+    "alt": "Maison britannique chauffée en hiver sous la hausse des factures d'énergie",
+    "credit": "The Guardian",
+    "source": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise"
+   },
+   "vo": {
+    "titre": "UK: record numbers seek energy debt help as bills jump 26%",
+    "faits": "According to The Guardian on 1 January 2027, UK charity Citizens Advice helped a record number of households struggling with energy arrears in 2026, with more than 100,000 people seeking support — up 15.7% year on year and 11% above the previous 2024 peak. The figures were released on the very day Ofgem's new energy price cap took effect, pushing domestic energy bills up by 26% for households on variable tariffs across England, Scotland and Wales. Driven by surging wholesale gas prices linked to the conflict in Iran, the increase lifts a typical annual dual-fuel bill above £2,160. Citizens Advice warned it is bracing for a surge in inquiries from low-income customers on prepayment meters. To cushion the winter blow, the UK government is rolling out a one-off £100 payment to more than 20 million households starting on Monday.",
+    "enjeux": "This crisis underscores the persistence of fuel poverty and the cost-of-living squeeze in Britain years after the 2022 gas shock. Because UK heating and power generation remain heavily exposed to international wholesale gas prices, geopolitical supply disruptions act as a regressive shock on lower-income households. Customers on prepayment meters face acute hardship, risking self-disconnection during cold winter months when arrears mount. From a fiscal perspective, the government's flat £100 energy payment exposes the limits of untargeted relief: costly for the Treasury, such one-off handouts fail to clear accumulated household debt or address the UK's poorly insulated housing stock."
+   },
+   "vocab": [
+    ["energy arrears", "des impayés d'énergie", "Thousands of families fell into energy arrears after wholesale gas prices surged."],
+    ["a price cap", "un plafond tarifaire", "The regulator raised the energy price cap by 26% for winter."],
+    ["fuel poverty", "la précarité énergétique", "Poor home insulation worsens fuel poverty across northern Britain."],
+    ["a prepayment meter", "un compteur à prépaiement", "Low-income tenants on prepayment meters often face higher unit costs."],
+    ["to brace for", "se préparer à (un choc)", "Charities are bracing for a wave of urgent debt inquiries."],
+    ["to cushion the blow", "amortir le choc", "One-off subsidies only partly cushion the blow of inflation."]
+   ],
+   "sujets": [
+    "Are targeted subsidies preferable to universal energy bill caps during a cost-of-living crisis?",
+    "How far does energy insecurity reflect structural weaknesses in the British economy?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-anglais-2",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "minutes": 3,
+   "titre": "États-Unis : le boom des usines de médicaments amaigrissants masque la dépendance aux génériques",
+   "dossier": "reindustrialisation-pharmaceutique-us",
+   "faits": "Selon une enquête du New York Times publiée le 30 décembre 2026, le succès fulgurant des nouveaux médicaments contre l'obésité (de type GLP-1) déclenche un boom historique de construction d'usines pharmaceutiques aux États-Unis, particulièrement dans des États comme la Caroline du Nord. Les grands laboratoires investissent des milliards de dollars sur le territoire américain pour produire ces molécules brevetées à très forte marge et sécuriser leur approvisionnement. Toutefois, le quotidien souligne un contraste frappant au sein de l'industrie pharmaceutique américaine : cette réindustrialisation spectaculaire ne concerne que les traitements récents sous brevet. Les États-Unis restent en effet massivement dépendants de l'étranger, notamment de la Chine et de l'Inde, pour les principes actifs (API) et la fabrication des médicaments génériques courants. Or ces génériques bon marché représentent la grande majorité des ordonnances délivrées chaque jour aux patients américains.",
+   "enjeux": "Ce constat met en évidence les limites d'une **réindustrialisation sélective** tirée par les rentes de brevet plutôt que par la souveraineté sanitaire globale. Les laboratoires acceptent de localiser la production aux États-Unis pour les molécules **blockbusters** car leurs prix élevés absorbent aisément le coût du travail américain, tout en réduisant le risque de droits de douane. À l'inverse, la pression extrême sur les prix des **médicaments génériques** empêche leur rapatriement rentable sans aides publiques massives ou achats stratégiques fédéraux. Pour Washington, cette dualité crée une **vulnérabilité stratégique** persistante : en cas de crise géopolitique avec Pékin, les ruptures d'approvisionnement en antibiotiques ou traitements de base demeurent probables malgré l'essor des usines de pointe.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
+    "alt": "Site de production pharmaceutique aux États-Unis",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html"
+   },
+   "vo": {
+    "titre": "Weight-loss drug factory boom hides US reliance on foreign generics",
+    "faits": "According to The New York Times on 30 December 2026, surging demand for blockbuster weight-loss treatments such as GLP-1 drugs is fuelling an unprecedented wave of pharmaceutical factory construction across the United States, notably in states like North Carolina. Major drugmakers are pouring billions into domestic plants to scale up production of these high-margin, patent-protected therapies. Yet the newspaper highlights a sharp divide inside America's pharmaceutical supply chain. While brand-name innovation is driving domestic industrial investment, the United States remains overwhelmingly reliant on overseas suppliers — particularly in China — for the active ingredients used in everyday generic medicines, which account for the vast majority of prescriptions filled by American patients.",
+    "enjeux": "This divergence reveals the limits of market-driven reshoring when industrial policy relies solely on corporate profitability. Drugmakers can easily absorb higher US labour and construction costs for patented blockbusters whose pricing power guarantees steep margins, while avoiding potential tariff exposure. By contrast, razor-thin margins on generic drugs make domestic manufacturing commercially unviable without sustained federal subsidies or procurement reform. Consequently, Washington still faces a major strategic vulnerability: even as high-tech pharma plants multiply at home, supply chains for essential antibiotics and routine treatments remain exposed to geopolitical friction with Beijing."
+   },
+   "vocab": [
+    ["a blockbuster drug", "un médicament vedette à très fort chiffre d'affaires", "Patent-protected blockbuster drugs generate high margins for laboratories."],
+    ["reshoring", "la relocalisation (industrielle)", "Tariff threats accelerated reshoring in advanced manufacturing sectors."],
+    ["generic medicines", "les médicaments génériques", "Generic medicines represent most prescriptions but yield slim profits."],
+    ["active ingredients", "les principes actifs", "Western hospitals still depend on Asia for pharmaceutical active ingredients."],
+    ["pricing power", "le pouvoir de fixation des prix", "Strong pricing power allows firms to absorb higher domestic wages."],
+    ["a supply-chain vulnerability", "une vulnérabilité d'approvisionnement", "Overreliance on a single exporter creates a major supply-chain vulnerability."]
+   ],
+   "sujets": [
+    "Can market incentives alone restore America's industrial sovereignty in strategic sectors?",
+    "Does the pharmaceutical boom mask deeper structural weaknesses in US manufacturing?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-anglais-3",
+   "matiere": "anglais",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+   "minutes": 3,
+   "titre": "Royaume-Uni : l'interdiction générationnelle du tabac entre en vigueur ce 1er janvier",
+   "dossier": "interdiction-tabac-generationnelle-uk",
+   "faits": "Le 1er janvier 2027, une loi britannique historique interdit définitivement la vente de cigarettes et de tabac à toute personne née à partir du 1er janvier 2009. Concrètement, les jeunes atteignant 18 ans à partir de ce vendredi ne pourront jamais acheter légalement de tabac au Royaume-Uni, afin de bâtir progressivement une « génération sans tabac ». Selon le gouvernement, cette mesure permettra d'éviter des centaines de milliers d'accidents vasculaires cérébraux, de cancers du poumon et de décès liés au tabagisme d'ici la fin du siècle, tout en allégeant la pression sur le système public de santé (NHS). Le texte ne s'applique toutefois pas aux cigarettes électroniques (vapes) et suscite un débat animé parmi les lycéens et les responsables politiques. Les défenseurs saluent une avancée majeure de santé publique, tandis que ses détracteurs dénoncent une législation illibérale et difficile à faire respecter dans les commerces.",
+   "enjeux": "Cette réforme relance un débat philosophique et politique classique au Royaume-Uni entre **paternalisme étatique** (hérité du *nanny state*) et **liberté individuelle**. Les partisans de l'interdiction font valoir que le tabagisme crée d'importantes **externalités négatives** collectives : le coût médical du tabac pèse directement sur le **NHS**, financé par l'impôt et déjà sous forte tension budgétaire. À l'inverse, l'aile libérale critique une rupture d'égalité devant la loi entre adultes — un citoyen de 43 ans ne pouvant acheter ce qui reste légal pour son aîné de 44 ans — et redoute le développement d'un **marché noir**. L'exclusion du vapotage révèle enfin la difficulté pour le législateur de réguler des comportements addictifs en pleine mutation technologique.",
+   "image": {
+    "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
+    "alt": "Paquets de cigarettes et débat sur l'interdiction du tabac au Royaume-Uni",
+    "credit": "BBC News",
+    "source": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+   },
+   "vo": {
+    "titre": "UK's generational smoking ban comes into force on 1 January",
+    "faits": "On 1 January 2027, a landmark British law prohibiting the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 officially took effect. Under the legislation, teenagers turning 18 from Friday onwards will never be able to buy tobacco legally in the United Kingdom, as part of a long-term plan to create a smoke-free generation. Ministers estimate the measure will prevent hundreds of thousands of strokes, lung cancers and smoking-related deaths by the end of the century while easing pressure on the National Health Service. However, the ban does not cover vapes, and it has sparked sharp disagreement even among sixth-form students. Supporters hail a bold public health milestone, whereas critics condemn the law as illiberal and warn that retail enforcement will prove challenging.",
+    "enjeux": "The reform revives Britain's longstanding ideological clash between public health interventionism and individual liberty, often framed around accusations of a 'nanny state'. Proponents argue that tobacco imposes severe collective externalities on a taxpayer-funded NHS already stretched to its limits. Conversely, libertarians object to creating a permanent legal divide among consenting adults, warning that prohibition could fuel an illicit black market for cigarettes. Meanwhile, leaving e-cigarettes outside the ban illustrates how hard it is for regulators to keep pace with shifting patterns of youth addiction."
+   },
+   "vocab": [
+    ["a landmark law", "une loi historique / phare", "Parliament passed a landmark law restricting tobacco sales to young adults."],
+    ["a smoke-free generation", "une génération sans tabac", "Health campaigners welcomed the goal of building a smoke-free generation."],
+    ["nanny state", "État nounou / paternalisme d'État", "Critics accused the government of nanny-state interference in private choices."],
+    ["to ease pressure on", "alléger la pression sur", "Preventive healthcare helps ease pressure on overcrowded hospitals."],
+    ["illiberal", "illibéral / liberticide", "Opponents dismissed the generational ban as arbitrary and illiberal."],
+    ["enforcement", "l'application (de la loi)", "Shopkeepers warned that enforcement at the till will require strict ID checks."]
+   ],
+   "sujets": [
+    "Does protecting public health justify restricting the personal freedoms of future adults?",
+    "Where should the line be drawn between state intervention and individual responsibility in Britain?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-anglais-4",
+   "matiere": "anglais",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+   "minutes": 3,
+   "titre": "États-Unis : l'essor des agents d'IA grand public pose la question de la responsabilité financière",
+   "dossier": "agents-ia-responsabilite-etats-unis",
+   "faits": "Dans un bilan publié le 31 décembre 2026, la radio publique américaine NPR analyse le tournant qu'a constitué 2026 avec la généralisation des « agents d'IA » autonomes destinés au grand public. Les géants technologiques américains — Meta avec Muse, OpenAI avec Dots, Google, xAI et Apple avec une version refondue de Siri — ont lancé des assistants capables d'exécuter seuls des tâches concrètes en arrière-plan, comme trier des courriels, résilier des abonnements ou commander des courses en ligne. L'agent Muse de Meta a même dominé les téléchargements sur l'App Store à l'automne 2026. Mais cette délégation s'accompagne de nouveaux risques majeurs pour les utilisateurs américains. Parce que ces agents exigent un accès direct aux identifiants, messageries et données personnelles, plusieurs institutions financières ont prévenu leurs clients qu'ils resteraient financièrement responsables des achats erronés ou frauduleux réalisés par leurs propres bots.",
+   "enjeux": "Cette mutation marque le passage d'une intelligence artificielle conversationnelle à une **IA agentique** dotée d'un pouvoir d'exécution économique directe. Sur le plan du marché numérique, elle illustre l'intensification de la concurrence entre plateformes américaines pour capter l'interface unique du consommateur et verrouiller leurs **écosystèmes**. Toutefois, la question de la **responsabilité juridique et financière** devient critique : en transférant le risque d'erreur algorithmique sur le particulier, les banques et éditeurs créent une nouvelle **asymétrie** entre plateformes et usagers. Ce vide réglementaire aux États-Unis alimente le débat sur la **protection des données personnelles** et la nécessité d'un cadre fédéral face à des outils autonomes susceptibles de manipuler des moyens de paiement.",
+   "image": {
+    "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x3548+0+329/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg",
+    "alt": "Mark Zuckerberg présentant des outils d'intelligence artificielle sur scène en Californie",
+    "credit": "NPR",
+    "source": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
+   },
+   "vo": {
+    "titre": "US: rise of consumer AI agents raises tough liability and privacy questions",
+    "faits": "In a year-end review published on 31 December 2026, NPR examines how 2026 marked the mainstream arrival of autonomous consumer-facing AI agents in the United States. Tech giants including Meta with Muse, OpenAI with Dots, Google, xAI and Apple via an upgraded Siri rolled out digital assistants designed to execute real-world tasks independently in the background, from cancelling unused subscriptions to ordering groceries. Meta's Muse even climbed to the top of Apple's App Store rankings in the autumn. Yet this convenience carries steep trade-offs for consumers. Because autonomous agents require broad access to login credentials, emails and calendars, major financial institutions began warning customers that they would be held liable for unauthorised or mistaken purchases made by their bots.",
+    "enjeux": "The shift signals a transition from passive chatbots to 'agentic AI' capable of acting directly on consumer markets. Commercially, major Silicon Valley firms are racing to control the primary digital interface and lock users deeper into proprietary ecosystems. Yet shifting financial liability for algorithmic mistakes onto ordinary customers exposes a glaring regulatory gap in consumer protection and data privacy. Without clear federal rules on digital delegation and banking authentication, autonomous agents risk amplifying fraud and eroding public trust in automated commerce."
+   },
+   "vocab": [
+    ["to act autonomously", "agir de manière autonome", "Software agents can now act autonomously to book travel or manage bills."],
+    ["a trade-off", "un compromis / un arbitrage", "Consumers face a sharp trade-off between digital convenience and privacy."],
+    ["to be on the hook for", "être tenu responsable financièrement de", "Banks warned clients they would be on the hook for bot errors."],
+    ["login credentials", "les identifiants de connexion", "Sharing login credentials with third-party apps raises serious security risks."],
+    ["a regulatory gap", "un vide réglementaire", "Rapid advances in AI agents have exposed a widening regulatory gap."],
+    ["data privacy", "la confidentialité des données", "Lawmakers are debating stricter federal safeguards for consumer data privacy."]
+   ],
+   "sujets": [
+    "Should tech companies or consumers bear financial liability when autonomous AI agents make costly mistakes?",
+    "Is the United States regulating artificial intelligence too lightly compared with Europe?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-anglais-5",
+   "matiere": "anglais",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+   "minutes": 3,
+   "titre": "États-Unis : la Californie rejoint le programme fédéral de chèques scolaires",
+   "dossier": "cheques-scolarite-californie-newsom",
+   "faits": "Selon The New York Times du 31 décembre 2026, le gouverneur démocrate sortant de Californie, Gavin Newsom, a choisi d'inscrire son État dans le programme fédéral de « choix scolaire » (school choice) promu par l'administration Trump. Ce mécanisme de crédit d'impôt fédéral permet à des familles d'utiliser des fonds issus de l'impôt pour financer la scolarité dans des établissements privés ou d'autres options éducatives hors du secteur public. La Californie rejoint ainsi près de quarante États américains déjà engagés dans le dispositif. La décision de Newsom provoque de vives divisions au sein du Parti démocrate et suscite l'inquiétude des syndicats d'enseignants, traditionnellement opposés au détournement d'argent public vers l'enseignement privé. À l'inverse, plusieurs autres gouverneurs démocrates ont eux aussi adhéré au programme afin de ne pas priver les contribuables de leurs États de fonds fédéraux déjà votés.",
+   "enjeux": "Ce ralliement inattendu illustre la victoire idéologique et budgétaire de la droite américaine sur le terrain des **chèques scolaires** (*school vouchers*) et de la **concurrence éducative**. Historiquement défendue par Milton Friedman dès les années 1950 pour stimuler la qualité des écoles par le choix des familles, cette approche est vivement contestée par la gauche et les syndicats, qui y voient un facteur de **ségrégation scolaire** et d'assèchement des budgets de l'école publique. Pour un gouverneur démocrate comme Newsom, souvent pressenti pour des ambitions présidentielles, le choix révèle un dilemme politique pragmatique : refuser le programme reviendrait à laisser l'impôt de ses électeurs financer les écoles privées d'autres États. L'épisode témoigne ainsi de l'influence durable du **fédéralisme fiscal** sur les politiques sociales américaines.",
+   "image": {
+    "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
+    "alt": "Gavin Newsom, gouverneur de Californie",
+    "credit": "The New York Times",
+    "source": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
+   },
+   "vo": {
+    "titre": "California joins federal school choice programme, dividing US Democrats",
+    "faits": "According to The New York Times on 31 December 2026, California Governor Gavin Newsom has opted his state into the federal school choice programme championed by the Trump administration. Created through federal tax credits for scholarship donations, the scheme enables families to direct taxpayer-backed funds toward private school tuition and alternative educational expenses. By signing up, California joins nearly forty states participating in the initiative. The move has exposed deep rifts within the Democratic Party, drawing sharp criticism from teachers' unions and public education advocates who oppose channelling public resources into private institutions. Several other Democratic governors have nonetheless joined the programme rather than see their states' residents miss out on federal tax incentives.",
+    "enjeux": "Newsom's decision highlights the growing institutional reach of school voucher policies across the United States, decades after conservative economists first advocated market competition in education. Opponents warn that subsidising private tuition drains vital funding from neighbourhood public schools and deepens socioeconomic segregation. Yet the episode also underscores the leverage of federal fiscal incentives: even progressive governors face political pressure not to leave federal dollars on the table for rival states. More broadly, the rift reflects a strategic debate within the Democratic Party over how to address parental dissatisfaction with public schooling without alienating core labour allies."
+   },
+   "vocab": [
+    ["school vouchers", "les chèques scolaires", "Conservatives have long promoted school vouchers to expand parental choice."],
+    ["a tax credit", "un crédit d'impôt", "Donations to private scholarship funds qualify for a federal tax credit."],
+    ["to opt into", "adhérer à / choisir de rejoindre", "Nearly forty states chose to opt into the national scheme."],
+    ["to drain funding from", "ponctionner les financements de", "Critics fear voucher programmes will drain funding from public schools."],
+    ["teachers' unions", "les syndicats d'enseignants", "Teachers' unions remain staunchly opposed to subsidising private tuition."],
+    ["a party rift", "une fracture au sein d'un parti", "The governor's decision opened a sharp rift among state Democrats."]
+   ],
+   "sujets": [
+    "Does expanding 'school choice' improve educational outcomes or deepen inequality in the United States?",
+    "Why is public education funding such a divisive issue in American federalism?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-espagnol-1",
+   "matiere": "espagnol",
+   "source": "Cinco Días (El País)",
+   "url": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
+   "minutes": 3,
+   "titre": "Espagne : la saturation du réseau électrique freine l'industrie et les centres de données",
+   "dossier": "saturation-reseau-electrique-espagne",
+   "faits": "Dans une analyse publiée le 1er janvier 2027 par Cinco Días (El País), le journal alerte sur un goulot d'étranglement critique pour la croissance espagnole : l'engorgement des réseaux de transport et de distribution d'électricité. Alors que l'Espagne produit désormais une énergie abondante grâce aux renouvelables, les raccordements font défaut pour les nouveaux projets industriels, les centres de données et les promoteurs immobiliers. Selon les données de Red Eléctrica citées par l'article, 11 gigawatts de demande pourtant déjà autorisés sur le réseau de transport n'étaient toujours pas en service en octobre, et à peine plus d'un tiers des nœuds pouvait accueillir de nouvelles consommations. Du côté de la distribution, le bilan préliminaire de l'association patronale Aelec montre que sur environ 40 gigawatts de demandes de connexion déposées en 2025, seuls 12 % avaient été accordés, tandis que 22 % restaient en attente.",
+   "enjeux": "Cette situation révèle un paradoxe majeur du modèle énergétique espagnol : l'Espagne dispose d'un **avantage compétitif** sur le coût de production électrique renouvelable, mais ne parvient pas à le transformer pleinement en **réindustrialisation** faute d'**infrastructures de réseau** adaptées. La congestion des nœuds électriques retarde l'électrification des usines et menace l'implantation de **centres de données** gourmands en puissance, pourtant présentés comme un moteur d'attractivité du pays. L'enjeu est désormais réglementaire et financier : accélérer les investissements dans les lignes et postes électriques exige de lever les plafonds d'investissement fixés aux opérateurs sans faire exploser la facture finale des consommateurs ni retarder l'accès au logement neuf.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/LF2MSENGLZMEHBHS4Z5OADZKPY.jpg?auth=50650604d07a6a38e3d777c2d1a3801f7c355c5210f642d44a2b2134f67c78c2",
+    "alt": "Pylônes et réseau électrique à haute tension en Espagne",
+    "credit": "Cinco Días / El País",
+    "source": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html"
+   },
+   "vo": {
+    "titre": "España: el cuello de botella de la red eléctrica frena a la industria y los centros de datos",
+    "faits": "En un análisis publicado el 1 de enero de 2027 en Cinco Días (El País), se advierte de que el principal freno para la economía española ya no es la generación de electricidad, sino la saturación de sus redes de transporte y distribución. Pese a contar con energía renovable abundante, fábricas, centros de datos y promociones de viviendas no logran conectarse al sistema. Según cifras de Red Eléctrica recogidas en el artículo, en octubre había 11 gigavatios de demanda con acceso concedido a la red de transporte que seguían sin entrar en servicio, y poco más de un tercio de sus nudos admitía nuevo consumo. En la red de distribución, el balance preliminar de la patronal Aelec indica que, de unos 40 gigavatios solicitados en 2025, apenas se concedió el 12 % y otro 22 % permanecía en trámite.",
+    "enjeux": "Esta congestión pone de relieve una paradoja clave del modelo energético español: España goza de una ventaja competitiva en costes de generación limpia, pero corre el riesgo de desaprovecharla por falta de infraestructuras de conexión. El bloqueo de la red retrasa la descarbonización industrial y frena la llegada de inversiones tecnológicas estratégicas, como los centros de datos vinculados a la inteligencia artificial. El reto para las autoridades consiste en agilizar los permisos y ampliar los límites de inversión en redes sin encarecer en exceso el recibo eléctrico de hogares y empresas."
+   },
+   "vocab": [
+    ["un cuello de botella", "un goulot d'étranglement", "La falta de infraestructuras crea un cuello de botella para las exportaciones."],
+    ["la red de distribución", "le réseau de distribution", "Hay que modernizar la red de distribución para integrar la energía solar."],
+    ["un centro de datos", "un centre de données", "Los nuevos centros de datos demandan una potencia eléctrica constante."],
+    ["estar en trámite", "être en cours d'instruction", "Miles de solicitudes de conexión siguen en trámite desde el año pasado."],
+    ["el acceso concedido", "l'accès accordé", "Muchas plantas tienen el acceso concedido pero esperan la obra final."],
+    ["la ventaja competitiva", "l'avantage compétitif", "La electricidad barata representa una ventaja competitiva para la industria nacional."]
+   ],
+   "sujets": [
+    "¿Bastan las energías renovables para asegurar la reindustrialización de España?",
+    "¿Qué papel deben desempeñar las infraestructuras públicas en la transición energética?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-espagnol-2",
+   "matiere": "espagnol",
+   "source": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/",
+   "minutes": 3,
+   "titre": "Argentine : le « Superniño » met les infrastructures et l'économie sous tension",
+   "dossier": "supernino-infrastructures-argentine",
+   "faits": "Selon La Nación du 1er janvier 2027, le phénomène climatique El Niño — qualifié par l'Organisation météorologique mondiale (OMM) d'épisode le plus intense depuis 1950 et annoncé jusqu'en mai — commence à frapper l'économie argentine bien au-delà du secteur agricole. Les précipitations extrêmes et inondations attendues dans le Litoral, la Mésopotamie et la région pampéenne perturbent la logistique industrielle, retardent les chantiers de construction et endommagent les infrastructures urbaines. Le journal souligne que ce choc survient alors que l'État fédéral a fortement réduit ses dépenses d'équipement : entre janvier et novembre, l'investissement réel direct a chuté de 20,9 % sur un an et les transferts de capital aux provinces ont reculé de 45,6 % en termes réels. Des provinces comme Buenos Aires, Santa Fe et Córdoba ont dû constituer des fonds d'urgence, tandis que le réseau électrique et la gestion des barrages hydroélectriques subissent de fortes contraintes.",
+   "enjeux": "L'épisode met en lumière la vulnérabilité macroéconomique de l'Argentine face aux **chocs climatiques**, aggravée par un **déficit structurel d'infrastructures**. L'ajustement budgétaire mené pour rétablir l'équilibre des comptes publics a comprimé l'**investissement public** en travaux de prévention et de transport électrique, reportant la charge financière des réparations d'urgence sur les budgets provinciaux. Pour l'économie argentine, ces perturbations alourdissent les coûts logistiques de l'industrie et menacent les recettes d'agro-exportation essentielles aux réserves de change, même si le remplissage des retenues hydroélectriques pourrait abaisser le coût moyen de l'électricité et réduire les importations d'énergie au cours de l'année 2027.",
+   "image": {
+    "url": "https://www.lanacion.com.ar/resizer/v2/PYBF6XF47RDK5H6AFDXHAWBLDY.jpg?auth=a3de07aa5286beec53a25f6263f9e757d66cdcb404ec9fdbb4dd071966818eb0&width=1200&height=800&quality=70&smart=true",
+    "alt": "Zone inondée dans le littoral argentin touchée par El Niño",
+    "credit": "LA NACION",
+    "source": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/"
+   },
+   "vo": {
+    "titre": "Argentina: el 'Superniño' ya golpea a la infraestructura y la actividad más allá del campo",
+    "faits": "Según informó La Nación el 1 de enero de 2027, el fenómeno de El Niño —considerado por la Organización Meteorológica Mundial como el episodio más intenso desde 1950 y previsto hasta mayo— ya afecta a la economía argentina más allá del sector agropecuario. Las lluvias extremas en el Litoral, la Mesopotamia y parte de la región pampeana complican la logística industrial, paralizan obras de construcción y dañan la infraestructura urbana. El diario señala que este choque climático coincide con un fuerte recorte de la obra pública nacional: entre enero y noviembre, la inversión real directa cayó un 20,9 % interanual y las transferencias de capital a las provincias se redujeron un 45,6 % en términos reales. Distritos como Buenos Aires, Santa Fe y Córdoba debieron crear fondos específicos de emergencia, mientras el sistema eléctrico afronta graves tensiones operativas.",
+    "enjeux": "Esta crisis ilustra la fragilidad de la economía argentina frente a los choques climáticos extremos, agravada por un déficit estructural de infraestructuras. El ajuste fiscal aplicado por el Gobierno central ha recortado la inversión preventiva, trasladando buena parte del coste de las emergencias a las haciendas provinciales. Aunque un mayor caudal en las represas hidroeléctricas podría abaratar la generación eléctrica en 2027 y reducir las importaciones energéticas, los daños logísticos y urbanos amenazan con frenar la recuperación industrial."
+   },
+   "vocab": [
+    ["la inversión real directa", "l'investissement réel direct", "El recorte fiscal redujo drásticamente la inversión real directa del Estado."],
+    ["las transferencias de capital", "les transferts de capitaux", "Las provincias dependen de las transferencias de capital para financiar obras."],
+    ["un anegamiento", "une inondation / submersion", "Los anegamientos en las rutas encarecen el transporte de mercancías."],
+    ["la obra pública", "les travaux publics", "La paralización de la obra pública afecta al empleo en la construcción."],
+    ["el suministro eléctrico", "l'approvisionnement électrique", "Las tormentas intensas provocaron cortes del suministro eléctrico en varias ciudades."],
+    ["un fondo de emergencia", "un fonds d'urgence", "El gobernador anunció un fondo de emergencia para asistir a los municipios."]
+   ],
+   "sujets": [
+    "¿Es compatible el ajuste fiscal con la adaptación de América Latina al cambio climático?",
+    "¿Hasta qué punto la falta de infraestructuras limita el desarrollo económico argentino?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-espagnol-3",
+   "matiere": "espagnol",
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html",
+   "minutes": 3,
+   "titre": "Espagne : logement et énergie grignotent les hausses de revenus au 1er janvier 2027",
+   "dossier": "pouvoir-achat-inflation-espagne-2027",
+   "faits": "Le 1er janvier 2027, La Vanguardia dresse le bilan des prix et revenus qui évoluent en Espagne avec la nouvelle année. Si l'inflation s'est modérée à 3,5 % en décembre selon l'INE et devrait tourner autour de 3 % à 3,2 % en 2027 d'après Funcas et la Banque d'Espagne, la hausse des dépenses contraintes pèse sur les ménages. CaixaBank Research anticipe une progression de 7,2 % des prix immobiliers à l'achat et Fotocasa près de 8 % sur les loyers, tandis que le tarif réglementé du gaz (TUR) grimpe de 10,3 % à 11,5 %, les télécoms d'environ 3 % et les péages autoroutiers de plus de 4,5 %. De plus, la remise sur l'essence recule de 20 à 15 centimes par litre en janvier. En face, les pensions contributives augmentent de 3,5 % (et les minimales d'environ 8,8 %), les salaires des fonctionnaires de 4,5 % et le salaire minimum (SMI) de 5,3 %, à 1 286 euros bruts sur 14 mois.",
+   "enjeux": "Ce panorama met en évidence le décalage entre le ralentissement statistique de l'**inflation** et le ressenti réel du **pouvoir d'achat** dans les foyers espagnols. La flambée persistante du **logement** — à l'achat comme à la location — ainsi que le renchérissement de l'énergie et des services de base absorbent une grande part des revalorisations du **SMI** et des retraites. Par ailleurs, la hausse de l'Euribor à 3,33 % fin décembre alourdit les mensualités des emprunteurs à taux variable, reflétant le resserrement monétaire de la BCE. La suppression progressive des aides du bouclier anti-inflation pose ainsi un défi social majeur au prochain gouvernement espagnol.",
+   "image": {
+    "url": "https://www.lavanguardia.com/files/image_1920_1080/uploads/2026/12/31/6b367d0bbbc22.jpeg",
+    "alt": "Caddie et achats alimentaires illustrant le coût de la vie en Espagne en 2027",
+    "credit": "La Vanguardia",
+    "source": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
+   },
+   "vo": {
+    "titre": "España: vivienda, gas y peajes absorben las mejoras salariales en 2027",
+    "faits": "El 1 de enero de 2027, La Vanguardia repasa los precios y las rentas que cambian en España con el inicio del año. Aunque el IPC adelantado de diciembre se moderó al 3,5 % y el Banco de España prevé una media del 3,2 % en 2027, el encarecimiento de los gastos básicos marca la cuesta de enero. CaixaBank Research calcula un alza del 7,2 % en la compraventa de vivienda y Fotocasa augura subidas cercanas al 8 % en los alquileres, mientras la tarifa regulada del gas (TUR) sube entre un 10,3 % y un 11,5 %, la telefonía en torno al 3 % y los peajes estatales entre un 4,54 % y un 5,67 %. Además, el descuento fiscal a la gasolina baja de 20 a 15 céntimos por litro en enero. Como contrapartida, las pensiones contributivas suben un 3,5 %, las mínimas cerca de un 8,8 %, los sueldos públicos un 4,5 % y el salario mínimo (SMI) un 5,3 %, hasta 1.286 euros brutos en 14 pagas.",
+    "enjeux": "Este balance muestra la brecha entre la desaceleración estadística de la inflación y la presión real sobre el poder adquisitivo de las familias españolas. El fuerte encarecimiento de la vivienda y de los suministros básicos amenaza con neutralizar las subidas del SMI y de las pensiones. A ello se suma el repunte del euríbor hasta el 3,33 %, que encarece las hipotecas variables tras el endurecimiento monetario del BCE. La retirada gradual del escudo social obligará al nuevo Ejecutivo a arbitrar entre consolidación fiscal y protección de los hogares vulnerables."
+   },
+   "vocab": [
+    ["la cuesta de enero", "la période financière difficile de janvier", "Tras las fiestas navideñas, muchas familias temen la cuesta de enero."],
+    ["el poder adquisitivo", "le pouvoir d'achat", "La subida de los alquileres reduce el poder adquisitivo de los jóvenes."],
+    ["la revalorización", "la revalorisation", "La revalorización de las pensiones sigue la evolución anual de los precios."],
+    ["el salario mínimo interprofesional", "le salaire minimum interprofessionnel", "El salario mínimo interprofesional alcanza los 1.286 euros brutos en catorce pagas."],
+    ["la hipoteca variable", "le prêt immobilier à taux variable", "Quienes tienen una hipoteca variable notan rápidamente los cambios del euríbor."],
+    ["el escudo social", "le bouclier social", "El debate político gira en torno al mantenimiento del escudo social."]
+   ],
+   "sujets": [
+    "¿Bastan las subidas del salario mínimo y de las pensiones para proteger el poder adquisitivo en España?",
+    "¿Por qué el acceso a la vivienda se ha convertido en el principal problema social de España?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-espagnol-4",
+   "matiere": "espagnol",
+   "source": "El País",
+   "url": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
+   "minutes": 3,
+   "titre": "Venezuela : bilan de 2026, une transition bloquée sous tutelle américaine",
+   "dossier": "transition-venezuela-apres-maduro",
+   "faits": "Dans une chronique publiée le 1er janvier 2027 par El País, la journaliste vénézuélienne Luz Mely Reyes dresse le bilan d'une année 2026 qualifiée de « année-chien » tant les bouleversements y ont été concentrés. L'année s'était ouverte par l'opération militaire américaine ayant conduit à la capture du président Nicolás Maduro. Pourtant, douze mois plus tard, l'appareil chaviste conserve les rênes du pouvoir à Caracas, désormais placé sous la tutelle politique et stratégique directe de Washington. L'autrice souligne que le régime a abandonné sa rhétorique anti-impérialiste pour suivre les orientations dictées par les États-Unis, mais sans engager de démocratisation réelle. Sur le terrain, la population n'a constaté ni restauration de l'État de droit ni redressement économique tangible, prolongeant l'incertitude sur l'avenir du pays.",
+   "enjeux": "Cette situation illustre les limites d'une **ingérence extérieure** visant un changement de sommet sans transformation des **institutions**. En privilégiant un arrangement pragmatique avec une partie de l'appareil en place plutôt qu'une transition démocratique complète, la politique américaine a stabilisé ses intérêts géopolitiques immédiats au détriment des libertés publiques au Venezuela. Sur le plan régional, ce précédent ravive les fractures en **Amérique latine** autour de la souveraineté nationale et de la doctrine d'intervention des États-Unis, déjà relancée par les tensions récentes à Cuba. Enfin, l'absence de reprise économique durable risque de maintenir la pression migratoire vénézuélienne sur les pays voisins et vers l'Amérique du Nord.",
+   "image": {
+    "url": "https://imagenes.elpais.com/resizer/v2/TCLM2CFXGFEX7MPTELQ46SHFDE.JPG?auth=29089609c819116482941bc44e584dd741ed7a60b4463626fc83d24de3b56f9b",
+    "alt": "Scène urbaine à Caracas au Venezuela en 2026",
+    "credit": "El País",
+    "source": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html"
+   },
+   "vo": {
+    "titre": "Venezuela: el balance de un año de transición incierta bajo tutela de Washington",
+    "faits": "En una columna publicada el 1 de enero de 2027 en El País, la periodista Luz Mely Reyes hace balance de un 2026 marcado por acontecimientos vertiginosos en Venezuela. El año comenzó con la captura de Nicolás Maduro tras una operación estadounidense que parecía abrir un nuevo ciclo histórico. Sin embargo, doce meses después, el aparato chavista sigue controlando el poder institucional en Caracas, aunque bajo una estrecha tutela política de Washington. Según el análisis, el oficialismo abandonó su tradicional discurso antiimperialista para acatar las directrices estadounidenses, pero sin abrir paso a elecciones libres ni a garantías democráticas. Para la sociedad venezolana, esta transición bloqueada no ha traído ni libertades políticas ni alivio en las condiciones económicas cotidianas.",
+    "enjeux": "El caso venezolano muestra las contradicciones de una tutela externa que prioriza la estabilidad geopolítica sobre la democratización profunda. Al pactar de hecho con sectores del aparato estatal vigente, Washington ha redefinido las reglas del poder en Caracas sin desmontar el sistema institucional heredado. En el plano regional, este precedente reaviva el debate latinoamericano sobre la soberanía nacional y el retorno del intervencionismo estadounidense en el continente. Asimismo, la falta de recuperación económica prolonga la vulnerabilidad social y mantiene latente la crisis migratoria regional."
+   },
+   "vocab": [
+    ["bajo tutela", "sous tutelle", "La transición política se desarrolla bajo tutela diplomática de potencias extranjeras."],
+    ["el aparato estatal", "l'appareil d'État", "Pese a los cambios en la cúpula, el aparato estatal sigue intacto."],
+    ["el Estado de derecho", "l'État de droit", "Sin independencia judicial es imposible reconstruir el Estado de derecho."],
+    ["el alivio económico", "le soulagement économique", "Las familias siguen esperando un alivio económico tras años de crisis."],
+    ["el oficialismo", "le camp au pouvoir / régime", "El oficialismo modificó su retórica para evitar nuevas sanciones."],
+    ["la soberanía nacional", "la souveraineté nationale", "Varios países latinoamericanos invocaron el principio de soberanía nacional."]
+   ],
+   "sujets": [
+    "¿Puede una tutela extranjera garantizar una transición democrática duradera en América Latina?",
+    "¿Qué lecciones deja la crisis venezolana para la estabilidad geopolítica del continente americano?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-espagnol-5",
+   "matiere": "espagnol",
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html",
+   "minutes": 3,
+   "titre": "Espagne–Maroc : la crise migratoire de Ceuta révèle la vulnérabilité de la frontière sud",
+   "dossier": "ceuta-gestion-migratoire-espagne-maroc",
+   "faits": "Dans un bilan publié le 31 décembre 2026, El Mundo revient sur les répercussions politiques, sécuritaires et judiciaires de la crise migratoire survenue à Ceuta depuis l'assaut massif de sa frontière le 30 juillet 2026. Cinq mois après ces entrées de migrants maghrébins et subsahariens, les autorités espagnoles ont entamé les transferts vers la péninsule des demandeurs ayant obtenu la protection internationale. Le quotidien met en cause la lenteur initiale de Madrid pendant l'été, avant que le ministre de l'Intérieur Fernando Grande-Marlaska ne déclare l'enclave saturée en août. Parallèlement, une enquête de l'Audience nationale examine d'éventuelles responsabilités administratives, tandis que les services de renseignement rappellent que Rabat utilise sa position de pays de transit comme un levier diplomatique de « pouvoir doux », parfois coercitif, envers l'Espagne et l'Union européenne.",
+   "enjeux": "Cette affaire souligne la double fragilité de la politique migratoire espagnole et européenne à la **frontière sud de l'UE**. Sur le plan géopolitique, la dépendance de Madrid et de Bruxelles à la coopération policière du **Maroc** transforme la gestion des flux migratoires en instrument de pression diplomatique sur des dossiers sensibles comme le Sahara occidental ou les accords financiers européens. Sur le plan intérieur, la crise de Ceuta a accentué la polarisation autour de l'**immigration** et de la **sécurité**, thème central dans la recomposition politique espagnole. L'épisode pose enfin la question de la solidarité territoriale entre les enclaves frontalières (Ceuta, Melilla, Canaries) et le reste de l'Espagne et de l'Europe.",
+   "image": {
+    "url": "https://e01-phantom-elmundo.uecdn.es/37877e08ef382a10e162076805067203/crop/162x0/2616x1636/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/30/17986565655352.jpg",
+    "alt": "Frontière de Ceuta lors des tensions migratoires entre l'Espagne et le Maroc",
+    "credit": "El Mundo",
+    "source": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html"
+   },
+   "vo": {
+    "titre": "España–Marruecos: la crisis de Ceuta evidencia la fragilidad de la frontera sur europea",
+    "faits": "En un balance publicado el 31 de diciembre de 2026, El Mundo analiza las consecuencias políticas, jurídicas y diplomáticas de la crisis migratoria desatada en Ceuta tras el asalto masivo a su frontera el pasado 30 de julio. Casi cinco meses después, el Gobierno ha comenzado los traslados a la Península de los migrantes a los que se ha concedido protección internacional conforme a la ley española. El diario critica la falta de reacción inicial de Madrid durante las primeras semanas de saturación de la ciudad autónoma, hasta la intervención de Interior a mediados de agosto. Mientras la Audiencia Nacional investiga la gestión del episodio, informes policiales y de inteligencia subrayan que Rabat continúa utilizando el control de los flujos migratorios como un instrumento de presión política frente a España y la Unión Europea.",
+    "enjeux": "El episodio de Ceuta pone de manifiesto la vulnerabilidad geopolítica de la frontera sur de la Unión Europea en el norte de África. La dependencia operativa de Madrid y Bruselas respecto a la cooperación fronteriza de Marruecos otorga a Rabat una notable capacidad de presión diplomática, pese a las partidas económicas europeas destinadas al control migratorio. En el plano interno, la gestión de los enclaves de Ceuta y Melilla y el reparto de solicitantes de asilo alimentan el debate sobre seguridad, solidaridad territorial y reforma del sistema europeo de asilo."
+   },
+   "vocab": [
+    ["la frontera sur", "la frontière sud", "La vigilancia de la frontera sur exige una estrecha cooperación europea."],
+    ["el traslado a la Península", "le transfert vers la Péninsule", "El Gobierno organizó el traslado a la Península de cientos de solicitantes."],
+    ["la protección internacional", "la protección internationale", "Solo los refugiados acreditados obtienen el estatuto de protección internacional."],
+    ["un país de tránsito", "un pays de transit", "Marruecos actúa como país de tránsito para las rutas migratorias hacia Europa."],
+    ["la presión diplomática", "la pression diplomatique", "El control fronterizo se convierte a menudo en una herramienta de presión diplomática."],
+    ["la ciudad autónoma", "la ville autonome", "Los servicios sociales de la ciudad autónoma reclamaron apoyo urgente al Estado."]
+   ],
+   "sujets": [
+    "¿Depende en exceso la política migratoria europea de la cooperación con países vecinos como Marruecos?",
+    "¿Cómo conciliar el control de las fronteras exteriores de España con el respeto al derecho de asilo?"
+   ],
+   "anki": []
+  },
+  {
+   "id": "2027-01-01-espagnol-c1",
+   "matiere": "espagnol",
+   "culture": true,
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/cine/salas-cine-resucitan-aumentan-asistencia-31-empujadas-exito-bola-negra_1_13767968.html",
+   "minutes": 3,
+   "titre": "Cinéma : le triomphe de « La bola negra » relance les salles espagnoles en 2026 (+31 %)",
+   "dossier": "cinema-espagnol-la-bola-negra",
+   "faits": "D'après les données provisoires de Rentrak publiées par elDiario.es le 31 décembre 2026, les cinémas espagnols ont enregistré 85,5 millions de spectateurs et 613 millions d'euros de recettes en 2026, soit une hausse de fréquentation de 31 % par rapport à 2025 et le meilleur niveau depuis six ans (presque au niveau des 615 millions d'euros de 2019). Ce rebond historique a porté la part de marché du cinéma espagnol à 23,3 %, un sommet inédit depuis 2014 hors année pandémique 2020. Le moteur de ce succès est le film « La bola negra », réalisé par Javier Calvo et Javier Ambrossi (« Los Javis ») à partir d'un projet théâtral inachevé de Federico García Lorca. Sorti le 25 septembre après son passage à Cannes, le long-métrage a réuni 6,2 millions de spectateurs et engrangé 42,5 millions d'euros, devenant le deuxième film espagnol le plus rentable de l'histoire devant « Lo imposible » de J. A. Bayona.",
+   "enjeux": "Ce succès exceptionnel dépasse la seule performance commerciale : il témoigne de la vitalité créative du **cinéma espagnol contemporain**, capable de réunir un très large public autour d'une œuvre ambitieuse sur la **mémoire historique** et les minorités. En adaptant un texte inachevé de **Federico García Lorca**, Los Javis inscrivent la culture queer et la liberté artistique de l'Espagne démocratique dans la continuité directe de la **Génération de 27**, à l'aube de son centenaire en 2027. La reprise des salles montre aussi que le modèle du cinéma en salle résiste à la concurrence des plateformes de streaming lorsqu'il propose des films-événements ancrés dans l'identité culturelle espagnole.",
+   "image": {
+    "url": "https://static.eldiario.es/clip/184e2a60-e299-4871-9ab1-4d8d7c3d9d82_facebook-aspect-ratio-1200-675_default_0_x469y572.jpg",
+    "alt": "Photogramme du film espagnol La bola negra de Javier Calvo et Javier Ambrossi",
+    "credit": "elDiario.es",
+    "source": "https://www.eldiario.es/cultura/cine/salas-cine-resucitan-aumentan-asistencia-31-empujadas-exito-bola-negra_1_13767968.html"
+   },
+   "vo": {
+    "titre": "El éxito histórico de 'La bola negra' dispara un 31 % la asistencia a los cines españoles",
+    "faits": "Según los datos provisionales de Rentrak recogidos por elDiario.es el 31 de diciembre de 2026, las salas de cine en España cerraron el año con 85,5 millones de espectadores y 613 millones de euros de recaudación, un salto del 31 % frente a 2025 que casi iguala los 615 millones de 2019. Gracias a este impulso, la cuota de mercado del cine español alcanzó el 23,3 %, su mejor registro desde 2014 excluyendo el atípico 2020. El gran fenómeno del año ha sido 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi ('Los Javis') a partir de una obra inacabada de Federico García Lorca. Estrenada el 25 de septiembre tras su paso por Cannes, la película suma 6,2 millones de espectadores y 42,5 millones de euros, superando a 'Lo imposible' de Bayona como la segunda cinta española más taquillera de la historia.",
+    "enjeux": "Más allá de las cifras, el triunfo de 'La bola negra' refleja la madurez del cine español para conectar la creación de autor con el gran público sin renunciar a la memoria histórica ni a la diversidad social. Al rescatar un proyecto truncado de Lorca justo antes del centenario de la Generación del 27, Los Javis tienden un puente entre la Edad de Plata truncada por la Guerra Civil y la España contemporánea abierta y plural. Asimismo, el repunte de la taquilla demuestra que las salas mantienen su poder de convocatoria frente a las plataformas cuando ofrecen relatos culturales propios."
+   },
+   "vocab": [
+    ["la taquilla", "le box-office / les recettes", "La película lideró la taquilla española durante más de diez semanas seguidas."],
+    ["la cuota de mercado", "la part de marché", "El cine nacional superó el 23 % de cuota de mercado en 2026."],
+    ["el largometraje", "le long-métrage", "El nuevo largometraje recibió una larga ovación en el Festival de San Sebastián."],
+    ["una obra inacabada", "une œuvre inachevée", "El guion adapta una obra inacabada que Lorca escribió en los años treinta."],
+    ["el repunte de asistencia", "le rebond de fréquentation", "Las salas celebraron un fuerte repunte de asistencia tras años difíciles."],
+    ["la cinta", "le film (la pellicule)", "La cinta superó los cuarenta millones de euros en recaudación nacional."]
+   ],
+   "reperes": [
+    ["Javier Calvo et Javier Ambrossi (« Los Javis »)", "Duo de créateurs majeurs de la nouvelle scène audiovisuelle espagnole (Paquita Salas, Veneno, La Mesías), qui mêlent culture populaire, liberté de ton et mémoire sociale."],
+    ["Federico García Lorca et « La bola negra »", "Poète et dramaturge de la Génération de 27 assassiné en 1936 ; « La bola negra » était un drame inachevé qu'il préparait sur l'homosexualité et le rejet social."],
+    ["Le renouveau du cinéma espagnol post-Almodóvar", "Aux côtés d'Almodóvar, Bayona, Sorogoyen ou Carla Simón, le cinéma espagnol rayonne à Cannes et San Sebastián tout en séduisant de nouveau le public national."],
+    ["L'exception culturelle face aux plateformes", "Avec 23,3 % de part de marché nationale en 2026, l'Espagne confirme que les productions locales restent un levier essentiel pour la survie des salles."]
+   ],
+   "entretien": "En entretien, je peux amener ce sujet naturellement en parlant de mon intérêt pour la culture et la création espagnoles : « J'ai suivi le phénomène de *La bola negra* en Espagne, qui a attiré plus de 6 millions de spectateurs et relancé les salles de cinéma de plus de 30 % en 2026. » Je défendrai l'idée que la vraie force de la culture espagnole contemporaine tient à sa capacité à dialoguer avec son histoire — ici un texte inachevé de Lorca — pour parler avec audace de liberté et d'identité dans la société actuelle. Cela fait écho à mon goût pour la création artistique et mes séjours en Espagne, où l'on ressent très vite cette énergie culturelle entre patrimoine et modernité. Si le jury me relance en demandant si le cinéma en salle est condamné par Netflix ou les plateformes, je répondrai justement que ce contre-exemple espagnol prouve le contraire : les plateformes financent souvent des œuvres audacieuses, mais c'est l'expérience collective en salle qui crée les grands phénomènes culturels.",
+   "sujets": [
+    "¿Demuestra el éxito de 'La bola negra' que el cine en salas sigue siendo insustituible frente a las plataformas?",
+    "¿De qué manera el cine español contemporáneo dialoga con la memoria histórica y los cambios sociales del país?"
+   ],
+   "anki": []
+  }
+ ],
+ "a_lire": [
+  {
+   "journal": "Les Échos",
+   "titre": "« Un pari calculé » : la croissance chinoise résiste, au prix d'une dépendance croissante aux exportations qui exaspère le reste du monde",
+   "url": "https://www.lesechos.fr/monde/chine/un-pari-calcule-la-croissance-chinoise-resiste-au-prix-dune-dependance-croissante-aux-exportations-qui-exaspere-le-reste-du-monde-2269987",
+   "pourquoi": "Cet article décrypte les déséquilibres du **modèle de croissance tiré par les exportations** de la Chine, où les surcapacités industrielles compensent une demande interne atone tout en exacerbant les **tensions commerciales** mondiales."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Immobilier : pourquoi il y aura 300.000 passoires thermiques de moins au 1er janvier",
+   "url": "https://www.lesechos.fr/industrie-services/immobilier-btp/immobilier-pourquoi-il-y-aura-300000-passoires-thermiques-de-moins-au-1er-janvier-2269957",
+   "pourquoi": "L'article explique comment l'abaissement du facteur de conversion de l'électricité dans le **DPE** (de 1,9 à 1,7) reclasse automatiquement 300 000 logements sans travaux, illustrant les débats sur les **normes environnementales** et l'offre locative."
+  },
+  {
+   "journal": "Les Échos",
+   "titre": "Pourquoi le Canada veut toujours plus de travailleurs francophones",
+   "url": "https://www.lesechos.fr/monde/ameriques/pourquoi-le-canada-veut-toujours-plus-de-travailleurs-francophones-2269947",
+   "pourquoi": "Un éclairage utile sur les **politiques d'immigration choisie** face aux **pénuries de main-d'œuvre** dans les services publics et à l'enjeu démographique des communautés francophones hors Québec."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html",
+   "pourquoi": "Une tribune stimulante pour les dissertations sur le **partage de la valeur**, les **rentes technologiques** et l'idée d'un fonds souverain redistribuant un dividende universel aux citoyens."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "L’avion électrique chinois secoue l’industrie aéronautique mais bute sur les lois de la physique",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-avion-electrique-chinois-secoue-l-industrie-aeronautique-mais-bute-sur-les-lois-de-la-physique_6826965_3232.html",
+   "pourquoi": "Un décryptage précieux sur la **politique industrielle chinoise**, les **barrières à l'entrée** technologiques dans l'aéronautique et les limites physiques de la décarbonation des transports."
+  },
+  {
+   "journal": "Le Monde",
+   "titre": "« Le droit de la responsabilité civile ne peut pas, à lui seul, encadrer l’IA »",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/le-droit-de-la-responsabilite-civile-ne-peut-pas-a-lui-seul-encadrer-l-ia_6827289_3232.html",
+   "pourquoi": "La juriste Katharina Pistor montre pourquoi la **régulation publique ex ante** reste indispensable face aux risques systémiques de l'**intelligence artificielle** lorsque les tribunaux peinent à appliquer d'anciennes lois."
+  }
+ ]
+}
